@@ -191,10 +191,9 @@
       "en_sha256": "3c00c3befe86bf16c9e13f3854c621dc3dc19cdeb089ef5b060f7c24cf29c9a6"
     },
     "dataList[id=Heishou10516].desc": {
-      "pl": "Wataha Heishou - Przodownik Gałęzi Si Meursault: Moc Końcowa Podstawowych Umiejętności +2; po wydaniu Czcigodnego Rozkazu sojuszniczej Tożsamości z <H Corp.> nakłada 2 Wzrostu Obrażeń; gdy sojusznicza Tożsamość z <H Corp.> wejdzie przez Wejście Rezerwy lub Powrót, nakłada 2 Wzrostu Obrażeń",
+      "pl": "Przodownik Gałęzi Si Heishou - Meursault: moc końcowa podstawowych umiejętności +2; wydając rozkaz Wedle Rozkazu sojuszniczej Tożsamości <H Corp.>, nakłada Wzrost Obrażeń 2; gdy sojusznicza Tożsamość <H Corp.> wejdzie z rezerwy lub wróci, nakłada Wzrost Obrażeń 2",
       "kr_sha256": "8ee3ce0f81d5b828cce3b009434d56a3238ed708b47109df11a4ebcf6553f44c",
-      "en_sha256": "72d0181e24ff302e9f48993cf0e69e9121e862bdbcfff86308b997d174cb3740",
-      "origin": "ai"
+      "en_sha256": "72d0181e24ff302e9f48993cf0e69e9121e862bdbcfff86308b997d174cb3740"
     },
     "dataList[id=Heishou10714].desc": {
       "pl": "Przodownik Gałęzi You Heishou - Heathcliff: obrażenia od Gniewu równe 5% obrażeń od Obżarstwa zadanych wrogom podstawowymi umiejętnościami",
@@ -557,10 +556,9 @@
       "en_sha256": "3e008f9cbd55f883f5a160c6eebe9d1b3d9ea60f041355e69aee48fefbada094"
     },
     "dataList[id=RougeFamily11217].desc": {
-      "pl": "Haute Couture::Le Rouge B2F Skein Nest Gregor\n- Maks. Licznika Pulsacji +5\nPrzy użyciu Umiejętności „La Voracité” lub „La Castration” zyskuje 5 Licznika Pulsacji",
+      "pl": "Haute Couture::Gniazdo Kłębków Le Rouge, poziom -2, Gregor\n- Maks. licznik Pulsowania +5\nPrzed użyciem umiejętności ‘La Voracité’ i ‘La Castration’ zyskuje 5 licznika Pulsowania",
       "kr_sha256": "04991c1a802193cc2ad7b39c12c3305aa152ac94403cc517c3ff1ff907d4249b",
-      "en_sha256": "b9b028186e963f1fa4caead1a236d0ea1de7ac9d0173d0c0fbcde93514d52bac",
-      "origin": "ai"
+      "en_sha256": "b9b028186e963f1fa4caead1a236d0ea1de7ac9d0173d0c0fbcde93514d52bac"
     },
     "dataList[id=RougeFamilySinclair].desc": {
       "pl": "Gdy inny sojusznik z Le Rouge spełni warunek, aktywują się poniższe efekty\n- Efekt działa nawet po śmierci tej postaci",

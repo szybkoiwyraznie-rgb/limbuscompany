@@ -1056,40 +1056,34 @@
       "en_sha256": "01774bfd93fcbe4bffdc56dc85c91a7348980a64af7bada4212a8c5880ecd6d0"
     },
     "dataList[id=308].content": {
-      "pl": "Ekstrakcja Celowana: Rodion",
+      "pl": "Wyróżnione: Rodion",
       "kr_sha256": "af2b31e3f052900933d00f1773bf2d4135b7dd7dd5d67c103233af0469c13189",
-      "en_sha256": "b9fb50c29f0a8c8328cc0e3257f86dafc696dfeb3d74346be5d7baa5ecda2619",
-      "origin": "ai"
+      "en_sha256": "b9fb50c29f0a8c8328cc0e3257f86dafc696dfeb3d74346be5d7baa5ecda2619"
     },
     "dataList[id=309].content": {
-      "pl": "Ekstrakcja Celowana: Środkowy",
+      "pl": "Wyróżnione: Środkowy Palec",
       "kr_sha256": "958accc0495dae857a95850b49724374009cdde991108950769f1967f66f031b",
-      "en_sha256": "d58776684e8cf91871fabf4e98bd8e04e9ead5f7da7c3bcc912d4804cdf02ae3",
-      "origin": "ai"
+      "en_sha256": "d58776684e8cf91871fabf4e98bd8e04e9ead5f7da7c3bcc912d4804cdf02ae3"
     },
     "dataList[id=310].content": {
-      "pl": "Nowa Ekstrakcja Celowana Tożsamości — Haute Couture::Gniazdo Pasm B2F Le Rouge Gregor i Haute Couture::Suszarnia B3F Le Noir Yi Sang",
+      "pl": "Nowe wyróżnione: Gregor (Haute Couture:: Gniazdo Kłębków Le Rouge, poziom -2) · Yi Sang (Haute Couture:: Suszarnia Le Noir, poziom -3)",
       "kr_sha256": "52c36c72beedd91a900fef5bda8423864e443b872423af1d66c51d8319143740",
-      "en_sha256": "168569f8db3e2085120dd848f4b9baeaadaebd776530e16e7aab485b8e3589c5",
-      "origin": "ai"
+      "en_sha256": "168569f8db3e2085120dd848f4b9baeaadaebd776530e16e7aab485b8e3589c5"
     },
     "dataList[id=311].content": {
-      "pl": "Ekstrakcja Celowana: Faust",
+      "pl": "Wyróżnione: Faust",
       "kr_sha256": "2aa061759963bf5e8734f75522a289d825d13847503cbbc8eaa5163cd463f928",
-      "en_sha256": "e0084112da48fc856e0ca10f7da592248e2aa8b4cfe194ae94363c519fcd3c5e",
-      "origin": "ai"
+      "en_sha256": "e0084112da48fc856e0ca10f7da592248e2aa8b4cfe194ae94363c519fcd3c5e"
     },
     "dataList[id=312].content": {
-      "pl": "Ekstrakcja Celowana: Hongyuan",
+      "pl": "Wyróżnione: Hongyuan",
       "kr_sha256": "2afa8c732cf779e00bb2c4b4e9a5ab436364366acaae742a96718719a2ccab27",
-      "en_sha256": "3ea0ac578255b0a88d4550e01433848b847032e7d2b6d086a557f20df449e4d6",
-      "origin": "ai"
+      "en_sha256": "3ea0ac578255b0a88d4550e01433848b847032e7d2b6d086a557f20df449e4d6"
     },
     "dataList[id=313].content": {
-      "pl": "Nowa Ekstrakcja Celowana: Tożsamość i E.G.O — Wiosenne szlify BokGak",
+      "pl": "Nowe wyróżnione Tożsamość i E.G.O: Wiosenne szlify BokGak",
       "kr_sha256": "cf6e4d47526c32a874d848fe104ae4d0913dd2e0f296e8e0e6441bd9e92246f6",
-      "en_sha256": "113f60548c30922fc9cf30529400e118c1044eaf42104b8e4f481e1a4aaa7065",
-      "origin": "ai"
+      "en_sha256": "113f60548c30922fc9cf30529400e118c1044eaf42104b8e4f481e1a4aaa7065"
     },
     "dataList[id=3].content": {
       "pl": "Wydobycie powitalne dla nowego Kierownika",

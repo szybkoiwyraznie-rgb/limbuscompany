@@ -2312,7 +2312,7 @@ Wyrzuciwszy z siebie potok słów, Xichun odwróciła się na pięcie i odeszła
 **Don Quixote:** Uff… zaiste, uczyć kogoś to wcale niełatwa rzecz.
 **Heathcliff:** Ona to w ogóle porządnie lekcję prowadziła? Nie postawiła chyba ulubionych figurek i nie trajkotała w kółko o tym, na czym sama się zna?
 **Rodion:** A ty, Heath, chyba nie zgrywałeś twardziela i nie dałeś się pokonać naszemu Sinclairkowi? Ha, ha.
-**Hong Lu:** Ha ha, I sure hope Rodya didn't totally get shown up in her own area of expertise!
+**Hong Lu:** Ha, ha, a pani, Rodio, chyba nie dostała łupnia w swojej koronnej dziedzinie?
 **Sinclair:** Hm… no…
 **Heathcliff:** Ekhm… Ej! Ty, kopciuchu od skrótów. A ty porządnie uczyłaś?
 **Heathcliff:** Pewnie znowu wszystko skracałaś i nikt nic nie zrozumiał, co?

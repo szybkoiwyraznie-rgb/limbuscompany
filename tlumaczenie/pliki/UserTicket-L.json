@@ -791,28 +791,24 @@
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7"
     },
     "dataList[id=87].desc": {
-      "pl": "Zdobyto z nagrody przepustki Konstrukcji Schematów Beta",
+      "pl": "Nagroda z Przepustki Budowy schematu Beta",
       "kr_sha256": "87e0ef82a477905620c6b8e1aca5e18354057844802b65f46a0b5b481e661dd0",
-      "en_sha256": "b4a120af923265a854c7dc198360479cf1600bc0f3348cf865b0a9d6c01d4ee7",
-      "origin": "ai"
+      "en_sha256": "b4a120af923265a854c7dc198360479cf1600bc0f3348cf865b0a9d6c01d4ee7"
     },
     "dataList[id=87].name": {
-      "pl": "Konstrukcja Schematów Beta",
+      "pl": "Budowa schematu Beta",
       "kr_sha256": "d225b47a32be7a204b406de0bbb016697f13750196d0a2cdaf0d6eea72a2cd9e",
-      "en_sha256": "76dd00780d606a23ce1420840c2fe8f65fd46e5f6446b56dece361e11201e659",
-      "origin": "ai"
+      "en_sha256": "76dd00780d606a23ce1420840c2fe8f65fd46e5f6446b56dece361e11201e659"
     },
     "dataList[id=88].desc": {
-      "pl": "Zdobyto z nagrody przepustki Konstrukcji Schematów Beta",
+      "pl": "Nagroda z Przepustki Budowy schematu Beta",
       "kr_sha256": "87e0ef82a477905620c6b8e1aca5e18354057844802b65f46a0b5b481e661dd0",
-      "en_sha256": "b4a120af923265a854c7dc198360479cf1600bc0f3348cf865b0a9d6c01d4ee7",
-      "origin": "ai"
+      "en_sha256": "b4a120af923265a854c7dc198360479cf1600bc0f3348cf865b0a9d6c01d4ee7"
     },
     "dataList[id=88].name": {
-      "pl": "Konstrukcja Schematów Beta — Specjalny Bilet",
+      "pl": "Budowa schematu Beta - bilet specjalny",
       "kr_sha256": "5767b43cf46d6e7b96ede8472a8378f7fed089b42b6cbf1e914fa675e647f1d4",
-      "en_sha256": "c8f47ce05cabfec2d40ce025d561439fc7650f7f37fc7eb94f35f8821145757b",
-      "origin": "ai"
+      "en_sha256": "c8f47ce05cabfec2d40ce025d561439fc7650f7f37fc7eb94f35f8821145757b"
     },
     "dataList[id=8].desc": {
       "pl": "Do zdobycia na 40. poziomie darmowych nagród Sezonu 2: Reminiscence",

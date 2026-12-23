@@ -191,10 +191,9 @@
       "en_sha256": "11c86b14fec53c1a92d625f8496d8e24310696782be3d8c435c27b9fdb0cb22e"
     },
     "dataList[id=130904].desc": {
-      "pl": "Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia wzorzec\n- wyłącza pasywkę „Ucieczka w wymiar”\n- wyłącza pasywkę „Ucieczka z wymiaru, który uwięził”\n- jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności",
+      "pl": "Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia się wzorzec\n- Pasywka ‘Ucieczka w wymiar’ przestaje działać\n- Pasywka ‘Ucieczka z wymiaru, który uwięził’ przestaje działać\n- Jeśli oba ramiona nie są zniszczone, co kilka tur używa potężnej umiejętności",
       "kr_sha256": "d403dd995ece59710423ff51b607a3e234a95a9489db9e2e5b17447137471fca",
-      "en_sha256": "1f14e408dad53efec386180e1d95da97200b036540af89a224784e7654889366",
-      "origin": "ai"
+      "en_sha256": "1f14e408dad53efec386180e1d95da97200b036540af89a224784e7654889366"
     },
     "dataList[id=130904].name": {
       "pl": "Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady",

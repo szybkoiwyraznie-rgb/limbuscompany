@@ -499,7 +499,7 @@ WAW · Yinglong · Season 6: Zàng Huā Yín
 - **Aktywacja E.G.O:** Choć do nieba już nie wstąpię… żeby pana objąć - w dół, bez końca.
 - **Erozja E.G.O:** Za pańskie grzechy… ta ziemia nie wymierzy kary. Proszę zamknąć oczy i przyjąć karę, jaką nakazało niebo.
 
-#### Przebudzenie: Łzy Skażonej Krwi [汚血泣淚]
+#### Przebudzenie: Łzy Skażonej Krwi
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -538,7 +538,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 3
 Moneta 2: [Przy trafieniu] Jeśli HP jest poniżej 30% maks. lub wartość [Szpila Grzebiąca Kwiaty] wynosi 20: ponowne użycie monety (1 raz na umiejętność)  
 Moneta 2: [Ponowne użycie: trafienie] Zużywa całe własne HP: obrażenia tej monety +20% (1 raz na turę)
 
-#### Erozja: Łzy Skażonej Krwi [汚血泣淚]
+#### Erozja: Łzy Skażonej Krwi
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -580,7 +580,7 @@ Moneta 2: Obrażenia +1% za każde 2% utraconego HP (maks. 40%)
 Moneta 2: [Przy trafieniu] Jeśli HP jest poniżej 30% maks. lub wartość [Szpila Grzebiąca Kwiaty] wynosi 20: ponowne użycie monety (1 raz na umiejętność)  
 Moneta 2: [Ponowne użycie: trafienie] Zużywa całe własne HP: obrażenia tej monety +20% (1 raz na turę)
 
-#### Pasywka: Płacz łzami [泣淚]
+#### Pasywka: Ronienie łez
 
 - Jeśli na koniec tury ma w tej turze negatywny efekt lub spadło jej HP albo Poczytalność, odzyskuje 5 pkt Poczytalności.  
 - Po śmierci sojusznika lub własnej nakłada na następną turę na wszystkich wrogów: [Podatność] 1 (1 raz na turę)

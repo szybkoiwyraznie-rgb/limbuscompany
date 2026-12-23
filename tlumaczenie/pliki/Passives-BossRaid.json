@@ -1,5 +1,30 @@
 {
   "entries": {
+    "dataList[id=40004401].desc": {
+      "pl": "Poczytalność ustalona na 45\n\n<color=#ff6000><mark color=#ff000040><b><u>Poza określonymi wzorcami nie staje się celem Nocnego Wędrowca</color></mark></b></u>",
+      "kr_sha256": "6242598b4674a593289633bda729d9d46c1791aafcf00b1ec512c1df3630d50c",
+      "en_sha256": "be46c313bb3e6e2daf7e55bcd060fdecaf44cc9db7a052417d41f203bcab43dd"
+    },
+    "dataList[id=40004401].flavor": {
+      "pl": "Ci, którzy prowadzą ludzi, czynią to każdy na swój sposób. Jeden wiedzie małą gromadkę sercem, drugi ideą, inny wiarą. Spośród nich tego, kto dźwiga więcej niż ktokolwiek i chce polityką zaprowadzić ład, zwie się władającym: o nim mówi się, że włada jako głowa rodu.",
+      "kr_sha256": "c1140b388c7c4938a9e21fd1ab40ef401f247cf1022942129538b41d17a12cf1",
+      "en_sha256": "aca5e6029273d9cf9f82dc76b7a6e993fd4159d53a1b70b0eecd60e33a9f0d6e"
+    },
+    "dataList[id=40004401].name": {
+      "pl": "Głowa rodu",
+      "kr_sha256": "9cccd6a54d9febe39b6f7e8f7be39b3ceeb84ecb93d76abe4d942ff00790ec7c",
+      "en_sha256": "eea02b232d04a233c15b1336c0fcdbe885075343539c00dccf42477fa449f65e"
+    },
+    "dataList[id=40004402].desc": {
+      "pl": "Przy pierwszym pojawieniu się na etapie minimalna i maksymalna szybkość +15 i dodatkowo zakłada <color=#ff6000><mark color=#ff000040><b><u>‘Wyrównanie oddechu’</color></mark></b></u>\n\nJeśli Nocny Wędrowiec założył umiejętność dającą <color=#ff6000><mark color=#ff000040><b><u>Tarczę</color></mark></b></u> lub ma <color=#ff6000><mark color=#ff000040><b><u>Tarczę</color></mark></b></u>, zakłada <color=#ff6000><mark color=#ff000040><b><u>‘Rozbicie formy’</color></mark></b></u>\n\nGdy Nocny Wędrowiec <color=#ff6000><mark color=#ff000040><b><u>zakłada ‘Prawda - Ostateczne ścięcie’</color></mark></b></u>, ma szybkość ustaloną na 1 i zakłada <color=#ff6000><mark color=#ff000040><b><u>‘Pijacki sen, rozkołysane fale’</color></mark></b></u>",
+      "kr_sha256": "5bf01e438e74b9787ae6147d23f5627ba05561207f294d4956b5ce91e97fc7f8",
+      "en_sha256": "279d947f56f036c14827b7183822f31b52b9038af212f3e05adc89c9287e65cd"
+    },
+    "dataList[id=40004402].name": {
+      "pl": "Pijacki sen, rozkołysane fale - Wiosna",
+      "kr_sha256": "4c8a604031f3f3678f00ee83ac6dc6821937029e4fac4c1ce5326ab71cfe328c",
+      "en_sha256": "9d9edcb69d819b622b23dcec1e9adb8dac0347232fd7588890756b8762df720d"
+    },
     "dataList[id=500101].desc": {
       "pl": "Na początku każdej tury zyskuje: [AttackUp] w wartości równej numerowi tury",
       "kr_sha256": "584b4060c20e154fa4a1549915bfa84b62194c53c76d5c1ff1dd28c4b4624cc2",
@@ -166,10 +191,9 @@
       "en_sha256": "1565fb2a3e70ebf752e8ce1fd806b89b0c330fe82c541f29dba84192fb274594"
     },
     "dataList[id=501206].desc": {
-      "pl": "Po ponad 10 starciach z tym samym przeciwnikiem Moc Starcia losowo rośnie lub maleje o (Liczba Starć/10) w starciu (zaokrąglone w dół)\n\nMoc [Laceration], [Burst] i [Sinking] kumuluje się do maks. 30, a ich Licznik do maks. 10\n\nMoc [Combustion] i [Vibration] kumuluje się do <color=#ff6000><mark color=#ff000040><b><u>maks. 50, a ich Licznik do maks. 30</color></mark></b></u>",
+      "pl": "Gdy liczba starć z tym samym celem przekroczy 10, siła starcia losowo rośnie lub maleje o (liczba starć/10) (z zaokrągleniem w dół)\n\n[Laceration], [Burst], [Sinking]: moc kumuluje się do 30, a licznik do 10\n\n[Combustion], [Vibration]: <color=#ff6000><mark color=#ff000040><b><u>moc kumuluje się do 50, a licznik do 30</color></mark></b></u>",
       "kr_sha256": "9443c64f5fce6e5b884bf526f04ac2afb1d48cbe2454ac3e5c5617258e263a05",
-      "en_sha256": "b927f3c7a15839bfdee6fe8a787429f3a7287957b1965505608a3c4530a8a639",
-      "origin": "ai"
+      "en_sha256": "b927f3c7a15839bfdee6fe8a787429f3a7287957b1965505608a3c4530a8a639"
     },
     "dataList[id=501206].name": {
       "pl": "Bój odbić",
@@ -342,10 +366,9 @@
       "en_sha256": "1e4eb7f246c9a0b9eeb242d2ba47d93a4acd7c56954c3a00d238f004968a621b"
     },
     "dataList[id=501911].desc": {
-      "pl": "Po ponad 10 starciach z tym samym przeciwnikiem\nMoc Starcia losowo rośnie lub maleje o (Liczba Starć/10) w starciu (maks. 10)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] kumuluje się do maks. 30,\na Licznik do maks. 10\n\nPrzy wejściu w 1. Przydziale na początku sceny:\n- Zmienia Poczytalność siebie i wszystkich Grzeszników na polu bitwy na 30\n(dla Tożsamości z monetami minus na -30)\n- Zasoby E.G.O wszystkich Afinności +3\n\nPo uruchomieniu efektów pasywki „Gwiazda Tiantui”\ntura się kończy, a w następnej turze wchodzi w Fazę 2\n- Wejście w nową fazę nie resetuje efektów tej jednostki\n\nPrzy wejściu w 2. i 3. Przydziale na początku sceny,\nwedług obecnego procentu HP poniższe pasywki traktowane są jako już uruchomione, w podanej kolejności\n- Ponad 85%: Przeładowanie <noparse>Naboju Tygrysiego Znaku</noparse>\n- 85% lub mniej: Przeładowanie <noparse>Naboju Tygrysiego Znaku</noparse>, Lei Heng\n- 66% lub mniej: Przeładowanie <noparse>Naboju Tygrysiego Znaku</noparse>, Lei Heng, Gwiazda Tiantui\n- 50% lub mniej: Przeładowanie <noparse>Naboju Tygrysiego Znaku</noparse>, Lei Heng, Gwiazda Tiantui, Lei Heng, Gwiazda Odwrotu Niebios Małego Palca",
+      "pl": "Gdy liczba starć z tym samym celem przekroczy 10,\nsiła starcia losowo rośnie lub maleje o (liczba starć/10) (maks. 10)\n\n[Combustion], [Laceration], [Vibration], [Burst], [Sinking]: moc kumuluje się do 30,\na licznik do 10\n\nPrzy wejściu jako pierwsza pozycja składu, na początku etapu\n- Poczytalność tej jednostki i wszystkich Grzeszników na polu walki zmienia się na 30\n(u Tożsamości z monetami ujemnymi na -30)\n- Zasoby E.G.O wszystkich typów +3\n\nGdy aktywuje się efekt pasywki Gwiazda Odwrotu Niebios,\ntura się kończy, a w następnej rozpoczyna się 2. faza\n- Posiadane efekty nie resetują się przy zmianie fazy\n\nPrzy wejściu jako druga lub trzecia pozycja składu, na początku etapu\nzależnie od obecnego odsetka HP poniższe pasywki uznaje się za już kolejno aktywowane\n- powyżej 85%: <noparse>Ładowanie tygrysiego pocisku</noparse>\n- 85% lub mniej: <noparse>Ładowanie tygrysiego pocisku</noparse>, Lei Heng\n- 66% lub mniej: <noparse>Ładowanie tygrysiego pocisku</noparse>, Lei Heng, Gwiazda Odwrotu Niebios\n- 50% lub mniej: <noparse>Ładowanie tygrysiego pocisku</noparse>, Lei Heng, Gwiazda Odwrotu Niebios, Lei Heng, Gwiazda Odwrotu Niebios Małego Palca",
       "kr_sha256": "545a8ad96f7b1a60d239589486b31138fb39ccfc287db3b96b4a7461abc1fc1b",
-      "en_sha256": "524369828b9b6e23f4cbf124c8f7260ebe7434d89cdf41254fb7e4ce6661c11f",
-      "origin": "ai"
+      "en_sha256": "524369828b9b6e23f4cbf124c8f7260ebe7434d89cdf41254fb7e4ce6661c11f"
     },
     "dataList[id=501911].name": {
       "pl": "Bój odbić",
@@ -371,6 +394,131 @@
       "pl": "Wsparcie dzikim tygrysim pociskiem",
       "kr_sha256": "ecee0bd70d5cf67b139d604b2c455c69991fe2c68ddb4885ea51ca793b3a9d16",
       "en_sha256": "932c682270fe97e59df00a69ea29de658e839d67fd80b40c12670b4469e2b04a"
+    },
+    "dataList[id=502101].desc": {
+      "pl": "Co określoną liczbę tur używa umiejętności <color=#ff6000><mark color=#ff000040><b><u>‘Szykuj się na łowy na węże’</color></mark></b></u> na celu: 1 żyjący sojusznik <color=#ff6000><mark color=#ff000040><b><u>Heishou - Si</color></mark></b></u>\n\nJeśli na koniec tej tury <color=#ff6000><mark color=#ff000040><b><u>wskazany Heishou - Si nie żyje</color></mark></b></u>, Nocny Wędrowiec zyskuje: [DrunkTeacher] 1\n- Na początku tury nakłada: [DrunkTeaching] na tylu Grzeszników bez efektu [DrunkTeaching], ile wynosi [DrunkTeacher]\n\n<color=#ff6000><mark color=#ff000040><b><u>Jeśli nie został zabity, w następnej turze ten Heishou - Si używa ‘Wymiatania węży’</color></mark></b></u>\n- Jeśli na koniec tury ten Heishou - Si jest przełamany, na początku następnej przełamanie znika\n\nPrzy HP 60% lub mniej zmienia fazę\n- Jeśli jest przełamany, znosi przełamanie\n- [DrunkTeaching] zyskany w 1. fazie zostaje po zmianie fazy",
+      "kr_sha256": "b9d5ba2b7f2259977401266ad6c33265bb97fd76125bb52ec8c478d0d9b790c3",
+      "en_sha256": "8e9a5a34bb37a6f2a9b0ce68e17a5854c75d8a5f6fe84a2d5a0e8df3605ba931"
+    },
+    "dataList[id=502101].flavor": {
+      "pl": "Skoro to nie lekcja, już się rozleniwiłeś?",
+      "kr_sha256": "db10dac9f4a816ab0b747f649df7023f086618725b45cdfe416ecbffad3c6349",
+      "en_sha256": "b17a052eb15db357dea31124a3a2c3da762c5b86e48d3c3e6f1a2aa9ecd995a1"
+    },
+    "dataList[id=502101].name": {
+      "pl": "Węża trzeba brać od głowy",
+      "kr_sha256": "4fac2f5ebde56fb729e45031fbe40749a8f511b28e5b8cb59a7d105a33d7f6c4",
+      "en_sha256": "bccdf6d20c2cdd6e88ff6aec8f76cd33872cd1c6d64efb78bf830040f30251f8"
+    },
+    "dataList[id=502102].desc": {
+      "pl": "Po zakończeniu tury, jeśli co najmniej jeden Grzesznik ma [Laceration] co najmniej 10, działa poniższy efekt\n- Zużywa po 5 pkt mocy [Laceration] Grzeszników z tym efektem i nakłada: [DrunkBlood] 1\n(3 razy na turę na Grzesznika; nie działa, gdy [DrunkBlood] celu ma maks. wartość; najpierw u tych z największą mocą [Laceration])",
+      "kr_sha256": "65547a5472eb1e39fc23241ffcf21750d5eec3c63a910f93028e42a1baf50cf7",
+      "en_sha256": "646db7984896b1749dd2174bfc2f4271c13f4b053cbe68a5bcd24d8ed8eedb55"
+    },
+    "dataList[id=502102].name": {
+      "pl": "Z kropel krwi rzeka",
+      "kr_sha256": "3a3d65f71bc06809bd206cc1e40cede28f53d3a402dd3bb1bd35eddbde31450a",
+      "en_sha256": "55be1d5dc610f7296077d8437e9597fb6b1ecffc406b2b075caf889f625a4ac1"
+    },
+    "dataList[id=502103].desc": {
+      "pl": "Obrażenia otrzymywane od efektów [Combustion], [Laceration], [Vibration], [Sinking] -30%\n\nPoczytalność nie spada poniżej -15\n\nDziała efekt Stałej paniki, a jeśli na koniec tury Poczytalność wynosi -15, zmienia się na 45",
+      "kr_sha256": "8d99b27e8e0cacfc8a2e22cc2878bf7467237cded29db56a7b3c3324e5b1abe8",
+      "en_sha256": "5dd4b94dd4af07d4d1358fecc2de01d0c8cb5f80db00502d3ef484b23e642a1a"
+    },
+    "dataList[id=502103].name": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni - dawniej jedno z Dziesięciu Ostrzy Wschodu",
+      "kr_sha256": "dd7981a6857ec31fbf3be7abd091104f10864b102d04b13cc9166e8399132200",
+      "en_sha256": "24d6ee3265308a84dc69b3a4f8b3e1eae960bd2263112abf27566de2b969a4b8"
+    },
+    "dataList[id=502104].desc": {
+      "pl": "Gdy liczba starć z tym samym celem osiągnie co najmniej 10, siła starcia losowo rośnie lub maleje o (liczba starć/10) (z zaokrągleniem w dół)",
+      "kr_sha256": "73ab83aedc8496e045e87b2d700e1ea62b9d1d283a0db576553e1f986767ac53",
+      "en_sha256": "bebcb4d2591aaeee16f51df10485b0aa5ad746abf8abb8039c46b48dd16284e4"
+    },
+    "dataList[id=502104].name": {
+      "pl": "Bój odbić",
+      "kr_sha256": "b434bcdbec69b70038646e62c70bf4394fdf0399d97e87d9fa81c9c4c4584a2d",
+      "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447"
+    },
+    "dataList[id=502201].desc": {
+      "pl": "Na cel wybiera najpierw Grzesznika z najniższym HP (przy remisie szybszego)\n\nW turze po tym, jak Grzesznik staje się <color=#ff6000><mark color=#ff000040><b><u>celem umiejętności ‘Szykuj się na łowy na węże’</color></mark></b></u> Nocnego Wędrowca, używa na nim ‘Wymiatania węży’",
+      "kr_sha256": "8acb534f729fb4258632d77e38e2433fe160a44e9b49620533ec1b0eb9b3d70b",
+      "en_sha256": "0eb12838ed72fa3ee1fae73012ba789922f219896702c982775f1f94cccba9a5"
+    },
+    "dataList[id=502201].flavor": {
+      "pl": "Wąż czeka na swoją chwilę. Trzeba mu ściąć łeb, nim nadejdzie.",
+      "kr_sha256": "e8f4086bf08575c2d977b5f10afa0765d3ab03641368034060bb193dbea2c187",
+      "en_sha256": "07c6129b9e9d9fcbcebb1015e94f257046bb0897eb474286e66a107a0dbc35bf"
+    },
+    "dataList[id=502201].name": {
+      "pl": "Chwytanie okazji",
+      "kr_sha256": "bebdbb5cc3689544cff3d34a9c28f0572b12196de1403a5aedcae08112147a1f",
+      "en_sha256": "98ff42ba9cf64feddc819558e1b7842c4f5c60eca43f0a3b6a64a80fa8330e99"
+    },
+    "dataList[id=502202].desc": {
+      "pl": "Obrażenia otrzymywane od efektów [Combustion], [Laceration], [Vibration], [Sinking] -30%\n\nDziała efekt [PanicChangeLock], a jeśli na koniec tury trwa panika, Poczytalność zmienia się na 0",
+      "kr_sha256": "7ca53dee3cff0bf15792ed0d17489c5cac13a1da01958cf38f50e3c65e66b068",
+      "en_sha256": "a990720be3c2551c0d54c328be248e6025168fc6c3d73dbd0514c80c917d8139"
+    },
+    "dataList[id=502202].name": {
+      "pl": "Heishou",
+      "kr_sha256": "960dc3897754f974d5c81d35197b4dc0c1ae20650c2b724d959175b163ba7561",
+      "en_sha256": "7239ccd2accee9a33cad1cfaa687d80bd101dc674694bfa4685fee802e63b527"
+    },
+    "dataList[id=502301].desc": {
+      "pl": "Po zakończeniu tury, jeśli co najmniej jeden Grzesznik ma [Laceration] co najmniej 10, działa poniższy efekt\n- Zużywa po 5 pkt mocy [Laceration] Grzeszników z tym efektem i nakłada: [DrunkBlood] 1 (3 razy na turę na Grzesznika; nie działa, gdy [DrunkBlood] celu ma maks. wartość; najpierw u tych z największą mocą [Laceration])",
+      "kr_sha256": "df56a16878b3359798c95d82b251f543a0d9641a65988cb4a7cb75f43f378496",
+      "en_sha256": "646db7984896b1749dd2174bfc2f4271c13f4b053cbe68a5bcd24d8ed8eedb55"
+    },
+    "dataList[id=502301].name": {
+      "pl": "Z kropel krwi rzeka",
+      "kr_sha256": "3a3d65f71bc06809bd206cc1e40cede28f53d3a402dd3bb1bd35eddbde31450a",
+      "en_sha256": "55be1d5dc610f7296077d8437e9597fb6b1ecffc406b2b075caf889f625a4ac1"
+    },
+    "dataList[id=502302].desc": {
+      "pl": "Obrażenia otrzymywane od efektów [Combustion], [Laceration], [Vibration], [Sinking] -30%\n\nPoczytalność nie spada poniżej -15\n\nDziała efekt Stałej paniki, a jeśli na koniec tury Poczytalność wynosi -15, zmienia się na 45",
+      "kr_sha256": "8d99b27e8e0cacfc8a2e22cc2878bf7467237cded29db56a7b3c3324e5b1abe8",
+      "en_sha256": "5dd4b94dd4af07d4d1358fecc2de01d0c8cb5f80db00502d3ef484b23e642a1a"
+    },
+    "dataList[id=502302].name": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni - dawniej jedno z Dziesięciu Ostrzy Wschodu",
+      "kr_sha256": "dd7981a6857ec31fbf3be7abd091104f10864b102d04b13cc9166e8399132200",
+      "en_sha256": "24d6ee3265308a84dc69b3a4f8b3e1eae960bd2263112abf27566de2b969a4b8"
+    },
+    "dataList[id=502303].desc": {
+      "pl": "Gdy liczba starć z tym samym celem osiągnie co najmniej 10, siła starcia losowo rośnie lub maleje o (liczba starć/10) (z zaokrągleniem w dół)",
+      "kr_sha256": "73ab83aedc8496e045e87b2d700e1ea62b9d1d283a0db576553e1f986767ac53",
+      "en_sha256": "bebcb4d2591aaeee16f51df10485b0aa5ad746abf8abb8039c46b48dd16284e4"
+    },
+    "dataList[id=502303].name": {
+      "pl": "Bój odbić",
+      "kr_sha256": "b434bcdbec69b70038646e62c70bf4394fdf0399d97e87d9fa81c9c4c4584a2d",
+      "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447"
+    },
+    "dataList[id=502304].desc": {
+      "pl": "Jeśli na początku tury [SipOfAlcoholJin] ma maks. wartość, zużywa: [SipOfAlcoholJin] 3, zyskuje: [DrunkAwakeningHard] i <color=#ff6000><mark color=#ff000040><b><u>odzyskuje 10 pkt Poczytalności za każde 10% utraconego HP</color></mark></b></u>",
+      "kr_sha256": "5f73785499894ff2b8e4f536251c6e8a1e3c5512a1461b5e4699e03619150973",
+      "en_sha256": "655ee38bbe573c7d090b9aff9cc81d3ae5177764ccf6bb913c7c31778db7c21a"
+    },
+    "dataList[id=502304].name": {
+      "pl": "Smaczny trunek",
+      "kr_sha256": "50caa790af259ab12022ec42fde72d4680d5313a1aa4bd78dda6432c94bab72c",
+      "en_sha256": "924fa5ba6ae6820ec1cebfb966ae36a0fed19852ceb9a512dea177f44f19b192"
+    },
+    "dataList[id=502305].desc": {
+      "pl": "Przy zmianie fazy i na początku etapu odzyskuje Poczytalność do 30 i <color=#ff6000><mark color=#ff000040><b><u>zakłada umiejętność ‘Pijackie oparcie’</color></mark></b></u>\n\nJeśli [DrunkShieldTurn] wynosi 0, <color=#ff6000><mark color=#ff000040><b><u>zakłada umiejętność ‘Pijackie oparcie’</color></mark></b></u>\n- Po jej użyciu <color=#ff6000><mark color=#ff000040><b><u>Tarcza utrzymuje się do końca następnej tury</color></mark></b></u>; jeśli wtedy zostanie, <color=#ff6000><mark color=#ff000040><b><u>zyskuje: [DrunkIntoxication] 1, a Tarcza znika</color></mark></b></u>\n- Jeśli <color=#ff6000><mark color=#ff000040><b><u>cała Tarcza</color></mark></b></u> z tej umiejętności zostanie zniszczona, <color=#ff6000><mark color=#ff000040><b><u>w następnej turze zyskuje: [Vulnerable] 2 i kończy tę turę</color></mark></b></u>\n\nPo usunięciu Tarczy w następnej turze zyskuje: [DrunkShieldTurn] 3, [DrunkEmpty] 1\n\nNa koniec tury, w której zyskał [DrunkEmpty], usuwa [DrunkEmpty], a <color=#ff6000><mark color=#ff000040><b><u>w następnej turze ma szybkość ustaloną na 1 i najpierw używa ‘Prawda - Ostateczne ścięcie’ na Jia Xichun</color></mark></b></u>\n- Jeśli celem tej umiejętności jest <color=#ff6000><mark color=#ff000040><b><u>Jia Xichun, nie można go zmienić</color></mark></b></u>",
+      "kr_sha256": "e6f3d8919113874aaa08c6f98566f60cf2f9ea503c4aaf3f45c04d4f0e1c47f0",
+      "en_sha256": "c0bad2156426c639684405c15ec41fe9678e0f3de4aad6d6048b7c4cc0a6a675"
+    },
+    "dataList[id=502305].flavor": {
+      "pl": "Jak na imię wymyślone naprędce, ma swój urok.",
+      "kr_sha256": "4d3290c2266c2180c902c654bbde95dccbf92fa931c79d4c45f4ad9a71f26ed2",
+      "en_sha256": "d5839cfe695288376850c48b2e541655500cfbb656050d7528d78f75ae32614b"
+    },
+    "dataList[id=502305].name": {
+      "pl": "Pijacki sen, rozkołysane fale",
+      "kr_sha256": "717cfa061993cbdfb00eb91796582d1a0c6f48169290d6692eaa528ddef6ae9b",
+      "en_sha256": "5e64a75eec1a7b220891009f74c412b2ea8917bec05b831e73da4da79e6e1b34"
     }
   }
 }

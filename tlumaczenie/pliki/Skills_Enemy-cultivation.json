@@ -61,10 +61,9 @@
       "en_sha256": "272484e35708615e70d8f6f54fa38b672e11f12fc812ba0454bd08572036b805"
     },
     "dataList[id=9021503].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]",
+      "pl": "[OnSucceedAttack] Nakłada: [BurstPoison]",
       "kr_sha256": "81570a429a9f0a5b932cd6a94cb705523ce3c4f6f7853b2ed48b1fd8e5b8b4de",
-      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c",
-      "origin": "ai"
+      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c"
     },
     "dataList[id=9021503].levelList[level=1].desc": {
       "pl": "Jeśli ma efekt [SnakeStance], a cel efekt [BurstPoison], staje się umiejętnością, z którą nie można podjąć starcia\nMoc monety +1 za każde 4 punkty sumy mocy efektu [Breath] na sobie i mocy efektu [Burst] celu (maks. 10)\n[WinDuel] Nakłada: [Burst] (licznik +2). Zyskuje: [Breath] (licznik +2)",
@@ -142,10 +141,9 @@
       "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a"
     },
     "dataList[id=9021603].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada [BurstPoison] (raz na Umiejętność)",
+      "pl": "[OnSucceedAttack] Nakłada: [BurstPoison] (1 raz na umiejętność)",
       "kr_sha256": "91719c9ec61ee00db04c8183dbfb5a1914cbafc34c009d6f91cbfef14680b5a0",
-      "en_sha256": "951aa733b53ca45232b97f45052080e0f8bad1d797a0d249ca85459bed92c126",
-      "origin": "ai"
+      "en_sha256": "951aa733b53ca45232b97f45052080e0f8bad1d797a0d249ca85459bed92c126"
     },
     "dataList[id=9021603].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)",
@@ -248,10 +246,9 @@
       "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e"
     },
     "dataList[id=9102302].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monet +1 za każde 8 (suma [Breath] jednostki i [Burst] celu) (maks. 3)\n[BeforeAttack] jeżeli jednostka ma [SnakeStance], Waga Ataku +2\n- staje się Umiejętnością [WideAreaRampage].\n- przy atakowaniu tego samego celu, jeżeli cel ma 1 lub mniej Licznika [Burst], Licznik [Burst] rośnie o 1 i zużywa 1 [BurstPoison]\n[WinDuel] Licznik [Burst] wszystkich celów rośnie o 1",
+      "pl": "[WhenUse] Moc monety +1 za każde 8 punktów sumy mocy [Breath] na sobie i mocy [Burst] celu (maks. 3)\n[BeforeAttack] Jeśli ma efekt [SnakeStance], waga ataku +2\n- Staje się umiejętnością [WideAreaRampage].\n- Przy ataku na ten sam cel, jeśli [Burst] celu ma licznik 1 lub mniej, [Burst] (licznik +1) i zużywa: [BurstPoison] 1\n[WinDuel] Nakłada na wszystkie cele: [Burst] (licznik +1)",
       "kr_sha256": "c55f52f0355b36bb535a78e9ea6e5fd5656ec32700d6c18662cffd80ad40e90e",
-      "en_sha256": "dc950b5c038a8259396983827aba0ea8c1e4aa58df70251ed23174906540e445",
-      "origin": "ai"
+      "en_sha256": "dc950b5c038a8259396983827aba0ea8c1e4aa58df70251ed23174906540e445"
     },
     "dataList[id=9102302].levelList[level=1].name": {
       "pl": "Wydłużające się wężowe ramię",
@@ -264,10 +261,9 @@
       "en_sha256": "e34ba13d4629512b574797e8e3a9fbf9d100fc1299cd5c9d497e1c132e2e5815"
     },
     "dataList[id=9102303].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] jeżeli jednostka ma [SnakeStance], zużywa 5 [BurstPoison]",
+      "pl": "[OnSucceedAttack] Jeśli ma efekt [SnakeStance], zużywa: [BurstPoison] 5",
       "kr_sha256": "b4fd1b001be24eb7e2b22f5fc32b8e33b7982edabe289ce6ea3cea3a9a87e967",
-      "en_sha256": "46c584efd5034ce318f886c3405c6b94e8baadcd595b8bd4d98f2b8981adeaf7",
-      "origin": "ai"
+      "en_sha256": "46c584efd5034ce318f886c3405c6b94e8baadcd595b8bd4d98f2b8981adeaf7"
     },
     "dataList[id=9102303].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] 10",
@@ -275,10 +271,9 @@
       "en_sha256": "b816bb429aaca17fb63815c9ab6a6b25020dc0e44743b899e4ff44332e37c8ac"
     },
     "dataList[id=9102303].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]",
+      "pl": "[OnSucceedAttack] Nakłada: [BurstPoison]",
       "kr_sha256": "81570a429a9f0a5b932cd6a94cb705523ce3c4f6f7853b2ed48b1fd8e5b8b4de",
-      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c",
-      "origin": "ai"
+      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c"
     },
     "dataList[id=9102303].levelList[level=1].desc": {
       "pl": "Jeśli ma efekt [SnakeStance], a cel efekt [BurstPoison], staje się umiejętnością, z którą nie można podjąć starcia\n[WhenUse] Moc monety +1 za każde 4 punkty sumy mocy efektu [Breath] na sobie i mocy efektu [Burst] celu (maks. 10)\n[WinDuel] Nakłada: [Burst] (licznik +2). Zyskuje: [Breath] (licznik +3)",

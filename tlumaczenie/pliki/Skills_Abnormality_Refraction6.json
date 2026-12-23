@@ -1556,10 +1556,9 @@
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=956909].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 [CondensedBloodRefraction]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [CondensedBloodRefraction] (licznik +2)",
       "kr_sha256": "56d4bebd46886f3151b554d232af05727067b0840fc5d8fcb745eb300236b148",
-      "en_sha256": "ebc24281b44ad81a9d5c1047818dac6e8bdea6a654175290bbbb36262f4ae285",
-      "origin": "ai"
+      "en_sha256": "ebc24281b44ad81a9d5c1047818dac6e8bdea6a654175290bbbb36262f4ae285"
     },
     "dataList[id=956909].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1592,28 +1591,24 @@
       "en_sha256": "ed2328b4dd4b8cdede027afc53e7dedf98f4bc32604e913571349634f10f9e9c"
     },
     "dataList[id=957001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
-      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
-      "origin": "ai"
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc"
     },
     "dataList[id=957001].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 1",
       "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
-      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
-      "origin": "ai"
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de"
     },
     "dataList[id=957001].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 1",
       "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
-      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
-      "origin": "ai"
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de"
     },
     "dataList[id=957001].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 1",
       "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
-      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
-      "origin": "ai"
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de"
     },
     "dataList[id=957001].levelList[level=1].desc": {
       "pl": "[CantDuel] [CantIdentify]\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Jeśli Hongyu ma 1 pkt HP, obrażenia wynoszą 0</u></b></mark></color>, a efekty monet nie działają\n[EndSkill] Ta jednostka ginie",

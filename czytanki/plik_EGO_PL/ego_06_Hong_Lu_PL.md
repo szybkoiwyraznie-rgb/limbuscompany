@@ -471,7 +471,7 @@ WAW · Yinglong · Season 6: Zàng Huā Yín
 - **Aktywacja E.G.O:** Zadumą przesłonię czyste niebo; ofiarując to jedno ciało, wyleję na ziemię całą krew.
 - **Erozja E.G.O:** Skoro splugawione ciało nie ma nawet nieba, do którego mogłoby wstąpić… Wszystko, co zwą złem! Pozostańmy razem na wieki!
 
-#### Przebudzenie: Łzy Skażonej Krwi - Początek [汚血泣淚 - 始]
+#### Przebudzenie: Łzy Skażonej Krwi - Początek
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -498,7 +498,7 @@ Ta umiejętność nie trafia wroga
 Moneta 1: Otrzymuje stałe obrażenia równe mocy końcowej tej umiejętności  
 - Te obrażenia nie wprowadzają w stan przełamania i nie obniżają HP poniżej 1
 
-#### Wymiana umiejętności: Łzy Skażonej Krwi - Koniec [汚血泣淚 - 終]
+#### Wymiana umiejętności: Łzy Skażonej Krwi - Koniec
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -544,7 +544,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 2
 Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
 Moneta 4: [Przy trafieniu] Nakłada: [Rozerwanie] 2
 
-#### Erozja: Łzy Skażonej Krwi - Początek [汚血泣淚 - 始]
+#### Erozja: Łzy Skażonej Krwi - Początek
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -591,7 +591,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 Moneta 4: [Niezniszczalna Moneta]  
 Moneta 4: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 
-#### Pasywka: Płacz łzami [泣淚]
+#### Pasywka: Ronienie łez
 
 Jeśli po zakończeniu własnej umiejętności ataku lub Kontry cel zginął:  
 - Zyskuje na następną turę: [Przyspieszenie] 2 (1 raz na turę)  

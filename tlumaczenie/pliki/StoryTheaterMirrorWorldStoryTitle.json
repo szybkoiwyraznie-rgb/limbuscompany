@@ -76,10 +76,9 @@
       "en_sha256": "8a398cbf737c928ba31c08e14364caaf43e8370c0f898d0807d6fd60b3e80599"
     },
     "dataList[id=MirrorWorld_Story_Title_P10117].content": {
-      "pl": "Haute Couture::Suszarnia B3F Le Noir: historia Yi Sanga",
+      "pl": "Haute Couture:: Suszarnia Le Noir, poziom -3: historia Yi Sanga",
       "kr_sha256": "502ec5b85b98cc8a7e0e0c3c57bfbc866fe2377f61a128c871d2edc61aae6cdd",
-      "en_sha256": "363b8a5df78c0d6c48c91700a578c6864ac7e2df9ff485411d694550644109dc",
-      "origin": "ai"
+      "en_sha256": "363b8a5df78c0d6c48c91700a578c6864ac7e2df9ff485411d694550644109dc"
     },
     "dataList[id=MirrorWorld_Story_Title_P10202].content": {
       "pl": "Agent porządkowy 2. poziomu W Corp.: historia Faust",
@@ -379,8 +378,7 @@
     "dataList[id=MirrorWorld_Story_Title_P10516].content": {
       "pl": "Wataha Heishou - Przodownik Gałęzi Si: historia Meursaulta",
       "kr_sha256": "87f20f729c5bb4a5bd016f408c43557b6742ed46d586f242b6b15ab71c77f38f",
-      "en_sha256": "372f2c03f83135292af3f1e04a5439813a799f2383ca284c5fefe873da4877a8",
-      "origin": "ai"
+      "en_sha256": "372f2c03f83135292af3f1e04a5439813a799f2383ca284c5fefe873da4877a8"
     },
     "dataList[id=MirrorWorld_Story_Title_P10602].content": {
       "pl": "Wakashu Klanu Kurokumo: historia Hong Lu",
@@ -780,8 +778,7 @@
     "dataList[id=MirrorWorld_Story_Title_P11018].content": {
       "pl": "Nocny Wędrowiec Pijanej Dłoni: historia Sinclaira",
       "kr_sha256": "7a16a2e2b46b8ffc4f5bd0cd5db85284e3bd3dc714e08191d8e64ef16c00c81b",
-      "en_sha256": "ef4cf74d56fa8f1b7ef3c2f98f22d9ce56595d346f490422fb41dc04a9f5de4a",
-      "origin": "ai"
+      "en_sha256": "ef4cf74d56fa8f1b7ef3c2f98f22d9ce56595d346f490422fb41dc04a9f5de4a"
     },
     "dataList[id=MirrorWorld_Story_Title_P11102].content": {
       "pl": "Zabójca Rodu Ostrza: historia Outis",
@@ -934,10 +931,9 @@
       "en_sha256": "086ee050fe473ead4b9a23c8216f8d3b26ba5a44a8a57f2be91b5cf634e8fdfe"
     },
     "dataList[id=MirrorWorld_Story_Title_P11217].content": {
-      "pl": "Haute Couture::Gniazdo Pasm B2F Le Rouge: historia Gregora",
+      "pl": "Haute Couture:: Gniazdo Kłębków Le Rouge, poziom -2: historia Gregora",
       "kr_sha256": "b59aaa1dc54668fa0e8f236842cc387f36bb5808a14f03d7c4f815e21400b978",
-      "en_sha256": "202eaad05fd4a12611ffeb3629a5bba69f12ffa7da72b54fb1541f11fdc778d7",
-      "origin": "ai"
+      "en_sha256": "202eaad05fd4a12611ffeb3629a5bba69f12ffa7da72b54fb1541f11fdc778d7"
     }
   }
 }

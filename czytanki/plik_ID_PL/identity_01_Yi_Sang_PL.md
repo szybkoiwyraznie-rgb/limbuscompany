@@ -23,25 +23,25 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 | Sezon                                                         | Grzech wyróżniony | Słowa kluczowe      |
-| -------: | ---------------------------------------- | ------------------------------------------------------------- | ----------------- | ------------------- |
-|        0 | Grzesznik LCB                            | Standard                                                      | Przygnębienie     | Zatonięcie          |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Seven | Standard                                                      | Przygnębienie     | Rozerwanie          |
-|      000 | Zabójca Rodu Ostrza                      | Standard                                                      | Pycha             | Oddech              |
-|      000 | Rozkwitłe E.G.O:: Kamelia                | Season 2: Reminiscence                                        | Lenistwo          | Drżenie, Zatonięcie |
-|       00 | Fikser Biura Trzonowiec                  | Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności] | Lenistwo          | Drżenie             |
-|      000 | Agent porządkowy 3. poziomu W Corp.      | Standard                                                      | Zazdrość          | Ładunek, Rozerwanie |
-|       00 | Pierwszy oficer Pequoda                  | Season 3: Bon Voyage                                          | Pycha             | Krwawienie, Oddech  |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Dieci | Standard                                                      | Obżarstwo         | Zatonięcie          |
-|      000 | Student pointylizmu Serdecznego Palca    | Standard                                                      | Żądza             | Krwawienie          |
-|      000 | Lobotomy E.G.O:: Uroczysta Żałoba        | Walpurgisnacht - IV                                           | Przygnębienie     | Zatonięcie          |
-|       00 | LCE E.G.O:: Latarnia                     | Season 5: Oblivion [Okresowe Badania LCB]                     | Obżarstwo         | Rozerwanie          |
-|      000 | Południowa Sekcja 3 Stowarzyszenia Liu   | Standard                                                      | Lenistwo          | Oparzenie           |
-|      000 | N Corp. E.G.O:: Złowieszcza Kula         | Season 6: Zàng Huā Yín                                        | Gniew             | Krwawienie, Oddech  |
-|      000 | Wataha Heishou - Przodownik Gałęzi Wu    | Season 6: Zàng Huā Yín [Wiosenne Szlify]                      | Lenistwo          | Rozerwanie, Drżenie |
-|      000 | Dom Pająków: Ojciec Wskaziciela          | Season 7: Kumo no ito · oti on akA                            | Obżarstwo         | Zatonięcie, Oddech  |
-|      000 | LCE E.G.O:: Rozdzieracz Wymiarów         | Season 7: Kumo no ito · oti on akA                            | Pycha             | Ładunek, Rozerwanie |
-|      000 | Haute Couture:: Le Noir B3F Suszarnia    | Season 8: Punctum                                             | Obżarstwo         | Ładunek, Drżenie    |
+| Rzadkość | Identity                                     | Sezon                                                         | Grzech wyróżniony | Słowa kluczowe      |
+| -------: | -------------------------------------------- | ------------------------------------------------------------- | ----------------- | ------------------- |
+|        0 | Grzesznik LCB                                | Standard                                                      | Przygnębienie     | Zatonięcie          |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Seven     | Standard                                                      | Przygnębienie     | Rozerwanie          |
+|      000 | Zabójca Rodu Ostrza                          | Standard                                                      | Pycha             | Oddech              |
+|      000 | Rozkwitłe E.G.O:: Kamelia                    | Season 2: Reminiscence                                        | Lenistwo          | Drżenie, Zatonięcie |
+|       00 | Fikser Biura Trzonowiec                      | Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności] | Lenistwo          | Drżenie             |
+|      000 | Agent porządkowy 3. poziomu W Corp.          | Standard                                                      | Zazdrość          | Ładunek, Rozerwanie |
+|       00 | Pierwszy oficer Pequoda                      | Season 3: Bon Voyage                                          | Pycha             | Krwawienie, Oddech  |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Dieci     | Standard                                                      | Obżarstwo         | Zatonięcie          |
+|      000 | Student pointylizmu Serdecznego Palca        | Standard                                                      | Żądza             | Krwawienie          |
+|      000 | Lobotomy E.G.O:: Uroczysta Żałoba            | Walpurgisnacht - IV                                           | Przygnębienie     | Zatonięcie          |
+|       00 | LCE E.G.O:: Latarnia                         | Season 5: Oblivion [Okresowe Badania LCB]                     | Obżarstwo         | Rozerwanie          |
+|      000 | Południowa Sekcja 3 Stowarzyszenia Liu       | Standard                                                      | Lenistwo          | Oparzenie           |
+|      000 | N Corp. E.G.O:: Złowieszcza Kula             | Season 6: Zàng Huā Yín                                        | Gniew             | Krwawienie, Oddech  |
+|      000 | Wataha Heishou - Przodownik Gałęzi Wu        | Season 6: Zàng Huā Yín [Wiosenne Szlify]                      | Lenistwo          | Rozerwanie, Drżenie |
+|      000 | Dom Pająków: Ojciec Wskaziciela              | Season 7: Kumo no ito · oti on akA                            | Obżarstwo         | Zatonięcie, Oddech  |
+|      000 | LCE E.G.O:: Rozdzieracz Wymiarów             | Season 7: Kumo no ito · oti on akA                            | Pycha             | Ładunek, Rozerwanie |
+|      000 | Haute Couture:: Suszarnia Le Noir, poziom -3 | Season 8: Punctum                                             | Obżarstwo         | Ładunek, Drżenie    |
 
 ## Profile
 
@@ -2048,7 +2048,7 @@ Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: liczni
 Moneta 2: [Przy trafieniu] Jeśli cel nie ma Wyroku, nakłada: [Wstrząs Mózgu] 1  
 Moneta 2: [Przy trafieniu] Jeśli cel ma Wyrok, nakłada: [Rozerwanie] 3
 
-#### Umiejętność 3 (×1): Szarża awangardy [先鋒走破]
+#### Umiejętność 3 (×1): Szarża awangardy
 
 | Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2157,7 +2157,7 @@ Jeśli w składzie walczy Ishmael (Kandydat na głowę rodu), działają poniżs
 - Na początku tury nakłada na tę Ishmael: [Wzrost Mocy Ataku] 1. Jeśli moc [Oddech] Ishmael wynosi co najmniej 10, nakłada dodatkowo: [Wzrost Mocy Ataku] 1  
 - Po użyciu ‘Półksiężycowe ścięcie Czarnego Wichru’ ta Ishmael wykonuje Atak Wspierający umiejętnością ‘Szkarłatna wiosna’ (1 raz na turę)
 
-#### Pasywka bojowa: Przodownik w awangardzie [筆頭先鋒]
+#### Pasywka bojowa: Przodownik w awangardzie
 
 *od ulepszenia 1*
 
@@ -2176,7 +2176,7 @@ Jeśli w składzie walczy Ishmael (Kandydat na głowę rodu), działają poniżs
 - Na początku tury nakłada na tę Ishmael: [Wzrost Mocy Ataku] 1. Jeśli moc [Oddech] Ishmael wynosi co najmniej 10, nakłada dodatkowo: [Wzrost Mocy Ataku] 1  
 - Po użyciu ‘Półksiężycowe ścięcie Czarnego Wichru’ ta Ishmael wykonuje Atak Wspierający umiejętnością ‘Szkarłatna wiosna’ (1 raz na turę)
 
-#### Pasywka bojowa: Przodownik w awangardzie [筆頭先鋒]
+#### Pasywka bojowa: Przodownik w awangardzie
 
 *od ulepszenia 2*
 
@@ -2205,7 +2205,7 @@ Jeśli w składzie walczy Ishmael (Kandydat na głowę rodu), działają poniżs
 - Na początku tury nakłada na tę Ishmael: [Wzrost Mocy Ataku] 1. Jeśli moc [Oddech] Ishmael wynosi co najmniej 10, nakłada dodatkowo: [Wzrost Mocy Ataku] 1  
 - Po użyciu ‘Półksiężycowe ścięcie Czarnego Wichru’ ta Ishmael wykonuje Atak Wspierający umiejętnością ‘Szkarłatna wiosna’ (1 raz na turę)
 
-#### Pasywka bojowa: Przodownik w awangardzie [筆頭先鋒]
+#### Pasywka bojowa: Przodownik w awangardzie
 
 *od ulepszenia 4*
 
@@ -2909,7 +2909,7 @@ Gdy 1 sojusznik o największej szybkości używa umiejętności, która daje lub
 - **Zwycięstwo EX CLEAR:** Nie zabłądziłem ani się nie spóźniłem. Na szczęście… ach, doprawdy na szczęście.
 - **Porażka:** W istocie… ślepa uliczka.
 
-### 000 Haute Couture:: Le Noir B3F Suszarnia — Yi Sang
+### 000 Haute Couture:: Suszarnia Le Noir, poziom -3 — Yi Sang
 Season 8: Punctum · Le Noir, Sisyphe
 
 | Parametr                  | Wartość bazowa                                                             |
@@ -2932,23 +2932,23 @@ Season 8: Punctum · Le Noir, Sisyphe
 |          1 | Obżarstwo | Uderzenie |          2 |         +4 |      2 |           +2 |    1 |
 |          3 | Obżarstwo | Uderzenie |          3 |         +4 |      2 |           +2 |    1 |
 
-*Od ulepszenia 1:* [Przy użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
-[Po przegranym starciu] Zyskuje Tarczę równą 5% Maks. HP tej jednostki i +4 Licznika [Zachowanie] (raz na turę)  
-Moneta 1: [Przy trafieniu] Zyskuje +6 Licznika [Zachowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 1 [Drżenie]
+*Od ulepszenia 1:* [Przy użyciu] Zużywa: [Zachowanie] (licznik 3), by zyskać moc końcową +1  
+[Po przegranym starciu] Zyskuje Tarczę równą 5% maks. HP i: [Zachowanie] (licznik +4) (1 raz na turę)  
+Moneta 1: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +6)  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 1
 
-*Od ulepszenia 2:* [Przy użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
-[Przy użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1 i zadaje +10% obrażeń  
-[Po przegranym starciu] Zyskuje Tarczę równą 5% Maks. HP tej jednostki i +4 Licznika [Zachowanie] (raz na turę)  
-Moneta 1: [Przy trafieniu] Zyskuje +6 Licznika [Zachowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 2 [Drżenie]
+*Od ulepszenia 2:* [Przy użyciu] Zużywa: [Zachowanie] (licznik 3), by zyskać moc końcową +1  
+[Przy użyciu] Jeśli [Zachowanie] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +10%  
+[Po przegranym starciu] Zyskuje Tarczę równą 5% maks. HP i: [Zachowanie] (licznik +4) (1 raz na turę)  
+Moneta 1: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +6)  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 2
 
-*Od ulepszenia 4:* [Przy użyciu] Moc Końcowa +1 za każde 4 sumy Mocy [Drżenie] i [Wygarbowany Więzień] celu (maks. 3)  
-[Przy użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
-[Przy użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1 i zadaje +20% obrażeń  
-[Po przegranym starciu] Zyskuje Tarczę równą 5% Maks. HP tej jednostki i +4 Licznika [Zachowanie] (raz na turę)  
-Moneta 1: [Przy trafieniu] Zyskuje +6 Licznika [Zachowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 3 [Drżenie]
+*Od ulepszenia 4:* [Przy użyciu] Moc końcowa +1 za każde 4 punkty sumy mocy [Drżenie] i efektu [Wygarbowany Więzień] celu (maks. 3)  
+[Przy użyciu] Zużywa: [Zachowanie] (licznik 3), by zyskać moc końcową +1  
+[Przy użyciu] Jeśli [Zachowanie] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +20%  
+[Po przegranym starciu] Zyskuje Tarczę równą 5% maks. HP i: [Zachowanie] (licznik +4) (1 raz na turę)  
+Moneta 1: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +6)  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 3
 
 #### Umiejętność 2 (×2): Splitting
 
@@ -2957,31 +2957,31 @@ Moneta 2: [Przy trafieniu] Nakłada 3 [Drżenie]
 |          1 | Przygnębienie | Uderzenie |          3 |         +4 |      3 |           +3 |    1 |
 |          3 | Przygnębienie | Uderzenie |          4 |         +4 |      3 |           +3 |    1 |
 
-*Od ulepszenia 1:* [Przy użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
-Moneta 1: [Przy trafieniu] Zyskuje +8 Licznika [Zachowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 2 [Drżenie]  
-Moneta 2: [Przy trafieniu] Przy 3+ [Pocisk - Więzień] nakłada 1 [Podatność na Uderzenie] (raz na turę)  
-Moneta 3: Zużywa 3 [Pocisk - Więzień]  
-Moneta 3: [Przy trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
+*Od ulepszenia 1:* [Przy użyciu] Zużywa: [Zachowanie] (licznik 3), by zyskać moc końcową +1  
+Moneta 1: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +8)  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 2  
+Moneta 2: [Przy trafieniu] Jeśli [Amunicja - Więzień] na sobie wynosi co najmniej 3, nakłada: [Podatność na Uderzenie] 1 (1 raz na turę)  
+Moneta 3: Zużywa: [Amunicja - Więzień] 3  
+Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-*Od ulepszenia 2:* [Przy użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
-[Przy użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1 i zadaje +10% obrażeń  
-Moneta 1: [Przy trafieniu] Zyskuje +8 Licznika [Zachowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 2 [Drżenie]  
-Moneta 2: [Przy trafieniu] Przy 3+ [Pocisk - Więzień] nakłada 1 [Podatność na Uderzenie] (raz na turę)  
-Moneta 3: Zużywa 3 [Pocisk - Więzień]  
-Moneta 3: [Przy trafieniu] Nakłada +1 Licznika [Drżenie]  
-Moneta 3: [Przy trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
+*Od ulepszenia 2:* [Przy użyciu] Zużywa: [Zachowanie] (licznik 3), by zyskać moc końcową +1  
+[Przy użyciu] Jeśli [Zachowanie] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +10%  
+Moneta 1: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +8)  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 2  
+Moneta 2: [Przy trafieniu] Jeśli [Amunicja - Więzień] na sobie wynosi co najmniej 3, nakłada: [Podatność na Uderzenie] 1 (1 raz na turę)  
+Moneta 3: Zużywa: [Amunicja - Więzień] 3  
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)  
+Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-*Od ulepszenia 4:* [Przy użyciu] Jeżeli suma Mocy [Drżenie] i [Wygarbowany Więzień] celu wynosi 6 lub więcej, Moc Monet +1  
-[Przy użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +1  
-[Przy użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1 i zadaje +20% obrażeń  
-Moneta 1: [Przy trafieniu] Zyskuje +8 Licznika [Zachowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 2 [Drżenie]  
-Moneta 2: [Przy trafieniu] Przy 3+ [Pocisk - Więzień] nakłada 1 [Podatność na Uderzenie] (raz na turę)  
-Moneta 3: Zużywa 3 [Pocisk - Więzień]  
-Moneta 3: [Przy trafieniu] Nakłada +2 Licznika [Drżenie]  
-Moneta 3: [Przy trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
+*Od ulepszenia 4:* [Przy użyciu] Jeśli suma mocy [Drżenie] i efektu [Wygarbowany Więzień] celu wynosi co najmniej 6: moc monety +1  
+[Przy użyciu] Zużywa: [Zachowanie] (licznik 3), by zyskać moc końcową +1  
+[Przy użyciu] Jeśli [Zachowanie] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +20%  
+Moneta 1: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +8)  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 2  
+Moneta 2: [Przy trafieniu] Jeśli [Amunicja - Więzień] na sobie wynosi co najmniej 3, nakłada: [Podatność na Uderzenie] 1 (1 raz na turę)  
+Moneta 3: Zużywa: [Amunicja - Więzień] 3  
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
+Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
 #### Umiejętność 3 (×1): Tumbling w tłuszczu mózgowym: grzech pierworodny
 
@@ -2989,31 +2989,31 @@ Moneta 3: [Przy trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Lenistwo | Uderzenie |          5 |         +4 |      3 |           +4 |    1 |
 
-*Od ulepszenia 3:* [Przed użyciem] Przy 6 [Pocisk - Więzień] aktywuje jako [Rozproszony Ostrzał] i zyskuje +2 wagi ataku (raz na turę)  
+*Od ulepszenia 3:* [Przed użyciem] Jeśli [Amunicja - Więzień] na sobie wynosi 6: [Rozproszony Ostrzał], waga ataku +2 (1 raz na turę)  
   
-[Przy użyciu] Jeżeli suma Mocy [Drżenie] i [Wygarbowany Więzień] głównego celu wynosi 6 lub więcej, Moc Monet +1  
-[Przy użyciu] Zużywa 5 Licznika [Zachowanie], by zyskać Moc Końcową +2  
-[Przy użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1 i zadaje +10% obrażeń  
-[Przy użyciu] Zadaje +20% obrażeń za każdego celu ataku poniżej wagi ataku tej Umiejętności (w walkach skupionych rozliczane na części)  
-Moneta 1: [Przy trafieniu] Zyskuje +4 Licznika [Zachowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 4 [Drżenie]  
-Moneta 3: Zużywa 6 [Pocisk - Więzień]  
+[Przy użyciu] Jeśli suma mocy [Drżenie] i efektu [Wygarbowany Więzień] głównego celu wynosi co najmniej 6: moc monety +1  
+[Przy użyciu] Zużywa: [Zachowanie] (licznik 5), by zyskać moc końcową +2  
+[Przy użyciu] Jeśli [Zachowanie] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +10%  
+[Przy użyciu] Obrażenia +20% za każdy cel poniżej wagi ataku tej umiejętności (w walce skupionej liczone wg części)  
+Moneta 1: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +4)  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 4  
+Moneta 3: Zużywa: [Amunicja - Więzień] 6  
 Moneta 3: Ta moneta trafia wszystkie cele ataku  
-Moneta 3: [Przy trafieniu] Nakłada +1 Licznika [Drżenie]  
-Moneta 3: [Przy trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)  
+Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-*Od ulepszenia 4:* [Przed użyciem] Przy 6 [Pocisk - Więzień] aktywuje jako [Rozproszony Ostrzał] i zyskuje +2 wagi ataku (raz na turę)  
+*Od ulepszenia 4:* [Przed użyciem] Jeśli [Amunicja - Więzień] na sobie wynosi 6: [Rozproszony Ostrzał], waga ataku +2 (1 raz na turę)  
   
-[Przy użyciu] Moc Monet +1 za każde 6 sumy Mocy [Drżenie] i [Wygarbowany Więzień] głównego celu (maks. 2)  
-[Przy użyciu] Zużywa 5 Licznika [Zachowanie], by zyskać Moc Końcową +2  
-[Przy użyciu] Przy 3+ Mocy [Zachowanie] Moc Monet +1 i zadaje +20% obrażeń  
-[Przy użyciu] Zadaje +30% obrażeń za każdego celu ataku poniżej wagi ataku tej Umiejętności (w walkach skupionych rozliczane na części)  
-Moneta 1: [Przy trafieniu] Zyskuje +4 Licznika [Zachowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 4 [Drżenie]  
-Moneta 3: Zużywa 6 [Pocisk - Więzień]  
+[Przy użyciu] Moc monety +1 za każde 6 punktów sumy mocy [Drżenie] i efektu [Wygarbowany Więzień] głównego celu (maks. 2)  
+[Przy użyciu] Zużywa: [Zachowanie] (licznik 5), by zyskać moc końcową +2  
+[Przy użyciu] Jeśli [Zachowanie] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +20%  
+[Przy użyciu] Obrażenia +30% za każdy cel poniżej wagi ataku tej umiejętności (w walce skupionej liczone wg części)  
+Moneta 1: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +4)  
+Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 4  
+Moneta 3: Zużywa: [Amunicja - Więzień] 6  
 Moneta 3: Ta moneta trafia wszystkie cele ataku  
-Moneta 3: [Przy trafieniu] Nakłada +2 Licznika [Drżenie]  
-Moneta 3: [Przy trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
+Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
+Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
 #### Umiejętność 4 (×0): Punishing Burnishing Finishing
 
@@ -3023,30 +3023,30 @@ Moneta 3: [Przy trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 |          4 | Lenistwo | Uderzenie |         12 |        +14 |      1 |           +5 |    1 |
 
 *Od ulepszenia 3:* [Wyklucza starcie]  
-[Przy użyciu] Moc Końcowa +1 za każde 4 sumy Mocy [Drżenie] i [Wygarbowany Więzień] celu (maks. 2)  
-[Przy użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +2 i zadawać +20% obrażeń  
-[Przy użyciu] Przy 3+ Mocy [Zachowanie] Moc Końcowa +1 i zadaje +30% obrażeń  
+[Przy użyciu] Moc końcowa +1 za każde 4 punkty sumy mocy [Drżenie] i efektu [Wygarbowany Więzień] celu (maks. 2)  
+[Przy użyciu] Zużywa: [Zachowanie] (licznik 3), by zyskać moc końcową +2, obrażenia +20%  
+[Przy użyciu] Jeśli [Zachowanie] na sobie ma moc co najmniej 3: moc końcowa +1, obrażenia +30%  
   
-[Po ataku] Traci 3 [Kara za Naruszenie Zasad]  
-Moneta 1: Zadaje +100% obrażeń  
-Moneta 1: [Przy trafieniu] Zyskuje +4 Licznika [Zachowanie]  
-Moneta 1: [Przy trafieniu] Nakłada 2 [Drżenie]  
-Moneta 1: [Przy trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 1: [Przy trafieniu] Zadaje obrażenia Uderzeniem równe ([Wygarbowany Więzień] × 4)% ostatecznych obrażeń tej monety (maks. 16%; zaokrąglone w dół)
+[Po ataku] [KaraZaZłamanieZasad] na sobie: -3  
+Moneta 1: Obrażenia +100%  
+Moneta 1: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +4)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 2  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 1: [Przy trafieniu] Obrażenia od Uderzenia równe ([Wygarbowany Więzień] x 4)% końcowych obrażeń tej monety (maks. 16%, z zaokrągleniem w dół)
 
 *Od ulepszenia 4:* [Wyklucza starcie]  
-[Przy użyciu] Moc Końcowa +1 za każde 4 sumy Mocy [Drżenie] i [Wygarbowany Więzień] celu (maks. 3)  
-[Przy użyciu] Zużywa 3 Licznika [Zachowanie], by zyskać Moc Końcową +2 i zadawać +40% obrażeń  
-[Przy użyciu] Przy 3+ Mocy [Zachowanie] Moc Końcowa +2 i zadaje +60% obrażeń  
+[Przy użyciu] Moc końcowa +1 za każde 4 punkty sumy mocy [Drżenie] i efektu [Wygarbowany Więzień] celu (maks. 3)  
+[Przy użyciu] Zużywa: [Zachowanie] (licznik 3), by zyskać moc końcową +2, obrażenia +40%  
+[Przy użyciu] Jeśli [Zachowanie] na sobie ma moc co najmniej 3: moc końcowa +2, obrażenia +60%  
   
-[Po ataku] Traci 3 [Kara za Naruszenie Zasad]  
-Moneta 1: Zadaje +120% obrażeń  
-Moneta 1: [Przy trafieniu] Zyskuje +4 Licznika [Zachowanie]  
-Moneta 1: [Przy trafieniu] Nakłada 4 [Drżenie]  
-Moneta 1: [Przy trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
-Moneta 1: [Przy trafieniu] Zadaje obrażenia Uderzeniem równe ([Wygarbowany Więzień] × 5)% ostatecznych obrażeń tej monety (maks. 20%; zaokrąglone w dół)
+[Po ataku] [KaraZaZłamanieZasad] na sobie: -3  
+Moneta 1: Obrażenia +120%  
+Moneta 1: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +4)  
+Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 4  
+Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
+Moneta 1: [Przy trafieniu] Obrażenia od Uderzenia równe ([Wygarbowany Więzień] x 5)% końcowych obrażeń tej monety (maks. 20%, z zaokrągleniem w dół)
 
-#### Obrona: KONTROLADLAKONTROLI
+#### Obrona: NadzórDlaNadzoru
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -3056,175 +3056,175 @@ Moneta 1: [Przy trafieniu] Zadaje obrażenia Uderzeniem równe ([Wygarbowany Wi�
 
 *Od ulepszenia 1:* [Garda Podejmująca Starcie]  
   
-[Na początku walki] Zyskuje +4 Licznika [Zachowanie] (raz na turę)  
+[Na początku walki] Zyskuje: [Zachowanie] (licznik +4) (1 raz na turę)  
   
-[Przy użyciu] Moc Monet +1 za każde 2 [Wygarbowany Więzień] celu (maks. 3)  
+[Przy użyciu] Moc monety +1 za każde 2 punkty efektu [Wygarbowany Więzień] celu (maks. 3)  
 Moneta 1: [Niezniszczalna Moneta]
 
 *Od ulepszenia 3:* [Garda Podejmująca Starcie]  
   
-[Na początku walki] Zyskuje +4 Licznika [Zachowanie] (raz na turę)  
+[Na początku walki] Zyskuje: [Zachowanie] (licznik +4) (1 raz na turę)  
   
-[Przy użyciu] Moc Monet +1 za każde 2 [Wygarbowany Więzień] celu (maks. 3)  
+[Przy użyciu] Moc monety +1 za każde 2 punkty efektu [Wygarbowany Więzień] celu (maks. 3)  
   
-[Na początku starcia] Zyskuje 1 [Kara za Naruszenie Zasad] (raz na turę)  
-[Po wygranym starciu] Nakłada 1 [Naruszenie Zasad garbarni] na cel (raz na turę)  
+[Na początku starcia] Zyskuje: [KaraZaZłamanieZasad] 1 (1 raz na turę)  
+[Po wygranym starciu] Nakłada: [Złamanie Zasad Garbarni] 1 (1 raz na turę)  
 Moneta 1: [Niezniszczalna Moneta]
 
 *Od ulepszenia 4:* [Garda Podejmująca Starcie]  
   
-[Na początku walki] Zyskuje +4 Licznika [Zachowanie] (raz na turę)  
+[Na początku walki] Zyskuje: [Zachowanie] (licznik +4) (1 raz na turę)  
   
-[Przy użyciu] Przy 3+ Mocy [Zachowanie] Moc Końcowa +1  
-[Przy użyciu] Moc Monet +1 za każde 2 [Wygarbowany Więzień] celu (maks. 3)  
+[Przy użyciu] Jeśli [Zachowanie] na sobie ma moc co najmniej 3: moc końcowa +1  
+[Przy użyciu] Moc monety +1 za każde 2 punkty efektu [Wygarbowany Więzień] celu (maks. 3)  
   
-[Na początku starcia] Zyskuje 1 [Kara za Naruszenie Zasad] (raz na turę)  
-[Po wygranym starciu] Nakłada 1 [Naruszenie Zasad garbarni] na cel (raz na turę)  
+[Na początku starcia] Zyskuje: [KaraZaZłamanieZasad] 1 (1 raz na turę)  
+[Po wygranym starciu] Nakłada: [Złamanie Zasad Garbarni] 1 (1 raz na turę)  
 Moneta 1: [Niezniszczalna Moneta]
 
 #### Pasywka bojowa: Pozyskiwanie surowej skóry: grzech pierworodny
 
 *od ulepszenia 1*
 
-Zawsze aktywne: Rozpoczyna spotkania z 6 [Pocisk - Więzień]  
+Zawsze aktywne: posiada [Amunicja - Więzień] 6  
   
-Na koniec tury przy mniej niż 6 [Pocisk - Więzień] wykonuje [Uzupełnienie Personelu]  
+Na koniec tury, jeśli [Amunicja - Więzień] na sobie jest poniżej 6: [Uzupełnienie Kadr]  
   
-Na początku monety zużywającej [Pocisk - Więzień], jeżeli brakuje [Pocisk - Więzień], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [Pocisk - Więzień]  
-- Ten efekt nie powoduje Przełamania ani nie obniża HP poniżej 1  
+Jeśli na początku monety zużywającej efekt [Amunicja - Więzień] brakuje go, otrzymuje obrażenia HP (liczą się też obrażenia Tarczy) równe (brakująca wartość x 3)% maks. HP i zyskuje brakującą wartość efektu [Amunicja - Więzień]  
+- Ten efekt nie wprawia w przełamanie i nie obniża HP poniżej 1  
   
-Zyskuje 1 Mocy [Zachowanie] za każde skumulowane zużycie 10 Licznika [Zachowanie] w tym spotkaniu
+Za każde łącznie 10 punktów licznika [Zachowanie] zużytych w walce zyskuje: [Zachowanie] (moc 1)
 
 #### Pasywka bojowa: Pozyskiwanie surowej skóry: grzech pierworodny
 
 *od ulepszenia 2*
 
-Zawsze aktywne: Rozpoczyna spotkania z 6 [Pocisk - Więzień]  
+Zawsze aktywne: posiada [Amunicja - Więzień] 6  
   
-Na koniec tury przy mniej niż 6 [Pocisk - Więzień] wykonuje [Uzupełnienie Personelu]  
+Na koniec tury, jeśli [Amunicja - Więzień] na sobie jest poniżej 6: [Uzupełnienie Kadr]  
   
-Na początku monety zużywającej [Pocisk - Więzień], jeżeli brakuje [Pocisk - Więzień], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [Pocisk - Więzień]  
-- Ten efekt nie powoduje Przełamania ani nie obniża HP poniżej 1  
+Jeśli na początku monety zużywającej efekt [Amunicja - Więzień] brakuje go, otrzymuje obrażenia HP (liczą się też obrażenia Tarczy) równe (brakująca wartość x 3)% maks. HP i zyskuje brakującą wartość efektu [Amunicja - Więzień]  
+- Ten efekt nie wprawia w przełamanie i nie obniża HP poniżej 1  
   
-Zyskuje 1 Mocy [Zachowanie] za każde skumulowane zużycie 10 Licznika [Zachowanie] w tym spotkaniu
+Za każde łącznie 10 punktów licznika [Zachowanie] zużytych w walce zyskuje: [Zachowanie] (moc 1)
 
 #### Pasywka bojowa: Pokutny embossing
 
 *od ulepszenia 2; posiadane 5× Lenistwo*
 
-Przy 3+ Mocy [Zachowanie] ostatnia moneta Umiejętności bazowego ataku zamienia się w [Niezniszczalna Moneta] przy użyciu  
+Jeśli [Zachowanie] na sobie ma moc co najmniej 3, przy użyciu podstawowej umiejętności ataku ostatnia moneta zmienia się w: [Niezniszczalna Moneta]  
   
-Za każdy [Pocisk - Więzień] zdobyty przez [Uzupełnienie Personelu] odzyskuje 2% HP tej jednostki (maks. 10% na turę)  
-- Jeżeli ten efekt odzyskał HP ponad Maks., nadwyżkę zyskuje jako Tarczę w następnej turze
+Za każdy punkt efektu [Amunicja - Więzień] zyskany dzięki efektowi [Uzupełnienie Kadr] odzyskuje HP równe 2% maks. HP (maks. 10% na turę)  
+- Jeśli leczenie przekroczy maks. HP, nadwyżka daje Tarczę na następną turę
 
 #### Pasywka bojowa: Pozyskiwanie surowej skóry: grzech pierworodny
 
 *od ulepszenia 3*
 
-Zawsze aktywne: Rozpoczyna spotkania z 6 [Pocisk - Więzień]  
+Zawsze aktywne: posiada [Amunicja - Więzień] 6  
   
-Na koniec tury przy mniej niż 6 [Pocisk - Więzień] wykonuje [Uzupełnienie Personelu]  
+Na koniec tury, jeśli [Amunicja - Więzień] na sobie jest poniżej 6: [Uzupełnienie Kadr]  
   
-Na początku monety zużywającej [Pocisk - Więzień], jeżeli brakuje [Pocisk - Więzień], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [Pocisk - Więzień]  
-- Ten efekt nie powoduje Przełamania ani nie obniża HP poniżej 1  
+Jeśli na początku monety zużywającej efekt [Amunicja - Więzień] brakuje go, otrzymuje obrażenia HP (liczą się też obrażenia Tarczy) równe (brakująca wartość x 3)% maks. HP i zyskuje brakującą wartość efektu [Amunicja - Więzień]  
+- Ten efekt nie wprawia w przełamanie i nie obniża HP poniżej 1  
   
-Zyskuje 1 Mocy [Zachowanie] za każde skumulowane zużycie 10 Licznika [Zachowanie] w tym spotkaniu
+Za każde łącznie 10 punktów licznika [Zachowanie] zużytych w walce zyskuje: [Zachowanie] (moc 1)
 
 #### Pasywka bojowa: Zasady garbarni
 
 *od ulepszenia 3*
 
-Na początku tury, jeżeli żaden wróg nie ma 3 [Naruszenie Zasad garbarni], nakłada losowo jedną z poniższych zasad na 1 wroga z wyposażoną Umiejętnością ataku (w walkach skupionych: na losową część)  
-- [Zasada: Zakaz Namierzania Le Noir]  
-- [Zasada: Zakaz Namierzania Umiejętności Ataku]  
-- [Zasada: Zakaz Namierzania Umiejętności Obrony]  
+Na początku tury, jeśli żaden wróg nie ma efektu [Złamanie Zasad Garbarni] o wartości 3, nakłada na 1 wroga z umiejętnością ataku jedną z losowo wybranych zasad (w walce skupionej na losową część):  
+- [Zasada: zakaz wskazywania Le Noir]  
+- [Zasada: zakaz wskazywania ataków]  
+- [Zasada: zakaz wskazywania obrony]  
   
-Zasada jest nakładana priorytetowo na wroga, którego ta jednostka najpóźniej zaatakowała jako główny cel; jeżeli takiego wroga brak lub zginął, priorytetowo na wroga z najwyższym Maks. HP Rdzenia (poza wrogami niemożliwymi do wskazania)  
+Zasada trafia najpierw na wroga, który był ostatnio głównym celem ataku tej jednostki, a jeśli go nie ma lub nie żyje, na wroga z najwyższym maks. HP korpusu (z wyłączeniem niecelowalnych)  
   
-Przy spełnieniu któregokolwiek z warunków zyskuje 1 [Kara za Naruszenie Zasad] i +4 Licznika [Zachowanie]  
-- Gdy cel naruszy zasadę nałożoną przez tę jednostkę  
-- Gdy na początku tury istnieje wróg z 3 [Naruszenie Zasad garbarni]  
+Po spełnieniu jednego z warunków zyskuje: [KaraZaZłamanieZasad] 1 oraz [Zachowanie] (licznik +4)  
+- Cel łamie nałożoną przez tę jednostkę zasadę  
+- Na początku tury jakiś wróg ma efekt [Złamanie Zasad Garbarni] o wartości 3  
   
-Przy 3+ [Kara za Naruszenie Zasad] na koniec Umiejętności bazowego ataku wykonuje „Punishing Burnishing Finishing” jako Atak bez oporu na celu z największym [Naruszenie Zasad garbarni] na polu (raz na turę; w walkach skupionych na części)
+Jeśli [KaraZaZłamanieZasad] na sobie wynosi co najmniej 3, po zakończeniu podstawowej umiejętności ataku atakuje jednostronnie umiejętnością ‘Punishing Burnishing Finishing’ cel z najwyższą wartością efektu [Złamanie Zasad Garbarni] na polu walki (1 raz na turę, w walce skupionej liczone wg części)
 
 #### Pasywka bojowa: Pokutny embossing
 
 *od ulepszenia 3; posiadane 5× Lenistwo*
 
-Przy 3+ Mocy [Zachowanie] ostatnia moneta Umiejętności bazowego ataku zamienia się w [Niezniszczalna Moneta] przy użyciu  
+Jeśli [Zachowanie] na sobie ma moc co najmniej 3, przy użyciu podstawowej umiejętności ataku ostatnia moneta zmienia się w: [Niezniszczalna Moneta]  
   
-Za każdy [Pocisk - Więzień] zdobyty przez [Uzupełnienie Personelu] odzyskuje 2% HP tej jednostki (maks. 10% na turę)  
-- Jeżeli ten efekt odzyskał HP ponad Maks., nadwyżkę zyskuje jako Tarczę w następnej turze
+Za każdy punkt efektu [Amunicja - Więzień] zyskany dzięki efektowi [Uzupełnienie Kadr] odzyskuje HP równe 2% maks. HP (maks. 10% na turę)  
+- Jeśli leczenie przekroczy maks. HP, nadwyżka daje Tarczę na następną turę
 
 #### Pasywka bojowa: Pozyskiwanie surowej skóry: grzech pierworodny
 
 *od ulepszenia 4*
 
-Zawsze aktywne: Rozpoczyna spotkania z 6 [Pocisk - Więzień]  
+Zawsze aktywne: posiada [Amunicja - Więzień] 6  
   
-Na koniec tury przy mniej niż 6 [Pocisk - Więzień] wykonuje [Uzupełnienie Personelu]  
+Na koniec tury, jeśli [Amunicja - Więzień] na sobie jest poniżej 6: [Uzupełnienie Kadr]  
   
-Na początku monety zużywającej [Pocisk - Więzień], jeżeli brakuje [Pocisk - Więzień], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [Pocisk - Więzień]  
-- Ten efekt nie powoduje Przełamania ani nie obniża HP poniżej 1  
+Jeśli na początku monety zużywającej efekt [Amunicja - Więzień] brakuje go, otrzymuje obrażenia HP (liczą się też obrażenia Tarczy) równe (brakująca wartość x 3)% maks. HP i zyskuje brakującą wartość efektu [Amunicja - Więzień]  
+- Ten efekt nie wprawia w przełamanie i nie obniża HP poniżej 1  
   
-Zyskuje 1 Mocy [Zachowanie] za każde skumulowane zużycie 10 Licznika [Zachowanie] w tym spotkaniu
+Za każde łącznie 10 punktów licznika [Zachowanie] zużytych w walce zyskuje: [Zachowanie] (moc 1)
 
 #### Pasywka bojowa: Zasady garbarni
 
 *od ulepszenia 4*
 
-Na początku tury, jeżeli żaden wróg nie ma 3 [Naruszenie Zasad garbarni], nakłada losowo jedną z poniższych zasad na 1 wroga z wyposażoną Umiejętnością ataku (w walkach skupionych: na losową część)  
-- [Zasada: Zakaz Namierzania Le Noir]  
-- [Zasada: Zakaz Namierzania Umiejętności Ataku]  
-- [Zasada: Zakaz Namierzania Umiejętności Obrony]  
+Na początku tury, jeśli żaden wróg nie ma efektu [Złamanie Zasad Garbarni] o wartości 3, nakłada na 1 wroga z umiejętnością ataku jedną z losowo wybranych zasad (w walce skupionej na losową część):  
+- [Zasada: zakaz wskazywania Le Noir]  
+- [Zasada: zakaz wskazywania ataków]  
+- [Zasada: zakaz wskazywania obrony]  
   
-Zasada jest nakładana priorytetowo na wroga, którego ta jednostka najpóźniej zaatakowała jako główny cel; jeżeli takiego wroga brak lub zginął, priorytetowo na wroga z najwyższym Maks. HP Rdzenia (poza wrogami niemożliwymi do wskazania)  
+Zasada trafia najpierw na wroga, który był ostatnio głównym celem ataku tej jednostki, a jeśli go nie ma lub nie żyje, na wroga z najwyższym maks. HP korpusu (z wyłączeniem niecelowalnych)  
   
-Przy spełnieniu któregokolwiek z warunków zyskuje 1 [Kara za Naruszenie Zasad] i +4 Licznika [Zachowanie]  
-- Gdy cel naruszy zasadę nałożoną przez tę jednostkę  
-- Gdy na początku tury istnieje wróg z 3 [Naruszenie Zasad garbarni]  
+Po spełnieniu jednego z warunków zyskuje: [KaraZaZłamanieZasad] 1 oraz [Zachowanie] (licznik +4)  
+- Cel łamie nałożoną przez tę jednostkę zasadę  
+- Na początku tury jakiś wróg ma efekt [Złamanie Zasad Garbarni] o wartości 3  
   
-Przy 3+ [Kara za Naruszenie Zasad] na koniec Umiejętności bazowego ataku wykonuje „Punishing Burnishing Finishing” jako Atak bez oporu na celu z największym [Naruszenie Zasad garbarni] na polu (raz na turę; w walkach skupionych na części)
+Jeśli [KaraZaZłamanieZasad] na sobie wynosi co najmniej 3, po zakończeniu podstawowej umiejętności ataku atakuje jednostronnie umiejętnością ‘Punishing Burnishing Finishing’ cel z najwyższą wartością efektu [Złamanie Zasad Garbarni] na polu walki (1 raz na turę, w walce skupionej liczone wg części)
 
 #### Pasywka bojowa: Pokutny embossing
 
 *od ulepszenia 4; posiadane 5× Lenistwo*
 
-Przy 3+ Mocy [Zachowanie] ostatnia moneta Umiejętności bazowego ataku zamienia się w [Niezniszczalna Moneta] przy użyciu  
+Jeśli [Zachowanie] na sobie ma moc co najmniej 3, przy użyciu podstawowej umiejętności ataku ostatnia moneta zmienia się w: [Niezniszczalna Moneta]  
   
-Za każdy [Pocisk - Więzień] zdobyty przez [Uzupełnienie Personelu] odzyskuje 4% HP tej jednostki (maks. 20% na turę)  
-- Jeżeli ten efekt odzyskał HP ponad Maks., nadwyżkę zyskuje jako Tarczę w następnej turze
+Za każdy punkt efektu [Amunicja - Więzień] zyskany dzięki efektowi [Uzupełnienie Kadr] odzyskuje HP równe 4% maks. HP (maks. 20% na turę)  
+- Jeśli leczenie przekroczy maks. HP, nadwyżka daje Tarczę na następną turę
 
-#### Pasywka wsparcia: Różnica Między Zasadą a Prawem
+#### Pasywka wsparcia: Różnica między zasadą a prawem
 
 *od ulepszenia 3; rezonans 3× Zazdrość*
 
-Na koniec walki 1 sojusznik [Tożsamość Ładunku] z najmniejszym Licznikiem [Ładunek] zyskuje +1 Licznika [Ładunek] (jeżeli Tożsamość sojusznika należy do Sisyphe, zamiast tego zyskuje +2 Licznika [Ładunek])  
-- Nie wchodzi w interakcje z unikalnym [Ładunek] o stałej Mocy
+Na koniec walki 1 sojusznik [Tożsamość Ładunku] z najniższym licznikiem [Ładunek]: licznik +1 (jeśli to Tożsamość Syzyfa: zamiast tego licznik +2)  
+- Nie dotyczy specjalnego Ładunku o stałej mocy
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Forbidden are we to take refuge from the sun 'neath the membrane of an umbrella, lest one mistake the duties of the rainshade for those of a sunshade. INSTRUCTINGREFRAINMENTFROMINDEPENDENTTOILS.
-- **Poranne powitanie:** In comes a being so odd and anomalous, for those who tumble down to this place do not avail themselves of the escalator. Could it be that whence you came, too, is a land of stranger oddities? CONDUCTINGSPATIALTENDENCYANALYSISOFTHEODDITYENTITY.
-- **Popołudniowe powitanie:** Taking in this ideal leather, one wonders: how did this beauty tinged in sundry hues of sun-dried patina come to be, for so idle a process it seems when the leather lounges lazily upon the pinch of a well-lit patch? Alas, never once did the sunshine submit to elusiveness since its first infiltration; thus the hide shall know no departure from the ideal, for as long as the Grand Magasin remains under preservation.
-- **Wieczorne powitanie:** If you have come before me bearing queries, I urge you to wear only silence upon your lips and return to whence you came. Though it be a tragedy to leave curiosity unanswered, such insistence on communicating past business hours shall be subject to proscription. FIRSTSTRIKERECORDED.
-- **Rozmowa 1:** To have a mind whose thoughts beget thoughts begetting thoughts is the privilege afforded only to those whose dialogues with the sunshine have reached mutual understanding; the natural flow of reality is that a great majority of Mannequins lack such talent by which the causal line tethers thought and thought into reasoned contemplation. The prisoners who are lined up for tanning, too, are of the same lot; thus I encourage you—redirect that fount of curiosity to me. SUBMITTINGREQUESTFORQUERYSUBJECTIDENTIFICATION.
-- **Rozmowa 2:** There are orders to sequences as there are sequences to orders; then, would not the sequent consequence be that those who have wronged the order become wronged themselves? Consequently, no matter the prestige of a customer, they are forbidden to deviate from the rules of my design, my outline.
-- **Rozmowa 3:** The material we call leather, contrary to its appearance, must be treated quite delicately. EVIDENCEOFTREATMENTPROCESSCONSISTENTWITHTHEWISDOMOFTHREEINTHEFORENOONFIRST,THENFOURINTHEAFTERNOONNEXT. The life that has undergone tanning in a hurry will meet an end that is just as hurried, and the life that has endured tannage of perseverant suffering shall find that its end lies far beyond the horizon, if it exists at all.
-- **Rozmowa po synchronizacji 1:** Are you aware of the distinctions that exist betwixt a rule and a law? Rules are an order bestowed upon the square by customers, and conversely, laws are an order commanded upon the customers by the square. The sinners who have disobeyed the rules can be subject to oversight, indeed... Alas, the sinners who have violated the laws, like the Crimson God, are uncontrollable and beyond such plain measures. For they have violated the inviolable.
-- **Rozmowa po synchronizacji 2:** Every hide that has fallen here has since become leather, having learned to yield to my hand. Why, then, must I relinquish them to the God of Le Rouge without yield in return? DECISIONDRAWNBYCONCEPTIONOFCONVENTION. I shall today abandon this futile labor that tramples upon desires mine.
-- **Bezczynność:** Ruminating... Failed to ruminate... Ruminating... Failed to ruminate... Ruminating... FAILURE-TRIGGEREDNEWRUMINATIONINSTANCE...
-- **Synchronizacja:** THRICEDESCENDEDSUBTERRANEANTETRAGON. We are within a square made from the model of a square made as a model; thus, you are subject to oversight and control mine.
-- **Wybór do składu:** Captured in my vision are the hides of Gold, once within my grasp and now gone in scattering departure... COMPLETELYCONCLUSIVECONJUNCTIONOFMISPLACEDPUZZLEPIECES.
-- **Wejście na etap:** To conceal desire, and conceal it still... I have grown weary of it.
-- **Wybór w walce:** I recall making it known that idle chatter amidst battle is prohibited. Has that warning slipped through the haze of your mind? POSSIBLEMISCALCULATIONOFTHEQUERYMAKER'SINTELLIGENCEUNKNOWN.
-- **Rozpoczęcie ataku:** ACCELERATINGACCELERATEDASSIGNMENT.
-- **Przełamanie wroga:** Desire has completely occupied my interest.
-- **Przełamanie:** BRAINFATCONTENTAGITATIONDETECTED.
-- **Pokonanie wroga:** INDIVIDUALCONTEMPLATIONCONVEYANCE.
-- **Własna śmierć:** Down here at the square nadir... Death itself is but an ascent through the staircase...
-- **Udana próba:** Naught was at odds with the processing process. Witness the end product as proof: this Golden Hide of eternal ideality.
-- **Nieudana próba:** The needlework leaves much to be desired. DIAGNOSTICDISTURBANCEDERIVESDECISIONTODISCARD.
-- **Zwycięstwo:** Innumerable broken-in leathers have gone astray from my ranks. The cycle subsumes even the aged layers of leathers of ages, each revolution taking away the perspectives that time once instilled... For a little while, it seems I must endure an overlong wait and patch their absence with Le Noir fabric. ACCLIMATIZATIONWITHUNFAMILIARMATERIAL.
-- **Zwycięstwo EX CLEAR:** Thus it has come to an end with nary a rule violated. Hm... Treat them with gentleness, for their penance shall take the form of leathers; I would not have them wrinkled. OVERSIGHTCONTROLCONCLUSIVELYCOMPLETED.
-- **Porażka:** Though I have turned my back on Le Rouge in favor of Le Noir, you have not once graced me... Have you always known, Crimson God, that I would eventually turn from the rules and submit to desire? Ah, a gaping maw of treachery, then—its incipience and terminus both hollow pits inviting descent unawares to the hapless... CEASINGLIFEACTIVITY... OFHALTINGPULSATIONS...
+- **Pozyskanie Tożsamości:** Osłanianie się parasolem od słońca jest surowo ograniczone. To powinność parasolki, nie parasola. ZalecaSięPowstrzymanieOdSamotniczychTrudów.
+- **Poranne powitanie:** Osobliwe. Kto się tu stacza, ten z zasady nie korzysta ze schodów ruchomych. Czyżby pan… przybył z jeszcze osobliwszej krainy osobliwości? RozpoznanieSkłonnościPrzestrzennychBytuOsobliwego.
+- **Popołudniowe powitanie:** Suszyła się zaledwie na dobrze nasłonecznionej podłodze, a jaką idealną patynę przybrała. Odkąd słońce przesączyło się tu po raz pierwszy, nigdy już nie zdołało ustąpić z drogi, przeto póki dom towarowy trwa zachowany… skóra będzie idealna.
+- **Wieczorne powitanie:** Jeśli przychodzi pan z pytaniami, to może lepiej zachować milczenie i zawrócić? Przykro mi, lecz naleganie po godzinach zamknięcia jest regulaminowo zakazane. UpomnieniePierwsze.
+- **Rozmowa 1:** Myśl poczynająca kolejną myśl to przywilej tych, którzy rozmawiali ze słońcem i osiągnęli z nim wzajemne zrozumienie. Większość manekinów nie umie przeto wiązać przyczyn i skutków rozumowania. Tak samo więźniowie czekający na garbowanie, więc tryskające w panu pytania proszę kierować do mnie. WniosekOUstalenieOsobyPytającej.
+- **Rozmowa 2:** Kolejność ma swój tryb, a tryb swoją kolejność. Czyż nie jest tu przy tym należytą procedurą, by ten, kto zakłócił kolejność, sam przeszedł tryb zakłócenia? Przeto nawet najbardziej uprzywilejowany klient nie może wykroczyć poza mój plan. Poza moje zasady.
+- **Rozmowa 3:** Skóra to tworzywo delikatniejsze, niż się zdaje. ŚladyObróbkiTrzyZRanaCzteryWieczorem. Gdy garbowanie się ponagla, życie skóry zużywa się o tyle wcześniej… a gdy dobiegnie końca po czasie cierpliwej męki, to o ile się spóźniło, o tyle w nieskończoność odwleka się jej kres.
+- **Rozmowa po synchronizacji 1:** Czy zna pan różnicę między zasadą a prawem? Zasada to porządek nałożony na kwadrat przez klienta, prawo zaś to porządek nałożony na klienta przez kwadrat. Winowajcę, który złamał zasadę, można wziąć pod nadzór. Lecz winowajców, którzy złamali prawo… takich jak Szkarłatny Bóg, nadzorować się nie da. Złamali bowiem to, czego złamać nie można.
+- **Rozmowa po synchronizacji 2:** Wszystkie spadłe skóry to te, które ja oswoiłem. Czemuż więc mam je bez żadnej zapłaty składać w ofierze bogu Le Rouge?  DecyzjaPoMyśleniuPospolitym. Porzucam tę daremną katorgę, która depcze pragnienia.
+- **Bezczynność:** Przeżuwanie… porażka przeżuwania… przeżuwanie… porażka przeżuwania… przeżuwanie… początekNowegoPrzeżuwaniaZPorażki…
+- **Synchronizacja:** KwadratPodziemiaPoTrzykrotnymZejściu. To kwadrat zrobiony z modelu kwadratu zrobionego jako model, przeto musi pan poddać się nadzorowi mnie, jego pana.
+- **Wybór do składu:** Widzę je. Złote skóry, które wymknęły się z mych rąk i rozproszyły… OstateczneZłożenieZagubionychKawałkówUkładanki.
+- **Wejście na etap:** Sprzykrzyło mi się. To wieczne skrywanie pragnień…
+- **Wybór w walce:** Wszak uprzedzałem, że pogaduszki w ferworze walki są zakazane. Czyżby uleciało to panu z pamięci? PodejrzenieNiewiadomejWielkościIntelektu.
+- **Rozpoczęcie ataku:** PrzyspieszenieRobotyJużPrzyspieszonej.
+- **Przełamanie wroga:** Pochłaniają mnie pragnienia.
+- **Przełamanie:** WykrytoWzburzenieTłuszczuMózgowego.
+- **Pokonanie wroga:** PrzekazanieRozmyślańJednostki.
+- **Własna śmierć:** Na dnie kwadratu… nawet śmierć wspina się po schodach…
+- **Udana próba:** W procesie obróbki nie doszło do żadnych anomalii. Dowodzi tego ta Złota Skóra, która na wieki pozostanie idealna.
+- **Nieudana próba:** Stan szwów pozostawia wiele do życzenia. TroskaRodzącaDecyzjęOUtylizacji.
+- **Zwycięstwo:** Niezliczone oswojone skóry przepadły bez śladu. Nawet skóry epok, piętrzone warstwa po warstwie, porwane przez obieg co chwila tracą spojrzenie na czas… Przyjdzie mi przez czas jakiś zszywać ścieg po ściegu tkaniny otrzymane od Le Noir i długo czekać. ProcesOswajaniaZObcymTworzywem.
+- **Zwycięstwo EX CLEAR:** Czyż zasady wreszcie nie pozostały nienaruszone? Hmm… Ich pokuta dokona się w postaci skór, proszę więc ich niepotrzebnie nie miąć. ZamknięcieJednegoEtapuNadzoru.
+- **Porażka:** Odwróciłem się od Le Rouge i przystałem do Le Noir, a pan ani razu do mnie nie zstąpił… Czyżby pan, Szkarłatny Boże, od dawna wiedział, że w końcu pójdę za pragnieniem, nie za zasadą…? Ha… pułapka, której i początek, i koniec to ziejąca pustka… Zamierające tętnienie… ustanie funkcji życiowych…

@@ -11,10 +11,9 @@
       "en_sha256": "a91e1107d707c09bc2ce6af8925cd1fe069629e4b563a2119744b66b8b0cd967"
     },
     "dataList[id=CrazyWei].desc": {
-      "pl": "- Poziom Ataku -15\n- Poziom Obrony -15\n\n- Na koniec tury nie zyskuje Poziomu Obrony z efektu Siła nóg【Wu】; zamiast tego zyskuje Wzrost Poziomu Ataku równy wartości Siły nóg【Wu】",
+      "pl": "- Poziom ataku -15\n- Poziom obrony -15\n\n- Na koniec tury efekt Siła Nóg [Wu] nie daje poziomu obrony; zamiast tego zyskuje Wzrost Poziomu Ataku równy jego wartości",
       "kr_sha256": "83ba9bddaba107666387ce0300bc5c52e7c1d442d48a74a280da585f1f980c2a",
-      "en_sha256": "1145a4ad2ab3c367ad293b46f6919a83652b5d70932e898c1ecbded45360718a",
-      "origin": "ai"
+      "en_sha256": "1145a4ad2ab3c367ad293b46f6919a83652b5d70932e898c1ecbded45360718a"
     },
     "dataList[id=CrazyWei].flavor": {
       "pl": "“…Wszystko, co chce skrzywdzić panienkę… zdepczę i zabiję…”",
@@ -47,10 +46,9 @@
       "en_sha256": "cade1d5d7a5c0b0ed92235ee6615a975c42af242fd86054b8333cfeff1d95932"
     },
     "dataList[id=DrunkAwakening].desc": {
-      "pl": "- Maks. stosów: 1\n- Dopóki posiada ten efekt: Moc Końcowa Umiejętności ataku +4 i otrzymuje +30% obrażeń\n- Przy trafieniu Monetą nakładającą Siłę Krwawienia nakłada dodatkowo 2 Krwawienia (maks. 10 na turę)\n- Jeżeli posiada Oddech, zadaje +50% obrażeń Krytycznych\n- Znika na koniec tury",
+      "pl": "- Maks. wartość: 1\n- Dopóki ma ten efekt: moc końcowa umiejętności ataku +4, otrzymywane obrażenia +30%\n- Po trafieniu monetą nakładającą moc Krwawienia nakłada dodatkowo 2 Krwawienia (maks. 10 na turę)\n- Jeśli ma Oddech, obrażenia krytyczne +50%\n- Znika na koniec tury",
       "kr_sha256": "71969ec8ac3a9d2b9c19483d671bcc0795bc53ddc5b583694d8cf7bd24a520b5",
-      "en_sha256": "12c069b7acfbe1dc479fc1ff1f98f13ae357d63e7dbb0c99740edefe24e50069",
-      "origin": "ai"
+      "en_sha256": "12c069b7acfbe1dc479fc1ff1f98f13ae357d63e7dbb0c99740edefe24e50069"
     },
     "dataList[id=DrunkAwakening].name": {
       "pl": "Przebudzenie Umysłu",
@@ -163,10 +161,9 @@
       "en_sha256": "421e2b2a6797ace883f8a722b6d5ca40015002f6b1120f7aa2510878bdc48bc3"
     },
     "dataList[id=SnakePoisonJin].desc": {
-      "pl": "- Poziom Ataku -7\n- Poziom Obrony -7\n- Otrzymuje 1% Maks. HP obrażeń przy każdym Starciu",
+      "pl": "- Poziom ataku -7\n- Poziom obrony -7\n- W starciu otrzymuje obrażenia równe 1% maks. HP",
       "kr_sha256": "243d41184f96b58058d21f5e492c02bd29a6b2215df65fcd63d59ca17d713b10",
-      "en_sha256": "a0520ac6a0629de125aaea96485b4721e8a3409f0f4b87513a2390eeb3946e4d",
-      "origin": "ai"
+      "en_sha256": "a0520ac6a0629de125aaea96485b4721e8a3409f0f4b87513a2390eeb3946e4d"
     },
     "dataList[id=SnakePoisonJin].name": {
       "pl": "Rozpełzający się Jad Węża",

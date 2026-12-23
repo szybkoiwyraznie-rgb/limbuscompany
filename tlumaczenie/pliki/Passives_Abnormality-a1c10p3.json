@@ -55,6 +55,11 @@
       "kr_sha256": "09f05dfb2c5a51e092acf5567e97bdb740ead4df641a2c769bbb9181f175def6",
       "en_sha256": "c708c9b2b05f11e31ac488feaf47cccaef8d70224fa913c63f19a97247867494"
     },
+    "dataList[id=148504].desc": {
+      "pl": "Za każde łącznie zużyte w walce 10 pkt licznika [ChargeNoir] na sobie zyskuje: [ChargeNoir] (moc 1)\n\nEfekt [ChargeNoir], który na koniec tury zmniejsza licznik o 1, nie działa",
+      "kr_sha256": "b1d07457d5cc101e30fa7a771812bcef74b4f42993927f9e9d0c389383e72583",
+      "en_sha256": "4f40d84bb2528052721e120e7763fbeec516a73d27572a5aa908073079272a1c"
+    },
     "dataList[id=148504].flavor": {
       "pl": "W Systemie Sisyphe to zachowanie jest zachowane doskonale.",
       "kr_sha256": "ea5dcfc5ea7c14964ee74d194316ee5d7de3a9d58f8a055b97c533a89c0f5074",

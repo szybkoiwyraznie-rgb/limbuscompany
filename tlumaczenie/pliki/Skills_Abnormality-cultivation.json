@@ -371,10 +371,9 @@
       "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
     },
     "dataList[id=124707].levelList[level=1].desc": {
-      "pl": "Celuje we wroga z najmniejszą Siłą [Vibration]\n[WhenUse] jeżeli cel nie ma [Vibration], Moc Bazowa -5\n[WhenUse] Moc Bazowa +1 za każde 2 [Vibration] celu (maks. 5)\n[BeforeAttack] jeżeli cel nie ma [Vibration], zadaje o 90% mniej obrażeń\n[DefeatDuel] Moc Bazowa -4\n[DefeatDuel] obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
+      "pl": "Atakuje wroga z najniższą mocą efektu [Vibration]\n[WhenUse] Jeśli cel nie ma efektu [Vibration]: moc bazowa -5\n[WhenUse] Moc bazowa +1 za każde 2 punkty efektu [Vibration] celu (maks. 5)\n[BeforeAttack] Jeśli cel nie ma efektu [Vibration]: obrażenia -90%\n[DefeatDuel] Moc bazowa -4\n[DefeatDuel] Obrażenia tej umiejętności nie przełamują celu",
       "kr_sha256": "fcc5ef0545bc11b3a8d89ff3fbe0c47205e6f3c07b420420f1bcee040dbe9e44",
-      "en_sha256": "4a509b9be9f75142557186ecca30667534f354bbe803a0ab129dfd7442171865",
-      "origin": "ai"
+      "en_sha256": "4a509b9be9f75142557186ecca30667534f354bbe803a0ab129dfd7442171865"
     },
     "dataList[id=124707].levelList[level=1].name": {
       "pl": "Tędy nie przejdziesz…!",
@@ -772,10 +771,9 @@
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9102605].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "a6aa48011aafe9528c88336417385ea70ef97886e4989e618170b919e3d16037",
-      "en_sha256": "229da32166d63d0f4c2755f678dba1f61542c8ff23a9d4789c931b25d452780d",
-      "origin": "ai"
+      "en_sha256": "229da32166d63d0f4c2755f678dba1f61542c8ff23a9d4789c931b25d452780d"
     },
     "dataList[id=9102605].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -793,10 +791,9 @@
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=9102605].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 3 Licznika [Burst]",
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Burst] (licznik +3)",
       "kr_sha256": "d00dcf27b9eda9f6f40c580454591c8d2f2606199ce144e68dd224fb476dea6e",
-      "en_sha256": "2d053b76d23e3cf2c212a5a4f19fe4cdee79af3bb454175e6f4added17d7d523",
-      "origin": "ai"
+      "en_sha256": "2d053b76d23e3cf2c212a5a4f19fe4cdee79af3bb454175e6f4added17d7d523"
     },
     "dataList[id=9102605].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
       "pl": "[SuperCoin]",

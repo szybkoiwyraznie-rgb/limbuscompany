@@ -1585,7 +1585,7 @@ Season 6: Zàng Huā Yín · Heishou, Wataha Heishou - Gałąź Si, H Corp.
 | Słowa kluczowe            | Rozerwanie, Oddech                                                         |
 | Data aktualizacji         | 20250515                                                                   |
 
-#### Umiejętność 1 (×3): Wężowy błysk [巳閃]
+#### Umiejętność 1 (×3): Wężowy błysk
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1636,7 +1636,7 @@ Moneta 3: [Przy trafieniu] Jeśli [Oddech] wynosi co najmniej 30, zużywa: [Odde
 Moneta 3: [Przy trafieniu] Nakłada: [Wyrok [Jad]]  
 Moneta 3: [Przy trafieniu krytycznym] Zyskuje: [Wężowe Ramię] 1
 
-#### Umiejętność 3 (×1): Śmiertelna nawała węża [絶命巳亂]
+#### Umiejętność 3 (×1): Śmiertelna nawała węża
 
 | Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1665,7 +1665,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)
 Moneta 3: [Przy trafieniu krytycznym] [Wyrok [Jad]] celu: -1  
 Moneta 3: [Przy trafieniu krytycznym] Ponowne użycie tej monety: 1 raz (2 razy na umiejętność)
 
-#### Obrona: Kopnięcie z obrotu [反蹴]
+#### Obrona: Kopnięcie z obrotu
 
 | Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2575,7 +2575,7 @@ Na Tożsamość o najwcześniejszej pozycji w składzie działa:
 - **Porażka:** Merde! Niemożliwe! Nawet jak na korporystów, w galerii Maestra wystawiać takie masówki… Trochę szkoda wracać z pustymi rękami… Ach…! Może poszukam chociaż przydatnych narzędzi? Takie, do których da się dorobić historię, wezmę, nawet jak są trochę zwyczajne.
 
 ### 000 Dom Pająków: Ojciec Kciuka — Rodion
-Season 7: Kumo no ito · oti on akA · Sottocapo, Palce, Wojna Dymna, Bohater wojenny, Kciuk, Dom Pająków, Siedem Rodzin
+Season 7: Kumo no ito · oti on akA · Underboss, Palce, Wojna Dymna, Bohater wojenny, Kciuk, Dom Pająków, Siedem Wielkich Rodzin
 
 | Parametr                  | Wartość bazowa                                                             |
 | ------------------------- | -------------------------------------------------------------------------- |

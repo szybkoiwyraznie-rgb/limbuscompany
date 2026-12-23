@@ -1,0 +1,19 @@
+{
+  "entries": {
+    "dataList[id=boss_raid_10005_banner_title].content": {
+      "pl": "Wiosenne szlify",
+      "kr_sha256": "6752961b28158e5ae4597a751f56155788f1bbb4bbc35d15401c371d23dd20f0",
+      "en_sha256": "99c5ccb522f59e336bfae98635ea00c3db744ceb158a76f42fcdca812c2544b0"
+    },
+    "dataList[id=boss_raid_10005_boss_title].content": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni",
+      "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
+      "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca"
+    },
+    "dataList[id=boss_raid_rule_popup_desc_10005].content": {
+      "pl": "- “Bój odbić][ićbdo jóB” to <color=#ff0000>treść o wysokim poziomie trudności</color>:\nzalecamy <color=#ff0000>najpierw dostatecznie rozwinąć</color> Tożsamości i E.G.O do zalecanych parametrów.\n(※ Nie można używać Tożsamości wsparcia.)\n\n- Każda walka z bossem ma własne efekty.\nEfekty Odbicia działają na wszystkich poziomach trudności, a <color=#f8c200>Trudy tylko na poziomie Hard</color>.\n\n- W walce można użyć po kolei maks. <color=#f8c200>3 składów</color>.\nTożsamości z wcześniejszego składu nie można użyć w kolejnych.\n\n- Każdy skład może walczyć maks. przez <color=#f8c200>99 tur</color>.\nPo przekroczeniu 99 tur lub wybraniu zakończenia walki\nzapisywane są faza, HP i Poczytalność bossa oraz pozostałe zasoby E.G.O,\na walkę można kontynuować kolejnym składem.\n(※ Wzorce bossa, HP i Poczytalność pozostałych wrogów oraz część efektów wrogów nie są zapisywane.)\n\n- Od drugiego składu <color=#f8c200>początkowa Poczytalność rośnie</color> przy wejściu\nproporcjonalnie do łącznej liczby tur (※ 5 na turę).\n\nDla Tożsamości z Monetami Ujemnymi początkowa Poczytalność jest ujemna (※ -5 na turę, min. -25).",
+      "kr_sha256": "cded2eedb55ab183bca7782d24041c13e12e4392039854c267b0a2a5400edb6e",
+      "en_sha256": "0b1863a101fdc95621717cea5cc2ade6ad952e5d52503d2651a551b417713bfa"
+    }
+  }
+}

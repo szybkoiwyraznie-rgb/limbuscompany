@@ -821,107 +821,107 @@ Tego jestem pewien. Bo wśród moich kolegów nikt by się czegoś takiego nie d
 Prędko, prędko…
 Do tamtego ciepłego, serdecznego miejsca…
 
-## P10117 — Haute Couture:: Le Noir B3F Suszarnia
+## P10117 — Haute Couture:: Suszarnia Le Noir, poziom -3
 
-**???:** ... What a fascinating development. ATTENTIONARRESTEDBYATYPICALACTIVITY.
-After a long escalator ride that seemed to stretch on forever, I found myself stepping into a dark and muggy clearing at the bottom.
-But the humidity in the air was more than just water—I would've mistaken it for a miasma of chemicals had that acrid, smoky smell been any sharper. Being a bit dramatic, breathing in here was like sniffing thousands of tiny needles through my nose.
-And amidst it all stood...
-**???:** A personality of oddity has tumbled down here; how odd, how outré. The eyes face forward in veiled anticipation. ESTABLISHINGELIMINATIONENTITYFORELIMINATIONEXCEPTION.
-... a rambling man with a manner of speech so incomprehensible that I had to spend a few seconds untangling them.
-**Dubois** (*Le Kaki*): You're...?
-**???:** The entity speaks. Ergo, he is a creature of reason. Desire and impulse are not the sparks that propel him; no, he interprets, perceiving and unraveling the information before him. INTERESTINGSTRUCTURALPECULIARITIESOBSERVEDINTHEODDITYENTITYAREINDEEDEXCITING.
-**Dubois:** Nngh... H-hey, w-why are you getting so close...? You're invading my personal space over here.
-**???:** What better avenue of detailed observation is there than physical intimacy? EXCITINGLYIDENTIFYINGTHEPROSPECTOFIDEALPRAXISINPREOCCUPATIONALINTERESTS.
-**Dubois:** What are you even getting all excited f—
-**Dubois:** ... Oh, wait. Are you the Floor Manager here, by any chance?
-**Yi Sang** (*Le Noir*): Indubitably so. The line of questioning leads one to suspect that the speaker knew not of my identity. GENERALODDITYIDENTIFICATIONTRIGGERSCURIOSITYQUERY.
-**Dubois:** Well, you people are rather hard to miss... I've met a fair few Floor Managers lately and noticed that if I wanted to find one of you guys, I should go straight to the quirkiest one on that floor.
-**Yi Sang:** "Quirky"? You say I am "quirky"? ONEFORMSAQUERY—ISQUIRKINESSANODDITYWITHAQUALITYOFIDEALITY?
-**Dubois:** ... And you're the *quirkiest*.
-**Yi Sang:** Hmmmmmh.
-... That almost sounded like a satisfied sigh—weird. Anyways...
-... At the end of the day, I'm here to pick up as many stacks of leather as I can carry.
-**Dubois:** Ookay, then. Lemme get straight down to business: I'm here to buy leather.
-**Yi Sang:** Oho. In need of leather, you say. Do elaborate. PREFACEOFSURESURCHARGESURPRISESURFACEDFORCELERITOUSCOMMISSION.
-**Yi Sang:** Most strange it is to see a stranger who is yet sane set foot upon the third-descended surface; stranger yet, he has elected such hypogean recourse rather than deign to partake in the leathermongery of the floors above.
-**Dubois:** Haven't you heard...? The Rouges are practically buying out the entire leather industry up there. Whatever they're making, it's gotta be big.
-**Dubois:** They don't even care if it's big or small. When a piece of leather—*any* piece of leather—catches their eye, they scrape it right into their pockets. It's been a real headache for me, since I was trying to make... Uh, what was it again? A-anyways... I've not been making much progress in my personal project.
-**Dubois:** Like... Aren't those scraps, anyway? I don't need anything fancier than those discarded pieces of leather by your fee—
-**Yi Sang:** *No.* WARNING.
-**Dubois:** Whoa, okay...? I'm willing to pay, if that's what you want. *I* wouldn't have the cheek to sell scraps that little for eyeballs if I were you, but...
-**Yi Sang:** Nay, nothing of the like. A ten thousandfold of hundred million eyeballs you might build a mountain with before me, yet convinced I shan't be made to part with it. PREPOSTEROUSCONTRADICTIONTODENOMINATEANUNCONTROLLEDUNIDEALITYIDEALITY.
-**Dubois:** ... Are you telling me that scrap of leather is worth a *trillion* eyeballs?
-As it was starting to seem as though he took me for some gullible amateur (admittedly, I somewhat do look the part) and was trying to rip me off, I snapped back with a barely disguised irritation.
-**Yi Sang:** The hidescraper of five seasons past, responsible for the roasted chestnut-colored leather, is to come before me this instant. IMMEDIATEINCARCERATIONFORDESERTIONOFDUTY.
-**Skórzana Rękawica** (*???*): …….
-**Yi Sang:** Every aspect of leather orders mine, from skinning to delivery, is to remain under absolute control and oversight with nary a blind spot spared. Do you recall hearing these instructions? ENTITY'SINTELLIGENCEUNKNOWNATDOUBT.
-**Skórzana Rękawica:** Yes, of course. B-but—
-**Yi Sang:** Excuses are the most unideal form of defense. INTERNMENTINTHEALLEY-ENDOFINTERMINABLEDARK.
-**Skórzana Rękawica:** N-no, please! No!!!
-The leather glove trembled pathetically, pleading and flinging whatever excuses it could come up with as the Floor Manager hoisted it up and shoved it into a dark room in the far corner.
-**Yi Sang:** The scraps of leather you covet are, as you must have borne witness, truly pitiable products whose point of failure and the subsequent removal from circulation are alike unknown. DOUBTLESSABEINGDEVIATEDFROMCONTROL,RELEASEDWILDFROMTHECAGEOFOVERSIGHT.
-**Yi Sang:** As the manager of this floor, I cannot bring myself to put such failures up for sale—one hopes that this conundrum has been successfully communicated.
-**Dubois:** I... see... Well, then you wouldn't mind if I just took them, right? I mean, you wouldn't be "selling" them to me anyway, so why not just—
-**Yi Sang:** Leathers whose ownership is untransacted may not rise to floors above. PROHIBITED.
-**Yi Sang:** Leathers uncontrolled, evading oversight, may not rise to the floors above. PROHIBITED.
-A sudden horripilation crawled up my arms as I noticed, in the gleam of his eye, the kind of feverish certainty only seen in those of madmen.
-**Yi Sang:** It was in your words that the Rouges' dominance on the floors above was communicated; that leatherworkers are availed of nil resources to sew with. Alas, BRINGINGATTENTIONTOANOVERSIGHTINTHESPEAKER'SPOSITION.
-**Yi Sang:** I posit that you speak of a business entirely separate from the conundrum troubling you, for the Rouges are merely devourers and consumers of leather, that is to say, mere reiterators of desires. ONEWONDERSWHETHERTOSINKINTOONE'SDESIRESASPREOCCUPATIONISAPREDESTINATIONOFWEARINESS.
-It was then that I finally noticed the black clothes patching the gaps between his leathers.
-Then the Floor Manager of B3F has also chosen a side.
-The Floor Manager of B2F was one bizarre individual himself. Writhing between the gaps in the shroud of his nurturing kindness was barely restrained lunacy, twitching its mad limbs to break free.
-He chose to side with the Rouges, and something told me that only then did he finally get an outlet for whatever madness he'd kept shut away...
-So this Floor Manager must also be...
-**Yi Sang:** Because I have grown weary. Weary of the waste.
-**Yi Sang:** It is with great reluctance that I witness the eventual fate of my products, each of which carries a lifetime's worth of memories, controlled and processed under my diligent oversight. And they dare reduce it to mere subsistence—no, base indulgence. ASCENDINGUPONTHEUPPERPERIPHERYOFPATIENCEWHEREINTHEWRATHFULZENITHTRANSFORMSTEMPERANCETOTEMPEST.
-**Yi Sang:** Thus I have decided to oversee all matters of leatherworking in the Grand Magasin.
-**Yi Sang:** Yet I shan't be inflexible, and exceptions may always be made. THEWORTHYANDTHEIDEALWHOKNOWTHEWORTHSHALLGETTHEIREYEBALLS'WORTHINDEALSMOSTIDEAL.
-**Yi Sang:** Alas, you shan't ever know more of what lies in those exceptions than the worth of the skived scrap leather, which you have undervalued so self-servingly that you would fain make it yours at no cost.
-**Yi Sang:** ... And what precious treasure you harbor. I shall make it mine and embrace it under my seeing wings...!
+**???:** …To zdumiewające. ObserwacjaNiecodziennegoZjawiska.
+Długie schody ruchome zawiodły mnie w miejsce wilgotne i ciemne.
+W powietrzu zalegał gryzący, zatęchły zapach, a chyba i ostra, kłująca w nos woń chemikaliów.
+A teraz…
+**???:** Doprawdy dawno nie zdarzyło się, by stoczył się tu ktoś tak obcy. Przyznam, że w duchu jestem pełen oczekiwań. WymaganeWyjątkoweUsunięcieObiektuDoUtylizacji.
+Przede mną stał ktoś o osobliwym sposobie mówienia.
+**Dubois** (*Le Kaki*): Ty jesteś…
+**???:** Mówi. Czyli to istota rozumna… Nie kieruje się żądzą ani popędem, lecz spokojnie ogarnia sytuację. ObserwacjaIOczekiwaniaWobecAnomaliiStrukturyBytuAnomalnego.
+**Dubois:** Ugh… Cze-czemu pan podchodzi tak blisko?
+**???:** Czyż istnieje lepszy sposób na drobiazgową obserwację? OczekiwanieNaIdealnąMetodęZgłębiania.
+**Dubois:** Nie, nie ma pan na co tu czekać, tylko…
+**Dubois:** …Chwila, czy to pan jest menedżerem tego piętra?
+**Yi Sang** (*Le Noir*): Bez wątpienia. Wynikałoby stąd, że nie wiedział pan, kim jestem. CiekawośćWywołanaZwykłymWykryciemAnomalii.
+**Dubois:** Ostatnio spotkałem sporo menedżerów pięter i zauważyłem… że jak się szuka najdziwniejszej rzeczy na danym piętrze, to zwykle okazuje się nią menedżer.
+**Yi Sang:** Dziwny? Ja jestem dziwny? WątpliwośćCzyToDziwnośćIdealna.
+**Dubois:** …Najdziwniejszy z nich wszystkich.
+**Yi Sang:** Hmmm.
+Coś mi się zdaje, że jest z tego dziwnie zadowolony, i trochę mi z tym nieswojo, ale na razie…
+…przyszedłem tu przecież po to, żeby zdobyć dużo skóry.
+**Dubois:** W każdym razie przyszedłem po skórę.
+**Yi Sang:** Ho, ho. Jakiej skóry panu trzeba? JeśliZlecenieEkspresoweToNiechybnieZDopłatą.
+**Yi Sang:** Już to zadziwia, że obcy, który tak jak pan nie stał się manekinem, osobiście zstąpił aż na poziom -3, a cóż dopiero, że nie sięgnął po skórę krążącą na wyższych piętrach, lecz przybył tu sam.
+**Dubois:** No bo ostatnio… przez Le Rouge skóry nigdzie nie zostaje. Co oni chcą z niej zrobić…
+**Dubois:** Gdziekolwiek w domu towarowym by była, duży płat czy ścinek z rogu, zgarniają wszystko do ostatka… Ach, co ja to chciałem zrobić? A, w każdym razie… nie mogę zrobić tego, co chcę.
+**Dubois:** Eee… a to nie są resztki skóry? Ten ścinek, co leży obok pana. Choćby to…
+**Yi Sang:** Stać. Ostrzeżenie.
+**Dubois:** Słucham…? Nie, zapłacę gałkami ocznymi, jeśli trzeba. Nie myślałem, że za coś takiego zażąda pan gałek, ale…
+**Yi Sang:** Nie, nie. Nie o to chodzi; rzecz w tym, że tego nie sprzedam, choćby mi pan przyniósł miliardy gałek ocznych. JakżeNazwaćIdealnymCośNiepoddaneNadzorowi.
+**Dubois:** …To jest aż tak drogie?
+Pomyślałem, że może lekceważy mnie, bo wyglądam na naiwniaka, i chce mnie oskubać, więc odezwałem się z lekką złością i rozdrażnieniem, ale…
+**Yi Sang:** Skrobak sprzed pięciu sezonów, odpowiedzialny za skórę w kolorze pieczonego kasztana, niech stawi się przede mną. ZaniedbanyObowiązekNatychmiastoweUwięzienie.
+**Skórzana Rękawiczka** (*???*): …
+**Yi Sang:** Moje polecenie brzmiało, że w obrocie skórą wszystko, od początku do końca, ma bezwzględnie pozostawać pod nadzorem. Czyż nie zostało to zapamiętane bez cienia błędu? WątpliwośćCoDoNiewiadomejWielkościIntelektu.
+**Skórzana Rękawiczka:** Tak… a-ale…
+**Yi Sang:** Wymówki są dalekie od ideału. UwięzienieWCiemnymZaułku.
+**Skórzana Rękawiczka:** N-nie! Nie!!!!
+Skórzana rękawiczka drżała i unosiła drobne nóżki, jakby chciała się jeszcze z czegoś tłumaczyć, ale on podniósł ją, jak była, i wepchnął do ciemnego pomieszczenia z tyłu.
+**Yi Sang:** Jak pan zaobserwował. Ta skóra to nieszczęsna rzecz, o której nie sposób już ustalić, gdzie odpadła i na której drodze obrotu się zagubiła. ToZnaczyŻeWymknęłaSięNadzorowi.
+**Yi Sang:** Jako zarządca nadzorujący to piętro nie mogę sprzedawać takich odrzutów. Pozostaje mi liczyć, że pan to zrozumie.
+**Dubois:** A… no tak… Ach, ale gdybym ją po prostu podniósł i zabrał, bez kupowania…
+**Yi Sang:** Skóra, której nie sprzedano, nie może wznieść się ku wyższym piętrom. Niedopuszczalne.
+**Yi Sang:** Tak samo skóra niepoddana nadzorowi nie może wznieść się ku wyższym piętrom. Niedopuszczalne.
+W jego oczach płonęła obłąkańcza pewność i nagle poczułem, jak przechodzą mnie ciarki.
+**Yi Sang:** Mówił pan, że na wyższych piętrach wpływy Le Rouge są ogromne i że wymiatają do cna skórę na ubrania. JednaUwaga.
+**Yi Sang:** Sądzę, że to rzecz całkiem odmienna. Albowiem oni jedynie połykają i spożywają skórę, to jest wciąż tylko pożądają i zgarniają. CzyZatapiającySięWPożądaniuDoznajePrzesytu.
+I dopiero wtedy dostrzegłem skrawki tkaniny, które łączyły płaty skóry okrywające jego ciało.
+Skoro tak… to i menedżer poziomu -3 wybrał którąś ze stron.
+Menedżer, którego spotkałem na poziomie -2, też był dziwakiem. Wyglądał łagodnie, ale dało się w nim wyczuć szaleństwo, które drgało, próbując się wydostać.
+Wybrał Le Rouge… i miałem wrażenie, że dopiero wtedy mógł wreszcie wypuścić szaleństwo, które trzymał pod kluczem.
+Ten tutaj też…
+**Yi Sang:** Ja zaś… mam dość. Po prostu mi się przejadło.
+**Yi Sang:** Trudno mi przyjąć, że skóra, którą pod ścisłym nadzorem wysyłałem w górę, rzeczy, w których zapisano wspomnienia życia, staje się ledwie jednym posiłkiem dla tych, co łapczywie ją pożerają. CierpliwośćDobiegaKresuWespółZmierzamKuSzczytowiGniewu.
+**Yi Sang:** Postanowiłem przeto objąć nadzorem całą skórę w domu towarowym.
+**Yi Sang:** Od tego nadzoru uczynię wszelako wyjątki. CennaIdealnaSprzedażDlaCennegoIdealnegoNabywcyZnającegoWartość.
+**Yi Sang:** Lecz pan niedbale potraktował ścinek skóry. Toteż nigdy nie dane panu będzie zgłębić, co kryje się po wewnętrznej stronie wyjątku.
+**Yi Sang:** …Cóż dopiero, gdy tak cenną rzecz tuli pan w zanadrzu: należy ją niezwłocznie odebrać i objąć nadzorem…!
 **Dubois:** …!
-H-he noticed my Golden Hide!
-It was as though something had flipped a switch inside him.
-Out of the blue, the Floor Manager unfurled his umbrella, and a dozen *things* leaped out from the impossible space folded within its membranes, flailing their arms to grab and scratch me.
-To make matters worse, the other inhabitants of the floor began to shuffle and crawl toward me in unison, as though trying to ingratiate themselves with the Floor Manager before he could incarcerate them like the Leather Glove.
-Perhaps I could make the best out of this situation, I thought.
-My "piece" was finally starting to take shape, and it more than carried its weight when I put it to use earlier upstairs on B2F.
-But...
-**Dubois:** Crap, the hems!
-**Dubois:** Agh... I knew I should've used metal pins to fix them! It can't handle such an overwhelming number of enemies all at once...
-Was it still too incomplete? Were there simply too many enemies for it to handle? Whichever was the reason, I had no choice but to make an expeditious retreat.
-A1... C7... E21... I run deeper and deeper into B3F, pillars with letters and numbers whizzing by me.
-What do I do, what do I do? I can get one more use out of my piece, but there's no way I can take all of them...
-**Dubois:** Ah...!
-I was dashing madly through the pillars, pausing just long enough to catch my breath and steady myself. And that's when I felt it—something that seemed to almost *clasp* my hand, a sudden warmth... a ray of light.
-A symbol I didn't recognize, filling from within with that same warm light.
-**Dubois:** *... I concluded that this could be regarded as human fate.*
-There, I found someone's... writing. It was, presumably, a part of the same series of notes I'd seen on the other floors—notes that seemed to carry tales of the world outside.
-I still had as little idea what it meant as I did on the other floors, but there's something about these that keeps tickling my brain...
-**Dubois?** (*???*): *... And by some stroke of coincidence, that structure took the shape of a tree.*
-**Dubois?:** *The tree's name is...*
-**???:** The Giants have all been informed of what's going to happen. And we'll be constantly monitoring your status, too. But...
-**???:** ... why can't you at least let the memories stay?
-**Dubois?:** If the memories carry over, it won't be long before the mind ages too much.
-**???:** I won't deny that, but... Look, there won't be anything left.
-**???:** Are you sure you're okay with this?
-**Dubois?:** I've made my peace. Even when the memories have all but faded...
-**Dubois?:** ... the experiences will remain.
-**Dubois:** What—what was that?!
-*Something* flowed into me. What was that? Memory? Experience?
-And if neither... Is it emotion?
-Are these my own thoughts from times past?
-If so, from when? From where...?
-... *Outside?*
-I feel dizzy. Confused. But...
-**Dubois:** The experience remains, huh... Yeah, I can live with that.
-Focus on the experience of my present.
-Which means... braving the experience of facing that Floor Manager head-on, even if it means breaking my own masterpiece into pieces.
-Its form will be lost and shattered, but as long as the experiences remain... I can restore it.
-**Yi Sang:** Ohh, the oddity stands his ground. FASCINATINGREVERSIBLEREACTION.
-Only then did I finally realize...
-**Yi Sang:** ...?!
-... just how close to *completion* my piece had become.
+Wy-wyczuł Złotą Skórę!
+W mgnieniu oka jego postawa obróciła się w napastliwą.
+Z czegoś na kształt rozłożonego parasola wysypały się chmarą rzeczy, o których nie sposób było pojąć, jak się tam mieściły, i rzuciły się na mnie…
+Inni mieszkańcy, którzy przed chwilą patrzyli, jak jednego z nich zamknięto, zaczęli razem pełznąć ku mnie, jakby chcieli się choć trochę przypodobać.
+Może to i lepiej, pomyślałem.
+Moje “dzieło” nabrało już jakiego takiego kształtu, a kiedy ostatnio użyłem go na poziomie -2, sprawiło się całkiem nieźle.
+Ale…
+**Dubois:** Ach, mankiety!
+**Dubois:** Ugh… Jednak trzeba było wszyć stalowe druty? Nie wytrzymuje ataku wielu naraz i się rozpada…
+Może dlatego, że wciąż było niedokończone, a może dlatego, że musiałem walczyć z tak wieloma… Nie pozostało mi nic innego, jak pospiesznie się wycofać.
+A1… C7… E21… Mijam niezliczone filary i zbiegam coraz głębiej.
+Co robić? Mogę jeszcze raz użyć mojego dzieła, ale ze wszystkimi naraz nie…
+**Dubois:** Ach…!
+Wtedy dłoń, którą w biegu podpierałem się o ścianę, jakby natrafiła na jakieś ciepłe światło.
+Nieznany mi wzór, a w nim wzbierające ciepłe światło.
+**Dubois:** …Uznałem, że to jest ludzki los.
+Był tam wypisany tekst. Taki sam jak te, które widziałem na innych piętrach: zdawał się kryć opowieść z zewnątrz.
+Wciąż nie wiem, co znaczy, ale ciągle jakby coś poruszał w mojej głowie…
+**Dubois?** (*???*): …I tak się złożyło, że miało to kształt drzewa.
+**Dubois?:** Drzewo nazywa się…
+**???:** Olbrzymom już powiedzieliśmy, a my sami też będziemy regularnie sprawdzać twój stan, ale…
+**???:** …Nie mogłyby przejść choćby wspomnienia?
+**Dubois?:** Jeśli przejdą też wspomnienia, umysł zestarzeje się zbyt szybko.
+**???:** No niby tak… ale wtedy nic nie zostanie…
+**???:** Naprawdę ci to nie przeszkadza?
+**Dubois?:** Nie przeszkadza. Nawet jeśli wspomnienia znikną…
+**Dubois?:** …doświadczenie zostanie.
+**Dubois:** Co to… co to było?!
+Coś do mnie wpłynęło. Wspomnienie? A może doświadczenie?
+A jeśli nie… uczucie?
+Czy to też są rzeczy, które kiedyś myślałem…?
+Kiedy? Gdzie…?
+…Na zewnątrz?
+W głowie mam zamęt. Zamęt, ale…
+**Dubois:** Doświadczenie zostaje… Tak, to prawda.
+Doświadczenie, na którym muszę się teraz skupić.
+To… doświadczenie walki z tym menedżerem, nawet jeśli moje dzieło się rozpadnie.
+Choćby miało się rozpaść, jeśli zostanie doświadczenie, zdołam je odtworzyć.
+**Yi Sang:** Ooo, stawia pan opór? FascynującaReakcjaOdwracalna.
+I dopiero wtedy zrozumiałem…
+**Yi Sang:** …?!
+…jak bliskie ukończenia stało się moje dzieło.
 
 
 ---

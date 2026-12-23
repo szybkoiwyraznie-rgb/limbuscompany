@@ -2371,10 +2371,9 @@
       "en_sha256": "e6d441d488b149b368bb886c435f4032e63fe4464854ff9426ad5c7f395b5f49"
     },
     "dataList[id=1011403].levelList[level=3].name": {
-      "pl": "Szarża awangardy [先鋒走破]",
+      "pl": "Szarża awangardy",
       "kr_sha256": "44e5ebef88cb8d32c0d3e285015fb564a944001a0c39d69e51fae0c721d8c02e",
-      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f",
-      "origin": "ai"
+      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f"
     },
     "dataList[id=1011403].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] 2",
@@ -2417,10 +2416,9 @@
       "en_sha256": "55e81dbd732c5f45901416461d92bdc273f69279597a6edae41c1528350fb5a8"
     },
     "dataList[id=1011403].levelList[level=4].name": {
-      "pl": "Szarża awangardy [先鋒走破]",
+      "pl": "Szarża awangardy",
       "kr_sha256": "44e5ebef88cb8d32c0d3e285015fb564a944001a0c39d69e51fae0c721d8c02e",
-      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f",
-      "origin": "ai"
+      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f"
     },
     "dataList[id=1011404].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -3223,448 +3221,374 @@
       "en_sha256": "39650d8e810bedd565b316764dc2487de3a933994fd703e27371311e7f568649"
     },
     "dataList[id=1011701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +6 Licznika [ChargeNoirAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +6)",
       "kr_sha256": "ef2b4c1e6576e59e10e4a3b3fb1efabe499f2dd427d383db4819162e025c651b",
-      "en_sha256": "0f9926fd8b2186975144c3c0b4f3c4cbb746b73554c4b7f0b112ffa026dfa9d0",
-      "origin": "ai"
+      "en_sha256": "0f9926fd8b2186975144c3c0b4f3c4cbb746b73554c4b7f0b112ffa026dfa9d0"
     },
     "dataList[id=1011701].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 1 [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 1",
       "kr_sha256": "db4c17ca433d4914ff21b0b602a19dbed9bcf1903e96de2f4501943c4d5796e7",
-      "en_sha256": "d796d2692d92c21a2286cd9ab316923482e77c8259482c3fe4ba3f5efef455e8",
-      "origin": "ai"
+      "en_sha256": "d796d2692d92c21a2286cd9ab316923482e77c8259482c3fe4ba3f5efef455e8"
     },
     "dataList[id=1011701].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zużywa 3 Licznika [ChargeNoirAlly], by zyskać Moc Końcową +1\n[DefeatDuel] Zyskuje Tarczę równą 5% Maks. HP tej jednostki i +4 Licznika [ChargeNoirAlly] (raz na turę)",
+      "pl": "[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +1\n[DefeatDuel] Zyskuje Tarczę równą 5% maks. HP i: [ChargeNoirAlly] (licznik +4) (1 raz na turę)",
       "kr_sha256": "08a8348cb60c696c9af759396c53a02325d9a251b4a02b1ceb6b4371131684e6",
-      "en_sha256": "057abbf67b8f612ab453822f30646f0d89942145ee30aaff22f225529b8dac5c",
-      "origin": "ai"
+      "en_sha256": "057abbf67b8f612ab453822f30646f0d89942145ee30aaff22f225529b8dac5c"
     },
     "dataList[id=1011701].levelList[level=1].name": {
       "pl": "Zdzieranie skóry",
       "kr_sha256": "f735e4a04b460ffa19b7c0d97df8217b253813b8bf1d6af8ef849566253c3ff7",
-      "en_sha256": "7a3286c28a210222595d55aafc12704546c29294a17e6f97c10eb2a362293f26",
-      "origin": "ai"
+      "en_sha256": "7a3286c28a210222595d55aafc12704546c29294a17e6f97c10eb2a362293f26"
     },
     "dataList[id=1011701].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +6 Licznika [ChargeNoirAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +6)",
       "kr_sha256": "ef2b4c1e6576e59e10e4a3b3fb1efabe499f2dd427d383db4819162e025c651b",
-      "en_sha256": "0f9926fd8b2186975144c3c0b4f3c4cbb746b73554c4b7f0b112ffa026dfa9d0",
-      "origin": "ai"
+      "en_sha256": "0f9926fd8b2186975144c3c0b4f3c4cbb746b73554c4b7f0b112ffa026dfa9d0"
     },
     "dataList[id=1011701].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada <style=\"highlight\">2</style> [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] <style=\"highlight\">2</style>",
       "kr_sha256": "d31d5262b6c63d3db8a8f7fd7c8b2ff1fe0752b4c10c2d1e260b7a6875c8d02f",
-      "en_sha256": "4f215f1f26ac5089cfd06898901b04b5321a6eadfdaf61c0138c1355173b7d0f",
-      "origin": "ai"
+      "en_sha256": "4f215f1f26ac5089cfd06898901b04b5321a6eadfdaf61c0138c1355173b7d0f"
     },
     "dataList[id=1011701].levelList[level=2].desc": {
-      "pl": "[WhenUse] Zużywa 3 Licznika [ChargeNoirAlly], by zyskać Moc Końcową +1\n<style=\"highlight\">[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1 i zadaje +10% obrażeń</style>\n[DefeatDuel] Zyskuje Tarczę równą 5% Maks. HP tej jednostki i +4 Licznika [ChargeNoirAlly] (raz na turę)",
+      "pl": "[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +1\n<style=\"highlight\">[WhenUse] Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +10%</style>\n[DefeatDuel] Zyskuje Tarczę równą 5% maks. HP i: [ChargeNoirAlly] (licznik +4) (1 raz na turę)",
       "kr_sha256": "9d1b73223efcb2fbe6d1a5a49674d632b1181bc788525b6386a4969c7ac419d0",
-      "en_sha256": "746bc467a99de61901f10fa81879cf45651c9748bb789a3c65d247006b168440",
-      "origin": "ai"
+      "en_sha256": "746bc467a99de61901f10fa81879cf45651c9748bb789a3c65d247006b168440"
     },
     "dataList[id=1011701].levelList[level=2].name": {
       "pl": "Zdzieranie skóry",
       "kr_sha256": "f735e4a04b460ffa19b7c0d97df8217b253813b8bf1d6af8ef849566253c3ff7",
-      "en_sha256": "7a3286c28a210222595d55aafc12704546c29294a17e6f97c10eb2a362293f26",
-      "origin": "ai"
+      "en_sha256": "7a3286c28a210222595d55aafc12704546c29294a17e6f97c10eb2a362293f26"
     },
     "dataList[id=1011701].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +6 Licznika [ChargeNoirAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +6)",
       "kr_sha256": "ef2b4c1e6576e59e10e4a3b3fb1efabe499f2dd427d383db4819162e025c651b",
-      "en_sha256": "0f9926fd8b2186975144c3c0b4f3c4cbb746b73554c4b7f0b112ffa026dfa9d0",
-      "origin": "ai"
+      "en_sha256": "0f9926fd8b2186975144c3c0b4f3c4cbb746b73554c4b7f0b112ffa026dfa9d0"
     },
     "dataList[id=1011701].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada <style=\"highlight\">3</style> [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] <style=\"highlight\">3</style>",
       "kr_sha256": "0acb5878e9a4e378a21894d2244a789c98e87f2defab9511246be170c56aed82",
-      "en_sha256": "2a08d3ac74ba1b6736afadd04f637115befb75cfee435da48562f93e89671682",
-      "origin": "ai"
+      "en_sha256": "2a08d3ac74ba1b6736afadd04f637115befb75cfee435da48562f93e89671682"
     },
     "dataList[id=1011701].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 4 sumy Mocy [Vibration] i [MoodooJoesu] celu (maks. 3)</style>\n[WhenUse] Zużywa 3 Licznika [ChargeNoirAlly], by zyskać Moc Końcową +1\n[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1 i zadaje +<style=\"highlight\">20%</style> obrażeń\n[DefeatDuel] Zyskuje Tarczę równą 5% Maks. HP tej jednostki i +4 Licznika [ChargeNoirAlly] (raz na turę)",
+      "pl": "<style=\"highlight\">[WhenUse] Moc końcowa +1 za każde 4 punkty sumy mocy [Vibration] i efektu [MoodooJoesu] celu (maks. 3)</style>\n[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +1\n[WhenUse] Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +<style=\"highlight\">20%</style>\n[DefeatDuel] Zyskuje Tarczę równą 5% maks. HP i: [ChargeNoirAlly] (licznik +4) (1 raz na turę)",
       "kr_sha256": "5cee60a65a8ab342d82d4078fcc97121dfd7057b0d8e0a26a251e779b9cea7df",
-      "en_sha256": "18c51dd832c4186b2f549931470898667f8d50046017fe505c9e31da027b53d2",
-      "origin": "ai"
+      "en_sha256": "18c51dd832c4186b2f549931470898667f8d50046017fe505c9e31da027b53d2"
     },
     "dataList[id=1011701].levelList[level=4].name": {
       "pl": "Zdzieranie skóry",
       "kr_sha256": "f735e4a04b460ffa19b7c0d97df8217b253813b8bf1d6af8ef849566253c3ff7",
-      "en_sha256": "7a3286c28a210222595d55aafc12704546c29294a17e6f97c10eb2a362293f26",
-      "origin": "ai"
+      "en_sha256": "7a3286c28a210222595d55aafc12704546c29294a17e6f97c10eb2a362293f26"
     },
     "dataList[id=1011702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +8 Licznika [ChargeNoirAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +8)",
       "kr_sha256": "f89f3d2d845125aabf9b61905bf4d20fdedb6f72218571ede9eb09fdab91b071",
-      "en_sha256": "8b568ecd39f8931ad5ed71e3e4348938b1d5b406119fbe4d0a0f480e95318940",
-      "origin": "ai"
+      "en_sha256": "8b568ecd39f8931ad5ed71e3e4348938b1d5b406119fbe4d0a0f480e95318940"
     },
     "dataList[id=1011702].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 2 [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
       "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
-      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60",
-      "origin": "ai"
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
     },
     "dataList[id=1011702].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Przy 3+ [BulletJoesu] nakłada 1 [HitTakeDamageUp] (raz na turę)",
+      "pl": "[OnSucceedAttack] Jeśli [BulletJoesu] na sobie wynosi co najmniej 3, nakłada: [HitTakeDamageUp] 1 (1 raz na turę)",
       "kr_sha256": "4087a7cf45e60a9e8fe55b46920f601b59a3d20b9c94d61ad97232c1ccaebfcb",
-      "en_sha256": "5f4e4002c18888b65f5b1755ca0e462340e0d1474dea74329c8daa84d20f04be",
-      "origin": "ai"
+      "en_sha256": "5f4e4002c18888b65f5b1755ca0e462340e0d1474dea74329c8daa84d20f04be"
     },
     "dataList[id=1011702].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "Zużywa 3 [BulletJoesu]",
+      "pl": "Zużywa: [BulletJoesu] 3",
       "kr_sha256": "3dce4269a64d47ce0ed1fe116e2c99098045080f0f8b4660b057f3a8c497d3e4",
-      "en_sha256": "4f9007a4443397d262550b4a752e3271342abcf8faec90057c3d0062318aa17b",
-      "origin": "ai"
+      "en_sha256": "4f9007a4443397d262550b4a752e3271342abcf8faec90057c3d0062318aa17b"
     },
     "dataList[id=1011702].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
       "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
-      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723",
-      "origin": "ai"
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
     },
     "dataList[id=1011702].levelList[level=1].desc": {
-      "pl": "[WhenUse] Zużywa 3 Licznika [ChargeNoirAlly], by zyskać Moc Końcową +1",
+      "pl": "[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +1",
       "kr_sha256": "59185bfaf94ca3932030aae3557d3bdaccb5f1d5c5454900a57740ad81c7f7ba",
-      "en_sha256": "ba7e3d745d62d4d3f0aaf9f4b88c5004619d3ad966100f8649b9ea55a2dcdf2f",
-      "origin": "ai"
+      "en_sha256": "ba7e3d745d62d4d3f0aaf9f4b88c5004619d3ad966100f8649b9ea55a2dcdf2f"
     },
     "dataList[id=1011702].levelList[level=1].name": {
       "pl": "Splitting",
       "kr_sha256": "e25d5e36212f3042e6518283f625d2f87d1182b4dddf9efb36efc012565fdad0",
-      "en_sha256": "56f1d512baead8e090fe38a52a7f6a3bda83a2afc5ded484a532b9da64834c5a",
-      "origin": "ai"
+      "en_sha256": "56f1d512baead8e090fe38a52a7f6a3bda83a2afc5ded484a532b9da64834c5a"
     },
     "dataList[id=1011702].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +8 Licznika [ChargeNoirAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +8)",
       "kr_sha256": "f89f3d2d845125aabf9b61905bf4d20fdedb6f72218571ede9eb09fdab91b071",
-      "en_sha256": "8b568ecd39f8931ad5ed71e3e4348938b1d5b406119fbe4d0a0f480e95318940",
-      "origin": "ai"
+      "en_sha256": "8b568ecd39f8931ad5ed71e3e4348938b1d5b406119fbe4d0a0f480e95318940"
     },
     "dataList[id=1011702].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 2 [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
       "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
-      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60",
-      "origin": "ai"
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
     },
     "dataList[id=1011702].levelList[level=2].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Przy 3+ [BulletJoesu] nakłada 1 [HitTakeDamageUp] (raz na turę)",
+      "pl": "[OnSucceedAttack] Jeśli [BulletJoesu] na sobie wynosi co najmniej 3, nakłada: [HitTakeDamageUp] 1 (1 raz na turę)",
       "kr_sha256": "4087a7cf45e60a9e8fe55b46920f601b59a3d20b9c94d61ad97232c1ccaebfcb",
-      "en_sha256": "5f4e4002c18888b65f5b1755ca0e462340e0d1474dea74329c8daa84d20f04be",
-      "origin": "ai"
+      "en_sha256": "5f4e4002c18888b65f5b1755ca0e462340e0d1474dea74329c8daa84d20f04be"
     },
     "dataList[id=1011702].levelList[level=2].coinlist[#2].coindescs[#0].desc": {
-      "pl": "Zużywa 3 [BulletJoesu]",
+      "pl": "Zużywa: [BulletJoesu] 3",
       "kr_sha256": "3dce4269a64d47ce0ed1fe116e2c99098045080f0f8b4660b057f3a8c497d3e4",
-      "en_sha256": "4f9007a4443397d262550b4a752e3271342abcf8faec90057c3d0062318aa17b",
-      "origin": "ai"
+      "en_sha256": "4f9007a4443397d262550b4a752e3271342abcf8faec90057c3d0062318aa17b"
     },
     "dataList[id=1011702].levelList[level=2].coinlist[#2].coindescs[#1].desc": {
-      "pl": "<style=\"highlight\">[OnSucceedAttack] Nakłada +1 Licznika [Vibration]</style>",
+      "pl": "<style=\"highlight\">[OnSucceedAttack] Nakłada: [Vibration] (licznik +1)</style>",
       "kr_sha256": "ca7fab4e768b11841c3cfa68fd6348bd59ed972c4255a5772f056679c94de614",
-      "en_sha256": "7d5e27a79345f2e35c6201d3e94e9a0d6ff46aae09a00b4940a8338615e7c7f9",
-      "origin": "ai"
+      "en_sha256": "7d5e27a79345f2e35c6201d3e94e9a0d6ff46aae09a00b4940a8338615e7c7f9"
     },
     "dataList[id=1011702].levelList[level=2].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1<style=\"highlight\"></style>",
       "kr_sha256": "9fb69ae6728b45a4a7d0a2d6567379e855c9bdc9ef74ab87700f81598b4f2f90",
-      "en_sha256": "43faffcf1e44722ec30e7725adaf18e51abee18a6eb0c8edf2e7c74b734b6d1a",
-      "origin": "ai"
+      "en_sha256": "43faffcf1e44722ec30e7725adaf18e51abee18a6eb0c8edf2e7c74b734b6d1a"
     },
     "dataList[id=1011702].levelList[level=2].desc": {
-      "pl": "[WhenUse] Zużywa 3 Licznika [ChargeNoirAlly], by zyskać Moc Końcową +1\n<style=\"highlight\">[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1 i zadaje +10% obrażeń</style>",
+      "pl": "[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +1\n<style=\"highlight\">[WhenUse] Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +10%</style>",
       "kr_sha256": "ee4f2b5a81c36995d68229d4b226e6a93ca77a0427fa81224cd382e523a12240",
-      "en_sha256": "5cd021f01de72fcbfce48585031b3c34e143d47968dfd52b1a1e489a8b033522",
-      "origin": "ai"
+      "en_sha256": "5cd021f01de72fcbfce48585031b3c34e143d47968dfd52b1a1e489a8b033522"
     },
     "dataList[id=1011702].levelList[level=2].name": {
       "pl": "Splitting",
       "kr_sha256": "e25d5e36212f3042e6518283f625d2f87d1182b4dddf9efb36efc012565fdad0",
-      "en_sha256": "56f1d512baead8e090fe38a52a7f6a3bda83a2afc5ded484a532b9da64834c5a",
-      "origin": "ai"
+      "en_sha256": "56f1d512baead8e090fe38a52a7f6a3bda83a2afc5ded484a532b9da64834c5a"
     },
     "dataList[id=1011702].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +8 Licznika [ChargeNoirAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +8)",
       "kr_sha256": "f89f3d2d845125aabf9b61905bf4d20fdedb6f72218571ede9eb09fdab91b071",
-      "en_sha256": "8b568ecd39f8931ad5ed71e3e4348938b1d5b406119fbe4d0a0f480e95318940",
-      "origin": "ai"
+      "en_sha256": "8b568ecd39f8931ad5ed71e3e4348938b1d5b406119fbe4d0a0f480e95318940"
     },
     "dataList[id=1011702].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 2 [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
       "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
-      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60",
-      "origin": "ai"
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
     },
     "dataList[id=1011702].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Przy 3+ [BulletJoesu] nakłada 1 [HitTakeDamageUp] (raz na turę)",
+      "pl": "[OnSucceedAttack] Jeśli [BulletJoesu] na sobie wynosi co najmniej 3, nakłada: [HitTakeDamageUp] 1 (1 raz na turę)",
       "kr_sha256": "4087a7cf45e60a9e8fe55b46920f601b59a3d20b9c94d61ad97232c1ccaebfcb",
-      "en_sha256": "5f4e4002c18888b65f5b1755ca0e462340e0d1474dea74329c8daa84d20f04be",
-      "origin": "ai"
+      "en_sha256": "5f4e4002c18888b65f5b1755ca0e462340e0d1474dea74329c8daa84d20f04be"
     },
     "dataList[id=1011702].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "Zużywa 3 [BulletJoesu]",
+      "pl": "Zużywa: [BulletJoesu] 3",
       "kr_sha256": "3dce4269a64d47ce0ed1fe116e2c99098045080f0f8b4660b057f3a8c497d3e4",
-      "en_sha256": "4f9007a4443397d262550b4a752e3271342abcf8faec90057c3d0062318aa17b",
-      "origin": "ai"
+      "en_sha256": "4f9007a4443397d262550b4a752e3271342abcf8faec90057c3d0062318aa17b"
     },
     "dataList[id=1011702].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +<style=\"highlight\">2</style> Licznika [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +<style=\"highlight\">2</style>)",
       "kr_sha256": "09abf6079df7bb5b49a25d6bc68893aae8c7f40a239f10e71c8c2692f82f7176",
-      "en_sha256": "a933867a24d7aac0c6289adabccb72dcf716fb87d458099f8f2e800fec9f3744",
-      "origin": "ai"
+      "en_sha256": "a933867a24d7aac0c6289adabccb72dcf716fb87d458099f8f2e800fec9f3744"
     },
     "dataList[id=1011702].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1<style=\"highlight\"></style>",
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1<style=\"highlight\"></style>",
       "kr_sha256": "9fb69ae6728b45a4a7d0a2d6567379e855c9bdc9ef74ab87700f81598b4f2f90",
-      "en_sha256": "43faffcf1e44722ec30e7725adaf18e51abee18a6eb0c8edf2e7c74b734b6d1a",
-      "origin": "ai"
+      "en_sha256": "43faffcf1e44722ec30e7725adaf18e51abee18a6eb0c8edf2e7c74b734b6d1a"
     },
     "dataList[id=1011702].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">[WhenUse] Jeżeli suma Mocy [Vibration] i [MoodooJoesu] celu wynosi 6 lub więcej, Moc Monet +1</style>\n[WhenUse] Zużywa 3 Licznika [ChargeNoirAlly], by zyskać Moc Końcową +1\n[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1 i zadaje +<style=\"highlight\">20%</style> obrażeń",
+      "pl": "<style=\"highlight\">[WhenUse] Jeśli suma mocy [Vibration] i efektu [MoodooJoesu] celu wynosi co najmniej 6: moc monety +1</style>\n[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +1\n[WhenUse] Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +<style=\"highlight\">20%</style>",
       "kr_sha256": "7349a55626c90d0febdf46f56589f3f51197c6b51b0ec3f1636e9c142fabc6e7",
-      "en_sha256": "a6850aa4fd8283ffd77fb030c2629d760f99774d5e26f9dcb220b6eeb025bd2b",
-      "origin": "ai"
+      "en_sha256": "a6850aa4fd8283ffd77fb030c2629d760f99774d5e26f9dcb220b6eeb025bd2b"
     },
     "dataList[id=1011702].levelList[level=4].name": {
       "pl": "Splitting",
       "kr_sha256": "e25d5e36212f3042e6518283f625d2f87d1182b4dddf9efb36efc012565fdad0",
-      "en_sha256": "56f1d512baead8e090fe38a52a7f6a3bda83a2afc5ded484a532b9da64834c5a",
-      "origin": "ai"
+      "en_sha256": "56f1d512baead8e090fe38a52a7f6a3bda83a2afc5ded484a532b9da64834c5a"
     },
     "dataList[id=1011703].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +4 Licznika [ChargeNoirAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +4)",
       "kr_sha256": "a86c344a28cb7cf744d0062e783d6c2b11990b4bb3628766220c966b866ec605",
-      "en_sha256": "e749edb2d1e729c6692598b73b4ef113f2f1e0c72c849f4dd3bb0b4875b29c6b",
-      "origin": "ai"
+      "en_sha256": "e749edb2d1e729c6692598b73b4ef113f2f1e0c72c849f4dd3bb0b4875b29c6b"
     },
     "dataList[id=1011703].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 4",
       "kr_sha256": "e42e931435a69345c7c1820f52481110aa9906c73c466135ab34c61b829d0c14",
-      "en_sha256": "a94f42b5896e04117813907308dfef524e933ff403e0f52c4e65f837a63f377f",
-      "origin": "ai"
+      "en_sha256": "a94f42b5896e04117813907308dfef524e933ff403e0f52c4e65f837a63f377f"
     },
     "dataList[id=1011703].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
-      "pl": "Zużywa 6 [BulletJoesu]",
+      "pl": "Zużywa: [BulletJoesu] 6",
       "kr_sha256": "b275b42b8b5fd920d99e6749ed076eb957a8954d37f815ac59c2ea6bb16993ba",
-      "en_sha256": "92f32385b3888231078c2de0402c0ecb2af3b531430d48506f923c6a8d619b1e",
-      "origin": "ai"
+      "en_sha256": "92f32385b3888231078c2de0402c0ecb2af3b531430d48506f923c6a8d619b1e"
     },
     "dataList[id=1011703].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
       "pl": "Ta moneta trafia wszystkie cele ataku",
       "kr_sha256": "efbf5e1f2aaf196179ee48000bf484277422ab57099442b33a12026fa570e39c",
-      "en_sha256": "96bcb27dee093bf48a0fef68dcee42bb38542fee0cd7c3d15a6b90b7df4bcffc",
-      "origin": "ai"
+      "en_sha256": "96bcb27dee093bf48a0fef68dcee42bb38542fee0cd7c3d15a6b90b7df4bcffc"
     },
     "dataList[id=1011703].levelList[level=3].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +1 Licznika [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +1)",
       "kr_sha256": "447909511d108a3121b24fb725027dc1f702a795ee04bd2741bba2fd983ecc69",
-      "en_sha256": "55021c0ada408fdef0763113302297d6a9acf21ac8ab23b5bf8c3930fa2a9e07",
-      "origin": "ai"
+      "en_sha256": "55021c0ada408fdef0763113302297d6a9acf21ac8ab23b5bf8c3930fa2a9e07"
     },
     "dataList[id=1011703].levelList[level=3].coinlist[#2].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
       "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
-      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723",
-      "origin": "ai"
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
     },
     "dataList[id=1011703].levelList[level=3].desc": {
-      "pl": "[BeforeUse] Przy 6 [BulletJoesu] aktywuje jako [WideAreaRampage] i zyskuje +2 wagi ataku (raz na turę)\n\n[WhenUse] Jeżeli suma Mocy [Vibration] i [MoodooJoesu] głównego celu wynosi 6 lub więcej, Moc Monet +1\n[WhenUse] Zużywa 5 Licznika [ChargeNoirAlly], by zyskać Moc Końcową +2\n[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1 i zadaje +10% obrażeń\n[WhenUse] Zadaje +20% obrażeń za każdego celu ataku poniżej wagi ataku tej Umiejętności (w walkach skupionych rozliczane na części)",
+      "pl": "[BeforeUse] Jeśli [BulletJoesu] na sobie wynosi 6: [WideAreaRampage], waga ataku +2 (1 raz na turę)\n\n[WhenUse] Jeśli suma mocy [Vibration] i efektu [MoodooJoesu] głównego celu wynosi co najmniej 6: moc monety +1\n[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 5), by zyskać moc końcową +2\n[WhenUse] Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +10%\n[WhenUse] Obrażenia +20% za każdy cel poniżej wagi ataku tej umiejętności (w walce skupionej liczone wg części)",
       "kr_sha256": "9252d7247fe0c22c7b624a2bd2112b0cf2f6d3d5bc1db9f393ed527483ed0d71",
-      "en_sha256": "14a229724c736ea3b0dea42232efd289579d63a2ed297bed953e747f2bebd72a",
-      "origin": "ai"
+      "en_sha256": "14a229724c736ea3b0dea42232efd289579d63a2ed297bed953e747f2bebd72a"
     },
     "dataList[id=1011703].levelList[level=3].name": {
       "pl": "Tumbling w tłuszczu mózgowym: grzech pierworodny",
       "kr_sha256": "aa320cf1cfeb5c35625cedf59af1ec2218030d2b0da2b482316e02771940fcbf",
-      "en_sha256": "6438a8d0f6024cec0e7a2662489d0ddab4413ad05c2db73b12d36c3ba9778496",
-      "origin": "ai"
+      "en_sha256": "6438a8d0f6024cec0e7a2662489d0ddab4413ad05c2db73b12d36c3ba9778496"
     },
     "dataList[id=1011703].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +4 Licznika [ChargeNoirAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +4)",
       "kr_sha256": "a86c344a28cb7cf744d0062e783d6c2b11990b4bb3628766220c966b866ec605",
-      "en_sha256": "e749edb2d1e729c6692598b73b4ef113f2f1e0c72c849f4dd3bb0b4875b29c6b",
-      "origin": "ai"
+      "en_sha256": "e749edb2d1e729c6692598b73b4ef113f2f1e0c72c849f4dd3bb0b4875b29c6b"
     },
     "dataList[id=1011703].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 4",
       "kr_sha256": "e42e931435a69345c7c1820f52481110aa9906c73c466135ab34c61b829d0c14",
-      "en_sha256": "a94f42b5896e04117813907308dfef524e933ff403e0f52c4e65f837a63f377f",
-      "origin": "ai"
+      "en_sha256": "a94f42b5896e04117813907308dfef524e933ff403e0f52c4e65f837a63f377f"
     },
     "dataList[id=1011703].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "Zużywa 6 [BulletJoesu]",
+      "pl": "Zużywa: [BulletJoesu] 6",
       "kr_sha256": "b275b42b8b5fd920d99e6749ed076eb957a8954d37f815ac59c2ea6bb16993ba",
-      "en_sha256": "92f32385b3888231078c2de0402c0ecb2af3b531430d48506f923c6a8d619b1e",
-      "origin": "ai"
+      "en_sha256": "92f32385b3888231078c2de0402c0ecb2af3b531430d48506f923c6a8d619b1e"
     },
     "dataList[id=1011703].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
       "pl": "Ta moneta trafia wszystkie cele ataku",
       "kr_sha256": "efbf5e1f2aaf196179ee48000bf484277422ab57099442b33a12026fa570e39c",
-      "en_sha256": "96bcb27dee093bf48a0fef68dcee42bb38542fee0cd7c3d15a6b90b7df4bcffc",
-      "origin": "ai"
+      "en_sha256": "96bcb27dee093bf48a0fef68dcee42bb38542fee0cd7c3d15a6b90b7df4bcffc"
     },
     "dataList[id=1011703].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Nakłada +<style=\"highlight\">2</style> Licznika [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +<style=\"highlight\">2</style>)",
       "kr_sha256": "09abf6079df7bb5b49a25d6bc68893aae8c7f40a239f10e71c8c2692f82f7176",
-      "en_sha256": "a933867a24d7aac0c6289adabccb72dcf716fb87d458099f8f2e800fec9f3744",
-      "origin": "ai"
+      "en_sha256": "a933867a24d7aac0c6289adabccb72dcf716fb87d458099f8f2e800fec9f3744"
     },
     "dataList[id=1011703].levelList[level=4].coinlist[#2].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
       "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
-      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723",
-      "origin": "ai"
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
     },
     "dataList[id=1011703].levelList[level=4].desc": {
-      "pl": "[BeforeUse] Przy 6 [BulletJoesu] aktywuje jako [WideAreaRampage] i zyskuje +2 wagi ataku (raz na turę)\n\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 sumy Mocy [Vibration] i [MoodooJoesu] głównego celu (maks. 2)</style>\n[WhenUse] Zużywa 5 Licznika [ChargeNoirAlly], by zyskać Moc Końcową +2\n[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Monet +1 i zadaje +<style=\"highlight\">20%</style> obrażeń\n[WhenUse] Zadaje +<style=\"highlight\">30</style>% obrażeń za każdego celu ataku poniżej wagi ataku tej Umiejętności (w walkach skupionych rozliczane na części)",
+      "pl": "[BeforeUse] Jeśli [BulletJoesu] na sobie wynosi 6: [WideAreaRampage], waga ataku +2 (1 raz na turę)\n\n<style=\"highlight\">[WhenUse] Moc monety +1 za każde 6 punktów sumy mocy [Vibration] i efektu [MoodooJoesu] głównego celu (maks. 2)</style>\n[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 5), by zyskać moc końcową +2\n[WhenUse] Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +<style=\"highlight\">20%</style>\n[WhenUse] Obrażenia +<style=\"highlight\">30%</style> za każdy cel poniżej wagi ataku tej umiejętności (w walce skupionej liczone wg części)",
       "kr_sha256": "2af0420d14155946c3bdf2d7ad423009b6e70eec738e8751edcef599e2cdc218",
-      "en_sha256": "9b4d7d57b2b34b19d3c530ca801e29342ab61a943809f6b26c63830eb8442fdc",
-      "origin": "ai"
+      "en_sha256": "9b4d7d57b2b34b19d3c530ca801e29342ab61a943809f6b26c63830eb8442fdc"
     },
     "dataList[id=1011703].levelList[level=4].name": {
       "pl": "Tumbling w tłuszczu mózgowym: grzech pierworodny",
       "kr_sha256": "aa320cf1cfeb5c35625cedf59af1ec2218030d2b0da2b482316e02771940fcbf",
-      "en_sha256": "6438a8d0f6024cec0e7a2662489d0ddab4413ad05c2db73b12d36c3ba9778496",
-      "origin": "ai"
+      "en_sha256": "6438a8d0f6024cec0e7a2662489d0ddab4413ad05c2db73b12d36c3ba9778496"
     },
     "dataList[id=1011704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=1011704].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n\n[StartBattle] Zyskuje +4 Licznika [ChargeNoirAlly] (raz na turę)\n\n[WhenUse] Moc Monet +1 za każde 2 [MoodooJoesu] celu (maks. 3)",
+      "pl": "[CanDuelGuard]\n\n[StartBattle] Zyskuje: [ChargeNoirAlly] (licznik +4) (1 raz na turę)\n\n[WhenUse] Moc monety +1 za każde 2 punkty efektu [MoodooJoesu] celu (maks. 3)",
       "kr_sha256": "4a5e4c65a1db20d52da547335244bad8f2de1b96b3385a343599d99101499a60",
-      "en_sha256": "e28c76d047d4fbf23d2789ed817953e0ee4513737e464da24dc298c6f56183c4",
-      "origin": "ai"
+      "en_sha256": "e28c76d047d4fbf23d2789ed817953e0ee4513737e464da24dc298c6f56183c4"
     },
     "dataList[id=1011704].levelList[level=1].name": {
-      "pl": "<size=120%>K</size>ONTROLA<size=120%>D</size>LA<size=120%>K</size>ONTROLI",
+      "pl": "NadzórDlaNadzoru",
       "kr_sha256": "1d442c289ee8cbb1109713417444bea2e33862e179b598f0852ad92a00a2ac54",
-      "en_sha256": "6c30dc8cc59e671a54609513d716a6b6dab4d47e7818a96d92394ac59ec081ea",
-      "origin": "ai"
+      "en_sha256": "6c30dc8cc59e671a54609513d716a6b6dab4d47e7818a96d92394ac59ec081ea"
     },
     "dataList[id=1011704].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=1011704].levelList[level=3].desc": {
-      "pl": "[CanDuelGuard]\n\n[StartBattle] Zyskuje +4 Licznika [ChargeNoirAlly] (raz na turę)\n\n[WhenUse] Moc Monet +1 za każde 2 [MoodooJoesu] celu (maks. 3)\n\n<style=\"highlight\">[StartDuel] Zyskuje 1 [RuleSanction] (raz na turę)</style>\n<style=\"highlight\">[WinDuel] Nakłada 1 [RuleViolation] na cel (raz na turę)</style>",
+      "pl": "[CanDuelGuard]\n\n[StartBattle] Zyskuje: [ChargeNoirAlly] (licznik +4) (1 raz na turę)\n\n[WhenUse] Moc monety +1 za każde 2 punkty efektu [MoodooJoesu] celu (maks. 3)\n\n<style=\"highlight\">[StartDuel] Zyskuje: [RuleSanction] 1 (1 raz na turę)</style>\n<style=\"highlight\">[WinDuel] Nakłada: [RuleViolation] 1 (1 raz na turę)</style>",
       "kr_sha256": "8b9a8aa611c17a89cf1492a33a73c58c76f9bbd96d014bc9f6d1ef71485d5f73",
-      "en_sha256": "1580ec3fe9d84f22c2dd6aa6747e9e1475ec0baf9e19f472e168427b4ba47877",
-      "origin": "ai"
+      "en_sha256": "1580ec3fe9d84f22c2dd6aa6747e9e1475ec0baf9e19f472e168427b4ba47877"
     },
     "dataList[id=1011704].levelList[level=3].name": {
-      "pl": "<size=120%>K</size>ONTROLA<size=120%>D</size>LA<size=120%>K</size>ONTROLI",
+      "pl": "NadzórDlaNadzoru",
       "kr_sha256": "1d442c289ee8cbb1109713417444bea2e33862e179b598f0852ad92a00a2ac54",
-      "en_sha256": "6c30dc8cc59e671a54609513d716a6b6dab4d47e7818a96d92394ac59ec081ea",
-      "origin": "ai"
+      "en_sha256": "6c30dc8cc59e671a54609513d716a6b6dab4d47e7818a96d92394ac59ec081ea"
     },
     "dataList[id=1011704].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=1011704].levelList[level=4].desc": {
-      "pl": "[CanDuelGuard]\n\n[StartBattle] Zyskuje +4 Licznika [ChargeNoirAlly] (raz na turę)\n\n<style=\"highlight\">[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Końcowa +1</style>\n[WhenUse] Moc Monet +1 za każde 2 [MoodooJoesu] celu (maks. 3)\n\n[StartDuel] Zyskuje 1 [RuleSanction] (raz na turę)\n[WinDuel] Nakłada 1 [RuleViolation] na cel (raz na turę)",
+      "pl": "[CanDuelGuard]\n\n[StartBattle] Zyskuje: [ChargeNoirAlly] (licznik +4) (1 raz na turę)\n\n<style=\"highlight\">[WhenUse] Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3: moc końcowa +1</style>\n[WhenUse] Moc monety +1 za każde 2 punkty efektu [MoodooJoesu] celu (maks. 3)\n\n[StartDuel] Zyskuje: [RuleSanction] 1 (1 raz na turę)\n[WinDuel] Nakłada: [RuleViolation] 1 (1 raz na turę)",
       "kr_sha256": "f41e16c2222129e1d43c5f3d8d413c5a4b1805982509b69c0a2b4ae2e3fd79b0",
-      "en_sha256": "94504024f2d9c026736b620d7e9d7ed6f08749464e765cb8cf1f64f78e265c06",
-      "origin": "ai"
+      "en_sha256": "94504024f2d9c026736b620d7e9d7ed6f08749464e765cb8cf1f64f78e265c06"
     },
     "dataList[id=1011704].levelList[level=4].name": {
-      "pl": "<size=120%>K</size>ONTROLA<size=120%>D</size>LA<size=120%>K</size>ONTROLI",
+      "pl": "NadzórDlaNadzoru",
       "kr_sha256": "1d442c289ee8cbb1109713417444bea2e33862e179b598f0852ad92a00a2ac54",
-      "en_sha256": "6c30dc8cc59e671a54609513d716a6b6dab4d47e7818a96d92394ac59ec081ea",
-      "origin": "ai"
+      "en_sha256": "6c30dc8cc59e671a54609513d716a6b6dab4d47e7818a96d92394ac59ec081ea"
     },
     "dataList[id=1011705].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "Zadaje +100% obrażeń",
+      "pl": "Obrażenia +100%",
       "kr_sha256": "e695fc02507b766b73a3796c31db2dc60be20168005e42f69a7aa615a810c3bc",
-      "en_sha256": "127642bbc5918c8c18189509f469896086fd5f55ea49e21423a33ce8700ce6ba",
-      "origin": "ai"
+      "en_sha256": "127642bbc5918c8c18189509f469896086fd5f55ea49e21423a33ce8700ce6ba"
     },
     "dataList[id=1011705].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +4 Licznika [ChargeNoirAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +4)",
       "kr_sha256": "a86c344a28cb7cf744d0062e783d6c2b11990b4bb3628766220c966b866ec605",
-      "en_sha256": "e749edb2d1e729c6692598b73b4ef113f2f1e0c72c849f4dd3bb0b4875b29c6b",
-      "origin": "ai"
+      "en_sha256": "e749edb2d1e729c6692598b73b4ef113f2f1e0c72c849f4dd3bb0b4875b29c6b"
     },
     "dataList[id=1011705].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 2 [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
       "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
-      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60",
-      "origin": "ai"
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
     },
     "dataList[id=1011705].levelList[level=3].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
       "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
-      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723",
-      "origin": "ai"
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
     },
     "dataList[id=1011705].levelList[level=3].coinlist[#0].coindescs[#4].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Uderzeniem równe ([MoodooJoesu] × 4)% ostatecznych obrażeń tej monety (maks. 16%; zaokrąglone w dół)",
+      "pl": "[OnSucceedAttack] Obrażenia od Uderzenia równe ([MoodooJoesu] x 4)% końcowych obrażeń tej monety (maks. 16%, z zaokrągleniem w dół)",
       "kr_sha256": "782bcd7c6f5b5e24694f674c55654ac20b0193088f93c40b58f109567ef4bc66",
-      "en_sha256": "e279c3f6749dd9c411fcbd930db65399296df002553cfe243e18b92bf9b4db22",
-      "origin": "ai"
+      "en_sha256": "e279c3f6749dd9c411fcbd930db65399296df002553cfe243e18b92bf9b4db22"
     },
     "dataList[id=1011705].levelList[level=3].desc": {
-      "pl": "[CantDuel]\n[WhenUse] Moc Końcowa +1 za każde 4 sumy Mocy [Vibration] i [MoodooJoesu] celu (maks. 2)\n[WhenUse] Zużywa 3 Licznika [ChargeNoirAlly], by zyskać Moc Końcową +2 i zadawać +20% obrażeń\n[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Końcowa +1 i zadaje +30% obrażeń\n\n[EndSkill] Traci 3 [RuleSanction]",
+      "pl": "[CantDuel]\n[WhenUse] Moc końcowa +1 za każde 4 punkty sumy mocy [Vibration] i efektu [MoodooJoesu] celu (maks. 2)\n[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +2, obrażenia +20%\n[WhenUse] Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3: moc końcowa +1, obrażenia +30%\n\n[EndSkill] [RuleSanction] na sobie: -3",
       "kr_sha256": "e14ca15f9888d3b1caea48bbf2ff0def3b7ca43bed1541fd2348199397db8e86",
-      "en_sha256": "0d7973f60de7b344b05dfa681403fc693b043e998210b02628a0dd5f4afcc1a1",
-      "origin": "ai"
+      "en_sha256": "0d7973f60de7b344b05dfa681403fc693b043e998210b02628a0dd5f4afcc1a1"
     },
     "dataList[id=1011705].levelList[level=3].name": {
       "pl": "Punishing Burnishing Finishing",
       "kr_sha256": "19faa98c5bf566a864ade49fd3ab417fa3d02cb0662e5217b641522a69420cbb",
-      "en_sha256": "a955b35ac75fd46e57ec403c7d443d88a170878136645d9701698239c1a20aba",
-      "origin": "ai"
+      "en_sha256": "a955b35ac75fd46e57ec403c7d443d88a170878136645d9701698239c1a20aba"
     },
     "dataList[id=1011705].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "Zadaje +<style=\"highlight\">120</style>% obrażeń",
+      "pl": "Obrażenia +<style=\"highlight\">120%</style>",
       "kr_sha256": "6f275455588a06914a78d277c65b8356312dd9cd040ae8b71d3b0b989f3fd9e8",
-      "en_sha256": "70a78239297c3116bff29536c892c7e2f66aa0085f1efef48ab46bd603c4f322",
-      "origin": "ai"
+      "en_sha256": "70a78239297c3116bff29536c892c7e2f66aa0085f1efef48ab46bd603c4f322"
     },
     "dataList[id=1011705].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +4 Licznika [ChargeNoirAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +4)",
       "kr_sha256": "a86c344a28cb7cf744d0062e783d6c2b11990b4bb3628766220c966b866ec605",
-      "en_sha256": "e749edb2d1e729c6692598b73b4ef113f2f1e0c72c849f4dd3bb0b4875b29c6b",
-      "origin": "ai"
+      "en_sha256": "e749edb2d1e729c6692598b73b4ef113f2f1e0c72c849f4dd3bb0b4875b29c6b"
     },
     "dataList[id=1011705].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] Nakłada <style=\"highlight\">4</style> [Vibration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] <style=\"highlight\">4</style>",
       "kr_sha256": "1d5ae50bdee285099daa54741bebec442f41d41038279fe3044fceb67e244cce",
-      "en_sha256": "20978c1941b04a525d2683dc16000201aa3c712ab855be6ad5a143abe3a03027",
-      "origin": "ai"
+      "en_sha256": "20978c1941b04a525d2683dc16000201aa3c712ab855be6ad5a143abe3a03027"
     },
     "dataList[id=1011705].levelList[level=4].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1",
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
       "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
-      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723",
-      "origin": "ai"
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
     },
     "dataList[id=1011705].levelList[level=4].coinlist[#0].coindescs[#4].desc": {
-      "pl": "[OnSucceedAttack] Zadaje obrażenia Uderzeniem równe ([MoodooJoesu] × <style=\"highlight\">5</style>)% ostatecznych obrażeń tej monety (maks. <style=\"highlight\">20%</style>; zaokrąglone w dół)",
+      "pl": "[OnSucceedAttack] Obrażenia od Uderzenia równe ([MoodooJoesu] x <style=\"highlight\">5</style>)% końcowych obrażeń tej monety (maks. <style=\"highlight\">20%</style>, z zaokrągleniem w dół)",
       "kr_sha256": "0dec90a148c7305082241079faa3873482528e8fc1ef8e107d26a8b6427fff48",
-      "en_sha256": "ae0cbc96875b0ac033b8d7fe85a491f0ead85421b9f683fe028a3ae9653cbcdc",
-      "origin": "ai"
+      "en_sha256": "ae0cbc96875b0ac033b8d7fe85a491f0ead85421b9f683fe028a3ae9653cbcdc"
     },
     "dataList[id=1011705].levelList[level=4].desc": {
-      "pl": "[CantDuel]\n[WhenUse] Moc Końcowa +1 za każde 4 sumy Mocy [Vibration] i [MoodooJoesu] celu (maks. <style=\"highlight\">3</style>)\n[WhenUse] Zużywa 3 Licznika [ChargeNoirAlly], by zyskać Moc Końcową +2 i zadawać +<style=\"highlight\">40</style>% obrażeń\n[WhenUse] Przy 3+ Mocy [ChargeNoirAlly] Moc Końcowa +<style=\"highlight\">2</style> i zadaje +<style=\"highlight\">60</style>% obrażeń\n\n[EndSkill] Traci 3 [RuleSanction]",
+      "pl": "[CantDuel]\n[WhenUse] Moc końcowa +1 za każde 4 punkty sumy mocy [Vibration] i efektu [MoodooJoesu] celu (maks. <style=\"highlight\">3</style>)\n[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +2, obrażenia +<style=\"highlight\">40%</style>\n[WhenUse] Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3: moc końcowa +<style=\"highlight\">2</style>, obrażenia +<style=\"highlight\">60%</style>\n\n[EndSkill] [RuleSanction] na sobie: -3",
       "kr_sha256": "54db73bbf9663086dc158c40c53eb987048fcd9dbd8f40d39a4b5a62f504ce4d",
-      "en_sha256": "8a199655467eda15678c5477a89a4c365f3d86ada0f85dbd4532674ceb46b828",
-      "origin": "ai"
+      "en_sha256": "8a199655467eda15678c5477a89a4c365f3d86ada0f85dbd4532674ceb46b828"
     },
     "dataList[id=1011705].levelList[level=4].name": {
       "pl": "Punishing Burnishing Finishing",
       "kr_sha256": "19faa98c5bf566a864ade49fd3ab417fa3d02cb0662e5217b641522a69420cbb",
-      "en_sha256": "a955b35ac75fd46e57ec403c7d443d88a170878136645d9701698239c1a20aba",
-      "origin": "ai"
+      "en_sha256": "a955b35ac75fd46e57ec403c7d443d88a170878136645d9701698239c1a20aba"
     }
   }
 }

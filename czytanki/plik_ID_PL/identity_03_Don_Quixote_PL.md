@@ -2028,7 +2028,7 @@ Season 6: Zàng Huā Yín · Heishou, Wataha Heishou - Gałąź Wei, H Corp.
 | Słowa kluczowe            | Rozerwanie, Zatonięcie                                                     |
 | Data aktualizacji         | 20251120                                                                   |
 
-#### Umiejętność 1 (×3): Przełamanie [突破]
+#### Umiejętność 1 (×3): Przełamanie
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2053,7 +2053,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +1)
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
 Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 1
 
-#### Umiejętność 2 (×2): Niepowstrzymany impet [破竹之勢]
+#### Umiejętność 2 (×2): Niepowstrzymany impet
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2148,7 +2148,7 @@ Gdy [Wedle Rozkazu] aktywuje się z Władcą Hongyuan Hong Lu, ten zyskuje poni�
   
 W turze, w której pojawia się po zakończeniu oczekiwania lub po powrocie, zyskuje: [Wyrzynające się Rogi] 3
 
-#### Pasywka bojowa: Wybuchowy taran [發破角碎]
+#### Pasywka bojowa: Wybuchowy taran
 
 *od ulepszenia 2; posiadane 3× Obżarstwo, posiadane 3× Przygnębienie*
 
@@ -2168,7 +2168,7 @@ Gdy [Wedle Rozkazu] aktywuje się z Władcą Hongyuan Hong Lu, ten zyskuje poni�
   
 W turze, w której pojawia się po zakończeniu oczekiwania lub po powrocie, zyskuje: [Wyrzynające się Rogi] 3
 
-#### Pasywka bojowa: Wybuchowy taran [發破角碎]
+#### Pasywka bojowa: Wybuchowy taran
 
 *od ulepszenia 4; posiadane 3× Obżarstwo, posiadane 3× Przygnębienie*
 

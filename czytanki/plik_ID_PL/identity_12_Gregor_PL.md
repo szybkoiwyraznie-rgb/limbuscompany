@@ -24,25 +24,25 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                       | Sezon                                                      | Grzech wyróżniony | Słowa kluczowe               |
-| -------: | ---------------------------------------------- | ---------------------------------------------------------- | ----------------- | ---------------------------- |
-|        0 | Grzesznik LCB                                  | Standard                                                   | Przygnębienie     | Rozerwanie                   |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Liu         | Standard                                                   | Gniew             | Oparzenie                    |
-|      000 | Zastępca kierownika pierwszej klasy G Corp.    | Season 1: Orientation                                      | Obżarstwo         | Rozerwanie                   |
-|       00 | Pomoc kuchenna R.P.M.                          | Season 1: Orientation [Hell’s Chicken]                     | Żądza             | Krwawienie                   |
-|       00 | Fikser Warsztatu Różany Klucz                  | Season 2: Reminiscence                                     | Obżarstwo         | Ładunek, Drżenie, Rozerwanie |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Zwei        | Standard                                                   | Lenistwo          | —                            |
-|      000 | Zastępca kapitana Piratów Dwóch Haków          | Season 3: Bon Voyage                                       | Żądza             | Oddech, Krwawienie           |
-|       00 | Wicedowódca Klanu Kurokumo                     | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] | Żądza             | Krwawienie                   |
-|      000 | Dziedzic Rodu Edgarów                          | Season 4: Clear All Cathy                                  | Przygnębienie     | Zatonięcie                   |
-|      000 | Proboszcz La Manchalandu                       | Season 5: Oblivion                                         | Przygnębienie     | Krwawienie, Rozerwanie       |
-|      000 | Ocalały z Biura Ognista Pięść                  | Season 5: Oblivion                                         | Żądza             | Oparzenie                    |
-|      000 | Wataha Heishou - Gałąź Si                      | Season 6: Zàng Huā Yín                                     | Pycha             | Rozerwanie, Oddech           |
-|      000 | Capitano Nocnych Szydeł                        | Walpurgisnacht - VII                                       | Lenistwo          | Drżenie, Krwawienie          |
-|      000 | Lobotomy E.G.O:: Lamp                          | Season 7: Kumo no ito · oti on akA                         | Przygnębienie     | Zatonięcie, Oparzenie        |
-|      000 | LCE E.G.O:: AEDD                               | Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]  | Zazdrość          | Ładunek, Rozerwanie          |
-|      000 | Szef Biura Jutrzenka                           | Walpurgisnacht - IX                                        | Gniew             | Oparzenie, Drżenie           |
-|      000 | Haute Couture:: Le Rouge B2F Kłębowisko Kłębek | Season 8: Punctum                                          | Obżarstwo         | Krwawienie, Ładunek          |
+| Rzadkość | Identity                                            | Sezon                                                      | Grzech wyróżniony | Słowa kluczowe               |
+| -------: | --------------------------------------------------- | ---------------------------------------------------------- | ----------------- | ---------------------------- |
+|        0 | Grzesznik LCB                                       | Standard                                                   | Przygnębienie     | Rozerwanie                   |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Liu              | Standard                                                   | Gniew             | Oparzenie                    |
+|      000 | Zastępca kierownika pierwszej klasy G Corp.         | Season 1: Orientation                                      | Obżarstwo         | Rozerwanie                   |
+|       00 | Pomoc kuchenna R.P.M.                               | Season 1: Orientation [Hell’s Chicken]                     | Żądza             | Krwawienie                   |
+|       00 | Fikser Warsztatu Różany Klucz                       | Season 2: Reminiscence                                     | Obżarstwo         | Ładunek, Drżenie, Rozerwanie |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Zwei             | Standard                                                   | Lenistwo          | —                            |
+|      000 | Zastępca kapitana Piratów Dwóch Haków               | Season 3: Bon Voyage                                       | Żądza             | Oddech, Krwawienie           |
+|       00 | Wicedowódca Klanu Kurokumo                          | Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] | Żądza             | Krwawienie                   |
+|      000 | Dziedzic Rodu Edgarów                               | Season 4: Clear All Cathy                                  | Przygnębienie     | Zatonięcie                   |
+|      000 | Proboszcz La Manchalandu                            | Season 5: Oblivion                                         | Przygnębienie     | Krwawienie, Rozerwanie       |
+|      000 | Ocalały z Biura Ognista Pięść                       | Season 5: Oblivion                                         | Żądza             | Oparzenie                    |
+|      000 | Wataha Heishou - Gałąź Si                           | Season 6: Zàng Huā Yín                                     | Pycha             | Rozerwanie, Oddech           |
+|      000 | Capitano Nocnych Szydeł                             | Walpurgisnacht - VII                                       | Lenistwo          | Drżenie, Krwawienie          |
+|      000 | Lobotomy E.G.O:: Lamp                               | Season 7: Kumo no ito · oti on akA                         | Przygnębienie     | Zatonięcie, Oparzenie        |
+|      000 | LCE E.G.O:: AEDD                                    | Season 7: Kumo no ito · oti on akA [Okresowe Badania LCB]  | Zazdrość          | Ładunek, Rozerwanie          |
+|      000 | Szef Biura Jutrzenka                                | Walpurgisnacht - IX                                        | Gniew             | Oparzenie, Drżenie           |
+|      000 | Haute Couture:: Gniazdo Kłębków Le Rouge, poziom -2 | Season 8: Punctum                                          | Obżarstwo         | Krwawienie, Ładunek          |
 
 ## Profile
 
@@ -1591,7 +1591,7 @@ Moneta 3: [Przy trafieniu] Jeśli [Oddech] to min. 30, zużywa: [Oddech] 10, by 
 Moneta 3: [Przy trafieniu] Nakłada: [Wyrok [Jad]]  
 Moneta 3: [Przy trafieniu krytycznym] Zyskuje: [Wężowe Ramię] 1
 
-#### Umiejętność 3 (×1): Przebijające ramię wężowych nożyc [絶巳捥徹]
+#### Umiejętność 3 (×1): Przebijające ramię wężowych nożyc
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1619,7 +1619,7 @@ Moneta 1: [Przy trafieniu krytycznym] Zużywa: [Wyrok [Jad]] 3
 Moneta 1: [Przy trafieniu krytycznym] Nakłada: [Rozerwanie] (licznik +2)  
 Moneta 1: [Przy trafieniu] Nakłada: [Wyrok [Jad]]
 
-#### Obrona: Kopnięcie z obrotu [反蹴]
+#### Obrona: Kopnięcie z obrotu
 
 | Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2805,7 +2805,7 @@ Gdy 1 sojusznik o najwyższym aktualnym HP trafia atakiem wroga z efektem [Oparz
 - **Zwycięstwo EX CLEAR:** Coś dziś byli nie w formie…? Gdybym wiedział, że to takie zlecenie, nie musiałbym się nawet zastanawiać. Poszukać też ksiąg innych? Tak, tak. Przy okazji zgarnijmy dodatkowy zarobek. Ach, tę od Zwei koniecznie weź. Sporo za nią dostaniemy.
 - **Porażka:** Myślałem… że kiedyś do tego końca dotrę. Nie żal mi tego, co zostało z życia. Martwi mnie tylko… przyszłość tego młodzika…
 
-### 000 Haute Couture:: Le Rouge B2F Kłębowisko Kłębek — Gregor
+### 000 Haute Couture:: Gniazdo Kłębków Le Rouge, poziom -2 — Gregor
 Season 8: Punctum · Le Rouge, Sisyphe
 
 | Parametr                  | Wartość bazowa                                                             |
@@ -2821,107 +2821,107 @@ Season 8: Punctum · Le Rouge, Sisyphe
 | Słowa kluczowe            | Krwawienie, Ładunek                                                        |
 | Data aktualizacji         | 20261126                                                                   |
 
-#### Umiejętność 1 (×3): Pulsująca Nicią
+#### Umiejętność 1 (×3): Pulsująca nić
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Obżarstwo | Przebicie |          2 |         +2 |      3 |           +3 |    1 |
 |          3 | Obżarstwo | Przebicie |          2 |         +3 |      3 |           +3 |    1 |
 
-*Od ulepszenia 1:* [Na początku walki] Odzyskuje HP Sojusznik posiadający [Połączona Nić] równy 10% Maks. HP tego sojusznika (1 raz na turę)  
-[Przy użyciu] Przy mniej niż 5 Licznika [Pulsowanie] zużywa (2 x (5 - obecne Liczniki [Pulsowanie]))% Maks. HP, aby zwiększyć Licznik [Pulsowanie] do 5  
-Moneta 1: [Przy trafieniu] Zwiększa własny Licznik [Pulsowanie] o 2  
-Moneta 2: [Przy trafieniu] Zwiększa własny Licznik [Pulsowanie] o 2  
-Moneta 3: [Przy trafieniu] Nakłada 3 [Krwawienie]
+*Od ulepszenia 1:* [Na początku walki] Sojusznik z efektem [Połączona Nić] odzyskuje HP równe 10% swoich maks. HP (1 raz na turę)  
+[Przy użyciu] Jeśli [Pulsowanie] na sobie ma licznik poniżej 5, zużywa HP równe 2 x (5 - obecny licznik [Pulsowanie])% maks. HP i podnosi licznik [Pulsowanie] do 5  
+Moneta 1: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 3
 
-*Od ulepszenia 2:* [Na początku walki] Odzyskuje HP Sojusznik posiadający [Połączona Nić] równy 10% Maks. HP tego sojusznika (1 raz na turę)  
-[Przy użyciu] Przy mniej niż 5 Licznika [Pulsowanie] zużywa (2 x (5 - obecne Liczniki [Pulsowanie]))% Maks. HP, aby zwiększyć Licznik [Pulsowanie] do 5  
-[Przy użyciu] Jeżeli cel ma 6+ Mocy [Krwawienie], Moc Monet +1  
-Moneta 1: [Przy trafieniu] Zwiększa własny Licznik [Pulsowanie] o 2  
-Moneta 2: [Przy trafieniu] Zwiększa własny Licznik [Pulsowanie] o 2  
-Moneta 3: [Przy trafieniu] Nakłada 3 [Krwawienie]
+*Od ulepszenia 2:* [Na początku walki] Sojusznik z efektem [Połączona Nić] odzyskuje HP równe 10% swoich maks. HP (1 raz na turę)  
+[Przy użyciu] Jeśli [Pulsowanie] na sobie ma licznik poniżej 5, zużywa HP równe 2 x (5 - obecny licznik [Pulsowanie])% maks. HP i podnosi licznik [Pulsowanie] do 5  
+[Przy użyciu] Jeśli [Krwawienie] celu ma moc co najmniej 6: moc monety +1  
+Moneta 1: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 3
 
-*Od ulepszenia 4:* [Na początku walki] Odzyskuje HP Sojusznik posiadający [Połączona Nić] równy 10% Maks. HP tego sojusznika (1 raz na turę)  
-[Przy użyciu] Przy mniej niż 5 Licznika [Pulsowanie] zużywa (2 x (5 - obecne Liczniki [Pulsowanie]))% Maks. HP, aby zwiększyć Licznik [Pulsowanie] do 5  
-[Przy użyciu] Moc Końcowa +1 za każde 2 Mocy [Pulsowanie] (maks. 2)  
-[Przy użyciu] Jeżeli cel ma 6+ Mocy [Krwawienie], Moc Monet +1  
-Moneta 1: [Przy trafieniu] Zwiększa własny Licznik [Pulsowanie] o 2  
-Moneta 2: [Przy trafieniu] Zwiększa własny Licznik [Pulsowanie] o 2  
-Moneta 3: [Przy trafieniu] Nakłada 3 [Krwawienie]
+*Od ulepszenia 4:* [Na początku walki] Sojusznik z efektem [Połączona Nić] odzyskuje HP równe 10% swoich maks. HP (1 raz na turę)  
+[Przy użyciu] Jeśli [Pulsowanie] na sobie ma licznik poniżej 5, zużywa HP równe 2 x (5 - obecny licznik [Pulsowanie])% maks. HP i podnosi licznik [Pulsowanie] do 5  
+[Przy użyciu] Moc końcowa +1 za każde 2 punkty mocy [Pulsowanie] na sobie (maks. 2)  
+[Przy użyciu] Jeśli [Krwawienie] celu ma moc co najmniej 6: moc monety +1  
+Moneta 1: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +2)  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 3
 
-#### Umiejętność 2 (×2): Tęsknotę i Pożądanie w Jedną Nić
+#### Umiejętność 2 (×2): Pragnienie i żądza w jednym włóknie
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Żądza  | Przebicie |          4 |         +5 |      2 |           +4 |    1 |
 |          3 | Żądza  | Przebicie |          4 |         +6 |      2 |           +4 |    1 |
 
-*Od ulepszenia 1:* [Na początku walki] Zwiększa Licznik [Ładunek] Sojuszników posiadających [Połączona Nić] o 4 (1 raz na turę)  
-[Na początku walki] Nakłada 1 [Wzrost Poziomu Ataku] na wszystkie sojuszników Le Rouge albo Tożsamości sojuszników wyposażone w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)  
+*Od ulepszenia 1:* [Na początku walki] Sojusznik z efektem [Połączona Nić]: [Ładunek] (licznik +4) (1 raz na turę)  
+[Na początku walki] Nakłada: [Wzrost Poziomu Ataku] 1 na wszystkie sojusznicze Tożsamości Le Rouge lub z umiejętnością Żądzy, wliczając tę jednostkę (1 raz na turę)  
   
-[Przy użyciu] Zużywa 4 Licznika [Pulsowanie], aby zyskać Moc Końcowa +1  
-Moneta 1: [Przy trafieniu] Zyskuje +3 Licznika [Pulsowanie]  
-Moneta 1: [Przy trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
-Moneta 2: [Przy trafieniu] Zyskuje +3 Licznika [Pulsowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 3 [Krwawienie]
+[Przy użyciu] Zużywa: [Pulsowanie] (licznik 4), by zyskać moc końcową +1  
+Moneta 1: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +3)  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 3
 
-*Od ulepszenia 2:* [Na początku walki] Zwiększa Licznik [Ładunek] Sojuszników posiadających [Połączona Nić] o 4 (1 raz na turę)  
-[Na początku walki] Nakłada 1 [Wzrost Poziomu Ataku] na wszystkie sojuszników Le Rouge albo Tożsamości sojuszników wyposażone w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)  
+*Od ulepszenia 2:* [Na początku walki] Sojusznik z efektem [Połączona Nić]: [Ładunek] (licznik +4) (1 raz na turę)  
+[Na początku walki] Nakłada: [Wzrost Poziomu Ataku] 1 na wszystkie sojusznicze Tożsamości Le Rouge lub z umiejętnością Żądzy, wliczając tę jednostkę (1 raz na turę)  
   
-[Przy użyciu] Moc Monet +1 za każde 6 Mocy [Krwawienie] celu (maks. 2)  
-[Przy użyciu] Zużywa 4 Licznika [Pulsowanie], aby zyskać Moc Końcowa +1  
-Moneta 1: [Przy trafieniu] Zyskuje +3 Licznika [Pulsowanie]  
-Moneta 1: [Przy trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
-Moneta 2: [Przy trafieniu] Zyskuje +3 Licznika [Pulsowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 3 [Krwawienie]
+[Przy użyciu] Moc monety +1 za każde 6 punktów mocy [Krwawienie] celu (maks. 2)  
+[Przy użyciu] Zużywa: [Pulsowanie] (licznik 4), by zyskać moc końcową +1  
+Moneta 1: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +3)  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 3
 
-*Od ulepszenia 4:* [Na początku walki] Zwiększa Licznik [Ładunek] Sojuszników posiadających [Połączona Nić] o 4 (1 raz na turę)  
-[Na początku walki] Nakłada 1 [Wzrost Poziomu Ataku] na wszystkie sojuszników Le Rouge albo Tożsamości sojuszników wyposażone w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)  
+*Od ulepszenia 4:* [Na początku walki] Sojusznik z efektem [Połączona Nić]: [Ładunek] (licznik +4) (1 raz na turę)  
+[Na początku walki] Nakłada: [Wzrost Poziomu Ataku] 1 na wszystkie sojusznicze Tożsamości Le Rouge lub z umiejętnością Żądzy, wliczając tę jednostkę (1 raz na turę)  
   
-[Przy użyciu] Moc Końcowa +1 za każde 2 Mocy [Pulsowanie] (maks. 2)  
-[Przy użyciu] Moc Monet +1 za każde 6 Mocy [Krwawienie] celu (maks. 2)  
-[Przy użyciu] Zużywa 4 Licznika [Pulsowanie], aby zyskać Moc Końcowa +1  
-Moneta 1: [Przy trafieniu] Zyskuje +3 Licznika [Pulsowanie]  
-Moneta 1: [Przy trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
-Moneta 2: [Przy trafieniu] Zyskuje +3 Licznika [Pulsowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 3 [Krwawienie]
+[Przy użyciu] Moc końcowa +1 za każde 2 punkty mocy [Pulsowanie] na sobie (maks. 2)  
+[Przy użyciu] Moc monety +1 za każde 6 punktów mocy [Krwawienie] celu (maks. 2)  
+[Przy użyciu] Zużywa: [Pulsowanie] (licznik 4), by zyskać moc końcową +1  
+Moneta 1: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +3)  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 3
 
-#### Umiejętność 3 (×1): Olśniewająco Splątana Nić
+#### Umiejętność 3 (×1): Olśniewająco splątana nić
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Żądza  | Przebicie |          4 |         +4 |      3 |           +5 |    1 |
 |          4 | Żądza  | Przebicie |          5 |         +4 |      3 |           +5 |    1 |
 
-*Od ulepszenia 3:* [Na początku walki] Nakłada 2 [Wzrost Poziomu Ataku] na siebie i sojusznika posiadającego [Połączona Nić]  
-[Na początku walki] Nakłada 2 [Wzrost Mocy Ataku] i 3 [Zaszyty] na sojusznika posiadającego [Połączona Nić] (2 razy na turę)  
-- Jeżeli ten sojusznik należy do Le Rouge, nakłada dodatkowo 2 [Wzrost Obrażeń]  
+*Od ulepszenia 3:* [Na początku walki] Nakłada: [Wzrost Poziomu Ataku] 2 na siebie i sojusznika z efektem [Połączona Nić]  
+[Na początku walki] Nakłada na sojusznika z efektem [Połączona Nić]: [Wzrost Mocy Ataku] 2, [Ścieg] 3 (2 razy na turę)  
+- Sojusznik z Le Rouge dodatkowo: [Wzrost Obrażeń] 2  
   
-[Przy użyciu] Przy 2+ Mocy [Pulsowanie] Moc Końcowa +1  
-[Przy użyciu] Jeżeli cel ma 6+ Mocy [Krwawienie], Moc Monet +1  
-[Przy użyciu] Zadaje +30% obrażeń za każde 1 stosu [Czerwony Węzeł]  
+[Przy użyciu] Jeśli [Pulsowanie] na sobie ma moc co najmniej 2: moc końcowa +1  
+[Przy użyciu] Jeśli [Krwawienie] celu ma moc co najmniej 6: moc monety +1  
+[Przy użyciu] Obrażenia +30% za każdy punkt efektu [Szkarłatna Więź] na sobie  
   
-[Po ataku] Zużywa do 15 Licznika [Pulsowanie], nakładając tyle Licznika [Ładunek] na sojusznika posiadającego [Połączona Nić]  
-- Jeżeli ten efekt przekroczył maksymalny limit Licznika [Ładunek] celu, odzyskuje on HP równy (nadwyżka)% Maks. HP  
-Moneta 1: [Przy trafieniu] Zyskuje +8 Licznika [Pulsowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 1 [Spadek Poziomu Obrony]  
-Moneta 3: [Przy trafieniu] Nakłada 3 [Krwawienie]
+[Po ataku] Zużywa: [Pulsowanie] (licznik do 15) i nakłada na sojusznika z efektem [Połączona Nić]: [Ładunek] (licznik + zużyta wartość)  
+- Jeśli przekroczy to maks. licznik [Ładunek] celu, cel odzyskuje HP równe (nadwyżka)% swoich maks. HP  
+Moneta 1: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +8)  
+Moneta 2: [Przy trafieniu] Nakłada: [Spadek Poziomu Obrony] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 3
 
-*Od ulepszenia 4:* [Na początku walki] Nakłada 2 [Wzrost Poziomu Ataku] na siebie i sojusznika posiadającego [Połączona Nić]  
-[Na początku walki] Nakłada 2 [Wzrost Mocy Ataku] i 3 [Zaszyty] na sojusznika posiadającego [Połączona Nić] (2 razy na turę)  
-- Jeżeli ten sojusznik należy do Le Rouge, nakłada dodatkowo 2 [Wzrost Obrażeń]  
+*Od ulepszenia 4:* [Na początku walki] Nakłada: [Wzrost Poziomu Ataku] 2 na siebie i sojusznika z efektem [Połączona Nić]  
+[Na początku walki] Nakłada na sojusznika z efektem [Połączona Nić]: [Wzrost Mocy Ataku] 2, [Ścieg] 3 (2 razy na turę)  
+- Sojusznik z Le Rouge dodatkowo: [Wzrost Obrażeń] 2  
   
-[Przy użyciu] Moc Końcowa +1 za każde 2 Mocy [Pulsowanie] (maks. 3)  
-[Przy użyciu] Moc Monet +1 za każde 6 Mocy [Krwawienie] celu (maks. 2)  
-[Przy użyciu] Zadaje +30% obrażeń za każde 1 stosu [Czerwony Węzeł]  
+[Przy użyciu] Moc końcowa +1 za każde 2 punkty mocy [Pulsowanie] na sobie (maks. 3)  
+[Przy użyciu] Moc monety +1 za każde 6 punktów mocy [Krwawienie] celu (maks. 2)  
+[Przy użyciu] Obrażenia +30% za każdy punkt efektu [Szkarłatna Więź] na sobie  
   
-[Po ataku] Zużywa do 15 Licznika [Pulsowanie], nakładając tyle Licznika [Ładunek] na sojusznika posiadającego [Połączona Nić]  
-- Jeżeli ten efekt przekroczył maksymalny limit Licznika [Ładunek] celu, odzyskuje on HP równy (nadwyżka)% Maks. HP  
-Moneta 1: [Przy trafieniu] Zyskuje +8 Licznika [Pulsowanie]  
-Moneta 2: [Przy trafieniu] Nakłada 1 [Spadek Poziomu Obrony]  
-Moneta 3: [Przy trafieniu] Nakłada 3 [Krwawienie]
+[Po ataku] Zużywa: [Pulsowanie] (licznik do 15) i nakłada na sojusznika z efektem [Połączona Nić]: [Ładunek] (licznik + zużyta wartość)  
+- Jeśli przekroczy to maks. licznik [Ładunek] celu, cel odzyskuje HP równe (nadwyżka)% swoich maks. HP  
+Moneta 1: [Przy trafieniu] Zyskuje: [Pulsowanie] (licznik +8)  
+Moneta 2: [Przy trafieniu] Nakłada: [Spadek Poziomu Obrony] 1  
+Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 3
 
-#### Umiejętność 4 (×0): Wiązanie Luźnych Końców
+#### Umiejętność 4 (×0): Wiązanie węzła
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2929,24 +2929,24 @@ Moneta 3: [Przy trafieniu] Nakłada 3 [Krwawienie]
 
 [Na oślep]  
 [Wyklucza starcie]  
-Ta Umiejętność ma poniższe właściwości  
-- Nie uruchamia Umiejętności obrony  
-- Zewnętrzne efekty nie mogą ponownie jej użyć  
-- Jej atak nie trafia  
+Dla tej umiejętności obowiązuje:  
+- Nie wywołuje umiejętności obronnych  
+- Nie można jej użyć ponownie efektem zewnętrznym  
+- Ataki nie trafiają  
   
-[Przed użyciem] Jeżeli celem jest sojusznik, zmienia rodzaj własnej Nići  
-- [Czerwona Nić Pożądania] -> [Złota Nić Tęsknoty]  
-- [Złota Nić Tęsknoty] -> [Błękitna Nić Ukojenia]  
-- [Błękitna Nić Ukojenia] -> [Czerwona Nić Pożądania]  
+[Przed użyciem] Jeśli cel to sojusznik, zmienia własną ‘nić’  
+- [Szkarłatna Nić Pożądania] -> [Złota Nić Urazy]  
+- [Złota Nić Urazy] -> [Błękitna Nić Ukojenia]  
+- [Błękitna Nić Ukojenia] -> [Szkarłatna Nić Pożądania]  
   
-[Przy użyciu] Jeżeli nie ma Nići, zyskuje [Czerwona Nić Pożądania]  
+[Przy użyciu] Bez żadnej nici zyskuje: [Szkarłatna Nić Pożądania]  
   
-[Po ataku] Jeżeli celem jest sojusznik, nakłada na niego [Połączona Nić] i uruchamia poniższe efekty według posiadanej Nići  
-- [Czerwona Nić Pożądania]: Zwiększa Licznik [Ładunek] celu o 6  
-- [Złota Nić Tęsknoty]: Nakłada 1 [Wzrost Mocy Ataku] i 1 [Wzrost Obrażeń] na cel  
-- [Błękitna Nić Ukojenia]: Odzyskuje 15% Maks. HP ona i cel
+[Po ataku] Jeśli cel to sojusznik, nakłada: [Połączona Nić] i wywołuje efekt zależny od posiadanej nici  
+- [Szkarłatna Nić Pożądania] : [Ładunek] celu: licznik +6  
+- [Złota Nić Urazy] : nakłada: [Wzrost Mocy Ataku] 1, [Wzrost Obrażeń] 1  
+- [Błękitna Nić Ukojenia] : ta jednostka i cel odzyskują po 15% swoich maks. HP
 
-#### Umiejętność 5 (×0): Wyciągnięcie Nići
+#### Umiejętność 5 (×0): Przędzenie
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2954,14 +2954,14 @@ Ta Umiejętność ma poniższe właściwości
 
 [Wyklucza starcie]  
   
-Przy trafieniu tą Umiejętnością odzyskuje 8% Maks. HP (1 raz na monetę)  
+Po trafieniu tą umiejętnością odzyskuje 8% maks. HP (1 raz na monetę)  
   
-[Przy użyciu] Zyskuje +3 Licznika [Pulsowanie]  
-Moneta 1: [Przy trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
-Moneta 2: [Przy trafieniu] Nakłada 1 [Krwawienie]  
-Moneta 2: [Przy trafieniu] Zużywa 5 Licznika [Pulsowanie], aby ponownie użyć tę monetę (1 raz na Umiejętność)
+[Przy użyciu] Zyskuje: [Pulsowanie] (licznik +3)  
+Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)  
+Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 1  
+Moneta 2: [Przy trafieniu] Zużywa: [Pulsowanie] (licznik 5) i używa tej monety ponownie (1 raz na umiejętność)
 
-#### Obrona: Tam, gdzie Nić Splata Się
+#### Obrona: Splatanie nici
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2970,107 +2970,107 @@ Moneta 2: [Przy trafieniu] Zużywa 5 Licznika [Pulsowanie], aby ponownie użyć 
 
 *Od ulepszenia 1:* [Garda Podejmująca Starcie]  
 [Biegunowość]  
-Jeżeli celuje w sojusznika, ta Umiejętność staje się [Wyklucza starcie]  
+Po wskazaniu sojusznika tą umiejętnością: [Wyklucza starcie]  
   
-[Na początku walki] Zyskuje 2 [Zaszyty] (1 raz na turę)  
-[Na początku walki] Zyskuje +4 Licznika [Pulsowanie] (2 razy na turę)  
-[Na początku walki] Jeżeli celuje w sojusznika, stosuje Umiejętność „Wiązanie Luźnych Końców” na wskazanym sojuszniku (1 raz na turę)  
+[Na początku walki] Zyskuje: [Ścieg] 2 (1 raz na turę)  
+[Na początku walki] Zyskuje: [Pulsowanie] (licznik +4) (2 razy na turę)  
+[Na początku walki] Po wskazaniu sojusznika używa na nim ‘Wiązania węzła’ (1 raz na turę)  
 Moneta 1: [Niezniszczalna Moneta]
 
 *Od ulepszenia 4:* [Garda Podejmująca Starcie]  
 [Biegunowość]  
-Jeżeli celuje w sojusznika, ta Umiejętność staje się [Wyklucza starcie]  
+Po wskazaniu sojusznika tą umiejętnością: [Wyklucza starcie]  
   
-[Na początku walki] Zyskuje 2 [Zaszyty] (1 raz na turę)  
-[Na początku walki] Nakłada +2 Licznika [Ładunek] na wszystkich sojuszników wyposażonych w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)  
-[Na początku walki] Zyskuje +4 Licznika [Pulsowanie] (2 razy na turę)  
-[Na początku walki] Jeżeli celuje w sojusznika, stosuje Umiejętność „Wiązanie Luźnych Końców” na wskazanym sojuszniku (1 raz na turę)  
+[Na początku walki] Zyskuje: [Ścieg] 2 (1 raz na turę)  
+[Na początku walki] Nakłada: [Ładunek] (licznik +2) na wszystkie sojusznicze Tożsamości z umiejętnością Żądzy, wliczając tę jednostkę (1 raz na turę)  
+[Na początku walki] Zyskuje: [Pulsowanie] (licznik +4) (2 razy na turę)  
+[Na początku walki] Po wskazaniu sojusznika używa na nim ‘Wiązania węzła’ (1 raz na turę)  
 Moneta 1: [Niezniszczalna Moneta]
 
-#### Pasywka bojowa: Nowy Głos... Nowy, *Szkarłatny* Głos
+#### Pasywka bojowa: Nowo słyszany Szkarłatny Głos
 
 *od ulepszenia 1*
 
-Zyskuje 1 Mocy [Pulsowanie] za każde łączne zużycie 10 Licznika [Pulsowanie] podczas walki  
+Za każde łącznie 10 punktów licznika [Pulsowanie] zużytych w walce zyskuje: [Pulsowanie] (moc 1)  
   
-Jeżeli Haute Couture::Szkarłatny Bóg Le Rouge Sinclair jest na polu bitwy, nakłada 1 [Złoty Całun]  
+Jeśli w walce jest Sinclair (Haute Couture:: Szkarłatny Bóg Le Rouge), nakłada: [Złoty Całun] 1  
   
-Na początku tury, przy maksymalnej wartości [Czerwony Węzeł], sojusznik Tożsamości Haute Couture::Szkarłatny Bóg Le Rouge Sinclair zyskuje poniższe efekty podczas stanu [Szlachetna Godność] (1 raz na spotkanie)  
+Gdy na początku tury [Szkarłatna Więź] na sobie ma maks. wartość, to dopóki sojuszniczy Sinclair (Haute Couture:: Szkarłatny Bóg Le Rouge) ma efekt [Szlachetna Godność], zyskuje poniższe efekty (1 raz na walkę)  
   
-- Zyskuje 1 [Szkarłatna Kołyska]  
-- Maksymalny limit Licznika [Pulsowanie] +5  
-- Zyskuje +5 Licznika [Pulsowanie] przed użyciem Umiejętności „La Voracité” i „La Castration”
+- Zyskuje: [Szkarłatna Kołyska] 1  
+- Maks. licznik [Pulsowanie] +5  
+- Przed użyciem umiejętności ‘La voracité’ i ‘La castration’ zyskuje: [Pulsowanie] (licznik +5)
 
-#### Pasywka bojowa: Kłębek Splątany w Węzeł
+#### Pasywka bojowa: Zawile splątany motek
 
 *od ulepszenia 1*
 
-Efekty zużywające HP z jej podstawowych Umiejętności nie Przełamują jej ani nie obniżają HP poniżej 1 (przy 1 HP efekty podstawowych Umiejętności zużywające HP uruchamiają się bez zużycia)  
+Utrata HP z efektów własnych umiejętności bazowych nie wprawia w przełamanie i nie obniża HP poniżej 1 (przy HP równym 1 działają też efekty umiejętności bazowych wywoływane zużyciem HP)  
   
-Na koniec ataku Umiejętnością Żądzy użytej na wrogu przez sojusznika posiadającego [Połączona Nić] stosuje Umiejętność „Wyciągnięcie Nići” na głównym celu tego ataku (1 raz na turę)  
-- Jeżeli główny cel już zginął, stosuje „Wyciągnięcie Nići” na losowym wrogu  
-- Stosując „Wyciągnięcie Nići” tym efektem zyskuje 1 [Czerwony Węzeł]
+Po ataku umiejętnością typu Żądza użytą na wroga przez sojusznika z efektem [Połączona Nić] używa na głównym celu tego ataku umiejętności ‘Przędzenie’ (1 raz na turę)  
+- Jeśli główny cel zginął, używa jej na losowym wrogu  
+- Po użyciu ‘Przędzenia’ z tego efektu zyskuje: [Szkarłatna Więź] 1
 
-#### Pasywka bojowa: Nowy Głos... Nowy, *Szkarłatny* Głos
+#### Pasywka bojowa: Nowo słyszany Szkarłatny Głos
 
 *od ulepszenia 2*
 
-Zyskuje 1 Mocy [Pulsowanie] za każde łączne zużycie 10 Licznika [Pulsowanie] podczas walki  
+Za każde łącznie 10 punktów licznika [Pulsowanie] zużytych w walce zyskuje: [Pulsowanie] (moc 1)  
   
-Jeżeli Haute Couture::Szkarłatny Bóg Le Rouge Sinclair jest na polu bitwy, nakłada 1 [Złoty Całun]  
+Jeśli w walce jest Sinclair (Haute Couture:: Szkarłatny Bóg Le Rouge), nakłada: [Złoty Całun] 1  
   
-Na początku tury, przy maksymalnej wartości [Czerwony Węzeł], sojusznik Tożsamości Haute Couture::Szkarłatny Bóg Le Rouge Sinclair zyskuje poniższe efekty podczas stanu [Szlachetna Godność] (1 raz na spotkanie)  
+Gdy na początku tury [Szkarłatna Więź] na sobie ma maks. wartość, to dopóki sojuszniczy Sinclair (Haute Couture:: Szkarłatny Bóg Le Rouge) ma efekt [Szlachetna Godność], zyskuje poniższe efekty (1 raz na walkę)  
   
-- Zyskuje 1 [Szkarłatna Kołyska]  
-- Maksymalny limit Licznika [Pulsowanie] +5  
-- Zyskuje +5 Licznika [Pulsowanie] przed użyciem Umiejętności „La Voracité” i „La Castration”
+- Zyskuje: [Szkarłatna Kołyska] 1  
+- Maks. licznik [Pulsowanie] +5  
+- Przed użyciem umiejętności ‘La voracité’ i ‘La castration’ zyskuje: [Pulsowanie] (licznik +5)
 
-#### Pasywka bojowa: Kłębek Splątany w Węzeł
+#### Pasywka bojowa: Zawile splątany motek
 
 *od ulepszenia 2*
 
-Efekty zużywające HP z jej podstawowych Umiejętności nie Przełamują jej ani nie obniżają HP poniżej 1 (przy 1 HP efekty podstawowych Umiejętności zużywające HP uruchamiają się bez zużycia)  
+Utrata HP z efektów własnych umiejętności bazowych nie wprawia w przełamanie i nie obniża HP poniżej 1 (przy HP równym 1 działają też efekty umiejętności bazowych wywoływane zużyciem HP)  
   
-Na koniec ataku Umiejętnością Żądzy użytej na wrogu przez sojusznika posiadającego [Połączona Nić] stosuje Umiejętność „Wyciągnięcie Nići” na głównym celu tego ataku (1 raz na turę)  
-- Jeżeli główny cel już zginął, stosuje „Wyciągnięcie Nići” na losowym wrogu  
-- Stosując „Wyciągnięcie Nići” tym efektem zyskuje 1 [Czerwony Węzeł]
+Po ataku umiejętnością typu Żądza użytą na wroga przez sojusznika z efektem [Połączona Nić] używa na głównym celu tego ataku umiejętności ‘Przędzenie’ (1 raz na turę)  
+- Jeśli główny cel zginął, używa jej na losowym wrogu  
+- Po użyciu ‘Przędzenia’ z tego efektu zyskuje: [Szkarłatna Więź] 1
 
-#### Pasywka bojowa: Dobrze, zatem kręcę kołowrotkiem.
+#### Pasywka bojowa: Może zakręcę kołowrotkiem
 
 *od ulepszenia 2; rezonans 3× Żądza*
 
-Na początku walki zyskuje 1 [Zaszyty]  
-Na początku walki zwiększa Licznik [Pulsowanie] o Rezonans Żądzy (maks. 7)
+Na początku walki zyskuje: [Ścieg] 1  
+Na początku walki: [Pulsowanie] (licznik + rezonans Żądzy) (maks. 7)
 
-#### Pasywka wsparcia: Łatanie
+#### Pasywka wsparcia: Przeszycie
 
 *od ulepszenia 3; rezonans 4× Żądza*
 
-Na początku walki nakłada 1 [Zaszyty] na 1 Sojusznika z najniższym procentem HP
+Na początku walki nakłada: [Ścieg] 1 na 1 sojusznika z najniższym procentem obecnego HP
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Here for some thread? All right, then tell me what you're here for—let's see what color your desires and longings have. If it's a shade I can admire, well... I might just let you have some.
-- **Poranne powitanie:** The season's barely begun, and you're already making the most of it. With that much want to draw on, I'd say we can look forward to spinning some fine thread. So, come on... let me hear it, won't you? Lucky for you, I've got all the time in the world to listen.
-- **Popołudniowe powitanie:** Think I'll take a little weight off the wheel... *groan* With the Voice of Fate gone quiet, no sense wearing myself down, spinning without a break... Ah, join me for a bite? This new Voice—the *Crimson* Voice—has deigned to speak to us. And He says when the urge to consume comes calling, we're to let it have its way.
-- **Wieczorne powitanie:** Waiting 'til the last minute, aren't you? Coming to me for thread now, when the next season's about to roll in... *puff* ... Oh, I see. So this yearning of yours isn't some passing whim that just frays away with the change of the season—sure, I like that. All right, suppose I'll get wheeling then, huh?
-- **Rozmowa 1:** Hmm... A radiant color, still steeped in sunlight. Back in the day, I'd have had a hard time letting thread like that go... But you know, things change. Nowadays, I find myself looking past the thread's beauty, instead admiring the hides I'll sew with it.
-- **Rozmowa 2:** ... Let's say you'll just be spinning your wheels if there's no dye to work with. Best you stop by the Dyehouse for a bit. You'll have to take a number and get in the queue for the popular stuff... Ah, though you could get through a fair bit quicker if you don't rub that fella in the Dyehouse the wrong way... *Could*. Hah, and if you're a smoker, make sure to let the cigarette wait its turn outside.
-- **Rozmowa 3:** I've got... well, *this* for an arm, you see. Hard to do anything that needs a delicate touch when one side of you's built like this. But... see this? Attach a doodad here, another thingamajig there—and as far as useful goes... *puff* it can pull its weight, I suppose. Look, I can run the needle through this part and thread it with the other... And there you go. Usually takes at least three people to pull that off.
-- **Rozmowa po synchronizacji 1:** Get a good grip on that cocoon, wring it dry... and all kinds of desire will ooze and spill from it. Liquid desires that will draw out into a single fine thread... Twist it once, give it another turn... *puff* Hard not to reach for it when it's just there for the taking. Say, why don't we settle on a little deal? I take half for myself, and you buy the half that's left. Come on, it's a fair enough arrangement, isn't it? You get to leave with the thread you want instead of joining my spools yourself.
-- **Rozmowa po synchronizacji 2:** All that time at the wheel, and every last thread went to patch and cover someone else's back—because that was what the Voice of Fate wanted. *puff* And I'm following wherever the Voice leads, same as ever. This time, the Crimson Voice says that the thread I spin's gonna warm my own back, and I live to obey His instructions. Oh, but that shouldn't mean I'm... feathering my own nest.
-- **Bezczynność:** ... Getting bored? Why don't you light one up, then? My Skein Nest here's a smoking area.
-- **Synchronizacja:** Right, our wants have crossed threads, eh? And there's only one way... to align them. One desire must be swallowed to make room for the other.
-- **Wybór do składu:** So, got some thread you want spun?
-- **Wejście na etap:** I like to work without hindrance. Guess I'll have to get rid of these myself.
-- **Wybór w walce:** Hmm... Did you bring the dye you need?
-- **Rozpoczęcie ataku:** Bygone things of eld. That's all they are.
-- **Przełamanie wroga:** That's just the way it goes.
-- **Przełamanie:** The thread's all tangled up...!
-- **Pokonanie wroga:** My yearning was simply more honest than yours. No dressing it up.
-- **Własna śmierć:** Couldn't find... a spool for it...
-- **Udana próba:** Well, I had nice material to spin from.
-- **Nieudana próba:** Thread spun under hindrance—that's what this is. You can't expect any beautiful colors.
-- **Zwycięstwo:** With this... every last strand's been drawn. A bit less radiant after that business with those things of eld, but give it some decent hide to hold it together, and it'll serve nicely enough. *puff* What was that? Well, can't argue with that. These days, fine thread's no longer the be-all end-all like it used to be for me.
-- **Zwycięstwo EX CLEAR:** Now that's... almost making me covet it in earnest. Spun clear as a gemstone, a vivid crimson with a shine to match. *puff* Have you got a spool for it? No? Th-that's, uh... fine. Make it into a nice and round tangle of yarn. Round, all right? That's the most stable shape.
-- **Porażka:** No need to... make a big deal out of it. I suppose my yearning just didn't measure up. When one desire's greater, the other gets swallowed to make room. It's always been— ... Has it? My yearning... wasn't strong enough? Hundreds, *thousands* of seasons, each one layered into the next... and it still wasn't enough?!
+- **Pozyskanie Tożsamości:** Przyszedłeś po nić? Dobra, mów, czego chcesz. Jeśli kolory twojego pożądania i pragnienia są piękne… to może ci ją dam.
+- **Poranne powitanie:** No proszę, od początku sezonu taki zapał. Przy takim chceniu nie ma rady, musi wyjść dobra nić. No… opowiesz? Na szczęście czasu mam aż nadto.
+- **Popołudniowe powitanie:** A może na chwilę zatrzymać kołowrotek… uuch, głosu przeznaczenia już nie słychać, więc nie ma po co prząść bez przerwy… ach, zjesz coś ze mną? Nowo słyszany Szkarłatny Głos każe nie tłumić zrywu, by się najeść.
+- **Wieczorne powitanie:** Na pewno? Sezon prawie się kończy, a ty dopiero teraz chcesz wyciągać nić… Uff… rozumiem, to twoje pragnienie nie jest taką błahostką, co zmienia się z sezonu na sezon. Podoba mi się, może zakręcę kołowrotkiem.
+- **Rozmowa 1:** Hm… wciąż olśniewający kolor, nasiąknięty słońcem. Dawniej pewnie trochę bym chciał ją mieć… a teraz nie, bardziej niż piękna nić przyciąga mój wzrok skóra, którą się na niej przeszyje.
+- **Rozmowa 2:** …Bez barwników będzie kłopot. Może wstąpisz po drodze do farbiarni? Na te popularne numerki się ciągną, więc poczekasz długo… Ach, gdybyś tylko nie zdenerwował tamtego z farbiarni, może udałoby się sporo przyspieszyć… a może nie. Ha, jeśli palisz, to tam koniecznie odpuść.
+- **Rozmowa 3:** Ja… mam jedną rękę taką. Prawdę mówiąc, trudno mi nią robić coś delikatnego. Za to… poprzyczepiałem to i owo, więc jeśli chodzi o funkcję, uff… stała się całkiem przydatna. No, przeciągasz tędy igłę, łączysz ten kawałek tak i… no i jak? Zwykle do tego trzeba trzech.
+- **Rozmowa po synchronizacji 1:** Gdyby chwycić ten kokon i wycisnąć… wylałyby się wszelkie pragnienia. I te pragnienia zmieniłyby się w ciecz, a potem w jedno pasmo nici… skręcisz raz, skręcisz drugi… uff, trudno się powstrzymać. Skoro tak, to może potargujmy się? Biorę połowę, a połowę ty ode mnie kupujesz. No jak, to chyba lepsza propozycja niż zostać tu surowcem na nową nić?
+- **Rozmowa po synchronizacji 2:** Przez długi czas wszystko, co uprzędłem, było tylko nicią, którą inni mieli się zszywać i okrywać. Bo tego chciał Głos przeznaczenia.  Uff… i tak ruszam się tylko wedle woli głosu. Szkarłatny Głos każe mi teraz prząść nić, która okryje mnie, więc wiernie słucham. Nie żebym specjalnie… dbał o własny interes.
+- **Bezczynność:** …Jak się nudzisz, to zapal. U mnie w gnieździe wolno palić.
+- **Synchronizacja:** No, moje pragnienie starło się z twoim. Żeby zrobić z nich jedno… sposób jest chyba tylko jeden. Czyjeś pragnienie musi zostać pożarte.
+- **Wybór do składu:** No, chcesz prząść nić?
+- **Wejście na etap:** Nie lubię, jak mi ktoś przeszkadza w robocie. Więc sam to sprzątnę.
+- **Wybór w walce:** Hm… przyniosłeś barwnik?
+- **Rozpoczęcie ataku:** To tylko stare rzeczy.
+- **Przełamanie wroga:** Nic na to nie poradzę.
+- **Przełamanie:** Nić się splątała…!
+- **Pokonanie wroga:** Po prostu moje pragnienie było szczersze.
+- **Własna śmierć:** Nie znalazłem… na czym ją nawinąć…
+- **Udana próba:** Cóż, surowiec był dobry.
+- **Nieudana próba:** Tak wygląda nić, przy której ktoś przeszkadzał… barwa do niczego.
+- **Zwycięstwo:** I tak… wszystko wyciągnąłem. Użeranie się ze starymi rzeczami trochę odebrało jej blask, ale z wyborną skórą się przyda. Uff… cóż, nie mylisz się. Chyba i ja nie czepiam się już tak dobrej nici jak dawniej.
+- **Zwycięstwo EX CLEAR:** To… aż kusi. Wyciągnęła się lśniąca nić, przejrzysta jak klejnot i szkarłatna. Uff… no, masz na co ją nawinąć? Ach, nie masz? T-to… dobra. Weź ją splątaną. W kłąb. Tak będzie najstabilniejsza.
+- **Porażka:** To nic… takiego wielkiego. Widać moje pragnienie było na tyle słabe. Gdy jedna strona jest większa, druga zostaje pożarta, to oczywiste… …Nie, a może nie? Moje pragnienie… aż tak słabe? Pragnienie, na które nałożyły się setki, tysiące moich sezonów?!

@@ -91,10 +91,9 @@
       "en_sha256": "11c86b14fec53c1a92d625f8496d8e24310696782be3d8c435c27b9fdb0cb22e"
     },
     "dataList[id=960504].desc": {
-      "pl": "Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia wzorzec\n- wyłącza pasywkę Ucieczka w wymiar[TabExplain]\n- wyłącza pasywkę „Ucieczka z wymiaru, który uwięził”\n- jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności",
+      "pl": "Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia się wzorzec\n- Pasywka ‘Ucieczka w wymiar’[TabExplain] przestaje działać\n- Pasywka ‘Ucieczka z wymiaru, który uwięził’ przestaje działać\n- Jeśli oba ramiona nie są zniszczone, co kilka tur używa potężnej umiejętności",
       "kr_sha256": "5ac744d596c0e46ccedb1e7b7f10609c7c5d7fbee55a274fe8648a353dce3ff1",
-      "en_sha256": "997a8580b699914f1b33a3a3bf45327dd2f91f661436c35fc71835aaa0183175",
-      "origin": "ai"
+      "en_sha256": "997a8580b699914f1b33a3a3bf45327dd2f91f661436c35fc71835aaa0183175"
     },
     "dataList[id=960504].name": {
       "pl": "Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady",
@@ -672,10 +671,9 @@
       "en_sha256": "90750fb8cf15e330cd17981a072538dc2e5c2d9022eef42c7a2d082329652225"
     },
     "dataList[id=962501].desc": {
-      "pl": "Gdy ta jednostka zginie na koniec Umiejętności Tożsamości, ta Tożsamość odzyskuje 10 Poczytalności i zyskuje 2 [Agility] w następnej turze\n\nGdy ta jednostka zginie, w następnej turze nakłada 1 [ShardOfUmbrella] i 2 [Binding] na wszystkie części Błędnego Lisa",
+      "pl": "Jeśli ta jednostka ginie na zakończenie umiejętności Tożsamości, ta Tożsamość odzyskuje 10 pkt Poczytalności i zyskuje na następną turę: [Agility] 2\n\nPo śmierci tej jednostki nakłada na następną turę na wszystkie części Włóczęgi Lisa: [ShardOfUmbrella] 1, [Binding] 2",
       "kr_sha256": "c0d647362e62f875da1f57ddf0e321a329001b6477be6c005b7592e2fcc68b18",
-      "en_sha256": "fc456b28998806aef2141e81bc332a13d3874e932096d48a8eee90596d059282",
-      "origin": "ai"
+      "en_sha256": "fc456b28998806aef2141e81bc332a13d3874e932096d48a8eee90596d059282"
     },
     "dataList[id=962501].name": {
       "pl": "Porzucony stary parasol",

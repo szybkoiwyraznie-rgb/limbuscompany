@@ -1,5 +1,100 @@
 {
   "entries": {
+    "dataList[id=DrunkAwakeningHard].desc": {
+      "pl": "- Maks. wartość: 1\n- Dopóki ma ten efekt, moc końcowa umiejętności ataku +4\n- Po trafieniu monetą nakładającą moc Krwawienia nakłada dodatkowo 2 Krwawienia (maks. 10 na turę)\n- Jeśli ma Oddech, obrażenia krytyczne +50%\n- Znika na koniec tury",
+      "kr_sha256": "086c596854d918cf796ae2c4b3ff982864cf1bce6f67804956f275674b303a54",
+      "en_sha256": "4cdb8e4515c47852b108e23989d66216cabd05cb66fc4202cae46fc6b45bcd88"
+    },
+    "dataList[id=DrunkAwakeningHard].name": {
+      "pl": "Przebudzenie Umysłu",
+      "kr_sha256": "2a127431a3a4ef35610cd87b1ef9f3447553210ab99a9b3076f3e1d115577d46",
+      "en_sha256": "eb39eb3da1538cba724c36322f0917645203e66f29f9f7b11ef30b32ec72cf7c"
+    },
+    "dataList[id=DrunkDrifterHard_LowMorale].desc": {
+      "pl": "- Niskie morale\n- Otrzymywane obrażenia +10%, obrażenia zadawane kontrą +30%",
+      "kr_sha256": "62483d431a3068e686c4c4a8486c3679ec9ef1f355f36f702727f2c03e820783",
+      "en_sha256": "f542fe75fd0191804c3277756ee5ad4c29b545ff7c1510812efd47a8329a2ccf"
+    },
+    "dataList[id=DrunkDrifterHard_LowMorale].name": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni",
+      "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
+      "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca"
+    },
+    "dataList[id=DrunkDrifterHard_Panic].desc": {
+      "pl": "- Panika\n- Moc końcowa +1, otrzymywane obrażenia +20%, obrażenia zadawane kontrą +50%",
+      "kr_sha256": "81351962845e147d880c106b293f9d34ada2104430341618ef00e332196604f0",
+      "en_sha256": "dae6975ccbdfea28ce746d80fcaa8940ecac5cf5e22941c54a418d5930fdee5e"
+    },
+    "dataList[id=DrunkDrifterHard_Panic].name": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni",
+      "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
+      "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca"
+    },
+    "dataList[id=DrunkEmpty].desc": {
+      "pl": "- Maks. wartość: 1",
+      "kr_sha256": "56006332175831cde2ced0981f0cc1b1d3b1d7489538700d84c14d439cfa0535",
+      "en_sha256": "214c42a6399d5b4e974ea8d5bf8bcfcc60155a381cd57d7b08d6c50cc4365924"
+    },
+    "dataList[id=DrunkEmpty].name": {
+      "pl": "Bez Myśli",
+      "kr_sha256": "28965e6a37ecf788d67d96e8aae7be229abaed94cd54bfac0206cfb8ed22fe25",
+      "en_sha256": "996e66e4a1a26c811ec7acfbfe7e7224f071364167656cd4a173cdcd6dd15f49"
+    },
+    "dataList[id=DrunkIntoxication].desc": {
+      "pl": "- Maks. wartość: 1",
+      "kr_sha256": "56006332175831cde2ced0981f0cc1b1d3b1d7489538700d84c14d439cfa0535",
+      "en_sha256": "214c42a6399d5b4e974ea8d5bf8bcfcc60155a381cd57d7b08d6c50cc4365924"
+    },
+    "dataList[id=DrunkIntoxication].name": {
+      "pl": "Pijacka Chmura",
+      "kr_sha256": "dc2f75e8f9d59c4f7aaabcb357c38ba31faccca6f97d6fc3c529a7e4ced2cc6d",
+      "en_sha256": "d4d69b32a97023d9f05035dd4fec536a14a7ca978afa3a46b92ab9602e512b02"
+    },
+    "dataList[id=DrunkShieldTurn].desc": {
+      "pl": "Po określonej liczbie tur używa umiejętności ‘Pijackie oparcie’",
+      "kr_sha256": "ed60686e2c55c4c4c5b85c848ea208772a53cc4bfc07c4a6a0ede70a56f417e6",
+      "en_sha256": "8e6665d745b2228342fe81138ab1799676f5b287e103b9978f2742052a9ee706"
+    },
+    "dataList[id=DrunkShieldTurn].flavor": {
+      "pl": "Wyobraź sobie, że otula cię wiatr, który cię chroni. Wszystko, co przeżyto, i cała wyćwiczona sztuka walki stają się tym wiatrem i osłaniają cię.",
+      "kr_sha256": "277f80a694eb809e4d40992e6daadfb8418d4773258c5e81f7b8c0049875e5e9",
+      "en_sha256": "360d7a97fb384b05c650021a53ad5a0737877cdfc2f1f1b30f3f06a318c1be30"
+    },
+    "dataList[id=DrunkShieldTurn].name": {
+      "pl": "Chmura Strażnicza",
+      "kr_sha256": "aa57ad38537cc9447d7aef223eec2039eed163a164a5007c61a49d66480dbc45",
+      "en_sha256": "689f6e9c4909dec34c09d291aee4fb56c6f7d113db4a79c02fef2a8b81d91d8c"
+    },
+    "dataList[id=DrunkTeacher].desc": {
+      "pl": "- Na początku tury nakłada efekt Jak Nauczono, o wartości efektu Mistrz na sobie, na Grzeszników, którzy go nie mają",
+      "kr_sha256": "7487f82e9882e165e86d8e4355f48c5122288e2d82f28d27acca45f334750a02",
+      "en_sha256": "b99c12cd9c1d0030447fe023693f51ca537ab12abcecf1338d8c16611b91bf93"
+    },
+    "dataList[id=DrunkTeacher].flavor": {
+      "pl": "Gdyby nasze drogi przecięły się choć trochę wcześniej… nie, skoro spotkaliśmy się tu i teraz, dlatego właśnie można poznać taki smak trunku.",
+      "kr_sha256": "1b8fe2dcabf1bebb83efd41f9bab853db98652127656844d1e36115600a504a5",
+      "en_sha256": "32b5aca42ac855747fec6aaa334f6ecc69e18ee760b7089945ea9ee4ea62610e"
+    },
+    "dataList[id=DrunkTeacher].name": {
+      "pl": "Mistrz",
+      "kr_sha256": "6609d9a72a83a9d33d918bd29e7101870f1b2feee18fb3955548646c3df4d43f",
+      "en_sha256": "a6792aa325aa95948a5ce6c1277c96ebf0574a2746a5aaf387b996b5c854eee9"
+    },
+    "dataList[id=DrunkTeaching].desc": {
+      "pl": "- Maks. wartość: 4\n- Za każdy punkt wartości poziom ataku +2, obrażenia +10%\n- Po każdym zyskaniu tego efektu Poczytalność +10",
+      "kr_sha256": "681fa9e41864b7b6c90c911cf3f147e3cc7843640c0a80c58e88b3a3246e9653",
+      "en_sha256": "385a85b85b7549785dac15221611b0370e3db9030352f3d795db14a2c2fa4bc2"
+    },
+    "dataList[id=DrunkTeaching].flavor": {
+      "pl": "Dobra robota.",
+      "kr_sha256": "064652945686635d89a9a87eca557c63268c677e56a27056ecd35b022d3d5c26",
+      "en_sha256": "a4e70b52b37c66b16046a9e7424f378acde06601a5ecc762b4b7e60a83fd6128"
+    },
+    "dataList[id=DrunkTeaching].name": {
+      "pl": "Jak Nauczono",
+      "kr_sha256": "fc8634c331c767a1874fdc05759d4784d5ce1cdab70af735aaa373eb25e9230b",
+      "en_sha256": "2de1f0142f82b833c708e76f7426bb8fc8d3d9e9e16033f1a9500b20a89fb7c8"
+    },
     "dataList[id=FavorBuff5001AllyFirst].desc": {
       "pl": "- Gdy na starcie jest 4+ Tożsamości <color=#f8c200>należące do Środkowego Palca</color>, zyskuje po 2 wszystkie zasoby E.G.O\n- Ataki Tożsamości nakładające <color=#f8c200>Krwawienie lub specjalne Krwawienie</color> lub typu <color=#f8c200>Zazdrość</color>: obrażenia +30% (E.G.O: +100%)\n- Gdy na starcie walki jest <color=#f8c200>pełny rezonans</color>, 4 razy +1 zasób E.G.O najrzadszego typu",
       "kr_sha256": "fc6909ee9211fc5ce3c07d5f1cd6a6cbd97df69d1c7a9e3a81e7cb70344ab324",
@@ -206,6 +301,76 @@
       "en_sha256": "f8a1c9b1a526be2cbad587df49b53102109bde28cbb1d430f369e4d2cd98c873"
     },
     "dataList[id=FavorBuff5012HardTwo].name": {
+      "pl": "Trudy",
+      "kr_sha256": "2bff82607d4e1b26659e34edf73e8b92f5185ba37678fc51a4d9168c64aa3411",
+      "en_sha256": "0eccedd7d949c787bdef5a46b801853094ddc76dd890b5b859d1adc37f6c2cb9"
+    },
+    "dataList[id=FavorBuff5021AllyOneForUI].desc": {
+      "pl": "- Obrażenia podstawowych umiejętności Tożsamości, które dają <color=#f8c200>Oddech</color> lub są typu <color=#f8c200>Pycha</color>, +30% (także kontry)\n- Po użyciu umiejętności typu <color=#f8c200>Pycha</color> <color=#f8c200>zyskuje moc Oddechu równą jej randze i licznik Oddechu +2</color> (2 razy na turę)",
+      "kr_sha256": "e83a3c5873e862fbcfd1de2abb4677278701fd4fb15a740749e525ade38073f2",
+      "en_sha256": "114a566c74a2ce89cc1a4e32eb746b0b1a152c23a7b3b6753f1cbed8a065d02c"
+    },
+    "dataList[id=FavorBuff5021AllyOneForUI].name": {
+      "pl": "Odbicie [Bez Dźwięku]",
+      "kr_sha256": "e614d4960d8c7079331849090efc5b66dd7f87074c043666db47b4588951de81",
+      "en_sha256": "d4fbb64e852a2825f6a6afb722844093c21e2d8d254e760a608138b060b76096"
+    },
+    "dataList[id=FavorBuff5021AllyOne].desc": {
+      "pl": "- Obrażenia podstawowych umiejętności Tożsamości, które dają Oddech lub są typu Pycha, +30% (także kontry)\n- Po użyciu umiejętności typu Pycha zyskuje moc Oddechu równą randze tej umiejętności i licznik Oddechu +2 (2 razy na turę)",
+      "kr_sha256": "7d54c4da6ba8a3209412812db3518e2556457d80ad7bed4d9c0364fcba355377",
+      "en_sha256": "d1146eef4d61ff852c126d795c94fdc6a0b2e155b06f038d48bde264aab96aa2"
+    },
+    "dataList[id=FavorBuff5021AllyOne].name": {
+      "pl": "Odbicie [Bez Dźwięku]",
+      "kr_sha256": "e614d4960d8c7079331849090efc5b66dd7f87074c043666db47b4588951de81",
+      "en_sha256": "d4fbb64e852a2825f6a6afb722844093c21e2d8d254e760a608138b060b76096"
+    },
+    "dataList[id=FavorBuff5021AllyTwoForUI].desc": {
+      "pl": "- Obrażenia podstawowych umiejętności Tożsamości, które nakładają <color=#f8c200>Rozerwanie lub specjalne Rozerwanie</color> albo są typu <color=#f8c200>Obżarstwo</color>, +30% (także kontry)\n- Jeśli po umiejętności ataku Tożsamości licznik Rozerwania wroga jest poniżej 3, <color=#f8c200>licznik Rozerwania +3</color> (2 razy na turę)\n- Tożsamości <color=#f8c200><H Corp.></color> zadają obrażenia +15% i obrażenia krytyczne +15%",
+      "kr_sha256": "ebd6b8724cef72497242313a4f5b975bb8123fe530f3279c2e1a0151308d793d",
+      "en_sha256": "1ac9aa280f4130ae898432fe0101c0efb7254d6fa7ec1ee174e6caec17606e56"
+    },
+    "dataList[id=FavorBuff5021AllyTwoForUI].name": {
+      "pl": "Odbicie [Bez Kształtu]",
+      "kr_sha256": "bda9fd56f89f067aa8bdd15f00a8fde65f23b2497d5425e5c85cbdec17b38d5d",
+      "en_sha256": "72a8f5e3c1ebd568bd626e0629374af044d74f654684d665c3fe927f37f2dc8e"
+    },
+    "dataList[id=FavorBuff5021AllyTwo].desc": {
+      "pl": "- Obrażenia podstawowych umiejętności Tożsamości, które nakładają Rozerwanie lub specjalne Rozerwanie albo są typu Obżarstwo, +30% (także kontry)\n- Jeśli po umiejętności ataku Tożsamości licznik Rozerwania wroga jest poniżej 3, rośnie o 3 (2 razy na turę)\n- Tożsamości <H Corp.> zadają obrażenia +15% i obrażenia krytyczne +15%",
+      "kr_sha256": "d3a600a068cbbe1a91a461209e401f0e05d08fbfd42473cf2e96c6865b137d3c",
+      "en_sha256": "7dc4c423bcee7616cc248f86d5cd34cf64034242c0a6ffcc2444d8f27f87fce1"
+    },
+    "dataList[id=FavorBuff5021AllyTwo].name": {
+      "pl": "Odbicie [Bez Kształtu]",
+      "kr_sha256": "bda9fd56f89f067aa8bdd15f00a8fde65f23b2497d5425e5c85cbdec17b38d5d",
+      "en_sha256": "72a8f5e3c1ebd568bd626e0629374af044d74f654684d665c3fe927f37f2dc8e"
+    },
+    "dataList[id=FavorBuff5021HardForUI].desc": {
+      "pl": "- <color=#ff0000>Maks. HP</color> +25%\n- [Efekt tylko w 1. fazie]\n- Nakładana <color=#ff0000>moc i licznik Krwawienia oraz Rozerwania</color> +1\n- [Efekt tylko w 2. fazie]\n- Nakładana <color=#ff0000>moc i licznik Krwawienia</color> +1\n· Na początku tury zyskuje <color=#ff0000>Oddech (moc 5, licznik 3)</color>\n· Umiejętność ‘Pijackie oparcie’ daje <color=#ff0000>Tarczę większą o 300</color>",
+      "kr_sha256": "8253bb1b613461486d55bb245fc156d3fe6efca3557801d88204b536275f1afc",
+      "en_sha256": "c46f4e7fd63af39bccf5c42574590cf8d9cb48404da73acd54d946d30e5761a0"
+    },
+    "dataList[id=FavorBuff5021HardForUI].name": {
+      "pl": "Trudy",
+      "kr_sha256": "2bff82607d4e1b26659e34edf73e8b92f5185ba37678fc51a4d9168c64aa3411",
+      "en_sha256": "0eccedd7d949c787bdef5a46b801853094ddc76dd890b5b859d1adc37f6c2cb9"
+    },
+    "dataList[id=FavorBuff5021HardTwo].desc": {
+      "pl": "- Maks. HP +25%\n- Nakładana moc i licznik Krwawienia +1\n- [Efekt tylko w 2. fazie]\n· Na początku tury zyskuje Oddech (moc 5, licznik 3)\n· Tarcza z umiejętności ‘Pijackie oparcie’ większa o 300",
+      "kr_sha256": "f676c6bec8fb3e4282507aca48dc8dcda6d693f37af378fde0dc20eaf64abd26",
+      "en_sha256": "c7e0706b588b2fce07a89998b644e53bfd3f707305275f2806e757ff07ede263"
+    },
+    "dataList[id=FavorBuff5021HardTwo].name": {
+      "pl": "Trudy",
+      "kr_sha256": "2bff82607d4e1b26659e34edf73e8b92f5185ba37678fc51a4d9168c64aa3411",
+      "en_sha256": "0eccedd7d949c787bdef5a46b801853094ddc76dd890b5b859d1adc37f6c2cb9"
+    },
+    "dataList[id=FavorBuff5021Hard].desc": {
+      "pl": "- Maks. HP +25%\n- Nakładana moc i licznik Krwawienia oraz Rozerwania +1",
+      "kr_sha256": "e923cd2902c69f48150a440deeff3473085e74918b2320610dec4e6f12a67cce",
+      "en_sha256": "724255574930be8dc23a00e7175de259a25d92ba8e9ab7b357440928fcc645d1"
+    },
+    "dataList[id=FavorBuff5021Hard].name": {
       "pl": "Trudy",
       "kr_sha256": "2bff82607d4e1b26659e34edf73e8b92f5185ba37678fc51a4d9168c64aa3411",
       "en_sha256": "0eccedd7d949c787bdef5a46b801853094ddc76dd890b5b859d1adc37f6c2cb9"
@@ -459,6 +624,16 @@
       "pl": "Tatuaż Zemsty",
       "kr_sha256": "a86de75e65c09cf73584bfdaa0dfe4e3c41f30723938005bd9727618c768b733",
       "en_sha256": "bad13faac5d5aa3789b60b854659b1b6f7b4256bf2df7ceaa2b03dbe92f8863e"
+    },
+    "dataList[id=VulnerableShieldChun].desc": {
+      "pl": "- Jeśli ma Tarczę, otrzymuje większe obrażenia\n- Znika na koniec tury",
+      "kr_sha256": "9329cf3a771a4e62ea749435e539566869d494552ccb4fd7a345c76cc6d44681",
+      "en_sha256": "f4ba9a43640d50802f7d94f3f49786440472dc753798fdb2d90f2b2eedc1b713"
+    },
+    "dataList[id=VulnerableShieldChun].name": {
+      "pl": "Chmura Strażnicza - Wiosna",
+      "kr_sha256": "798166a56d35528cade05a85e6c59dafa5a7fef7c9853980c117f64a2f13a879",
+      "en_sha256": "e588af099a56d3ab72617bd284e7ee8a6e3f8907e2b43c42dba3f7aef5784912"
     }
   }
 }

@@ -16,4 +16,4 @@ Format dialogów jak w Czytance fabuły (Cantos).
 | 9 | Rodion | 16 | 1332 | 0 | [09_rodion_PL.md](09_rodion_PL.md) |
 | 10 | Sinclair | 17 | 972 | 0 | [10_sinclair_PL.md](10_sinclair_PL.md) |
 | 11 | Outis | 15 | 983 | 0 | [11_outis_PL.md](11_outis_PL.md) |
-| 12 | Gregor | 16 | 1150 | 1 | [12_gregor_PL.md](12_gregor_PL.md) |
+| 12 | Gregor | 16 | 1150 | 0 | [12_gregor_PL.md](12_gregor_PL.md) |

@@ -288,14 +288,12 @@
     "dataList[id=chapter_n_9128].chapter": {
       "pl": "Canto X",
       "kr_sha256": "e6760f2b2d15a9bd35ff755b7caafe34c9fc36f4a76af5d30fc9cb226382f9ff",
-      "en_sha256": "60ad51a3d5f4ec428c18b4fd8d980574dd47d0e1de514cb0ba77ac304f8c8b97",
-      "origin": "ai"
+      "en_sha256": "60ad51a3d5f4ec428c18b4fd8d980574dd47d0e1de514cb0ba77ac304f8c8b97"
     },
     "dataList[id=chapter_n_9128].chaptertitle": {
       "pl": "Obserwowany",
       "kr_sha256": "c0094939f0969989a8a4d4dd8b31c8cd981f8649b6def1fa056c87139008c04a",
-      "en_sha256": "a80f41906f3970e18ed3ee75700112b2ad0ad8d66314d4d137384ab462c014d0",
-      "origin": "ai"
+      "en_sha256": "a80f41906f3970e18ed3ee75700112b2ad0ad8d66314d4d137384ab462c014d0"
     },
     "dataList[id=chapter_n_9128].company": {
       "pl": "N Corp.",

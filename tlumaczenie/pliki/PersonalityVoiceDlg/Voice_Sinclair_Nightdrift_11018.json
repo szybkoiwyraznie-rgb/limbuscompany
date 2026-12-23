@@ -1,0 +1,244 @@
+{
+  "entries": {
+    "dataList[id=battle_break_11018_1].desc": {
+      "pl": "Przełamanie",
+      "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_11018_1].dlg": {
+      "pl": "Ojej… Okaż trochę szacunku starszym.",
+      "kr_sha256": "3e44c9891480452d51850f7984340dc04aac32582b9b5b2ceb443ce656cfdbfe",
+      "en_sha256": "baa150154b15fde6c2b4f3e985b28a2d95f7eabacda9816b0d867fcab699d334"
+    },
+    "dataList[id=battle_clear_11018_1].desc": {
+      "pl": "Zwycięstwo",
+      "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_11018_1].dlg": {
+      "pl": "Jestem tylko pustym starcem, którego niesie silny wiatr. Z wielmożami, którzy po swojemu wykręcają wiatry, nie łączą mnie nawet marne związki.\nZapomnij więc o tym biednym wyrobniku, który żyje z dnia na dzień.",
+      "kr_sha256": "be363d28b354c3c5425252f04847b26914880f375d907089bef313779094713e",
+      "en_sha256": "99d7339a3e199c0a3e609b6a20c0e478c44f0d5e2275a388da7d70aea12834ee"
+    },
+    "dataList[id=battle_clear_ex_11018_1].desc": {
+      "pl": "Zwycięstwo EX CLEAR",
+      "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_11018_1].dlg": {
+      "pl": "Umysł wyprzedza ciało, więc zamiar przejrzystszy niż szklana kulka… a w czubek ostrza nie chcesz wmieszać pozoru i prawdy, więc nie różni się od tępego patyka.\nPuhh… Żółtodziobie. Cóż ty chciałeś przeciąć taką pustą sztuką?",
+      "kr_sha256": "8753ef3dda1e6befb353b78e66c369b03917b375220880da16d63b20f11642a9",
+      "en_sha256": "d303261a5d86129dd5e5d64146877a0aed3024ee3f2185f338953d0e29065512"
+    },
+    "dataList[id=battle_dead_11018_1].desc": {
+      "pl": "Własna śmierć",
+      "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_11018_1].dlg": {
+      "pl": "Wreszcie… można się położyć…",
+      "kr_sha256": "9e51ab6ea831d60f50058d6453b5f43e6ae77a695679951af4e85806084f11d6",
+      "en_sha256": "4bbee662377013a769d5036ef591cd4db56c8897a77765a7b75f4ac7a3a8f998"
+    },
+    "dataList[id=battle_defeat_11018_1].desc": {
+      "pl": "Porażka",
+      "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_11018_1].dlg": {
+      "pl": "Marne życie, z którego nic nie wyłowiłem i po którym nic nie zostawiłem. Choć nędznie, przeżyłem swoje… więc i takie odejście to porządek rzeczy… czyż nie…",
+      "kr_sha256": "f4dfa88d4d2626e6e56dc74685d7042d4080774ac9d742885d986dd499550cfe",
+      "en_sha256": "b20b099761fa45cd858cb71322c71d121951924e51c7c67db778a7b6f2f45ecf"
+    },
+    "dataList[id=battle_endcommand_11018_1].desc": {
+      "pl": "Rozpoczęcie ataku",
+      "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_11018_1].dlg": {
+      "pl": "Z kubkiem mętnego wina czegóż się bać?",
+      "kr_sha256": "d422d0d2b0686f79e70baa7f1f5b29c796e46505b37bb587ac42983032c12149",
+      "en_sha256": "33023ddb0672cb186f3ec3b1129e0f930d5cba9177e25a4c67c2a2d96ba3d12f"
+    },
+    "dataList[id=battle_enemy_break_11018_1].desc": {
+      "pl": "Przełamanie wroga",
+      "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_11018_1].dlg": {
+      "pl": "Odsłoniłeś się na całego.",
+      "kr_sha256": "cd41a840f7815553a7be12234acc8bedef4fe2a7563735ab11d0d7cc5159b95b",
+      "en_sha256": "1c5c11b09907eaf44daf4b13ad18c8a5877737453ecd24600145af7c210948a1"
+    },
+    "dataList[id=battle_kill_11018_1].desc": {
+      "pl": "Pokonanie wroga",
+      "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_11018_1].dlg": {
+      "pl": "Bywaj.",
+      "kr_sha256": "c691703884eebf1f583831f16c1a970afbdb414849cf16269a194d8802c9a6d7",
+      "en_sha256": "e6555c0b5bc8529ab516b68d91e0ef76afe19e8c5ec9d4e154e13603abf9b72f"
+    },
+    "dataList[id=battle_select_11018_1].desc": {
+      "pl": "Wybór w walce",
+      "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_11018_1].dlg": {
+      "pl": "Im większy niepokój, tym mniej patrz na innych, a bardziej zajrzyj w siebie.",
+      "kr_sha256": "cfdf1721a1930d7ce9fa04edcba9a33b10e3857ba71dbc3d52d8e94fda49f4ec",
+      "en_sha256": "308ee1e61ce0d9bb53aa6e78d273d64cbc1db2e91980db2ebdfc2ba060cd8c32"
+    },
+    "dataList[id=battleentry_11018_1].desc": {
+      "pl": "Wejście na etap",
+      "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_11018_1].dlg": {
+      "pl": "Wy róbcie swoje. Ja zrobię swoje.",
+      "kr_sha256": "4abdaaa10fd24d6d1ab9942bb1933b1fbaf81d17a2edc39cd2e51a7c5c7a4c11",
+      "en_sha256": "69d082c4427cf46f19a6be1620bfcc10c91351655c5e07590e42dd89eaa7bb7e"
+    },
+    "dataList[id=choice_fail_n_11018_1].desc": {
+      "pl": "Nieudana próba",
+      "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
+      "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
+    },
+    "dataList[id=choice_fail_n_11018_1].dlg": {
+      "pl": "Ale się nadąsałeś. A co mówiłem? Przesadna chciwość psuje robotę.",
+      "kr_sha256": "39a3a9c6e19f22a462ee25dd085bfd468c29cbdd80d17265fa6ef617b39b2719",
+      "en_sha256": "1d1493aa785886535f8a24dc7deeb6ce4fb0e7ae4942fdf627e0ce2cbf8399ce"
+    },
+    "dataList[id=choice_success_p_11018_2].desc": {
+      "pl": "Udana próba",
+      "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
+      "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_11018_2].dlg": {
+      "pl": "Opróżnij umysł, a wszystko idzie tak łatwo.",
+      "kr_sha256": "0e00cff9f27c84f0511d72ff2d2bace21414ab8963c737db2fb726155455c5a8",
+      "en_sha256": "c6aa128004fc2a6558ce1c7ff2a5779c1e75be7fd6500d07cb0a89d275771c01"
+    },
+    "dataList[id=formation_11018_1].desc": {
+      "pl": "Wybór do składu",
+      "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_11018_1].dlg": {
+      "pl": "Spłać tylko mój rachunek w karczmie. A jak jeszcze dorzucisz na wino, będzie jak najlepiej.",
+      "kr_sha256": "467244da3f223531edef9e5c6fd37a22af500b2c0af2e31231e1ee9cec133c74",
+      "en_sha256": "0e2f7b4928ca403533d572d83149a779f1651a9e7004349e236231141b6ba505"
+    },
+    "dataList[id=gacksung_11018_1].desc": {
+      "pl": "Synchronizacja",
+      "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
+      "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_11018_1].dlg": {
+      "pl": "Zjawia się z butelką w dłoni i znika w mroku nocy… Ludzie nazwali go Nocnym Wędrowcem Pijanej Dłoni.",
+      "kr_sha256": "fdbdc19da84931f97cb7d0103ba644989fc950404d4cdde8b722d3116d8dc79d",
+      "en_sha256": "62a3047cbb6cd9d990e30be7ea701baff15aec37d33fde8fbf4f1edaa5096af2"
+    },
+    "dataList[id=get_11018_1].desc": {
+      "pl": "Pozyskanie Tożsamości",
+      "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
+      "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
+    },
+    "dataList[id=get_11018_1].dlg": {
+      "pl": "Nie patrz tak krzywo. Czyż tylko ten stary obdartus przyszedł na ucztę wyżebrać łyczek?",
+      "kr_sha256": "1b3dcb25c806fb8e7836145003bc99e608b49edbf558f08fa3e0840206923ecd",
+      "en_sha256": "d42dd4d93625477a0e008336f5c8a14c4d81fda2437ad1691a790a653e2d2929"
+    },
+    "dataList[id=lobby_morning_11018_1].desc": {
+      "pl": "Poranne powitanie",
+      "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_11018_1].dlg": {
+      "pl": "Ejże. Zanim wyrzucisz nieproszonego gościa, może spojrzysz, co trzymam w ręku? Puha… Cenne trujące ziele od rodu Shi. Starczy na mój rachunek w karczmie.\nJak się rozliczymy, postaw mi stół z winem. Całą noc harowałem dla bezwzględnego pracodawcy, aż mnie łamie w kościach.",
+      "kr_sha256": "cb1a1804296986b61660c9ed969aa8697b65891d1f41f32139007f6cb39dd9fa",
+      "en_sha256": "a81896b5cce1737a50d1ebfbcd1e0c46cefcd059bf1dc44b64903baca89d378a"
+    },
+    "dataList[id=lobby_night_11018_1].desc": {
+      "pl": "Wieczorne powitanie",
+      "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_11018_1].dlg": {
+      "pl": "Pijaka nigdy nie widziałeś? Nie gderaj na darmo, tylko idź swoją drogą.\nI tak przykro, że trzeba w nocy iść do roboty, to choć wina trzeba się nażłopać, żeby ulżyło.",
+      "kr_sha256": "e3230eb33a04009a86f0c9751cdacbf0eaf0d0efee222375d2fc425cef66f125",
+      "en_sha256": "acad0d53704e560c8a7b40031df45d6d67982664a7881e067a9e7abc59b5f2ef"
+    },
+    "dataList[id=lobby_noon_11018_1].desc": {
+      "pl": "Popołudniowe powitanie",
+      "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_11018_1].dlg": {
+      "pl": "Nie śmiejcie się, że od białego dnia tarzam się po ziemi bez czucia. Pijany czy trzeźwy, Hongyuan i tak oszalało, czyż nie?\nHhahah. Skoro tak oszalało, to i chwała Hongyuan długo nie pociągnie. Wkrótce skończy jak ten pijak.",
+      "kr_sha256": "2acdf2ebe016ea8ff0e146ea4315c39a5ae1c15aa76ad7059eb834d6c2f1b115",
+      "en_sha256": "5ecdcfd6c1586a541bfed6d42ae5da931d08293742f242c05c6f7b2ce6d0e413"
+    },
+    "dataList[id=neglect_11018_1].desc": {
+      "pl": "Bezczynność",
+      "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_11018_1].dlg": {
+      "pl": "Że wyglądam młodo jak na swoje lata? Hhah! Takie rzeczy mów młodzikom z głową w obłokach… czemu rzucasz staremu takie niedorzeczne żarty?",
+      "kr_sha256": "6bf6c89472b8bc2e6a12add4fb0c5617755f37f20aff85837fda10650250f31c",
+      "en_sha256": "6251de32c2d76a983fb43690ec8c7de80ade2e6cbdc1a0be4f614bdf8bb2fac3"
+    },
+    "dataList[id=smalltalk_11018_1].desc": {
+      "pl": "Rozmowa 1",
+      "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_11018_1].dlg": {
+      "pl": "Dziesięć Ostrzy Wschodu, powiadasz. W tamtych czasach całym moim życiem było to, kogo i co ciąłem mieczem.\n…Głupi byłem. Goniłem za tym, co miałem przed oczami, i nie ochroniłem tego, co trzeba było chronić, nie zostawiłem tego, co trzeba było zostawić… Gdyby byle przechodzień pokazał mnie palcem i nazwał skończonym durniem, nie miałbym nic na swoją obronę.",
+      "kr_sha256": "25957151c45ba7344fc6d0447b12d7bd1f722d8b039aa635c3790ab340b1283c",
+      "en_sha256": "e8aef3009725dd30f33dc9ec3e10ea70c8563c0899d9a178944bfb990d4cd5a9"
+    },
+    "dataList[id=smalltalk_11018_2].desc": {
+      "pl": "Rozmowa 2",
+      "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_11018_2].dlg": {
+      "pl": "Znowu… pada deszcz ludzi. Truciznę i złość w sercu, jak kły, których nie wolno pokazać, wymiotłem do cna, a mimo to czemu ten żal, choć wylewam go i wylewam, wciąż napływa?",
+      "kr_sha256": "082391ba6adf87df4b316200751006f6caab07df5c7ca7556e60eec09699bbd2",
+      "en_sha256": "0bb56ad99e4846a8e1f7178f08b66ed71832504a800fcbd92f5d8da5f960026c"
+    },
+    "dataList[id=smalltalk_11018_3].desc": {
+      "pl": "Rozmowa 3",
+      "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_11018_3].dlg": {
+      "pl": "Prawdziwa tajna technika z natury nie trafia na języki prostaczków. Czemu każdemu ruchowi ręki, każdemu ruchowi nogi nadajecie takie górnolotne nazwy… nie pojmuję.\nMoje kroki to tylko ślady włóczęgi, który snuje się bez celu, pijany winem i snem.",
+      "kr_sha256": "adcb619c3e5b75d919aa59ea2bcf3a66b5ec018d54c50d4924029d80f6b857f4",
+      "en_sha256": "eef9d3d2944146e13822558ae3c0b240cd2bbb93d4b226b85eb742de513ff640"
+    },
+    "dataList[id=smalltalk_11018_4].desc": {
+      "pl": "Rozmowa po synchronizacji 1",
+      "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
+      "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
+    },
+    "dataList[id=smalltalk_11018_4].dlg": {
+      "pl": "Na co komu rozbić skorupę? Podniesiesz głowę, a nie ma nieba za dach, jest tylko jakiś dach udający niebo, tu, w Hongyuan…\nKhh… Wszystko, co jest, to łyk wina wypity na leżąco.",
+      "kr_sha256": "b4c71c78ca6b75ef2cd7d62dfcb5478d23d999e6718ece14d5249a7851094819",
+      "en_sha256": "954c608002b76d87b6ec5139fa2a41e2d03c8cb47719163ba192d97c37195d16"
+    },
+    "dataList[id=smalltalk_11018_5].desc": {
+      "pl": "Rozmowa po synchronizacji 2",
+      "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
+      "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_11018_5].dlg": {
+      "pl": "Gdy znika dźwięk, prostak pada przy pierwszym ruchu… gdy znika forma, nikt nie śmie stanąć twarzą w twarz.\nNic wielkiego, ot, sztuczka. A dzisiejsza młodzież nie myśli, jak technikę opanować, tylko jak jej użyć… dzięki temu ten stary wciąż jakoś zarabia na chleb.",
+      "kr_sha256": "3dd4013b7b0685602895caeba1311d62a3172b1586c0419cc081be7151c6933b",
+      "en_sha256": "3d820552e81214a96c532c221982bbda416cdecb8a8483a049879e933d3798ab"
+    }
+  }
+}

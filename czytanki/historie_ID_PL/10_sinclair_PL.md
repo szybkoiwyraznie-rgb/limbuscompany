@@ -965,65 +965,65 @@ Oby każdy z was znalazł tu swoją księgę.
 
 ## P11018 — Nocny Wędrowiec Pijanej Dłoni
 
-**Sinclair** (*Nocny Wędrowiec Pijanej Dłoni*): First the Xue comes calling, and now the Shi.
-**Sinclair:** Phoo-ie. You fellows really do have your hands full, running all over just to put one fledgling Hierarch in the ground.
-Used to be you couldn't walk two steps without hearing all those big names, sure to be the next Hierarch. And where are all those fine candidates now? Nowhere. Some green young thing who'd all but fallen into the seat has the title now.
-I can see why that stuck in the throats of the four great houses of Hongyuan. Well, they had it coming, I say.
-They'd put together the whole Hierarch contest business themselves. If some whippersnapper could slip through the numerous holes in their own game, who's to blame?
-**Sinclair:** You've troubled yourself for nothing. This old fart doesn't take jobs on Restructuring Days.
-**???** (*Ród Shi*): Am I to understand you're refusing our offer?
-**Sinclair:** Rain gets into these old bones. Makes it awfully hard to feel like doing anything, eh?
-**???:** ... The rain let up quite a while ago.
-**Sinclair:** Funny. I'd swear I could still hear the drops falling. Down comes one, down comes another. Each drop with a heavy thud!
-**???:** .......
-**Sinclair:** I don't believe today's your day, friend. Come and try me again tomorrow.
-**???:** I'll leave what I've brought here. We'll be sending Heishous instead should you refuse it.
-**Sinclair:** Hah! Suit yourself.
-Hongyuan then, Hongyuan now. Much the same place.
-Oh, I've seen things happen. The downfall of an entire house, lowly nobodies catching hold of the right robetails and rising higher than anyone would've expected...
-All of it is but inconsequential spectacle at the grand feast of Hongyuan, the four great houses its only revelers. The rest are mere jesters, there to entertain the true masters of the land.
-And when all was said and done, Hongyuan was just as it had been.
-**Sinclair:** Hm. They mean to make a teacher of me, and this is my tome? What's a master to do for the student with this measly scrap of paper?
-A tidy sum of silver in a pouch, and beside it, a sheet of paper neatly folded into a sachet.
-On the face of it, the job was to take the Hierarch on as a pupil. Again, only on the face of it.
-But I know the good folk of Daguanyuan better than that. They'd never have dragged themselves out to this miserable, lowly place for so small a favor.
-**Sinclair:** Nothing on the nose at all... Ah. That would be the wolfsbane.
-**Sinclair:** Play at teaching her for a while, and poison her sometime along the way. That about the size of it? Phoo-ie...
-**Sinclair:** A false sky, yes. Still, I've spent many a pleasant cup in its company.
-**Sinclair:** Only, when it rains people like this, I find I'd rather look anywhere but up.
-I've drunk my heart empty of everything it held. Yet every Restructuring Day, regret and remorse find their way back in and fill it to the brim.
-Eyes down or eyes up, I could never get the sight of her out of them. My daughter, my little girl... falling.
-It's a vision of hell burned into my eyes, a nightmarish hallucination I can't even look away from. I'd drink my way out of it if I could, but the wine catches in my throat and won't go down.
-And when the drink wears off, back comes the parched memory of those days, dry and bitter as the taste of a hangover in the mouth.
-A sword ought to be cutting something. That's what I thought, once upon a time.
-To spare a life or end it... I thought it all came down to cutting. That was, to me, the very foundation of the way of the blade. And so, whatever came before my eyes, I cut down.
-Keep at a blade fiend's life long enough, and you make a name for yourself. Somewhere along the way, mine made one of the ten fools of the East who supposedly knew their way around a sword better than others.
-My sword was the work of one of the finest artisans ever to hang a Workshop sign. I came into a great deal of money and a good stretch of rooms besides, all courtesy of the Syndicate I worked for.
-And...
-**Sinclair:** ... much good all that fame did me against a Wing, eh?
-The four great houses were falling over each other to expand their holdings. And with their less-than-straight dealings, some of my rooms—the ones the Syndicate had awarded me—were sold into their hands.
-Not a word of notice, not a whisper... Then came the Restructuring Day. Off those rooms sped toward Daguanyuan, so very high above us...
-... and my little girl, who must've had no idea what was happening to her, fell to her death on the ground below.
-**Sinclair:** ... Not much for company here.
-**Sinclair:** I wonder if a man with a pupil to teach could find the wine going down a little less bitter.
-**???** (*Głowa rodu Hongyuan*): You... Why would you...
-**Sinclair:** Heh heh. Here's a thing I never thought I'd see at my age. A fine day like this calls for an old man to be well and truly plastered, and yet...
-**Sinclair:** ... here I am, stone sober and watching this pupil of mine crying.
-Must have been some good wine. I'd emptied gourd after gourd of it, yet the edge of things haven't blurred in the slightest. My vision remains crisp and clear.
-There she stands before me, that brat of a Hierarch, eyes full of angry tears, knowing she has lost yet another sparring session. And right then, I see the filthy snakes gathering in the shadows. They seem to have taken stock of things—that now was the moment to wrap up their mission.
-I'd wished for a little company, some liveliness. But who'd have thought I could be so boisterous in my carousing?
-**???:** I-I'm not crying! This is just...
-**Sinclair:** And here I was thinking it was still winter.
-**Sinclair:** All these snakes stirring, though... Well, spring must have found us after all.
-**???:** ... Are these Heishous all here to kill me?
-**Sinclair:** Here they find a plucky little Hierarch without her attendant or her Heishous at her side. Can't see the snakes wanting to let a chance like that slip by.
-**???:** Khh...!
-But since I've sobered up, might as well swing what I've got in my hand for the sake of spring's arrival.
-And so I shove the bumbling whippersnapper away, far enough to send her a good way off.
-**Sinclair:** Pupil of mine.
-**Sinclair:** Have you put what I have taught you in mind?
-**Sinclair:** Go. Make your escape, and leave neither sound nor form for beasts to follow.
-**Sinclair:** As for these snakes... This old man will see to them.
+**Sinclair** (*Nocny Wędrowiec Pijanej Dłoni*): Po rodzie Xue przychodzi kolej na ród Shi, co?
+**Sinclair:** Kheh… Żeby zabić jedną młodą głowę rodu, aż tyle się namęczyć.
+Tych, których ludzie na wyścigi typowali na głowę rodu, ani widu, ani słychu… a głową rodu został żółtodziób, który usiadł na tym stołku jakoś tak, ni stąd, ni zowąd.
+Dla czterech wielkich rodów to rzecz nie do pojęcia, ale cóż poradzić?
+Przecież to oni sami urządzili wybór głowy rodu tak niedbale.
+**Sinclair:** Wracajcie. W Dzień Przebudowy zleceń nie biorę.
+**???** (*Ród Shi*): Odrzuca pan propozycję?
+**Sinclair:** Jak pada, to łamie mnie w kościach, i jakoś nic mi się nie chce, ot co.
+**???:** …Deszcz dawno przestał padać.
+**Sinclair:** To nie wiem, co to za krople tak dudnią.
+**???:** …
+**Sinclair:** Dziś chyba nie mój dzień, wróćcie jutro.
+**???:** Zostawię przesyłkę. Jeśli pan jej nie przyjmie, poślemy osobno Heishou.
+**Sinclair:** Hha. Róbcie, jak chcecie.
+Hongyuan jak było, tak jest.
+Widziałem, jak cały ród znika z powierzchni ziemi, widziałem, jak prostak chwyta się sznurka i wspina wysoko…
+ale i to tylko część biesiady, którą cztery wielkie rody urządzają w swojej garści.
+Hongyuan koniec końców nic a nic się nie zmieniło.
+**Sinclair:** Każą mi się bawić w nauczyciela, a zamiast choćby podsunąć księgi, zostawiają ten świstek papieru?
+Srebra, że starczyłoby na niezły pęk, i starannie złożona kartka.
+Zlecenie, żebym jako gościnny wykładowca uczył głowę rodu, to tylko pozór.
+Czyż te skąpiradła z Daguanyuan fatygowałyby się do tej nędznej nory, żeby prosić o coś takiego?
+**Sinclair:** Nic nie pachnie, czyli tojad.
+**Sinclair:** Mam uczyć byle jak, a potem otruć, co? Puha…
+**Sinclair:** Choć to fałszywe niebo, za kompana do kielicha było całkiem dobre.
+**Sinclair:** Ale w dzień, gdy pada ten deszcz ludzi, nijak nie mogę spojrzeć w górę.
+Upijając się, wymiotłem z serca wszystko, co w nim było… a jednak w Dzień Przebudowy wciąż napływa do niego żal.
+Czy spuszczę głowę, czy ją podniosę, ciągle widzę spadającą córeczkę.
+Kiedy patrzę na tę ułudę jak na rzeźnię, od której nie da się nawet odwrócić wzroku, wino staje mi w gardle, choćbym chciał się upić.
+A gdy tak trzeźwieję, przychodzi wyschnięte wspomnienie, podobne do kaca.
+Myślałem, że miecz musi coś ciąć.
+Ratować czy zabijać… cięcie to istota i podstawa miecza, tak sądziłem, więc ciąłem wszystko, co zobaczyłem.
+Żyłem tak jak upiór ostrza i ani się obejrzałem, a znalazłem się w pierwszej dziesiątce tych ze Wschodu, co to podobno umieją władać mieczem.
+Miałem miecz, który wykuł mi słynny mistrz z Warsztatu, a od Syndykatu dostałem ogromny majątek i obszerny pokój.
+Ale…
+**Sinclair:** Przeciw Skrzydłu ta sława była na nic.
+Kiedy cztery wielkie rody prześcigały się w poszerzaniu swoich pokoi, przez krętacki interes kilka pokoi, które dał mi Syndykat, sprzedano im.
+Bez jednego słowa uprzedzenia… w Dzień Przebudowy pokoje skwapliwie ruszyły ku strzelistemu Daguanyuan…
+I tak moja córeczka, niczego nieświadoma, runęła na dół i wyzionęła ducha.
+**Sinclair:** …Pusto tu jakoś.
+**Sinclair:** Gdybym miał choć jednego ucznia, może wino nie byłoby takie cierpkie.
+**???** (*Głowa rodu Hongyuan*): Ty… czemu właściwie…
+**Sinclair:** Długo żyć, to i dożyć można. W taki jasny dzień, kiedy człowiek powinien być pijany w sztok…
+**Sinclair:** wytrzeźwieć i patrzeć, jak płacze uczennica.
+Może to dlatego, że wino dobre. Opróżniłem kilka butelek, a przed oczami nic się nie rozmywa, wszystko wyraźne.
+Młoda głowa rodu, która z żalu po przegranej leje łzy, i węże, które, połapawszy się w sytuacji, coraz liczniej się schodzą.
+Chciałem, żeby nie było pusto, ale żeby aż taki rwetes?
+**???:** K-kto ci powiedział, że płaczę? To tylko…
+**Sinclair:** Myślałem, że to zima.
+**Sinclair:** Skoro węże się ruszają, wiosna jednak przyszła.
+**???:** …Czyżby ci Heishou przyszli po moje życie?
+**Sinclair:** Zuchwała pani głowa rodu zostawiła i zaufanych, i Heishou, więc nie zechcą przepuścić takiej okazji.
+**???:** Ugh…
+Skoro już wytrzeźwiałem, czyż nie należy dla tego, co będzie potem, użyć tego, co mam?
+Z tą myślą odepchnąłem młodą głowę rodu daleko od siebie.
+**Sinclair:** Uczennico.
+**Sinclair:** Pamiętasz, czego cię uczyłem?
+**Sinclair:** Uciekaj bez dźwięku, bez formy.
+**Sinclair:** Węże ten stary weźmie na siebie.
 
 
 ---

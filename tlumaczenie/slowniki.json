@@ -3306,10 +3306,9 @@
         "en_sha256": "426042f183cfec40d9ccf801ed5633cb7d86eafa49ec5575c7a2356c343c9adf"
       },
       "가람대 대원": {
-        "pl": "Strażnik Jialan",
+        "pl": "Członek Indygowej Gwardii Jia",
         "kr_sha256": "7e600ae27dd11ad0adf84dcd20bf2442b5e0340945501dbdf42b4e4124e1459e",
-        "en_sha256": "204d6cef16adcb47ac7225b21dea456ce957aadc12fe5b36c50fddc3b44a4e3d",
-        "origin": "ai"
+        "en_sha256": "204d6cef16adcb47ac7225b21dea456ce957aadc12fe5b36c50fddc3b44a4e3d"
       },
       "가모의 시종": {
         "pl": "Służąca Jia Mu",
@@ -3327,10 +3326,9 @@
         "en_sha256": "0588d6337cd2c7271265799ed17f43c8176d8ea1923ed50e0211a92018c57b52"
       },
       "가죽 장갑": {
-        "pl": "Skórzana Rękawica",
+        "pl": "Skórzana Rękawiczka",
         "kr_sha256": "dd665b29b1e1924cfbffeb906ee3cbdc7dc34ef6e2c75fc8c941fc3e93b5931d",
-        "en_sha256": "d1281ce9db094dc1e299f98bfbfbed65c5fb0fbc876e17578759b0e3454c4764",
-        "origin": "ai"
+        "en_sha256": "d1281ce9db094dc1e299f98bfbfbed65c5fb0fbc876e17578759b0e3454c4764"
       },
       "가치우": {
         "pl": "Jia Qiu",
@@ -3828,10 +3826,9 @@
         "en_sha256": "f945500928a3d8e8d92431a772b631f04573d0b72031f90816ea6abd6ba6165e"
       },
       "늙은 집사": {
-        "pl": "Stary kamerdyner",
+        "pl": "Stary zarządca",
         "kr_sha256": "8fa7a4929e221d3a63686782ca86ddd9ea85dcc865a6c91408438e7365f3bea7",
-        "en_sha256": "8f93bce2c04b300c6bd6cb30fe7ac6a9931e9e0df5ae8ec78454ca35f8c9d7d7",
-        "origin": "ai"
+        "en_sha256": "8f93bce2c04b300c6bd6cb30fe7ac6a9931e9e0df5ae8ec78454ca35f8c9d7d7"
       },
       "능글맞은 작은 아우": {
         "pl": "Cwany Młodszy Brat",
@@ -4031,8 +4028,7 @@
       "뒤부아?": {
         "pl": "Dubois?",
         "kr_sha256": "045698dc574e536013be3e797d456fc41f8a6546ec5524d7496c77a9cbbf57bb",
-        "en_sha256": "309f0f13e344215bf276a16a5d4af3eaee53c3348cf61018cdf18cea58029320",
-        "origin": "ai"
+        "en_sha256": "309f0f13e344215bf276a16a5d4af3eaee53c3348cf61018cdf18cea58029320"
       },
       "뒷골목 발명가": {
         "pl": "Wynalazca z Zaułków",
@@ -4437,8 +4433,7 @@
       "사대정": {
         "pl": "Shi Dazhen",
         "kr_sha256": "dc9235676b90171e767ef24af50c06f6c6d031885a6151b1a409a28a27402710",
-        "en_sha256": "18b1d03abcc6700447438272c01ea97a9be567ec6986b49ef2066a275260853c",
-        "origin": "ai"
+        "en_sha256": "18b1d03abcc6700447438272c01ea97a9be567ec6986b49ef2066a275260853c"
       },
       "사람들": {
         "pl": "Tłum",
@@ -6353,10 +6348,9 @@
         "en_sha256": "da348360888117351ce9e2f14e3b06ecdbde0f9249ed27dbed9324882883c107"
       },
       "가람대": {
-        "pl": "Straż Jialan",
+        "pl": "Indygowa Gwardia Jia",
         "kr_sha256": "124562cc8d9ad7c8ea6194717d8dd79929d79fec4fde065a7c0bee03e6475986",
-        "en_sha256": "2580e3638db74514b7ecee047602244a1c6b2bc58cebfad3ea9e2c1d6ef0119a",
-        "origin": "ai"
+        "en_sha256": "2580e3638db74514b7ecee047602244a1c6b2bc58cebfad3ea9e2c1d6ef0119a"
       },
       "가씨 가문": {
         "pl": "Ród Jia",
@@ -6666,8 +6660,7 @@
       "르누아르": {
         "pl": "Le Noir",
         "kr_sha256": "684101dc5f6507a4e9cc656f6b5c8aca315d76ed27b402b27a2a45f45f9327c4",
-        "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9",
-        "origin": "ai"
+        "en_sha256": "f7ff04a00a1b641681c19e9359d20fe135e2be20261eb1075d57b556ba70ace9"
       },
       "르누아르 메종": {
         "pl": "Maison du Noir",
@@ -7472,8 +7465,7 @@
       "취수야객": {
         "pl": "Nocny Wędrowiec Pijanej Dłoni",
         "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
-        "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca",
-        "origin": "ai"
+        "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca"
       },
       "츠바이 1과": {
         "pl": "Sekcja 1 Stowarzyszenia Zwei",
@@ -7693,8 +7685,7 @@
       "흑수 - 사 필두": {
         "pl": "Wataha Heishou - Przodownik Gałęzi Si",
         "kr_sha256": "6163382d99df468a892d26a06e4f9e6e417659bd354872c038e1f9be6c27c23c",
-        "en_sha256": "bafcdbf9b7503c05f56afec43b393b11082bf3e21d058bfc119c7c421a620cee",
-        "origin": "ai"
+        "en_sha256": "bafcdbf9b7503c05f56afec43b393b11082bf3e21d058bfc119c7c421a620cee"
       },
       "흑수 - 유": {
         "pl": "Wataha Heishou - Gałąź You",

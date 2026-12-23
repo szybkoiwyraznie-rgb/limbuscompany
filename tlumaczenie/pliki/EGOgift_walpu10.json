@@ -56,10 +56,9 @@
       "en_sha256": "c6b152527004fca2ddc4718975a2d866fb42e39e745a190760e8c883e8d134bf"
     },
     "dataList[id=9296].desc": {
-      "pl": "Podstawowe Umiejętności Przebicia nakładające Siłę, Licznik lub Szczególne [Sinking] zyskują +1 do Mocy Końcowej\n\nGdy sojusznik trafi Umiejętnością, a cel ma SP ≤ -20, zadaje celowi obrażenia Przygnębienia równe Sile [Sinking] celu (1 raz na Umiejętność)\n- Jeżeli to była Umiejętność Przebicia, zadaje dodatkowe stałe obrażenia równe (Licznik [Sinking] celu / 2) (1 raz na Umiejętność)\n\n[Lobotomy E.G.O::<noparse>Miecz Hartowany Łzami</noparse> — Efekt wyłącznie dla Rodion]\nGdy ostatnia Moneta Podstawowej Umiejętności zużywającej [BlackTearsAlly] i mającej Wagę Ataku 1 trafi wroga, zadaje wszystkim wrogom obrażenia Pychy równe (zużyte [BlackTearsAlly])% obrażeń końcowych\n\n[<noparse>Miecz Hartowany Łzami</noparse> — Efekt wyłącznie dla Umiejętności E.G.O Hong Lu]\nUmiejętność E.G.O zyskuje +1 do Mocy Końcowej",
+      "pl": "Moc końcowa podstawowych umiejętności typu Przebicie, które nakładają moc lub licznik [Sinking] albo specjalny [Sinking], +1\n\nPrzy trafieniu umiejętnością sojusznika, jeśli Poczytalność celu wynosi -20 lub mniej, zadaje obrażenia od Przygnębienia równe mocy [Sinking] celu (1 raz na umiejętność)\n- Umiejętność typu Przebicie zadaje dodatkowe stałe obrażenia równe (licznik [Sinking] celu / 2) (1 raz na umiejętność)\n\n[Efekt tylko dla E.G.O Lobotomy::<noparse>Miecz Hartowany Łzami</noparse> Rodion]\nPo trafieniu wroga ostatnią monetą podstawowej umiejętności z wagą ataku 1, która zużywa [BlackTearsAlly], zadaje wszystkim wrogom obrażenia od Pychy równe (zużyta wartość [BlackTearsAlly])% końcowych obrażeń\n\n[Efekt tylko dla umiejętności E.G.O <noparse>Miecz Hartowany Łzami</noparse> Hong Lu]\nMoc końcowa umiejętności E.G.O +1",
       "kr_sha256": "14bcdab3b3051cfa6839b4c7be2cbfc781781d22cb4a0c75e183cb655730d9a8",
-      "en_sha256": "2a676b75f6bf6b568880dc03065be0f414dc00bb85b9a8ca2c2f920635ce1b1a",
-      "origin": "ai"
+      "en_sha256": "2a676b75f6bf6b568880dc03065be0f414dc00bb85b9a8ca2c2f920635ce1b1a"
     },
     "dataList[id=9296].name": {
       "pl": "Miecz spowity żalem",

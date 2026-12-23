@@ -2136,17 +2136,17 @@ ZAYIN
 - **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 - **Determinacja** — Przy wyjściu ze stanu przełamania zyskuje: [Wzrost Mocy Ataku] 1
-- **Owoce nauki** — Przy wejściu na etap zyskuje [Szamotanina u Wylotu Jaja] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
+- **Owoce nauki** — Przy wejściu na etap zyskuje [Szamotanina u Wylotu Jaja] proporcjonalnie do sumy Mądrości, Odwagi i Dobroci zdobytych na lekcjach
 
-Obrażenia otrzymywane od Jia Xichun -(odsetek utraconego HP tej jednostki)% (min. -80%)
-- **Gdy wsłucham się w siebie…** — At 70% HP, activate the following effects
-- Does not take HP damage for this turn
-- Remove all removable negative effect on self
-- End the turn
+Obrażenia otrzymywane od Jia Xichun -(procent utraconego HP)% (minimum -80%)
+- **Gdy wsłucham się w siebie…** — Gdy HP spadnie do 70%:
+- W tej turze nie otrzymuje obrażeń HP
+- Usuwa wszystkie swoje usuwalne negatywne efekty
+- Kończy tę turę
 
-Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain [Pewien Znak] (once per Encounter)
-- If this unit has remaining Stagger Thresholds, remove them
-- Every Skill used after this activates becomes Unbreakable Coins
+Jeśli na początku tury HP wynosi 70% lub mniej, wychodzi z przełamania i zyskuje efekt [Pewien Znak] (1 raz na walkę)
+- Pozostałe progi przełamania znikają
+- Od tej chwili każda używana umiejętność ma Niezniszczalne Monety
 - **Koniec sparingu** — Gdy HP spadnie poniżej 20%, walka się kończy
 
 ## Pula Część `cultivation` — jednostki bez przypisanego etapu
@@ -2157,15 +2157,15 @@ ZAYIN
 
 *Wystąpienia: ×0 (poz. —).*
 
-| Parametr     | Wartość                                                                         |
-| ------------ | ------------------------------------------------------------------------------- |
-| Cechy        | Heishou, Przodownik Watahy Heishou, Ród Jia, Wataha Heishou - Gałąź Wu, H Corp. |
-| Poziom       | —                                                                               |
-| HP           | 912 (+31,44 za poziom)                                                          |
-| Sloty akcji  | start: 7 · maks. 7                                                              |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
-| Typ paniki   | Rozpętany Koń                                                                   |
-| Odporności   | wszystkie ×1 (Norma)                                                            |
+| Parametr     | Wartość                                                                  |
+| ------------ | ------------------------------------------------------------------------ |
+| Cechy        | Heishou, Przodownik Heishou, Ród Jia, Wataha Heishou - Gałąź Wu, H Corp. |
+| Poziom       | —                                                                        |
+| HP           | 912 (+31,44 za poziom)                                                   |
+| Sloty akcji  | start: 7 · maks. 7                                                       |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                           |
+| Typ paniki   | Rozpętany Koń                                                            |
+| Odporności   | wszystkie ×1 (Norma)                                                     |
 
 **Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Poziomu Ataku] 2, [Podatność] 1
 **Efekt Paniki:** Na początku tury maks. szybkość +1, zyskuje: [Wzrost Poziomu Ataku] 2, [Podatność] 2
@@ -2243,9 +2243,9 @@ Trafienie zniszczoną własną monetą typu [Niezniszczalna Moneta] nie wywołuj
 
 Obrażenia zadawane przełamanym wrogom +50%
 - **Stratuję… i zmiażdżę na miazgę** — Jeśli ma efekt [Siła Nóg [Wu]], przy każdym trafieniu z efektem [Wybuch Drżenia] nakłada na główny cel: [Wstrząs Mózgu] 1
-- **Dusza ulatuje w biały dzień** — Jeżeli jednostka ma [Siła Nóg [Wu]], zyskuje 1 [Odrzut] przy trafieniu Monetą z efektem [Wybuch Drżenia] celu bez [Drżenie] (nie zyskuje [Odrzut], jeżeli osiągnął maksimum)
+- **Dusza ulatuje w biały dzień** — Jeśli ma efekt [Siła Nóg [Wu]], przy trafieniu celu bez efektu [Drżenie] monetą z efektem [Wybuch Drżenia] zyskuje: [Odrzut] 1 (nie zyskuje, gdy [Odrzut] ma wartość maksymalną)
 
-Na koniec tury, jeżeli [Odrzut] jednostki osiągnął maksimum, zużywa go cały i traci 1 [Siła Nóg [Wu]]
+Jeśli na koniec tury [Odrzut] na sobie ma wartość maksymalną, zużywa go w całości, a [Siła Nóg [Wu]] -1
 - **Nie zostawię ani jednej plugawej łuski…** — Na początku tury za każde 2 punkty własnej szybkości zyskuje: [Wzrost Poziomu Ataku] 1 (maks. 2)
 Jeśli własna szybkość wynosi co najmniej 5, zyskuje dodatkowo: [Wzrost Obrażeń od Cięcia] 1, [Wzrost Obrażeń od Uderzenia] 1
 - **Jak śmiesz tu wkraczać…!** — Po przegranym starciu, jeśli moneta celu, z którym toczyło się starcie, jest Monetą Dodatnią, cel odzyskuje 5 pkt Poczytalności; jeśli jest Monetą Ujemną, cel traci 5 pkt Poczytalności (bez tego efektu, gdy Poczytalność wynosi -40 lub mniej); zasoby E.G.O typu umiejętności użytej przez cel +2. (3 razy na turę)
@@ -2378,17 +2378,17 @@ W następnej turze szybkość jest stale równa 10
 - **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 - **Determinacja** — Przy wyjściu ze stanu przełamania zyskuje: [Wzrost Mocy Ataku] 1
-- **Owoce nauki** — Przy wejściu na etap zyskuje [Szamotanina u Wylotu Jaja] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
+- **Owoce nauki** — Przy wejściu na etap zyskuje [Szamotanina u Wylotu Jaja] proporcjonalnie do sumy Mądrości, Odwagi i Dobroci zdobytych na lekcjach
 
-Obrażenia otrzymywane od Jia Xichun -(odsetek utraconego HP tej jednostki)% (min. -80%)
-- **Gdy wsłucham się w siebie…** — At 70% HP, activate the following effects
-- Does not take HP damage for this turn
-- Remove all removable negative effect on self
-- End the turn
+Obrażenia otrzymywane od Jia Xichun -(procent utraconego HP)% (minimum -80%)
+- **Gdy wsłucham się w siebie…** — Gdy HP spadnie do 70%:
+- W tej turze nie otrzymuje obrażeń HP
+- Usuwa wszystkie swoje usuwalne negatywne efekty
+- Kończy tę turę
 
-Turn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain [Pewien Znak] (once per Encounter)
-- If this unit has remaining Stagger Thresholds, remove them
-- Every Skill used after this activates becomes Unbreakable Coins
+Jeśli na początku tury HP wynosi 70% lub mniej, wychodzi z przełamania i zyskuje efekt [Pewien Znak] (1 raz na walkę)
+- Pozostałe progi przełamania znikają
+- Od tej chwili każda używana umiejętność ma Niezniszczalne Monety
 
 ## Część: Część `event1`
 
@@ -5913,9 +5913,9 @@ ALEPH
 
 **Pasywki:**
 
-- **Bój odbić** — Po ponad 10 Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)
+- **Bój odbić** — Gdy liczba starć z tym samym celem przekroczy 10, siła starcia losowo rośnie lub maleje o (liczba starć/10) (z zaokrągleniem w dół)
 
-Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje się do maks. 30, a Licznik do maks. 10
+Moc efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] kumuluje się do 30, a licznik do 10
 
 #### Ricardo
 
@@ -6027,9 +6027,9 @@ ALEPH
 
 **Pasywki:**
 
-- **Bój odbić** — Po ponad 10 Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)
+- **Bój odbić** — Gdy liczba starć z tym samym celem przekroczy 10, siła starcia losowo rośnie lub maleje o (liczba starć/10) (z zaokrągleniem w dół)
 
-Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje się do maks. 30, a Licznik do maks. 10
+Moc efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] kumuluje się do 30, a licznik do 10
 - **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1. (maks. 2)
 
 #### Młodszy Brat Werner
@@ -7479,15 +7479,14 @@ HE
 
 **Pasywki:**
 
-- **Błysk** — Część „Słup Telegraficzny” zyskuje 10 [Wysokonapięciowe Wyładowanie] w określone tury
-jeżeli [Wysokonapięciowe Wyładowanie] spadnie do 0 przez swoje efekty, Część „Słup Telegraficzny” zostaje zniszczona
-jeżeli [Wysokonapięciowe Wyładowanie] utrzyma się do końca tury, jednostka używa potężnej Umiejętności w następnej turze
-- **Piorunochron** — przy 5+ [Błyskawica], począwszy od następnej tury, wszystkie Części przy trafieniu nakładają 3 [Porażenie] na atakującego (działa, dopóki [Błyskawica] nie spadnie do 0)
-gdy zostanie trafiona atakiem atrybutu Lenistwa, nakładana liczba [Porażenie] zostaje zmniejszona o połowę (zaokrąglona w górę)
-- **Błyskawica** — dopóki Słup Telegraficzny nie zostanie zniszczony, zyskuje 1 [Błyskawica] po ataku
-za każdym razem, gdy Słup Telegraficzny zostanie trafiony atakiem, traci 1 [Błyskawica]
-- **Kruszące się odłamki** — gdy Słup Telegraficzny zostaje Przełamany lub zniszczony, [Błyskawica] spada do 0;
-wszystkie Umiejętności ataku Zaułkowego Psa Stróżującego zostają w tej turze anulowane
+- **Błysk** — W określonych turach część Słup Telegraficzny zyskuje: [Wyładowanie wysokiego napięcia] 10
+Jeśli [Wyładowanie wysokiego napięcia] spadnie do 0 przez własne efekty i wygaśnie, część Słup Telegraficzny zostaje zniszczona
+Jeśli [Wyładowanie wysokiego napięcia] przetrwa do końca tury, w następnej turze używa potężnej umiejętności
+- **Piorunochron** — Jeśli [Błyskawica] na sobie wynosi co najmniej 5, od następnej tury po przyjęciu ciosu każdą częścią nakłada w tej turze: [Porażenie] 3 (dopóki [Błyskawica] nie spadnie do 0)
+Po przyjęciu ataku typu Lenistwo nakładana wartość [Porażenie] spada o połowę (z zaokrągleniem w górę)
+- **Błyskawica** — Jeśli Słup Telegraficzny nie jest zniszczony, po ataku zyskuje: [Błyskawica] 1
+Po przyjęciu ciosu przez Słup Telegraficzny zużywa: [Błyskawica] 1
+- **Kruszące się odłamki** — Jeśli Słup Telegraficzny jest przełamany lub zniszczony, [Błyskawica] spada do 0, a wszystkie umiejętności ataku Zaułkowego Psa Stróżującego w tej turze są anulowane
 
 #### Czworonóg
 
@@ -8328,9 +8327,9 @@ ZAYIN
 
 ### Etap 60019
 
-- **Fala 1:** Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo ×1 (poz. 63); Wicedowódca Klanu Kurokumo Jun (wariant 2) ×1 (poz. 63); Znużona członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63); Wprawna członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63); Spięty członek Klanu Kurokumo (wariant 2) ×1 (poz. 63); Zdeterminowany członek Klanu Kurokumo (wariant 2) ×1 (poz. 63); Wprawna członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63) (wsparcie); Znużona członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63) (wsparcie)
+- **Fala 1:** Dowódca 3. Oddziału Klanu Kurokumo Mine ×1 (poz. 63); Wicedowódca Klanu Kurokumo Jun (wariant 2) ×1 (poz. 63); Znużona członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63); Wprawna członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63); Spięty członek Klanu Kurokumo (wariant 2) ×1 (poz. 63); Zdeterminowany członek Klanu Kurokumo (wariant 2) ×1 (poz. 63); Wprawna członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63) (wsparcie); Znużona członkini Klanu Kurokumo (wariant 2) ×1 (poz. 63) (wsparcie)
 
-#### Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo
+#### Dowódca 3. Oddziału Klanu Kurokumo Mine
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 63).*
 
@@ -8343,25 +8342,25 @@ ZAYIN
 | Sloty akcji       | start: 2/2/2 · maks. 5                                                                                                                                                 |
 | Progi przełamania | 0%                                                                                                                                                                     |
 | Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                                                                                                                         |
-| Typ paniki        | Zuchwała Buta                                                                                                                                                          |
+| Typ paniki        | Zadufanie                                                                                                                                                              |
 | Odporności        | Cięcie ×2; Uderzenie ×0,75; Lenistwo ×0,75 (Wytrzymałość); Przygnębienie ×0,75 (Wytrzymałość); Pycha ×2 (Podatność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 [Wzrost Obrażeń] i 1 [Podatność]
-**Efekt Paniki:** Początek Tury: zyskaj 2 [Wzrost Obrażeń] i 2 [Podatność]
+**Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Obrażeń] 1, [Podatność] 1
+**Efekt Paniki:** Na początku tury zyskuje: [Wzrost Obrażeń] 2, [Podatność] 2
 
-##### Umiejętność: Kroki po Chmurach
+##### Umiejętność: Chodzenie po chmurach
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Posępna Chmura
+##### Umiejętność: Ciemne chmury
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Postawa Dobycia
+##### Umiejętność: Postawa dobycia
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -8385,7 +8384,7 @@ ZAYIN
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Cięcie Przestrzeni [Kurokumo]
+##### Umiejętność: Cięcie przestrzeni [Kurokumo]
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -8393,33 +8392,34 @@ ZAYIN
 
 **Pasywki:**
 
-- **Konstrukcja Schematów** — stosuje efekt [Stała Panika]
-Poczytalność nie spada poniżej -15
-przy -15 Poczytalności zamiast tracić Poczytalność od [Zatonięcie] otrzymuje obrażenia Przygnębienia
+- **Budowa schematu** — Działa efekt [Stała Panika],
+a Poczytalność nie spada poniżej -15
+Przy Poczytalności -15 zamiast utraty Poczytalności od efektu [Zatonięcie] otrzymuje obrażenia od Przygnębienia
 
-w tej walce stosuje następujące efekty na Mine, Patriarchę Trzeciej Rodziny Klanu Kurokumo:
-- **w Starciu przeciwko Umiejętnościom E.G.O atrybutu Cięcia, Moc Starcia -5**
-- **otrzymuje +(150 / liczba monet)% obrażeń od Umiejętności E.G.O atrybutu Cięcia**
-- **Sztuka Dobycia [Kurokumo]** — na początku 3. tury jednostka wyposaża „Postawę Dobycia” w slotach Umiejętności i używa jej wielokrotnie w tej turze
-- na początku tamtej tury, zyskuje (25 + (procent brakującego HP jednostki) / 2)[Rozkosz Rzeźbienia Ostrzem] (zaokrąglone w dół)
-- w tamtej turze, **gdy zostanie trafiona 1 raz Umiejętnością E.G.O Grzesznika o bazowej Wadze Ataku 1, „Postawa Dobycia” zostaje anulowana** i stosowane są następujące efekty (każda Umiejętność liczy się jako jedno trafienie):
-  · [Rozkosz Rzeźbienia Ostrzem] zmienia się na 0
-  · zyskuje +1 wszystkich zasobów E.G.O
-  · zyskuje 5 [Podatność] na następną turę; Moc Starcia „Kumogiri” i „Cięcia Przestrzeni” -5
-- powtarza powyższe co 2 tury. **za każdym razem, gdy jednostka wchodzi w ten wzór, liczba trafień wymaganych do anulowania „Postawy Dobycia” rośnie o 1 (maks. +3)**
+W tej walce na Dowódcę 3. Oddziału Klanu Kurokumo Mine obowiązuje:
+- **W starciu z umiejętnością E.G.O typu Cięcie siła starcia -5**
+- **Obrażenia otrzymywane od umiejętności E.G.O typu Cięcie +(150/liczba monet)%**
+- **Sztuka dobycia [Kurokumo]** — Na początku trzeciej tury zakłada w slocie umiejętności ‘Postawę dobycia’ i używa jej powtarzalnie przez tę turę
+- Na początku tej tury zyskuje (25 + procent utraconego HP/2) efektu [Radość siekania] (z zaokrągleniem w dół)
+- Jeśli w tej turze **przyjmie 1 cios umiejętnością E.G.O Grzesznika z podstawową wagą ataku 1, ‘Postawa dobycia’ zostaje anulowana** i działają poniższe efekty
+(każda umiejętność liczy się jako 1 cios)
+· [Radość siekania] spada do 0
+· Wszystkie zasoby E.G.O +1
+· Zyskuje na następną turę: [Podatność] 5, a siła starcia ‘Kumogiri’ i ‘Cięcia przestrzeni’ -5
+- Potem powtarza się to co dwie tury, a **z każdym powtórzeniem liczba ciosów potrzebnych do anulowania rośnie o 1 (maks. +3)**
 
-na początku tury: jeżeli jednostka miała wyposażoną „Postawę Dobycia” na koniec poprzedniej tury, używa „Kumogiri”
+Po turze z założoną ‘Postawą dobycia’ na początku następnej tury używa ‘Kumogiri’
 
-gdy HP jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, tura natychmiast się kończy; następnie, jeżeli jest mniej niż 5 sojuszników z Klanu Kurokumo poza tą jednostką i Jun, przywołuje do 5 sojuszników: Wprawna członkini Klanu Kurokumo i Znużona członkini Klanu Kurokumo.
-(wymienione jednostki pojawiają się z 30 Poczytalności)
+Gdy w tej walce HP po raz pierwszy spadnie do 50% lub mniej, tura natychmiast się kończy,
+a jeśli sojuszników z Klanu Kurokumo (poza tą jednostką i Junem) jest mniej niż pięciu, wzywa członkinie Klanu Kurokumo: wprawne i znużone, łącznie do pięciu (nowi wrogowie pojawiają się z 30 pkt Poczytalności)
 
-po zmianie wzoru zyskuje następujące efekty:
-- zadaje +(procent brakującego HP jednostki)% obrażeń (maks. 100%)
-- zamienia „Kumogiri” w „Cięcie Przestrzeni”
-- **Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo** — sojusznicze jednostki z Klanu Kurokumo, włączając tę jednostkę, zyskują 1 [Kokuuntō] na czas walki
-- gdy HP objętej efektem jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, dodatkowo zyskuje 1 [Gotów do boju]
+Po zmianie wzorca działają poniższe efekty
+- Zadawane obrażenia +(procent utraconego HP)% (maks. 100%)
+- ‘Kumogiri’ zmienia się w ‘Cięcie przestrzeni’
+- **Dowódca 3. Oddziału Klanu Kurokumo** — Ta jednostka i wszyscy sojusznicy z Klanu Kurokumo zyskują na czas tej walki: [Kokuuntō] 1
+- Gdy HP któregoś z nich spadnie po raz pierwszy w walce do 50% lub mniej, zyskuje dodatkowo: [Gotów do Boju] 1
 
-**za każdym razem, gdy sojusznicza jednostka z Klanu Kurokumo zostaje pokonana, Minimalna i Maksymalna Szybkość Mine, Patriarchy Trzeciej Rodziny Klanu Kurokumo +1 (każda maks. +5)**
+**Za każdym razem, gdy ginie sojusznik z Klanu Kurokumo, minimalna i maksymalna szybkość Dowódcy 3. Oddziału Mine +1 (maks. po 5)**
 
 #### Wicedowódca Klanu Kurokumo Jun (wariant 2)
 
@@ -8480,9 +8480,9 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Konstrukcja Schematów** — w tej walce stosuje następujące efekty na Juna, Wicedowódcy Klanu Kurokumo:
-- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)
-- **otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)**
+- **Budowa schematu** — W tej walce na Wicedowódcę Klanu Kurokumo Juna działają efekty:
+- Maks. HP +75%, znika jeden próg przełamania (30%)
+- **Obrażenia otrzymywane od umiejętności typu Cięcie +50% (od umiejętności E.G.O: 100%)**
 
 #### Znużona członkini Klanu Kurokumo (wariant 2)
 

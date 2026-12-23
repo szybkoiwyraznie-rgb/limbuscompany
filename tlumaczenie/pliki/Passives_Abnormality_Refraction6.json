@@ -166,10 +166,9 @@
       "en_sha256": "a5e1553c8afe13b2d619f5b5d64dc7dbc5f20873838ae1e557d124c8ceaeab2f"
     },
     "dataList[id=955301].desc": {
-      "pl": "na początku tury nakłada 1 [ObservedPerson] na cele bez [ObservedPerson]\n\nza każde 10 [ObservedPerson] na celu Umiejętności tej jednostki nakładają o 1 więcej Siły [Vibration] i Licznika [Vibration] (maks. 3)",
+      "pl": "Na początku tury nakłada na cele bez efektu [ObservedPerson]: [ObservedPerson] 1\n\nZa każde 10 punktów efektu [ObservedPerson] celu moc i licznik efektu [Vibration] nakładane umiejętnościami +1 (maks. 3)",
       "kr_sha256": "d27afa7930f29679961596b05db4595af6332680e28b21e6a7b68be0f61b1124",
-      "en_sha256": "da6dad1d8a500a39d18345f72bd0cd1670cd81ed2da46dfa541c04549b67df69",
-      "origin": "ai"
+      "en_sha256": "da6dad1d8a500a39d18345f72bd0cd1670cd81ed2da46dfa541c04549b67df69"
     },
     "dataList[id=955301].name": {
       "pl": "Obserwacja",
@@ -297,10 +296,9 @@
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f"
     },
     "dataList[id=955601].desc": {
-      "pl": "Na początku tury, jeżeli nie ma żadnego [TagGameBuff], 1/2/3 sojuszników tej jednostki (poza nią samą) o najniższym poziomie staje się [TagGameBuff] na 3 tury (liczba objętych jednostek rośnie z każdą aktywacją tego efektu)\n\n<color=#ff9000><mark=#ff000040><b><u>Jeżeli efekt [TagGameBuff] wygaśnie, a jednostka z tym efektem żyje</u></b></mark></color>, aktywują się następujące efekty:\n- wszyscy Grzesznicy otrzymują stałe obrażenia HP równe 40% własnego Maks. HP\n- Poczytalność losowego Grzesznika zdolnego do Erozji lub Paniki zostaje wymuszona na -45\n\nJeżeli [TagGameBuff] zginie z ręki Grzesznika, zabójca zyskuje 1 [ResultEnhancement] na czas tej walki (raz na Umiejętność; efekt się kumuluje)",
+      "pl": "Jeśli na początku tury nie ma [TagGameBuff]: 1/2/3 sojuszników o najniższym poziomie (poza sobą) otrzymuje na 3 tury: [TagGameBuff] (liczba rośnie z każdą aktywacją tego efektu)\n\n<color=#ff9000><mark=#ff000040><b><u>Gdy efekt [TagGameBuff] kończy się u żyjącej jednostki</u></b></mark></color>:\n- Wszyscy Grzesznicy otrzymują stałe obrażenia HP równe 40% swojego maks. HP\n- Poczytalność 1 losowego Grzesznika zdolnego do korozji[TabExplain]/paniki zmienia się na -45\n\nGdy jednostka z efektem [TagGameBuff] zginie z rąk Grzesznika, zabójca zyskuje na czas tej walki: [ResultEnhancement] 1 (1 raz na umiejętność, kumuluje się)",
       "kr_sha256": "4d38831a80a50affe2470b43f6d9faec0b1d4f0d23dd3fa2ef4265b02f5d990c",
-      "en_sha256": "d3dc3874b8761083ed0d10d06068f8b612dbb35f7874e4c07a350e7128c0b2e4",
-      "origin": "ai"
+      "en_sha256": "d3dc3874b8761083ed0d10d06068f8b612dbb35f7874e4c07a350e7128c0b2e4"
     },
     "dataList[id=955601].name": {
       "pl": "Gramy w berka! Gonię!",
@@ -618,10 +616,9 @@
       "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847"
     },
     "dataList[id=956903].desc": {
-      "pl": "Gdy część „Odwrócona Łuska” zostanie zniszczona, pasywka „Grzmiący gniew” nie aktywuje się, a wszystkie części zyskują 6 [DefenseDown]\nDopóki część „Odwrócona Łuska” jest zniszczona, na początku tury wszystkie części zyskują 3 [AttackUp] i 6 [DefenseDown]",
+      "pl": "Po zniszczeniu części Odwrócona Łuska pasywka ‘Grzmiący gniew’ nie działa, a wszystkie części zyskują: [DefenseDown] 6\nDopóki część Odwrócona Łuska jest zniszczona, na początku tury wszystkie części zyskują: [AttackUp] 3, [DefenseDown] 6",
       "kr_sha256": "f4d33e32fa311fafe6ad5de71b545d4e880f16a0584d5f01ecc03a3c59e27b3b",
-      "en_sha256": "a8c10df6605b2a80c64b5a9bc0793ac4bf072cec054468082203a6b545bb813a",
-      "origin": "ai"
+      "en_sha256": "a8c10df6605b2a80c64b5a9bc0793ac4bf072cec054468082203a6b545bb813a"
     },
     "dataList[id=956903].name": {
       "pl": "Pęknięta łuska",
@@ -639,10 +636,9 @@
       "en_sha256": "41f0ff775425386a6e4f5950432c32d559dd021c94a050e78a44ef0959aa79dd"
     },
     "dataList[id=956907].desc": {
-      "pl": "Na początku walki zyskuje 3 [YesdragonSelfRefraction]\nNa koniec tury zyskuje 1 [YesdragonSelfRefraction] w następnej turze\nZa każdym razem, gdy aktywuje się pasywka „Grzmiący gniew”, z tego efektu zyskuje o 1 [YesdragonSelfRefraction] więcej\n- gdy część „Odwrócona Łuska” się zregeneruje, dodatkowa wartość zostaje zresetowana",
+      "pl": "Na początku etapu zyskuje: [YesdragonSelfRefraction] 3\nNa koniec tury zyskuje na następną turę: [YesdragonSelfRefraction] 1\nKażda aktywacja pasywki ‘Grzmiący gniew’ zwiększa zyskiwaną tak wartość efektu [YesdragonSelfRefraction] o 1\n- Odrodzenie części Odwrócona Łuska zeruje ten przyrost",
       "kr_sha256": "09e35fcc06644a841ba41e2668703073bf4b2684434a87cc1edf83629d26a651",
-      "en_sha256": "943bf8db0248429d03e9410252b65bd8997fb596f9a9f6d66d8c05e0b08c35a1",
-      "origin": "ai"
+      "en_sha256": "943bf8db0248429d03e9410252b65bd8997fb596f9a9f6d66d8c05e0b08c35a1"
     },
     "dataList[id=956907].name": {
       "pl": "Pełny rozkwit śliwy",

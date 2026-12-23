@@ -1119,86 +1119,86 @@ Mówiąc to, wziąłem do ręki kartkę w sprawie następnego zlecenia, która o
 **Gregor:** Ale, Sinclairze… słyszałeś może o tej rzeczy?
 **Gregor:** O zaproszeniu do Biblioteki.
 
-## P11217 — Haute Couture:: Le Rouge B2F Kłębowisko Kłębek
+## P11217 — Haute Couture:: Gniazdo Kłębków Le Rouge, poziom -2
 
-**Gregor** (*Le Rouge*): ... I see.
-**Gregor:** So you've seen this shroud before. Have I got that right?
-The Floor Manager I met down on B2F was a relaxed, easygoing... "person." That was the impression I got, anyway.
-He smelled faintly of stale cigarette smoke, and where one arm should've been, he had this ugly thing that looked an awful lot like an insect's leg. It put me off a little, sure, but by Grand Magasin standards? I figured I'd be fine.
-**Dubois** (*Le Kaki*): Uh, yeah... I'm pretty sure I have.
-**Gregor:** Good, good. That's a weight off my mind... It means He still wears the shroud I made for Him.
-**Dubois:** Wait, you're the one who made it? That's funny... I could've sworn they said the Skein Nest spins nothing but thread all season.
-**Dubois:** That's what I came for, actually. Some thread to sew my piece together...
-**Gregor:** Don't you worry, you've come to the right place. And whoever told you that had it right, too. A few seasons back, thread was the whole business that made this place go 'round.
-**Gregor:** Nothing stopping me from taking your order right now... So. What is it you want?
-I'd heard something else about him, too.
-Word was the B2F Floor Manager didn't charge a separate fee for spinning. If there was anything he asked in return...
-**Dubois:** I just have to tell you how badly I want the thread, right?
-**Gregor:** *puff* You've gotta love a rumor. Off it goes on its rounds of the Grand Magasin, and I don't so much as have to put a foot outside this room.
-**Gregor:** Saves me the legwork. Bit of a nuisance, having to go around explaining how we work when I've got a wheel to turn...
-**Dubois:** ... Um, so am I supposed to start talking now, or...?
-**Gregor:** Hm? Oh, my bad. Been doing all the talking myself, haven't I?
-**Gregor:** Hmm. Mind you, though...
-**Gregor:** What you're yearning for right now is the truth about this shroud, isn't it? Look at how your eyes light up.
+**Gregor** (*Le Rouge*): …No.
+**Gregor:** Czyli widziałeś już ten całun. Zgadza się?
+Menedżer piętra, którego spotkałem na poziomie -2, sprawiał spokojne wrażenie… i miał postać człowieka.
+Pachniał trochę gryząco, chyba palił, a w miejscu jednej ręki miał przyczepione coś na kształt paskudnej owadziej nogi, co było nieco niepokojące, ale w domu towarowym zdarzają się rzeczy bardziej niepokojące, więc uznałem, że będzie dobrze.
+**Dubois** (*Le Kaki*): Eee, tak… na pewno…
+**Gregor:** No, no. Całe szczęście… To znaczy, że On wciąż nosi całun, który dla Niego uszyłem…
+**Dubois:** Czyli to pan go zrobił… Ale słyszałem, że w Gnieździe Kłębków przędzie się tylko nici.
+**Dubois:** Dlatego i ja przyszedłem po nici, żeby zszyć moje dzieło…
+**Gregor:** Zgadza się. Dobrze trafiłeś. I to prawda, że jeszcze parę sezonów temu wszystko tu działało tak, jak słyszałeś.
+**Gregor:** Jak chcesz, mogę przyjąć zamówienie choćby zaraz… Czego pragniesz?
+Słyszałem pogłoskę.
+Że menedżer poziomu -2 nie bierze osobnej opłaty za przędzenie nici. A jeśli coś w zamian przyjmuje…
+**Dubois:** Wystarczy, że powiem panu, jak bardzo pragnę tych nici, tak?
+**Gregor:** Fuuh… Pogłoski są świetne. Choćbym nie zrobił kroku poza ten pokój, same krążą po domu towarowym.
+**Gregor:** Jak ktoś musi bez przerwy kręcić kołowrotkiem, to tłumaczenie wszystkiego byłoby straszną mordęgą…
+**Dubois:** …Eee, to kiedy mam mówić?
+**Gregor:** Hm? Ach! Wybacz, no tak. Za bardzo się rozgadałem?
+**Gregor:** Hmm, ale…
+**Gregor:** To, czego teraz pragniesz, to prawda o tym całunie, nie? Aż ci gałki oczne błyszczą.
 **Dubois:** …!
-**Gregor:** Huh. I take it word hasn't gotten around about how I actually spin the stuff?
-**Gregor:** That's the pity about rumors. They get into every nook and cranny, but don't bring much substance beyond that. Try spinning one that makes it all the way down here, and you'd be too ashamed to even call the result thread.
-**Gregor:** So gimme a real story—the real deal, y'know, squirming with so much want and yearning that it spills over! Something you desire so badly you'd sooner wring your own neck than go without it...!
-**Gregor:** ... That's how you get thread that'll hold. And the shine of it, too.
-... Think I'll scratch out the "relaxed and easygoing" part from my earlier impression.
-He inched closer, increasing the weight of his words with each step and subsequent syllable. And the closer he got, the more apparent the mad, wild gleam in his eyes became, picking away at me.
-A few seasons ago, that would've been enough to send me scurrying scared back the way I'd come. But...
-**Dubois:** ... You're right. I do feel that kind of yearning about my work, but there's more to it.
-**Dubois:** You see, I can't just leave my curiosity alone. I wanna know how you know that... person they call the Crimson God now. And how somebody who only ever spun thread came to make an actual garment.
-**Dubois:** See, that's the whole point of what I'm making. Whenever I find the answer to something I've wondered about, I make a fitting that shows what I learned and attach it to the piece. That's how it comes together, I guess. Each virtue added, one fitting at a time.
-**Dubois:** So this is one more thing... I really need you to answer.
-... He gave a low chuckle and leaned in until his face was right up against mine.
-Then he said:
-**Gregor:** ... Two-ply.
-**Gregor:** That yearning of yours... I'll be spinning you a two-ply thread. That's good. Very good...
-**Dubois:** So, two strands, twisted together... twice?
-**Gregor:** Why, did you need single-ply for whatever you're making? Nah... I don't think you do.
-**Gregor:** Far as I can tell, you've got more than one yearning in you. Follow any one of 'em back, though, and it all comes down to the one big thing—you wanna finish that garment you've been putting together.
-**Gregor:** That's where this curiosity of yours stems from, isn't it? Well, then... this in-progress work of yours calls for two-ply at the very least. Tell me if I'm wide of the mark.
-**Dubois:** Actually, I was going to ask your advice about all that, too...
-**Dubois:** But hearing you talk, I can see how that kind of thread would suit what I'm making.
-I guess that's what I want, after all. Something like... a desire of my own.
-**Gregor:** ... As for me, well.
-**Gregor:** Used to be I'd sit here in my nest, spinning thread and listening to whatever stories came my way. Not much else to it.
-**Gregor:** I had the Voice of Fate talking me through it. Where to start, how to go about it, the thread to spin... always there to tell me what I ought to spin next.
-**Gregor:** Couldn't complain, really.
-**Gregor:** Still, I felt like I was missing something the whole time I went through the motions.
-**Gregor:** I mean, what're threads for? You put one through a needle and stitch something with it. Or you weave them together and make cloth. Right?
-**Gregor:** Only, that's not what the Voice of Fate had in store for me. Never did. Some days I'd catch myself hoping to hear, "Make some cloth today," but no revelation like that ever came my way.
-**Gregor:** Then one day... I met Him.
-**Gregor:** He who deigned to come all the way down here.
-**Dubois:** The Crimson God...!
-**Gregor:** You should've seen the thread I spun from His yearning. It was radiant. It shone... pure gold.
-**Gregor:** Something caught fire in me. Never felt anything like it, mind you. I couldn't help but ask myself the question: just how ecstatic would it be to make an actual outfit out of that thread?!
-**Gregor:** And that's when He spoke to me.
-**Gregor:** "Let desire have its way. Follow your desires..."
-**Gregor:** "... and do as you have yearned," he said. He said that when the urge to consume comes calling, we're to let it have its way.
-**Gregor:** And that he'd very much like to wear whatever came of it.
-**Dubois:** So that's what brought you over to Le Rouge.
-**Gregor:** That's about the size of it. Them Le Noir folks've been longtime customers of my shop, but their Obsidian God...? I couldn't name one thing in this department store he wants.
-**Gregor:** I could turn my hand to anything, make whatever I liked, and he'd just... accept that it exists. Seriously, no more to it than that. A god who comes across like a stranger, if you catch my drift. Can't blame a fella for following somebody who actually wants the goods, can you?
-**Gregor:** Now and then I'll run up another Golden Shroud, same as the one I made that day. My way of marking the occasion. Thought it'd be nice to give Him a new shroud one day, seeing as the one He's got is due to start fading. Look at the shine on this...
-**Gregor:** ... Oh? So that's the look you get in your eyes when your yearning's been met, huh.
-**Gregor:** Good. Plenty there for me to work with. Suppose it's time for me to get wheeling, then.
-I hadn't told him the first thing about the thread I wanted. Still, when he headed for his wheel, I didn't hold him back to make my request.
-"Eccentric" would be an understatement, but for some equally odd reason, I had the feeling he knew things about what I yearned for that even I hadn't figured out myself yet.
-**Gregor:** Now, then... Tell me a bit more about that yearning of yours. This is the part where I start twisting the strands together.
-**Gregor:** And, uh, right—there's favor I'd like to ask while you're at it.
-**???:** ... Grrrkk... *scree*
-**Gregor:** Things of eld. They're definitely gonna turn up to hinder my work soon if they hear the wheel spinning.
-**Dubois:** Got it. I'd better lend a hand, then.
-**Dubois:** I think that way, I can showcase my yearning better.
-**Dubois:** It's still a work-in-progress, though...
-**Gregor:** ... *whistle* Would you look at that! Now that's one heck of a "piece" indeed!
-**Gregor:** Keep going! Tell me all about it. No need to stop cutting them down on my account. Let all of it loose!
-**Gregor:** Show me that passion, that desire... the fire of the yearning.
-**Dubois:** Um, okay. This is a little embarrassing, but... I guess a proper introduction is in order.
-**Dubois:** I call this piece...
+**Gregor:** Jak przędę nici, to już się pogłoskami nie rozchodzi, co?
+**Gregor:** No, to wada pogłosek. Zawędrują wszędzie, ale treści w nich mało… Z pogłosek, które docierają aż tutaj, uprzędę najwyżej marną nić.
+**Gregor:** Dlatego chcę prawdziwej opowieści. Wypełnionej po brzegi pragnieniem… czegoś, czego pragniesz tak bardzo, że gdybyś tego nie dostał, sam byś sobie skręcił kark…!
+**Gregor:** …Dopiero wtedy wychodzi mocna, olśniewająca nić.
+Pomyślałem, że chyba lepiej odwołać to “spokojne”…
+Bo z każdym słowem, które akcentował, przybliżał się o krok, a jego dziko błyskające oczy za każdym razem mnie dziobały.
+Parę sezonów temu pewnie odwróciłbym się i uciekł ze strachu, ale…
+**Dubois:** …Ma pan rację. Pragnę czegoś dla mojego dzieła, ale nie tylko.
+**Dubois:** Bo ja po prostu nie umiem powstrzymać ciekawości. …Strasznie chcę wiedzieć, co pana łączy z tym kimś, kto stał się teraz “Szkarłatnym Bogiem”, i dlaczego ktoś, kto tylko przędł nici, uszył… ubranie.
+**Dubois:** Bo moje dzieło już takie jest: jego cnotą jest to, że powstaje, kiedy dowiaduję się tego, czego byłem ciekaw, i doczepiam jeden po drugim elementy, które to odzwierciedlają.
+**Dubois:** Więc i tym razem… muszę się dowiedzieć.
+…Zachichotał, a potem przysunął twarz tuż pod mój nos.
+I powiedział:
+**Gregor:** …Dwie nitki.
+**Gregor:** Z tego twojego pragnienia… nić, którą ci uprzędę, będzie dwunitkowa. Wspaniale…
+**Dubois:** Czyli nić z nicią skręcone podwójnie.
+**Gregor:** A co, twojemu dziełu potrzebna by była jednonitkowa? Nie… raczej nie, co?
+**Gregor:** Jak dla mnie twoich pragnień jest więcej niż jedno… ale trzon jest tylko jeden. Ukończyć to dzieło, które składasz.
+**Gregor:** Twoja ciekawość pewnie też stamtąd się wzięła? To znaczy… że twoje dzieło potrzebuje co najmniej dwunitkowej nici. No i co, mylę się?
+**Dubois:** Właściwie chciałem się z panem poradzić także w tej sprawie…
+**Dubois:** Ale skoro pan tak mówi, to chyba taka nić będzie pasować do mojego dzieła.
+Bo to jest to, czego pragnę… coś jak pożądanie.
+**Gregor:** …Ja, widzisz.
+**Gregor:** Kiedyś po prostu przędłem nici i tylko słuchałem opowieści, które docierały do tego gniazda.
+**Gregor:** Bo Głos przeznaczenia zawsze mi mówił. Od czego i jak zacząć, jakiej nici trzeba… i jaką nić mam zrobić następną.
+**Gregor:** To też nie był zły czas.
+**Gregor:** Tylko ciągle czegoś mi brakowało…
+**Gregor:** Nić jest przecież… no, po to, żeby coś zszyć albo spleść z innymi nićmi tkaninę, nie?
+**Gregor:** Ale Głos przeznaczenia nie wymagał ode mnie niczego takiego. Czasem liczyłem, że usłyszę coś w stylu: “Dziś zrób tkaninę”… ale nic takiego się nie zdarzyło.
+**Gregor:** Aż… spotkałem.
+**Gregor:** Jego, który zstąpił na dół.
+**Dubois:** …Szkarłatnego Boga.
+**Gregor:** Z Jego pragnienia uprzędłem naprawdę wspaniałą nić. Olśniewającą… złotą nić.
+**Gregor:** W sercu wrzał mi pożar. Silniejszy niż kiedykolwiek. Gdybym z tej nici utkał tkaninę i uszył ubranie… jaką bym poczuł satysfakcję?
+**Gregor:** I wtedy On przemówił.
+**Gregor:** Pożądanie, wedle pożądania.
+**Gregor:** Żebym spełnił to, czego pragnąłem. Że nie trzeba powstrzymywać tego popędu.
+**Gregor:** …I że sam bardzo chciałby nosić ubranie, które tak powstanie.
+**Dubois:** I tak zaczął pan podążać za Le Rouge.
+**Gregor:** Coś w tym stylu… Ludzie z Le Noir to dawni klienci, ale ich Czarny Bóg… chyba niczego w tym domu towarowym nie pragnie.
+**Gregor:** Cokolwiek bym robił, cokolwiek bym zrobił… on to tylko toleruje. Niby bóg, a zachowuje się jak obcy. Czy nie lepiej iść za kimś, kto chce tego, co ja robię?
+**Gregor:** Do dziś czasem… na pamiątkę tamtego dnia znów szyję Złoty Całun, taki jak wtedy. Jego całun pewnie już powoli blaknie, więc chciałbym Mu dać taki nowy, lśniący…
+**Gregor:** Oho, więc takie spojrzenie ma się, kiedy pragnienie się spełnia.
+**Gregor:** Dobra, całkiem się nada. Mogę zaczynać kręcić kołowrotkiem…
+Nie powiedziałem mu ani słowa o nici, jakiej chcę, a jednak nie zatrzymałem go, gdy ruszył do kołowrotka.
+Był okropnym dziwakiem, ale zarazem miałem dziwne przeczucie, że wie nawet to, czego ja sam nie wiem.
+**Gregor:** No to teraz… opowiedz dokładniej o tym swoim pragnieniu. Od teraz muszę skręcać nić.
+**Gregor:** Ach, właśnie. I muszę cię o coś poprosić.
+**???:** …Khhh… kchech…
+**Gregor:** …Jak tylko usłyszą kołowrotek, dawne rzeczy zawsze przychodzą mi przeszkadzać.
+**Dubois:** Rozumiem. W takim razie muszę pomóc.
+**Dubois:** I tak… łatwiej mi będzie pokazać panu moje pragnienie.
+**Dubois:** Choć to jeszcze nieukończone…
+**Gregor:** …Fiu, fiu! Dobre, no proszę.
+**Gregor:** Dobra, mów, siekąc ich w ten sposób.
+**Gregor:** O żarliwości i pożądaniu w twoim dziele… o pragnieniu.
+**Dubois:** No to, choć trochę się wstydzę, przedstawię je.
+**Dubois:** Dzieło nazywa się…
 
 
 ---
@@ -1222,4 +1222,4 @@ I hadn't told him the first thing about the thread I wanted. Still, when he head
 | 11214 | P11214 | PL |
 | 11215 | P11215 | PL |
 | 11216 | P11216 | PL |
-| 11217 | P11217 | EN (fallback) |
+| 11217 | P11217 | PL |

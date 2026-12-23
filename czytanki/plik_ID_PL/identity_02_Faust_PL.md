@@ -1519,7 +1519,7 @@ Season 6: Zàng Huā Yín · Heishou, Przodownik Heishou, Wataha Heishou - Gał�
 | Słowa kluczowe            | Rozerwanie                                                                 |
 | Data aktualizacji         | 20250522                                                                   |
 
-#### Umiejętność 1 (×3): Błyskawiczny krok [瞬步]
+#### Umiejętność 1 (×3): Błyskawiczny krok
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1605,7 +1605,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 3
 Moneta 3: [Przy trafieniu] Przy szybkości co najmniej 10: ponowne użycie monety (1 raz na umiejętność)  
 Moneta 3: [Ponowne użycie: trafienie] Nakłada: [Wyrok [Pęd]]
 
-#### Umiejętność 4 (×0): Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur [雲解顯現]
+#### Umiejętność 4 (×0): Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur
 
 | Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1666,7 +1666,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 
-#### Obrona: Błyskawiczna osłona [超速護衛]
+#### Obrona: Błyskawiczna osłona
 
 | Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1696,7 +1696,7 @@ Moneta 1: [Niezniszczalna Moneta]
 |          3 | Obżarstwo | obrona: kontra |          5 |         +3 |      3 |           +4 |    1 |
 |          4 | Obżarstwo | obrona: kontra |          5 |         +4 |      3 |           +4 |    1 |
 
-#### Pasywka bojowa: Gwiazda Dociekań Niebios [天究星]
+#### Pasywka bojowa: Gwiazda Dociekań Niebios
 
 *od ulepszenia 1*
 
@@ -1708,7 +1708,7 @@ Gdy wartość efektu [Wyrok [Rozłam]] spadnie do 0 i efekt zniknie, nakłada: [
 
 
 
-#### Pasywka bojowa: Gwiazda Dociekań Niebios [天究星]
+#### Pasywka bojowa: Gwiazda Dociekań Niebios
 
 *od ulepszenia 2*
 
@@ -1730,7 +1730,7 @@ Po aktywacji efektu [Osłanianie] zyskuje: [Ostrze Gwiazdy Dociekań Niebios] 5
 
 
 
-#### Pasywka wsparcia: Błyskawiczne ostrze [快刀]
+#### Pasywka wsparcia: Błyskawiczne ostrze
 
 *od ulepszenia 3; rezonans 4× Obżarstwo*
 

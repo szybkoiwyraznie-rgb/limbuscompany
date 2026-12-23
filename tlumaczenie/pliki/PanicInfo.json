@@ -340,6 +340,21 @@
       "kr_sha256": "bfac4087802e53b634b246a3c302efdc777efe035ab53c59ba39b73d06012f28",
       "en_sha256": "7bb878ab8da54f06dd78ffe7a855c40f9fb81f6cfa39fd2b775051ddd2a6dba3"
     },
+    "dataList[id=1127].lowMoraleDescription": {
+      "pl": "Otrzymywane obrażenia +10%, obrażenia zadawane kontrą +30%",
+      "kr_sha256": "238027e3707c951dcea6ffed687535169eb9bf07d3aa4d564e59fccd1aa3a35d",
+      "en_sha256": "c40060d3314daa2bfd9571da25b58fe81ed6a99a8a4488ffebb70a2d5d335c81"
+    },
+    "dataList[id=1127].panicDescription": {
+      "pl": "Moc końcowa +1, otrzymywane obrażenia +20%, obrażenia zadawane kontrą +50%",
+      "kr_sha256": "245ba16a559110a96659b0677bd5f979c2fe6e5d477250a0da1726b57e81f5c5",
+      "en_sha256": "8556bbf35d25c6c2057e7af45c08bc73ceb646c5b782b5d6f9131fc4a1bad251"
+    },
+    "dataList[id=1127].panicName": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni",
+      "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
+      "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca"
+    },
     "dataList[id=9994].panicDescription": {
       "pl": "Nie działa przez 1 turę",
       "kr_sha256": "6570a172e4e7a3b83157bcb66e35fdde6d0fcac7a6039b7b42ebb2c6a5781242",

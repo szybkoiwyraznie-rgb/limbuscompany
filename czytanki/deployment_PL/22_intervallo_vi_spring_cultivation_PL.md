@@ -178,15 +178,15 @@ ZAYIN
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 75).*
 
-| Parametr     | Wartość                                                                         |
-| ------------ | ------------------------------------------------------------------------------- |
-| Cechy        | Heishou, Przodownik Watahy Heishou, Ród Jia, Wataha Heishou - Gałąź Wu, H Corp. |
-| Poziom       | —                                                                               |
-| HP           | 816 (+28,14 za poziom)                                                          |
-| Sloty akcji  | start: 7 · maks. 7                                                              |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                  |
-| Typ paniki   | Rozpętany Koń                                                                   |
-| Odporności   | wszystkie ×1 (Norma)                                                            |
+| Parametr     | Wartość                                                                  |
+| ------------ | ------------------------------------------------------------------------ |
+| Cechy        | Heishou, Przodownik Heishou, Ród Jia, Wataha Heishou - Gałąź Wu, H Corp. |
+| Poziom       | —                                                                        |
+| HP           | 816 (+28,14 za poziom)                                                   |
+| Sloty akcji  | start: 7 · maks. 7                                                       |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                           |
+| Typ paniki   | Rozpętany Koń                                                            |
+| Odporności   | wszystkie ×1 (Norma)                                                     |
 
 **Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Poziomu Ataku] 2, [Podatność] 1
 **Efekt Paniki:** Na początku tury maks. szybkość +1, zyskuje: [Wzrost Poziomu Ataku] 2, [Podatność] 2
@@ -264,9 +264,9 @@ Trafienie zniszczoną własną monetą typu [Niezniszczalna Moneta] nie wywołuj
 
 Obrażenia zadawane przełamanym wrogom +50%
 - **Stratuję… i zmiażdżę na miazgę** — Jeśli ma efekt [Siła Nóg [Wu]], przy każdym trafieniu z efektem [Wybuch Drżenia] nakłada na główny cel: [Wstrząs Mózgu] 1
-- **Dusza ulatuje w biały dzień** — Jeżeli jednostka ma [Siła Nóg [Wu]], zyskuje 1 [Odrzut] przy trafieniu Monetą z efektem [Wybuch Drżenia] celu bez [Drżenie] (nie zyskuje [Odrzut], jeżeli osiągnął maksimum)
+- **Dusza ulatuje w biały dzień** — Jeśli ma efekt [Siła Nóg [Wu]], przy trafieniu celu bez efektu [Drżenie] monetą z efektem [Wybuch Drżenia] zyskuje: [Odrzut] 1 (nie zyskuje, gdy [Odrzut] ma wartość maksymalną)
 
-Na koniec tury, jeżeli [Odrzut] jednostki osiągnął maksimum, zużywa go cały i traci 1 [Siła Nóg [Wu]]
+Jeśli na koniec tury [Odrzut] na sobie ma wartość maksymalną, zużywa go w całości, a [Siła Nóg [Wu]] -1
 - **Nie zostawię ani jednej plugawej łuski…** — Na początku tury za każde 2 punkty własnej szybkości zyskuje: [Wzrost Poziomu Ataku] 1 (maks. 2)
 Jeśli własna szybkość wynosi co najmniej 5, zyskuje dodatkowo: [Wzrost Obrażeń od Cięcia] 1, [Wzrost Obrażeń od Uderzenia] 1
 - **Jak śmiesz tu wkraczać…!** — Po przegranym starciu, jeśli moneta celu, z którym toczyło się starcie, jest Monetą Dodatnią, cel odzyskuje 5 pkt Poczytalności; jeśli jest Monetą Ujemną, cel traci 5 pkt Poczytalności (bez tego efektu, gdy Poczytalność wynosi -40 lub mniej); zasoby E.G.O typu umiejętności użytej przez cel +2. (3 razy na turę)

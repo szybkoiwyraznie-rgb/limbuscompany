@@ -1,286 +1,239 @@
 {
   "entries": {
     "dataList[id=600101].desc": {
-      "pl": "zyskuje 1 Siły [ChargeRouge] za każde 20 łącznie zużytych Liczników [ChargeRouge] tej jednostki w tej walce\n\nprzy 3+/5+ Siły [ChargeRouge] wszystkie Umiejętności zyskują Moc Monety +1/+2",
+      "pl": "Za każde łącznie 20 punktów licznika efektu [ChargeRouge] zużytych w walce zyskuje: [ChargeRouge] (moc +1)\n\nJeśli [ChargeRouge] na sobie ma moc co najmniej 3/5, moc monety wszystkich umiejętności +1/+2",
       "kr_sha256": "e5d38c109b524d08af40fa83f0626eb7d600aa39fb907108becc82116238d252",
-      "en_sha256": "f84f26f564607f91b2d4cc838f73478f265c142b1cd1df996b0479e77ad7dd29",
-      "origin": "ai"
+      "en_sha256": "f84f26f564607f91b2d4cc838f73478f265c142b1cd1df996b0479e77ad7dd29"
     },
     "dataList[id=600101].name": {
-      "pl": "Im więcej opróżnisz, tym więcej się wypełni.",
+      "pl": "Im bardziej się opróżnicie, tym pełniej zostaniecie napełnieni.",
       "kr_sha256": "8b1dc081fddd0df5252c0e41a1622ad74cea5592d638eaa176037dcfc057cc68",
-      "en_sha256": "b4b855ca3b66cbf1788dd708ae31be6522a130c757e9b6336a9e75c61e9226a5",
-      "origin": "ai"
+      "en_sha256": "b4b855ca3b66cbf1788dd708ae31be6522a130c757e9b6336a9e75c61e9226a5"
     },
     "dataList[id=600101].summary": {
-      "pl": "Zyskuje Moc Monety zależnie od Siły Pulsacji",
+      "pl": "Moc monety rośnie zależnie od mocy Pulsowania",
       "kr_sha256": "c9b80ca33c79caf1ef57392a0ca574fded003b6a43d9b17cbdbd06d34d34660e",
-      "en_sha256": "467fc6a03f2a435e955ba96569ac8afa1cef0fada028455745bf53a0cfbbe38e",
-      "origin": "ai"
+      "en_sha256": "467fc6a03f2a435e955ba96569ac8afa1cef0fada028455745bf53a0cfbbe38e"
     },
     "dataList[id=600102].desc": {
-      "pl": "w 2. fazie w określonych turach tworzy 6 Części Firmowego Rąbka Rękawa Le Rouge[TabExplain] i przywraca 15 SP\n- utworzone Części Rąbka Rękawa[TabExplain] zyskują [RougeManagerTentacle]\n- dopóki istnieje Część Rąbka Rękawa[TabExplain], ta jednostka nie przechodzi w Przełamanie\n- za każdą zniszczoną Część Rąbka Rękawa[TabExplain] zyskuje 2 losowe zasoby E.G.O, których ma najmniej; niszczący ją przywraca 10 SP\n\nna koniec tury, w której utworzono Części Rąbka Rękawa[TabExplain], <color=#ff6000><mark=#ff000040><b><u>jeżeli pozostaje choć jedna Część Rąbka Rękawa[TabExplain]</u></b></mark></color>, w następnej turze używa „Directing”\n- pozostałe Części Rąbka Rękawa[TabExplain] znikają na koniec tury, w której użyto „Directing”\n\n<color=#ff6000><mark=#ff000040><b><u>jeżeli wszystkie Części Rąbka Rękawa[TabExplain] zostaną zniszczone albo „Directing” przegra Starcie</u></b></mark></color>, w następnej turze ta jednostka ma mniej slotów ataku\n- jeżeli zniszczono wszystkie Części Rąbka Rękawa[TabExplain], w następnej turze zyskuje 3 [Vulnerable] i 2 [Binding]",
+      "pl": "W 2. fazie w określonych turach tworzy 6 części Rękaw Signature Le Rouge[TabExplain] i odzyskuje 15 pkt Poczytalności\n- Utworzone części Rękaw Signature[TabExplain] zyskują: [RougeManagerTentacle]\n- Dopóki istnieje część Rękaw Signature[TabExplain], nie ulega przełamaniu\n- Za każdą zniszczoną część Rękaw Signature[TabExplain]: +2 losowe najmniej zgromadzone zasoby E.G.O, a ten, kto ją zniszczył, odzyskuje 10 pkt Poczytalności\n\nJeśli na koniec tury, w której powstały, <color=#ff6000><mark=#ff000040><b><u>zostanie choć jedna część Rękaw Signature[TabExplain]</u></b></mark></color>, w następnej turze używa ‘Directing’\n- Pozostałe części Rękaw Signature[TabExplain] znikają na koniec tury z ‘Directing’\n\nJeśli <color=#ff6000><mark=#ff000040><b><u>wszystkie części Rękaw Signature[TabExplain] zostaną zniszczone lub ‘Directing’ przegra starcie</u></b></mark></color>, w następnej turze ubywa slotów ataku\n- Po zniszczeniu wszystkich części zyskuje na następną turę: [Vulnerable] 3, [Binding] 2",
       "kr_sha256": "5d2e059290865feec848a3e51771aaa210e6a2a9b4caf5aec1c903a0c14e11a0",
-      "en_sha256": "411df7ccf412bb4aae37019badf88f9f01d7013c2f5e9ce19b086f808b2aaeab",
-      "origin": "ai"
+      "en_sha256": "411df7ccf412bb4aae37019badf88f9f01d7013c2f5e9ce19b086f808b2aaeab"
     },
     "dataList[id=600102].flavor": {
-      "pl": "Marka jest jak żywa istota… trzeba ją nieustannie pielęgnować i otaczać troską. Zwłaszcza teraz, gdy ma się narodzić nowy kierunek.",
+      "pl": "Marka jest jak żywa istota… Trzeba ją stale pielęgnować i doglądać. Zwłaszcza teraz, gdy rodzi się nowy kierunek.",
       "kr_sha256": "b91733837233d3f9ce7b4a99294cccb2ad255f517d308622ab0abd1d06dcaec7",
-      "en_sha256": "c16f2d69badab4ca5dc417829d188cd50caeb4013de136cd6aaba65a3112358e",
-      "origin": "ai"
+      "en_sha256": "c16f2d69badab4ca5dc417829d188cd50caeb4013de136cd6aaba65a3112358e"
     },
     "dataList[id=600102].name": {
-      "pl": "Dłoń, Która Podtrzymuje Kołyskę",
+      "pl": "Dłoń podtrzymująca kołyskę",
       "kr_sha256": "0c1ac1ccf131a87f916161aa5d3db62bf07f50d40e447f2492efae8b015fd490",
-      "en_sha256": "2ea385a18e3ea59382f26650fbe9b346f1e88f0fd3f7f1c36a7df5297d308052",
-      "origin": "ai"
+      "en_sha256": "2ea385a18e3ea59382f26650fbe9b346f1e88f0fd3f7f1c36a7df5297d308052"
     },
     "dataList[id=600102].summary": {
-      "pl": "zostaje Część Firmowego Rąbka Rękawa Le Rouge[TabExplain] → „Directing” w następnej turze\nwszystkie Części Rąbka Rękawa[TabExplain] zniszczone → mniej slotów",
+      "pl": "Jeśli zostaną części Rękaw Signature Le Rouge[TabExplain], w następnej turze ‘Directing’\nZniszczenie wszystkich[TabExplain]: w następnej turze mniej slotów ataku",
       "kr_sha256": "ffc3aca0b1076dd350e22dfd9e0ebfebb4de3577de6caa829ec822ab06b91fe4",
-      "en_sha256": "00b9dc171ce78e1b31b56d001413ab390052c7a8a4b1af1c4b3c6b4ad75da069",
-      "origin": "ai"
+      "en_sha256": "00b9dc171ce78e1b31b56d001413ab390052c7a8a4b1af1c4b3c6b4ad75da069"
     },
     "dataList[id=600103].desc": {
-      "pl": "w 1. fazie, na początku tury, <color=#ff6000><mark=#ff000040><b><u>jeżeli cały Starszy personel Le Rouge nie żyje</u></b></mark></color>, w tej turze ta jednostka ma mniej slotów ataku, a na koniec tury przywołuje 3 członków Starszego personelu Le Rouge (nowo przybyłe jednostki wchodzą na pole z 30 SP)\n\ngdy HP tej jednostki po raz pierwszy w tej walce spadnie poniżej 70%, tura natychmiast się kończy i jednostka przechodzi do 2. fazy\n- cały Starszy personel Le Rouge opuszcza pole walki\n\ngdy HP tej jednostki po raz pierwszy w 2. fazie spadnie poniżej 35%, tura natychmiast się kończy, a w następnej turze tworzy 6 Części Firmowego Rąbka Rękawa Le Rouge[TabExplain]\n- nie uruchamia się w turze, w której utworzono Części Rąbka Rękawa[TabExplain]",
+      "pl": "W 1. fazie, jeśli na początku tury <color=#ff6000><mark=#ff000040><b><u>cały Starszy personel Le Rouge nie żyje</u></b></mark></color>, w tej turze ubywa slotów ataku, a na koniec tury przywołuje 3 jednostki: Starszy personel Le Rouge (nowi wrogowie pojawiają się z 30 pkt Poczytalności)\n\nGdy w tej walce HP po raz pierwszy spadnie poniżej 70%, tura natychmiast się kończy i zaczyna się 2. faza\n- Cały Starszy personel Le Rouge schodzi z pola walki\n\nGdy w 2. fazie HP po raz pierwszy spadnie poniżej 35%, tura natychmiast się kończy, a w następnej turze powstaje 6 części Rękaw Signature Le Rouge[TabExplain]\n- Nie aktywuje się w turze, w której powstały części Rękaw Signature[TabExplain]",
       "kr_sha256": "1fdf02d85db6b08d96827f3276b925a719f84113f41d3db371349f2e735f8b21",
-      "en_sha256": "17f5fe244b98ccfe192826edc7db75b5c6097511d41d9f30039ce2f8db279b35",
-      "origin": "ai"
+      "en_sha256": "17f5fe244b98ccfe192826edc7db75b5c6097511d41d9f30039ce2f8db279b35"
     },
     "dataList[id=600103].flavor": {
-      "pl": "Ten sezon dobiegł końca. Od teraz trwa sezon Rough-out.",
+      "pl": "Ten sezon dobiegł końca. Od tej chwili mamy sezon Rough-out.",
       "kr_sha256": "606d35ebd733db1b279a042c984cd766d483cb90c6dc344a28e60ec7859886ac",
-      "en_sha256": "97c4a48ca69f863bd104a634bfe65c26f70c2e2fbd46ba78a7d44efa0fc892e0",
-      "origin": "ai"
+      "en_sha256": "97c4a48ca69f863bd104a634bfe65c26f70c2e2fbd46ba78a7d44efa0fc892e0"
     },
     "dataList[id=600103].name": {
       "pl": "Ogłoszenie o zmianie sezonu",
       "kr_sha256": "31e2e0edcb7021af9349bd13dbd43fc3426a2396969bf285179c9dbcac9f7f68",
-      "en_sha256": "f53d946a4e0591b0cdad66343379dfeebe618d16fa842b4c50fbbff3fae809ba",
-      "origin": "ai"
+      "en_sha256": "f53d946a4e0591b0cdad66343379dfeebe618d16fa842b4c50fbbff3fae809ba"
     },
     "dataList[id=600103].summary": {
-      "pl": "gdy cały Starszy personel Le Rouge zginie: mniej slotów ataku\nponiżej 70% HP: przejście do 2. fazy",
+      "pl": "Gdy zginie cały Starszy personel Le Rouge, mniej slotów ataku\nPrzy HP poniżej 70% przechodzi w 2. fazę",
       "kr_sha256": "3555326260073920d3d2e698b36a1f93f24fafad187a06b225d4543e966484d6",
-      "en_sha256": "275fcbf79b094d17a07f86281b06d4ee4b51b8b9ed2bf1ffeebd621813675831",
-      "origin": "ai"
+      "en_sha256": "275fcbf79b094d17a07f86281b06d4ee4b51b8b9ed2bf1ffeebd621813675831"
     },
     "dataList[id=600104].desc": {
-      "pl": "stosuje efekt [PanicChangeLock]\nPoczytalność nie spada poniżej -15\nprzy -15 Poczytalności zamiast tracić Poczytalność od [Sinking] otrzymuje obrażenia Przygnębienia\n\ngdy Część Firmowego Rąbka Rękawa Le Rouge[TabExplain] użyje Umiejętności ataku, przywraca 5 SP",
+      "pl": "Działa efekt [PanicChangeLock],\na Poczytalność nie spada poniżej -15\nPrzy Poczytalności -15 zamiast utraty Poczytalności od efektu [Sinking] otrzymuje obrażenia od Przygnębienia\n\nGdy część Rękaw Signature Le Rouge[TabExplain] używa umiejętności ataku, odzyskuje 5 pkt Poczytalności",
       "kr_sha256": "f9ed2c165408ad152c7b0b10e51f04c5dca8b0e73dac152ecc662f8f10bfdaeb",
-      "en_sha256": "5d57931bf9ebeb4b8a43997d72eb0ecb47e2797d803fac3421f426757aba3959",
-      "origin": "ai"
+      "en_sha256": "5d57931bf9ebeb4b8a43997d72eb0ecb47e2797d803fac3421f426757aba3959"
     },
     "dataList[id=600104].flavor": {
-      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Kierowniku. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
+      "pl": "“Wyobrażenie zbudowane z ikon. Dzięki temu treningowi można wiele doświadczyć. Zwłaszcza pan, Kierowniku: ten trening pasuje do pana wyjątkowo dobrze.”\n“Gdyby Wieża Sisyphe wciąż stała, jaki byłby pański system?”",
       "kr_sha256": "7ea726de4798aa203b2f61185521c04037978ed7c2434366c19d1daf74e95d38",
-      "en_sha256": "47fec45173780c824c4b4ed4850f126ec206c8346a0742ad5e483a3866145638",
-      "origin": "ai"
+      "en_sha256": "47fec45173780c824c4b4ed4850f126ec206c8346a0742ad5e483a3866145638"
     },
     "dataList[id=600104].name": {
-      "pl": "Konstrukcja Schematów",
+      "pl": "Budowa schematu",
       "kr_sha256": "00a158d2924b7b52a8bd6fcbc2f8f26a39f63428ecf624217e163573999cffa7",
-      "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a",
-      "origin": "ai"
+      "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a"
     },
     "dataList[id=600201].desc": {
-      "pl": "stosuje efekt [PanicChangeLock]\nPoczytalność nie spada poniżej -15\nprzy -15 Poczytalności zamiast tracić Poczytalność od [Sinking] otrzymuje obrażenia Przygnębienia\n\nw tej walce stosuje następujące efekty na Mine, Patriarchę Trzeciej Rodziny Klanu Kurokumo:\n- <color=#ff6000><mark=#ff000040><b><u>w Starciu przeciwko Umiejętnościom E.G.O atrybutu Cięcia, Moc Starcia -5</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +(150 / liczba monet)% obrażeń od Umiejętności E.G.O atrybutu Cięcia</u></b></mark></color>",
+      "pl": "Działa efekt [PanicChangeLock],\na Poczytalność nie spada poniżej -15\nPrzy Poczytalności -15 zamiast utraty Poczytalności od efektu [Sinking] otrzymuje obrażenia od Przygnębienia\n\nW tej walce na Dowódcę 3. Oddziału Klanu Kurokumo Mine obowiązuje:\n- <color=#ff6000><mark=#ff000040><b><u>W starciu z umiejętnością E.G.O typu Cięcie siła starcia -5</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Obrażenia otrzymywane od umiejętności E.G.O typu Cięcie +(150/liczba monet)%</u></b></mark></color>",
       "kr_sha256": "215708d8fef3e17cb51e073cf3084d44cdd687942cd6c0c03002c1e558444102",
-      "en_sha256": "baecec223d21b94b2c00194bd4f79a5eb72e635e4a47af1258b02f19afd19603",
-      "origin": "ai"
+      "en_sha256": "baecec223d21b94b2c00194bd4f79a5eb72e635e4a47af1258b02f19afd19603"
     },
     "dataList[id=600201].flavor": {
-      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Kierowniku. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
+      "pl": "“Wyobrażenie zbudowane z ikon. Dzięki temu treningowi można wiele doświadczyć. Zwłaszcza pan, Kierowniku: ten trening pasuje do pana wyjątkowo dobrze.”\n“Gdyby Wieża Sisyphe wciąż stała, jaki byłby pański system?”",
       "kr_sha256": "7ea726de4798aa203b2f61185521c04037978ed7c2434366c19d1daf74e95d38",
-      "en_sha256": "47fec45173780c824c4b4ed4850f126ec206c8346a0742ad5e483a3866145638",
-      "origin": "ai"
+      "en_sha256": "47fec45173780c824c4b4ed4850f126ec206c8346a0742ad5e483a3866145638"
     },
     "dataList[id=600201].name": {
-      "pl": "Konstrukcja Schematów",
+      "pl": "Budowa schematu",
       "kr_sha256": "00a158d2924b7b52a8bd6fcbc2f8f26a39f63428ecf624217e163573999cffa7",
-      "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a",
-      "origin": "ai"
+      "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a"
     },
     "dataList[id=600202].desc": {
-      "pl": "na początku 3. tury jednostka wyposaża „Postawę Dobycia” w slotach Umiejętności i używa jej wielokrotnie w tej turze\n- na początku tamtej tury, zyskuje (25 + (procent brakującego HP jednostki) / 2)[SharpSensibility] (zaokrąglone w dół)\n- w tamtej turze, <color=#ff6000><mark=#ff000040><b><u>gdy zostanie trafiona 1 raz Umiejętnością E.G.O Grzesznika o bazowej Wadze Ataku 1, „Postawa Dobycia” zostaje anulowana</u></b></mark></color> i stosowane są następujące efekty (każda Umiejętność liczy się jako jedno trafienie):\n  · [SharpSensibility] zmienia się na 0\n  · zyskuje +1 wszystkich zasobów E.G.O\n  · zyskuje 5 [Vulnerable] na następną turę; Moc Starcia „Kumogiri” i „Cięcia Przestrzeni” -5\n- powtarza powyższe co 2 tury. <color=#ff6000><mark=#ff000040><b><u>za każdym razem, gdy jednostka wchodzi w ten wzór, liczba trafień wymaganych do anulowania „Postawy Dobycia” rośnie o 1 (maks. +3)</u></b></mark></color>\n\nna początku tury: jeżeli jednostka miała wyposażoną „Postawę Dobycia” na koniec poprzedniej tury, używa „Kumogiri”\n\ngdy HP jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, tura natychmiast się kończy; następnie, jeżeli jest mniej niż 5 sojuszników z Klanu Kurokumo poza tą jednostką i Jun, przywołuje do 5 sojuszników: Wprawna członkini Klanu Kurokumo i Znużona członkini Klanu Kurokumo.\n(wymienione jednostki pojawiają się z 30 Poczytalności)\n\npo zmianie wzoru zyskuje następujące efekty:\n- zadaje +(procent brakującego HP jednostki)% obrażeń (maks. 100%)\n- zamienia „Kumogiri” w „Cięcie Przestrzeni”",
+      "pl": "Na początku trzeciej tury zakłada w slocie umiejętności ‘Postawę dobycia’ i używa jej powtarzalnie przez tę turę\n- Na początku tej tury zyskuje (25 + procent utraconego HP/2) efektu [SharpSensibility] (z zaokrągleniem w dół)\n- Jeśli w tej turze <color=#ff6000><mark=#ff000040><b><u>przyjmie 1 cios umiejętnością E.G.O Grzesznika z podstawową wagą ataku 1, ‘Postawa dobycia’ zostaje anulowana</u></b></mark></color> i działają poniższe efekty\n(każda umiejętność liczy się jako 1 cios)\n· [SharpSensibility] spada do 0\n· Wszystkie zasoby E.G.O +1\n· Zyskuje na następną turę: [Vulnerable] 5, a siła starcia ‘Kumogiri’ i ‘Cięcia przestrzeni’ -5\n- Potem powtarza się to co dwie tury, a <color=#ff6000><mark=#ff000040><b><u>z każdym powtórzeniem liczba ciosów potrzebnych do anulowania rośnie o 1 (maks. +3)</u></b></mark></color>\n\nPo turze z założoną ‘Postawą dobycia’ na początku następnej tury używa ‘Kumogiri’\n\nGdy w tej walce HP po raz pierwszy spadnie do 50% lub mniej, tura natychmiast się kończy,\na jeśli sojuszników z Klanu Kurokumo (poza tą jednostką i Junem) jest mniej niż pięciu, wzywa członkinie Klanu Kurokumo: wprawne i znużone, łącznie do pięciu (nowi wrogowie pojawiają się z 30 pkt Poczytalności)\n\nPo zmianie wzorca działają poniższe efekty\n- Zadawane obrażenia +(procent utraconego HP)% (maks. 100%)\n- ‘Kumogiri’ zmienia się w ‘Cięcie przestrzeni’",
       "kr_sha256": "6a8cbdc762d6056609abc5b1f5ee19a19a0b3930766079ca8a3821f144035e94",
-      "en_sha256": "e9086b3878ac6566ccde7b00dd12e8241d93ed2d7b5e20ab72fda3aeb2807f42",
-      "origin": "ai"
+      "en_sha256": "e9086b3878ac6566ccde7b00dd12e8241d93ed2d7b5e20ab72fda3aeb2807f42"
     },
     "dataList[id=600202].flavor": {
-      "pl": "Sztukę dobywania miecza, znak rozpoznawczy Klanu Kurokumo, stworzył jego pierwszy Patriarcha. Możesz wpatrywać się w czarne chmury, jak chcesz, ale nigdy nie przewidzisz, gdzie i kiedy błyskawicznie szybkie ostrze uderzy.",
+      "pl": "Własna sztuka dobycia miecza Klanu Kurokumo, stworzona przez jego pierwszego dowódcę. Jak błyskawica w czarnych chmurach, cios spaść może wszędzie i w każdej chwili.",
       "kr_sha256": "56b959d7343503e8ec061910864d1f0c2356368505ce989301df7ab73b1d4b01",
-      "en_sha256": "b1e3a4728dc3c81aee67b277d966f66b0213b3bfdac48ccaedb1d0beb1705086",
-      "origin": "ai"
+      "en_sha256": "b1e3a4728dc3c81aee67b277d966f66b0213b3bfdac48ccaedb1d0beb1705086"
     },
     "dataList[id=600202].name": {
-      "pl": "Sztuka Dobycia [Kurokumo]",
+      "pl": "Sztuka dobycia [Kurokumo]",
       "kr_sha256": "7e6fb43ed90c5f6cf5ded05585d134ac2ae75528ffda1084b0e21dc17040d298",
-      "en_sha256": "2b8c2215ecbbedc5ec88093448a8d14092cd7988a249b3d78fbe56809af4b8b4",
-      "origin": "ai"
+      "en_sha256": "2b8c2215ecbbedc5ec88093448a8d14092cd7988a249b3d78fbe56809af4b8b4"
     },
     "dataList[id=600202].summary": {
-      "pl": "co 2 tury używa „Postawy Dobycia”, a następnie „Kumogiri”\n„Postawa Dobycia” zostaje anulowana po trafieniu Umiejętnością E.G.O\nprzy 50%- HP przywołuje sojuszników i zadaje więcej obrażeń",
+      "pl": "Co dwie tury ‘Postawa dobycia’, potem ‘Kumogiri’\n‘Postawę dobycia’ anuluje cios E.G.O\nPrzy HP 50% lub mniej wzywa bandytów i zadaje więcej",
       "kr_sha256": "e2b49f3c0c354e4b4fa9f4c8e99362a1398c75cbabc05e3a3b0fc8f210d57b2a",
-      "en_sha256": "2b1e2b2b1860018318a612c2468c5351a25a0ad188c1df9d1dba450b877638f6",
-      "origin": "ai"
+      "en_sha256": "2b1e2b2b1860018318a612c2468c5351a25a0ad188c1df9d1dba450b877638f6"
     },
     "dataList[id=600203].desc": {
-      "pl": "sojusznicze jednostki z Klanu Kurokumo, włączając tę jednostkę, zyskują 1 [BlackCloudBladeEnemy] na czas walki\n- gdy HP objętej efektem jednostki po raz pierwszy w tej walce spadnie do 50% lub mniej, dodatkowo zyskuje 1 [EngageToBattleEnemy]\n\n<color=#ff6000><mark=#ff000040><b><u>za każdym razem, gdy sojusznicza jednostka z Klanu Kurokumo zostaje pokonana, Minimalna i Maksymalna Szybkość Mine, Patriarchy Trzeciej Rodziny Klanu Kurokumo +1 (każda maks. +5)</u></b></mark></color>",
+      "pl": "Ta jednostka i wszyscy sojusznicy z Klanu Kurokumo zyskują na czas tej walki: [BlackCloudBladeEnemy] 1\n- Gdy HP któregoś z nich spadnie po raz pierwszy w walce do 50% lub mniej, zyskuje dodatkowo: [EngageToBattleEnemy] 1\n\n<color=#ff6000><mark=#ff000040><b><u>Za każdym razem, gdy ginie sojusznik z Klanu Kurokumo, minimalna i maksymalna szybkość Dowódcy 3. Oddziału Mine +1 (maks. po 5)</u></b></mark></color>",
       "kr_sha256": "4990e5623d94809e59fd75d44473c8e09286c88cbe886e0760f07355e9ece0da",
-      "en_sha256": "970cc083fd5d0277be7a8aebc865f9dae98a499add50a1a1abc513255524a3ac",
-      "origin": "ai"
+      "en_sha256": "970cc083fd5d0277be7a8aebc865f9dae98a499add50a1a1abc513255524a3ac"
     },
     "dataList[id=600203].flavor": {
-      "pl": "Zasięg Klanu Kurokumo sięga od Południa Miasta aż po Wschód. Jego odgałęzień jest wiele, ale dopiero od Pierwszej do Czwartej Rodziny każda zyskała własną tożsamość. W charakterze każdej z nich można rozpoznać rękę jej Patriarchy.\n\nPierwsza rządzi Klanem. Druga stała się jego najostrzejszym ostrzem. Trzecia lubi dobre bitwy na ostrza i rzeź, która z nimi przychodzi, i trafia tam, gdzie jest ich pod dostatkiem. A Czwarta... pewnego dnia Czwarta po prostu zniknęła. Dokąd — nikt nie wie.",
+      "pl": "Klan Kurokumo, którego wpływy sięgają od Południa po Wschód, dzieli się na wiele oddziałów. Znaczenie jako osobne grupy mają te od pierwszego do czwartego. Choć to jedna organizacja, każdy z nich ma inne oblicze, zależnie od dowódcy.\n\nDowódca 1. Oddziału włada Klanem, dowódca 2. stał się jego najostrzejszym mieczem, a dowódca 3. kocha pojedynki na miecze i rzeź, więc szuka bijatyk. Za to dowódca 4. pewnego dnia zniknął i nikt nie wie, gdzie się podział.",
       "kr_sha256": "e0a5503d864a4f51800555f71f675cb589eb90a1cd7a4c3ff5d0859b7a63f4d2",
-      "en_sha256": "db1d330f5f8879de3445bf730df5922cfb3e5b33e659521f8585b3b45843db23",
-      "origin": "ai"
+      "en_sha256": "db1d330f5f8879de3445bf730df5922cfb3e5b33e659521f8585b3b45843db23"
     },
     "dataList[id=600203].name": {
-      "pl": "Mine, Patriarcha Trzeciej Rodziny Klanu Kurokumo",
+      "pl": "Dowódca 3. Oddziału Klanu Kurokumo",
       "kr_sha256": "c3a77f677fa47e3f171b34019cad4be3bc005a161e7c94e5d6eee47bb8905555",
-      "en_sha256": "f46712e66ea977031978db38986f5c43c4b3bef6530df6cc2a31d087e0fe6401",
-      "origin": "ai"
+      "en_sha256": "f46712e66ea977031978db38986f5c43c4b3bef6530df6cc2a31d087e0fe6401"
     },
     "dataList[id=600301].desc": {
-      "pl": "priorytet: cele o Szybkości niższej niż własna\nprzy użyciu Umiejętności, jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, zyskuje Poziom Ataku równy różnicy Szybkości\nPoczątek tury: przy 2+ Siły [ChargeRouge] i 10+ Licznika [ChargeRouge] używa potężnej Umiejętności",
+      "pl": "Najpierw wskazuje cele wolniejsze od siebie\nJeśli przy użyciu umiejętności jest szybsza od celu, poziom ataku rośnie o różnicę szybkości\nJeśli na początku tury [ChargeRouge] na sobie ma moc co najmniej 2 i licznik co najmniej 10, używa potężnej umiejętności",
       "kr_sha256": "036148ad32b69982bbcc671872a365335e4a9b80c218e899427ec0ee898ce746",
-      "en_sha256": "fe92a272121b5774e5254f5ff5a5547d0bd4da5ae3a235e9f840b891cdc39376",
-      "origin": "ai"
+      "en_sha256": "fe92a272121b5774e5254f5ff5a5547d0bd4da5ae3a235e9f840b891cdc39376"
     },
     "dataList[id=600301].flavor": {
-      "pl": "Pulsujący drapieżcy polują na powolne karki, a ich śmiertelność zależy od różnicy prędkości.",
+      "pl": "Pulsujący drapieżca celuje w powolne karki i tym dotkliwiej rani, im większa różnica.",
       "kr_sha256": "8acae5adf3445e95c2ff9ef989e3a60f7f3793dae7a91c487f0812c05ff5d0a8",
-      "en_sha256": "a799a380c6337ecb580b9acb1a31ca8d18def1b607f2b14cb7812670f4379000",
-      "origin": "ai"
+      "en_sha256": "a799a380c6337ecb580b9acb1a31ca8d18def1b607f2b14cb7812670f4379000"
     },
     "dataList[id=600301].name": {
       "pl": "Sierp szuka powolnych szyj",
       "kr_sha256": "60ed26fce7bbe02d4eaae3a79555c617aa7863718999190ebb8ff50fab009a80",
-      "en_sha256": "c3a5c047c62f705f9cc8b57767b60ccf2fc2178c13cf3b46aaac4c9b0dcb1a12",
-      "origin": "ai"
+      "en_sha256": "c3a5c047c62f705f9cc8b57767b60ccf2fc2178c13cf3b46aaac4c9b0dcb1a12"
     },
     "dataList[id=600405].desc": {
-      "pl": "w tej walce stosuje następujące efekty na Juna, Wicedowódcy Klanu Kurokumo:\n- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>\n- gdy HP jednostki po raz pierwszy spadnie do 50% lub mniej, tura natychmiast się kończy;\njeżeli na polu jest mniej niż 5 sojuszników z Klanu Kurokumo (poza tą jednostką), przywołuje do 5 sojuszników (łącznie Zdeterminowanych Członków Klanu Kurokumo i Spiętych Członków Klanu Kurokumo; nowo przywołane jednostki wchodzą na pole z 30 Poczytalności)",
+      "pl": "W tej walce na Wicedowódcę Klanu Kurokumo Juna działają efekty:\n- Maks. HP +75%, znika jeden próg przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>Obrażenia otrzymywane od umiejętności typu Cięcie +50% (od umiejętności E.G.O: 100%)</u></b></mark></color>\n- Gdy własne HP po raz pierwszy spadnie do 50% lub mniej, tura natychmiast się kończy,\na jeśli sojuszników z Klanu Kurokumo (poza tą jednostką) jest mniej niż pięciu, wzywa zdeterminowanych i spiętych członków Klanu Kurokumo, łącznie do pięciu (nowi wrogowie pojawiają się z 30 pkt Poczytalności)",
       "kr_sha256": "6971d23c49db608430b4d3b8bed23c04e82a556aecfd1c80e80a24e6344aecbc",
-      "en_sha256": "524ef6d46a883c8683762da9d021876fc8dc5b0197ae814484520c052b9c7826",
-      "origin": "ai"
+      "en_sha256": "524ef6d46a883c8683762da9d021876fc8dc5b0197ae814484520c052b9c7826"
     },
     "dataList[id=600405].flavor": {
-      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Kierowniku. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
+      "pl": "“Wyobrażenie zbudowane z ikon. Dzięki temu treningowi można wiele doświadczyć. Zwłaszcza pan, Kierowniku: ten trening pasuje do pana wyjątkowo dobrze.”\n“Gdyby Wieża Sisyphe wciąż stała, jaki byłby pański system?”",
       "kr_sha256": "7ea726de4798aa203b2f61185521c04037978ed7c2434366c19d1daf74e95d38",
-      "en_sha256": "47fec45173780c824c4b4ed4850f126ec206c8346a0742ad5e483a3866145638",
-      "origin": "ai"
+      "en_sha256": "47fec45173780c824c4b4ed4850f126ec206c8346a0742ad5e483a3866145638"
     },
     "dataList[id=600405].name": {
-      "pl": "Konstrukcja Schematów",
+      "pl": "Budowa schematu",
       "kr_sha256": "00a158d2924b7b52a8bd6fcbc2f8f26a39f63428ecf624217e163573999cffa7",
-      "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a",
-      "origin": "ai"
+      "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a"
     },
     "dataList[id=600508].desc": {
-      "pl": "W tej walce stosuje następujące efekty na Ricarda:\n- Maks. HP +25%, usunięcie jednego Progu Przełamania (25%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Uderzenia (od Umiejętności E.G.O zamiast tego +100%)</u></b></mark></color>\n- Poczytalność nie spada poniżej -15\n- przy -15 Poczytalności zamiast tracić Poczytalność od [Sinking] otrzymuje obrażenia Przygnębienia\n- Minimalna i Maksymalna Szybkość Ricarda +1 za każdym razem, gdy ginie sojusznik ze Środkowego Palca z jego strony (każda maks. 3)\n- po użyciu „Wszyscy na zbiórkę” przywołuje 2 dodatkowych sojuszników (raz na turę)",
+      "pl": "W tej walce na Ricarda działają efekty:\n- Maks. HP +25%, znika jeden próg przełamania (25%)\n- <color=#ff6000><mark=#ff000040><b><u>Obrażenia otrzymywane od umiejętności typu Uderzenie +50% (od umiejętności E.G.O: 100%)</u></b></mark></color>\n- Poczytalność nie spada poniżej -15\n- Przy Poczytalności -15 zamiast utraty Poczytalności od efektu [Sinking] otrzymuje obrażenia od Przygnębienia\n- Za każdym razem, gdy ginie sojusznik ze Środkowego Palca, minimalna i maksymalna szybkość Ricarda +1 (maks. po 3)\n- Przy użyciu ‘Wszyscy na zbiórkę’ wzywa dodatkowo 2 sojuszników (1 raz na turę)",
       "kr_sha256": "f51a37a80979a36b40b3eee022dfe3521207353776e6a0b70e960fe28c13f992",
-      "en_sha256": "08d08bda7362fba2185cc4e4bedffe671f1ac2cc65ab5c0bcc962dbf648f79a6",
-      "origin": "ai"
+      "en_sha256": "08d08bda7362fba2185cc4e4bedffe671f1ac2cc65ab5c0bcc962dbf648f79a6"
     },
     "dataList[id=600508].flavor": {
-      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Kierowniku. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
+      "pl": "“Wyobrażenie zbudowane z ikon. Dzięki temu treningowi można wiele doświadczyć. Zwłaszcza pan, Kierowniku: ten trening pasuje do pana wyjątkowo dobrze.”\n“Gdyby Wieża Sisyphe wciąż stała, jaki byłby pański system?”",
       "kr_sha256": "7ea726de4798aa203b2f61185521c04037978ed7c2434366c19d1daf74e95d38",
-      "en_sha256": "47fec45173780c824c4b4ed4850f126ec206c8346a0742ad5e483a3866145638",
-      "origin": "ai"
+      "en_sha256": "47fec45173780c824c4b4ed4850f126ec206c8346a0742ad5e483a3866145638"
     },
     "dataList[id=600508].name": {
-      "pl": "Konstrukcja Schematów",
+      "pl": "Budowa schematu",
       "kr_sha256": "00a158d2924b7b52a8bd6fcbc2f8f26a39f63428ecf624217e163573999cffa7",
-      "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a",
-      "origin": "ai"
+      "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a"
     },
     "dataList[id=600605].desc": {
-      "pl": "w tej walce stosuje następujące efekty na Młodszego Brata Wernera:\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +25% obrażeń od Umiejętności Uderzenia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>",
+      "pl": "W tej walce na Młodszego Brata Wernera obowiązuje:\n- Maks. HP +25%\n- <color=#ff6000><mark=#ff000040><b><u>Obrażenia otrzymywane od umiejętności typu Uderzenie +50% (od umiejętności E.G.O: 100%)</u></b></mark></color>",
       "kr_sha256": "34e36525c35bd810c17ab6bf73ddfaee65d58e61648a5ea9ab7341837f92b4d1",
-      "en_sha256": "1e61fc3ee772d068dec94ecadeec8647e4395604a0d4dc3685aa99ede2352cc9",
-      "origin": "ai"
+      "en_sha256": "1e61fc3ee772d068dec94ecadeec8647e4395604a0d4dc3685aa99ede2352cc9"
     },
     "dataList[id=600605].flavor": {
-      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Kierowniku. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
+      "pl": "“Wyobrażenie zbudowane z ikon. Dzięki temu treningowi można wiele doświadczyć. Zwłaszcza pan, Kierowniku: ten trening pasuje do pana wyjątkowo dobrze.”\n“Gdyby Wieża Sisyphe wciąż stała, jaki byłby pański system?”",
       "kr_sha256": "7ea726de4798aa203b2f61185521c04037978ed7c2434366c19d1daf74e95d38",
-      "en_sha256": "47fec45173780c824c4b4ed4850f126ec206c8346a0742ad5e483a3866145638",
-      "origin": "ai"
+      "en_sha256": "47fec45173780c824c4b4ed4850f126ec206c8346a0742ad5e483a3866145638"
     },
     "dataList[id=600605].name": {
-      "pl": "Konstrukcja Schematów",
+      "pl": "Budowa schematu",
       "kr_sha256": "00a158d2924b7b52a8bd6fcbc2f8f26a39f63428ecf624217e163573999cffa7",
-      "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a",
-      "origin": "ai"
+      "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a"
     },
     "dataList[id=601101].desc": {
-      "pl": "Część „Słup Telegraficzny” zyskuje 10 [ElectricPolePower] w określone tury\njeżeli [ElectricPolePower] spadnie do 0 przez swoje efekty, Część „Słup Telegraficzny” zostaje zniszczona\njeżeli [ElectricPolePower] utrzyma się do końca tury, jednostka używa potężnej Umiejętności w następnej turze",
+      "pl": "W określonych turach część Słup Telegraficzny zyskuje: [ElectricPolePower] 10\nJeśli [ElectricPolePower] spadnie do 0 przez własne efekty i wygaśnie, część Słup Telegraficzny zostaje zniszczona\nJeśli [ElectricPolePower] przetrwa do końca tury, w następnej turze używa potężnej umiejętności",
       "kr_sha256": "6ee29c03e317cfbf840cc60226c1bcfd4629e52832d2e7e3bd31c22343e25c45",
-      "en_sha256": "d1b7654d4349eba8435d2f9bbeef06d3f9408ec64b2527d6f9b056d580b0bd6f",
-      "origin": "ai"
+      "en_sha256": "d1b7654d4349eba8435d2f9bbeef06d3f9408ec64b2527d6f9b056d580b0bd6f"
     },
     "dataList[id=601101].name": {
       "pl": "Błysk",
       "kr_sha256": "a12166e0142dcdbc4fcecfa138cada71617135683a4134ade3222fbe422952a1",
-      "en_sha256": "abac3d1ed3920c65b77914e65fb98d58f0b64197db993b673f09227c6ec88a69",
-      "origin": "ai"
+      "en_sha256": "abac3d1ed3920c65b77914e65fb98d58f0b64197db993b673f09227c6ec88a69"
     },
     "dataList[id=601102].desc": {
-      "pl": "przy 5+ [DogThunder], począwszy od następnej tury, wszystkie Części przy trafieniu nakładają 3 [ElectricShock] na atakującego (działa, dopóki [DogThunder] nie spadnie do 0)\ngdy zostanie trafiona atakiem atrybutu Lenistwa, nakładana liczba [ElectricShock] zostaje zmniejszona o połowę (zaokrąglona w górę)",
+      "pl": "Jeśli [DogThunder] na sobie wynosi co najmniej 5, od następnej tury po przyjęciu ciosu każdą częścią nakłada w tej turze: [ElectricShock] 3 (dopóki [DogThunder] nie spadnie do 0)\nPo przyjęciu ataku typu Lenistwo nakładana wartość [ElectricShock] spada o połowę (z zaokrągleniem w górę)",
       "kr_sha256": "92f613abae62ef918337c9538dc0c2e4f8ad2e778e883e7a4f8bffba8830aadf",
-      "en_sha256": "b9cde6e7e9b0169cddd25b0545e0de2b3b91520de63167a50fe8170653cdcd80",
-      "origin": "ai"
+      "en_sha256": "b9cde6e7e9b0169cddd25b0545e0de2b3b91520de63167a50fe8170653cdcd80"
     },
     "dataList[id=601102].name": {
       "pl": "Piorunochron",
       "kr_sha256": "4cf9bee50242b3b7e2c292af572217ebfdb21f178a5ef3158d84109efdf9c080",
-      "en_sha256": "5d907e09f9c22fec429d7e0e83ddf443cd4f6d0204328c3d7203456032a48dab",
-      "origin": "ai"
+      "en_sha256": "5d907e09f9c22fec429d7e0e83ddf443cd4f6d0204328c3d7203456032a48dab"
     },
     "dataList[id=601103].desc": {
-      "pl": "dopóki Słup Telegraficzny nie zostanie zniszczony, zyskuje 1 [DogThunder] po ataku\nza każdym razem, gdy Słup Telegraficzny zostanie trafiony atakiem, traci 1 [DogThunder]",
+      "pl": "Jeśli Słup Telegraficzny nie jest zniszczony, po ataku zyskuje: [DogThunder] 1\nPo przyjęciu ciosu przez Słup Telegraficzny zużywa: [DogThunder] 1",
       "kr_sha256": "fbb3fdb37e3da696535e3b1de3f1d8263b5ac9bfa4fc659bf1b4f2f46f4f7911",
-      "en_sha256": "b94f8e67c57004a49ab9b2eb0e1b66d55edfbb10699d037b2ef6a7f2a8c4be07",
-      "origin": "ai"
+      "en_sha256": "b94f8e67c57004a49ab9b2eb0e1b66d55edfbb10699d037b2ef6a7f2a8c4be07"
     },
     "dataList[id=601103].name": {
       "pl": "Błyskawica",
       "kr_sha256": "cb427961331d503d491757460c23345ce4194040dee5178d4595ef81e3385109",
-      "en_sha256": "41e68f2cdb3806bb899cb2f3c3d80a2171f37c85b60e8e486742234e4e5f5738",
-      "origin": "ai"
+      "en_sha256": "41e68f2cdb3806bb899cb2f3c3d80a2171f37c85b60e8e486742234e4e5f5738"
     },
     "dataList[id=601104].desc": {
-      "pl": "gdy Słup Telegraficzny zostaje Przełamany lub zniszczony, [DogThunder] spada do 0;\nwszystkie Umiejętności ataku Zaułkowego Psa Stróżującego zostają w tej turze anulowane",
+      "pl": "Jeśli Słup Telegraficzny jest przełamany lub zniszczony, [DogThunder] spada do 0, a wszystkie umiejętności ataku Zaułkowego Psa Stróżującego w tej turze są anulowane",
       "kr_sha256": "4414433ccf3e78a9a557b4f5dfc02f4ddd48c64dbf43a9eb7d8ce91470df6285",
-      "en_sha256": "c0357a96b2866dd883953bc947a9b0065f82f12d2eeabcd208a3243ea80e6201",
-      "origin": "ai"
+      "en_sha256": "c0357a96b2866dd883953bc947a9b0065f82f12d2eeabcd208a3243ea80e6201"
     },
     "dataList[id=601104].name": {
       "pl": "Kruszące się odłamki",
       "kr_sha256": "838348bf714ba35f654c45ec550648c4ad4968875c694443c287dd044b42050c",
-      "en_sha256": "ce8ab6783caa0cf8b621bfc6b4b3bcf8a26a52c81ea20d0103d064c96ca54622",
-      "origin": "ai"
+      "en_sha256": "ce8ab6783caa0cf8b621bfc6b4b3bcf8a26a52c81ea20d0103d064c96ca54622"
     },
     "dataList[id=601305].desc": {
-      "pl": "w tej walce stosuje następujące efekty na Juna, Wicedowódcy Klanu Kurokumo:\n- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>",
+      "pl": "W tej walce na Wicedowódcę Klanu Kurokumo Juna działają efekty:\n- Maks. HP +75%, znika jeden próg przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>Obrażenia otrzymywane od umiejętności typu Cięcie +50% (od umiejętności E.G.O: 100%)</u></b></mark></color>",
       "kr_sha256": "61bd5015dd3d8a9f9625e9ef3e7ae0a905fa7accad9082d09de7032821abd33e",
-      "en_sha256": "a5e1ba0e5b09ba79dd3e753ed371e6f2647dda6547bccd1c9d9f55d289331d3d",
-      "origin": "ai"
+      "en_sha256": "a5e1ba0e5b09ba79dd3e753ed371e6f2647dda6547bccd1c9d9f55d289331d3d"
     },
     "dataList[id=601305].flavor": {
-      "pl": "„Ciąg reprezentacji, zbudowany w grupowaniu schematów. Przez ten trening można doświadczyć bardzo wiele, więc... powodzenia, Kierowniku. Zwłaszcza Tobie, cóż... powiem, że pasuje to do Ciebie szczególnie dobrze.”\n\n„Gdyby Wieża Syzyfa wciąż stała, zastanawiam się, jaką formę przyjęłaby Twoja wersja systemu?”",
+      "pl": "“Wyobrażenie zbudowane z ikon. Dzięki temu treningowi można wiele doświadczyć. Zwłaszcza pan, Kierowniku: ten trening pasuje do pana wyjątkowo dobrze.”\n“Gdyby Wieża Sisyphe wciąż stała, jaki byłby pański system?”",
       "kr_sha256": "7ea726de4798aa203b2f61185521c04037978ed7c2434366c19d1daf74e95d38",
-      "en_sha256": "47fec45173780c824c4b4ed4850f126ec206c8346a0742ad5e483a3866145638",
-      "origin": "ai"
+      "en_sha256": "47fec45173780c824c4b4ed4850f126ec206c8346a0742ad5e483a3866145638"
     },
     "dataList[id=601305].name": {
-      "pl": "Konstrukcja Schematów",
+      "pl": "Budowa schematu",
       "kr_sha256": "00a158d2924b7b52a8bd6fcbc2f8f26a39f63428ecf624217e163573999cffa7",
-      "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a",
-      "origin": "ai"
+      "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a"
     }
   }
 }

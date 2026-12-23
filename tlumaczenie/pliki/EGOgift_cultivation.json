@@ -71,10 +71,9 @@
       "en_sha256": "9dfd3b5a212a77d49440168ce9e37013f75b8acd951c55c6982e01e55e8ca07c"
     },
     "dataList[id=9821].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\n\nGdy inni sojusznicy trafią wroga Atakiem Jednostronnym, następna tura zyskuje 1 [AttackUp] (każda Tożsamość wywołuje to 1 raz na turę; efekt działa maks. 6 razy na turę)\n\nGdy inni sojusznicy wykonają [RetreatForCommon], następna tura zyskuje 1 [SlashResultUp] i 1 [SlashDamageUp] (maks. 1 raz na turę)\n\nJeżeli wszystkie powyższe warunki są spełnione, następna tura zyskuje 1 [ResultEnhancement] (maks. 1 raz na turę)\n\n[Efekt tylko dla Władcy Hongyuan Hong Lu]\nPodstawowe Umiejętności zyskują Moc Monet +1 i Moc Bazową +2\n\nPodstawowe Umiejętności zyskują Moc Końcową +1 za każde 3 [HeishouSynergy] (maks. 3)\n\nNa początku następnej tury zyskuje <noparse>Wzrost Poziomu Ataku</noparse> równy liczbie Umiejętności użytych w tej turze przez Tożsamości z Watahy Heishou (maks. 7)",
+      "pl": "[Efekt tylko dla Tożsamości z 1. pozycji składu]\n\nPo trafieniu wroga atakiem jednostronnym innego sojusznika zyskuje na następną turę: [AttackUp] 1 (1 raz na turę na Tożsamość, maks. 6 razy na turę)\n\nJeśli inny sojusznik wykonał [RetreatForCommon], zyskuje na następną turę: [SlashResultUp] 1, [SlashDamageUp] 1 (maks. 1 raz na turę)\n\nPo spełnieniu wszystkich warunków zyskuje na następną turę: [ResultEnhancement] 1 (maks. 1 raz na turę)\n\n[Efekt tylko dla Hong Lu (Władca Hongyuan)]\nMoc monety podstawowych umiejętności +1, moc bazowa +2\n\nMoc końcowa podstawowych umiejętności +1 za każde 3 punkty efektu [HeishouSynergy] (maks. 3)\n\nNa początku następnej tury <noparse>Wzrost Poziomu Ataku</noparse> o liczbę umiejętności użytych w tej turze przez Tożsamości Heishou (maks. 7)",
       "kr_sha256": "bf2ec8c3aec2a981917b9d47a9a648f1a77b4b4e36596f68ac7426c8feadc881",
-      "en_sha256": "3d2b94a097082ee5b9ba42fedbd3c64f85e418dc021125c54cc6ae431955a0dd",
-      "origin": "ai"
+      "en_sha256": "3d2b94a097082ee5b9ba42fedbd3c64f85e418dc021125c54cc6ae431955a0dd"
     },
     "dataList[id=9821].name": {
       "pl": "Czerwona tkanina zamykająca serce",
@@ -142,10 +141,9 @@
       "en_sha256": "cab53c970253eaf7dfa8016d819a855c69ef3bd237379d9f809af3adcb239802"
     },
     "dataList[id=9825].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #6]\n\nGdy wygra Starcie Umiejętnością ataku (łącznie z Umiejętnościami E.G.O) nakładającą Siłę lub Licznik [Burst], leczy 20 HP, a następna tura zyskuje 3 [AttackUp] i 3 [DefenseUp] (maks. 1 raz na turę)\n- Frakcja Kandydata na głowę rodu dodatkowo nakłada na wszystkich sojuszników, łącznie z tą jednostką, 1 [Agility], 1 [Protection] i 3 [AttackUp] następnej tury\n\n[Efekt tylko dla Tożsamości Kandydat na głowę rodu Ishmael]\nPrzy trafieniu Monetą Podstawowej Umiejętności zwiększa o 2 Licznik losowego statusu spośród [Combustion], [Laceration], [Vibration] i [Sinking] (2 razy na Umiejętność na turę)\n\nPrzy użyciu „Szkarłatny cios - Inicjacja” na wroga nakłada 1 [HitResistDown] i 2 [SlashResistDown]",
+      "pl": "[Efekt tylko dla Tożsamości z 6. pozycji składu]\n\nPo wygraniu starcia umiejętnością ataku (także E.G.O), która nakłada moc lub licznik [Burst], odzyskuje 20 pkt HP i zyskuje na następną turę: [AttackUp] 3, [DefenseUp] 3 (maks. 1 raz na turę)\n- Kandydat na głowę rodu dodatkowo nakłada na następną turę na wszystkich sojuszników (wliczając siebie): [Agility] 1, [Protection] 1, [AttackUp] 3\n\n[Efekt tylko dla Ishmael - kandydatki na głowę rodu]\nPo trafieniu monetą podstawowej umiejętności licznik 1 losowego z efektów [Combustion], [Laceration], [Vibration], [Sinking] +2 (2 umiejętności na turę)\n\nPrzy użyciu ‘Szkarłatnego ciosu - Inicjacji’ na wrogu nakłada: [HitResistDown] 1, [SlashResistDown] 2",
       "kr_sha256": "a02a8e070571ae1a3a530a01a3e0cf5f23af6fda594f350e6b43fcfc58699343",
-      "en_sha256": "d6bcfb1c71d434e666f604691f13d54a5c49f2f62f674fc17a810b62cb979d97",
-      "origin": "ai"
+      "en_sha256": "d6bcfb1c71d434e666f604691f13d54a5c49f2f62f674fc17a810b62cb979d97"
     },
     "dataList[id=9825].name": {
       "pl": "Mozolne szlify",
@@ -153,16 +151,14 @@
       "en_sha256": "21510506f4f8bd56cbd0b1211f543aad935f2a5fa1943416f6befe4e36d5ada5"
     },
     "dataList[id=9825].simpleDesc[abilityID=98251].simpleDesc": {
-      "pl": "Zwiększa Licznik losowego statusu spośród [Combustion], [Laceration], [Vibration] i [Sinking]",
+      "pl": "Rośnie licznik 1 losowego: [Combustion], [Laceration], [Vibration], [Sinking]",
       "kr_sha256": "65b74c73d644ea5f2c071fb8a6d39f23db972f02eef9325c98d60731d8380b4d",
-      "en_sha256": "2e97e4fff490cd0c06da60a9bd1015578cf78be662c7e22580fb5eb66fc4d821",
-      "origin": "ai"
+      "en_sha256": "2e97e4fff490cd0c06da60a9bd1015578cf78be662c7e22580fb5eb66fc4d821"
     },
     "dataList[id=9825].simpleDesc[abilityID=98252].simpleDesc": {
-      "pl": "Nakłada [HitResistDown] i [SlashResistDown]",
+      "pl": "Nakłada: [HitResistDown], [SlashResistDown]",
       "kr_sha256": "5ecc35e0b2f60ee086dcf17aeaff8524b1d18ec3c665d21847be8fd2a1edef16",
-      "en_sha256": "ca6893798fd9a7cc8f861ca09a152eea8174a30b511ef08cf97df0b4071336f3",
-      "origin": "ai"
+      "en_sha256": "ca6893798fd9a7cc8f861ca09a152eea8174a30b511ef08cf97df0b4071336f3"
     },
     "dataList[id=9825].simpleDesc[abilityID=9825].simpleDesc": {
       "pl": "Wzrost poziomu ataku i obrony, leczy HP; Kandydat na głowę rodu dodatkowo nakłada wszystkim sojusznikom (z sobą włącznie) na następną turę Przyspieszenie, Ochronę i Wzrost Poziomu Ataku",

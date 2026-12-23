@@ -1052,10 +1052,10 @@ Nie trzeba chyba mówić, że potężny cios dosięga Grzesznika.
 - Ukryty w wymiarze nie ulega przełamaniu.
 - **Ucieczka z wymiaru, który uwięził** — Po zniszczeniu wszystkich wymiarów w następnej turze wychodzi z wymiaru i się ujawnia
 Następnie traci: [Ładunek] (licznik 5), a wszystkie części otrzymują 30 pkt obrażeń przełamania
-- **Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady** — Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia wzorzec
-- wyłącza pasywkę „Ucieczka w wymiar”
-- wyłącza pasywkę „Ucieczka z wymiaru, który uwięził”
-- jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności
+- **Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady** — Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia się wzorzec
+- Pasywka ‘Ucieczka w wymiar’ przestaje działać
+- Pasywka ‘Ucieczka z wymiaru, który uwięził’ przestaje działać
+- Jeśli oba ramiona nie są zniszczone, co kilka tur używa potężnej umiejętności
 
 #### Krwawiący Wymiar
 
@@ -3167,10 +3167,10 @@ HE
 - Ukryty w wymiarze nie ulega przełamaniu.
 - **Ucieczka z wymiaru, który uwięził** — Po zniszczeniu wszystkich wymiarów w następnej turze wychodzi z wymiaru i się ujawnia
 Następnie traci: [Ładunek] (licznik 5), a wszystkie części otrzymują 30 pkt obrażeń przełamania
-- **Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady** — Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia wzorzec
-- wyłącza pasywkę „Ucieczka w wymiar”
-- wyłącza pasywkę „Ucieczka z wymiaru, który uwięził”
-- jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności
+- **Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady** — Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia się wzorzec
+- Pasywka ‘Ucieczka w wymiar’ przestaje działać
+- Pasywka ‘Ucieczka z wymiaru, który uwięził’ przestaje działać
+- Jeśli oba ramiona nie są zniszczone, co kilka tur używa potężnej umiejętności
 
 #### Krwawiący Wymiar
 
@@ -3936,10 +3936,10 @@ ZAYIN
 **Pasywki:**
 
 - **Zbiór materiału** — Jeśli Teatr Ciał zniszczy Ojciec Serdecznego Palca, połączona postać staje się niezdolna do walki
-- **Ocalenie przed sztuką** — Jeżeli Teatr Ciał zostanie zniszczony przez jednostkę inną niż Ojciec Serdecznego Palca, uruchamiają się następujące efekty:
-- powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, jej SP wynosi 10
-- zyskuje po 2 zasoby E.G.O każdej Afinności
-- **Materiał łatwopalny** — Otrzymuje 3x obrażeń od [Oparzenie]
+- **Ocalenie przed sztuką** — Jeśli Teatr Ciał zniszczy ktoś inny niż Ojciec Serdecznego Palca, działają poniższe efekty:
+- W następnej turze połączona postać wraca do walki; jeśli jej Poczytalność jest poniżej 10, rośnie do 10
+- Zyskuje po 2 wszystkie zasoby E.G.O
+- **Materiał łatwopalny** — Obrażenia otrzymywane od efektu [Oparzenie] są potrojone
 - **Więzy** — Na postać połączoną z Teatrem Ciał działają poniższe efekty:
 - Nie może działać
 - Wzmocnienia, HP i Poczytalność nie są aktualizowane
@@ -4027,8 +4027,8 @@ Jeśli na początku tury ma efekt [Tytuł Dzieła: Fascia], w tej turze używa p
 
 Przed użyciem potężnego ataku **po przyjęciu ciosu umiejętnością ataku zyskuje: [Osłabienie Monet Dodatnich] 1, [Spadek Mocy] 1** (1 raz na umiejętność, maks. 3 razy na turę)
 - **Galeria ma własne zasady zwiedzania** — Jeśli ma efekt [Osłanianie], **na początku starcia [Osłanianie] -1** (1 raz na umiejętność)
-- **Korporyzm** — Przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP
-- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Przyspieszenie] w następnej turze (2 razy na turę)
+- **Korporyzm** — Gdy umiejętność ataku przy trafieniu nakłada negatywny efekt i jednocześnie daje pozytywny, po monecie odzyskuje 4 pkt Poczytalności
+- Jeśli przy tym odzyskaniu Poczytalność jest maksymalna, zyskuje na następną turę: [Przyspieszenie] 1 (2 razy na turę)
 - **Puls ciała, które stało się materiałem** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
 Obrażenia otrzymywane od efektu [Krwawienie] -50%
 
@@ -4128,13 +4128,13 @@ Jeśli na początku tury ma efekt [Tytuł Dzieła: Tibia], w tej turze używa po
 
 Przed użyciem potężnego ataku **po przyjęciu ciosu umiejętnością ataku zyskuje: [Osłabienie Monet Dodatnich] 1, [Spadek Mocy] 1** (1 raz na umiejętność, maks. 3 razy na turę)
 - **Pozwolę sobie obejrzeć wystawę ucznia** — Jeśli ma efekt [Osłanianie], **na początku starcia [Osłanianie] -1** (1 raz na umiejętność)
-- **Estetyka pozyskiwania i obróbki materiału na miejscu** — Po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [Materiał z Ciała (Kości)] i 1 [Materiał z Ciała (Krew)] za każdy trafiony cel
-- Jeżeli atakowany cel zginie, zyskuje tylko 30 [Materiał z Ciała (Kości)] i 1 [Materiał z Ciała (Krew)], niezależnie od liczby celów
+- **Estetyka pozyskiwania i obróbki materiału na miejscu** — Po zakończeniu umiejętności, jeśli zadała nią obrażenia, za każdy cel zyskuje: [Materiał z Ciała (Kości)] 30, [Materiał z Ciała (Krew)] 1
+- Gdy cel ataku ginie, bez względu na liczbę celów zyskuje tylko: [Materiał z Ciała (Kości)] 30, [Materiał z Ciała (Krew)] 1
 - **Biegających widzów prosimy o zajęcie miejsc** — Na koniec tury nakłada na następną turę na najszybszego Grzesznika i najszybszą jednostkę wsparcia: [Rana Gubiąca Materiał]
-- **Sztuka skupiona na ciele** — Przy pojawieniu się przywraca 30 SP
+- **Sztuka skupiona na ciele** — Przy pojawieniu się odzyskuje 30 pkt Poczytalności
 
-Przy trafieniu Umiejętnością ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP
-- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Wzrost Mocy] w następnej turze (2 razy na turę)
+Gdy umiejętność ataku przy trafieniu nakłada negatywny efekt i jednocześnie daje pozytywny, po monecie odzyskuje 4 pkt Poczytalności
+- Jeśli przy tym odzyskaniu Poczytalność jest maksymalna, zyskuje na następną turę: [Wzrost Mocy] 1 (2 razy na turę)
 - **Całe moje ciało należy już do Tibii** — Obrażenia HP i Poczytalności otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
 Obrażenia otrzymywane od efektu [Krwawienie] -50%
 
@@ -4162,7 +4162,7 @@ ZAYIN
 
 | Parametr     | Wartość                                         |
 | ------------ | ----------------------------------------------- |
-| Cechy        | Palce, Wielki brat, Środkowy Palec, Dom Pająków |
+| Cechy        | Palce, Wielki Brat, Środkowy Palec, Dom Pająków |
 | Poziom       | —                                               |
 | HP           | 500 (+60 za poziom)                             |
 | Sloty akcji  | start: 5 · maks. 5                              |
@@ -4564,15 +4564,15 @@ ZAYIN
 
 *Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 77) · też jako wsparcie.*
 
-| Parametr     | Wartość                                                                           |
-| ------------ | --------------------------------------------------------------------------------- |
-| Cechy        | Sottocapo, Palce, Wojna Dymna, Bohater wojenny, Kciuk, Dom Pająków, Siedem Rodzin |
-| Poziom       | 77                                                                                |
-| HP           | 451 (+35,75 za poziom)                                                            |
-| Sloty akcji  | start: 4 · maks. 7                                                                |
-| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                    |
-| Typ paniki   | Hańba Rodziny                                                                     |
-| Odporności   | wszystkie ×1 (Norma)                                                              |
+| Parametr     | Wartość                                                                                    |
+| ------------ | ------------------------------------------------------------------------------------------ |
+| Cechy        | Underboss, Palce, Wojna Dymna, Bohater wojenny, Kciuk, Dom Pająków, Siedem Wielkich Rodzin |
+| Poziom       | 77                                                                                         |
+| HP           | 451 (+35,75 za poziom)                                                                     |
+| Sloty akcji  | start: 4 · maks. 7                                                                         |
+| Poczytalność | Niskie Morale przy SP -20 · Panika przy SP -45                                             |
+| Typ paniki   | Hańba Rodziny                                                                              |
+| Odporności   | wszystkie ×1 (Norma)                                                                       |
 
 **Efekt Niskiego Morale:** Na początku tury zyskuje: [Wzrost Obrażeń od Cięcia] 1, [Wzrost Siły Starcia] 1, [Podatność] 1
 Przy użyciu umiejętności nie może zyskać Mang
@@ -4724,8 +4724,8 @@ Przed użyciem potężnego ataku **po przyjęciu ciosu umiejętnością ataku zy
 Obrażenia otrzymywane od efektu [Krwawienie] -50%
 
 Na koniec tury za każde 4 punkty efektu [Oparzenie] na sobie zyskuje na następną turę: [Spadek Poziomu Obrony] 1 (maks. 15)
-- **Korporyzm** — Przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP
-- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Przyspieszenie] w następnej turze (2 razy na turę)
+- **Korporyzm** — Gdy umiejętność ataku przy trafieniu nakłada negatywny efekt i jednocześnie daje pozytywny, po monecie odzyskuje 4 pkt Poczytalności
+- Jeśli przy tym odzyskaniu Poczytalność jest maksymalna, zyskuje na następną turę: [Przyspieszenie] 1 (2 razy na turę)
 - **Dobór materiału** — Ta postać w pierwszej kolejności atakuje Grzesznika i jednostkę wsparcia o najniższym poziomie
 - **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
@@ -4809,8 +4809,8 @@ Jeśli na początku tury ma efekt [Tytuł Dzieła: Tibia], w tej turze używa po
 
 Przed użyciem potężnego ataku **po przyjęciu ciosu umiejętnością ataku zyskuje: [Osłabienie Monet Dodatnich] 1, [Spadek Mocy] 1** (1 raz na umiejętność, maks. 3 razy na turę)
 - **Pozwolę sobie obejrzeć wystawę ucznia** — Jeśli ma efekt [Osłanianie], **na początku starcia [Osłanianie] -1** (1 raz na umiejętność)
-- **Estetyka pozyskiwania i obróbki materiału na miejscu** — Po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [Materiał z Ciała (Kości)] i 1 [Materiał z Ciała (Krew)] za każdy trafiony cel
-- Jeżeli atakowany cel zginie, zyskuje tylko 30 [Materiał z Ciała (Kości)] i 1 [Materiał z Ciała (Krew)], niezależnie od liczby celów
+- **Estetyka pozyskiwania i obróbki materiału na miejscu** — Po zakończeniu umiejętności, jeśli zadała nią obrażenia, za każdy cel zyskuje: [Materiał z Ciała (Kości)] 30, [Materiał z Ciała (Krew)] 1
+- Gdy cel ataku ginie, bez względu na liczbę celów zyskuje tylko: [Materiał z Ciała (Kości)] 30, [Materiał z Ciała (Krew)] 1
 - **Biegających widzów prosimy o zajęcie miejsc** — Na koniec tury nakłada na następną turę na najszybszego Grzesznika i najszybszą jednostkę wsparcia: [Rana Gubiąca Materiał]
 - **Całe moje ciało należy już do Tibii** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
 Obrażenia otrzymywane od efektu [Krwawienie] -50%
@@ -4818,8 +4818,8 @@ Obrażenia otrzymywane od efektu [Krwawienie] -50%
 Na początku tury, w stanie przełamania, wychodzi z niego. Następnie zyskuje: [Podatność na Gniew] 2 (1 raz na walkę)
 
 Na koniec tury za każde 4 punkty efektu [Oparzenie] na sobie zyskuje na następną turę: [Spadek Poziomu Obrony] 1 (maks. 15)
-- **Korporyzm** — Przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP
-- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Wzrost Mocy] w następnej turze (2 razy na turę)
+- **Korporyzm** — Gdy umiejętność ataku przy trafieniu nakłada negatywny efekt i jednocześnie daje pozytywny, po monecie odzyskuje 4 pkt Poczytalności
+- Jeśli przy tym odzyskaniu Poczytalność jest maksymalna, zyskuje na następną turę: [Wzrost Mocy] 1 (2 razy na turę)
 - **Sztuka, która cieszy zmysły** — Gdy [Tytuł Dzieła: Tibia] znika, poniższe cele odzyskują 30 pkt Poczytalności i w następnej turze zyskują: [Wzrost Poziomu Ataku] 2, [Wzrost Poziomu Obrony] 2
 - Ojciec Serdecznego Palca - Callisto
 - Uczennica Serdecznego Palca - Albina
@@ -4840,7 +4840,7 @@ ZAYIN
 
 | Parametr     | Wartość                                         |
 | ------------ | ----------------------------------------------- |
-| Cechy        | Palce, Wielki brat, Środkowy Palec, Dom Pająków |
+| Cechy        | Palce, Wielki Brat, Środkowy Palec, Dom Pająków |
 | Poziom       | —                                               |
 | HP           | 500 (+60 za poziom)                             |
 | Sloty akcji  | start: 6 · maks. 6                              |

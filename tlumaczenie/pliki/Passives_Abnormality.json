@@ -931,10 +931,9 @@
       "en_sha256": "2418f2da85d9ba48df1ab2e3c68712a56d508c893ec046aede01280e69604aff"
     },
     "dataList[id=805201].desc": {
-      "pl": "Gdy ta jednostka zostanie pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.\nW następnej turze wszystkie części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.",
+      "pl": "Po śmierci Grzesznik, który dokonał zabicia, zyskuje w następnej turze Przyspieszenie 2.\nNakłada na następną turę na wszystkie części Włóczęgi Lisa Spętanie 2 i Odłamki Parasola 1.",
       "kr_sha256": "0121f45fa96e9e574c8ee0570ab61c19e269eb95a7871e2763f99c5d22a4742e",
-      "en_sha256": "ea8b90b98743e46fb4b1b2ee50ecd7341992437e9a5604c8bdaf29366c55c0c4",
-      "origin": "ai"
+      "en_sha256": "ea8b90b98743e46fb4b1b2ee50ecd7341992437e9a5604c8bdaf29366c55c0c4"
     },
     "dataList[id=805201].name": {
       "pl": "Porzucony stary parasol",

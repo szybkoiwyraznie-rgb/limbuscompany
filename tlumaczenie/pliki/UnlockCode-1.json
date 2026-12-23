@@ -464,6 +464,31 @@
       "pl": "Dziesiąta Noc Walpurgii",
       "kr_sha256": "85e528729bdc6b7b222fc9c9bc35453d294f912619efe990f0b38603bc6fde20",
       "en_sha256": "0c541f3f2fa5ca0ec9d43762dfc9f96ec2606d09ac782ab46f48e20a3ffd417e"
+    },
+    "dataList[id=913020].openCondition": {
+      "pl": "Ukończ Bój odbić][ićbdo jóB - Wiosenne szlify BokGak na poziomie Normal",
+      "kr_sha256": "98ed4f8985e2be0f99ac49d04adb978c754da2facb543b3bc0b452303d863ae2",
+      "en_sha256": "4380d7b85d8a22f53bf96b1d8035857792378912ab33ac0a07cc28b632dc4a23"
+    },
+    "dataList[id=913021].openCondition": {
+      "pl": "Ukończ Bój odbić][ićbdo jóB - Wiosenne szlify BokGak na poziomie Hard",
+      "kr_sha256": "56ad9b2dfb6c9053df3d2f3cb14597d9e9ce7616863f35425e364754bab39649",
+      "en_sha256": "c14f25461fd77a849e02cd82cba151bb0577eb10f873209d852840e227830870"
+    },
+    "dataList[id=9130].openCondition": {
+      "pl": "Ukończ Wiosenne szlify BokGak",
+      "kr_sha256": "990624de3ffb9217187e914e3d170acabac23738a425bdab90ca57063f2a50c2",
+      "en_sha256": "aa18556b1518c4ded4b076d12b2bc2427e780027f212b6f8bc56e186f886aaf8"
+    },
+    "dataList[id=9130].openConditionNumber": {
+      "pl": "Ukończ 8.5-12 (Hard)",
+      "kr_sha256": "26a12f2fcce95c6ced24521d51937e8efa1d22113840cadeeb3859ef75cb88d4",
+      "en_sha256": "33488077e28a78f25ca15ce36079ba747461892a21b9f9ae760725388819e86c"
+    },
+    "dataList[id=9130].relatedChapterText": {
+      "pl": "Wiosenne szlify BokGak",
+      "kr_sha256": "96d9c36bdd009de0045f152473ce8691d59d5da8eab1429a02f036aacfbf23e7",
+      "en_sha256": "7bff68bf9203affbeb9b51da800b71e9d08bf002625ab49944ff5e286655efc8"
     }
   }
 }

@@ -1471,10 +1471,9 @@
       "en_sha256": "8aae532ec154fc766a53d007f576ad00988f85ae138f77d06a8d9dd6ec2a4c5d"
     },
     "dataList[id=1121203].levelList[level=3].name": {
-      "pl": "Przebijające ramię wężowych nożyc [絶巳捥徹]",
+      "pl": "Przebijające ramię wężowych nożyc",
       "kr_sha256": "d9582c4f17b7191fc4b30f154dca6fc85653659268f99f41a1017af9588243c7",
-      "en_sha256": "5a90fa4fceaf1faa4791ee189ba20c59a64f6901d5f61e0f49a6623440a96f0c",
-      "origin": "ai"
+      "en_sha256": "5a90fa4fceaf1faa4791ee189ba20c59a64f6901d5f61e0f49a6623440a96f0c"
     },
     "dataList[id=1121203].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "Obrażenia za każdy punkt sumy (moc efektu [Burst] celu + moc efektu [Breath] na sobie) <style=\"highlight\">+10% (maks. 200%)</style>",
@@ -1512,10 +1511,9 @@
       "en_sha256": "8aae532ec154fc766a53d007f576ad00988f85ae138f77d06a8d9dd6ec2a4c5d"
     },
     "dataList[id=1121203].levelList[level=4].name": {
-      "pl": "Przebijające ramię wężowych nożyc [絶巳捥徹]",
+      "pl": "Przebijające ramię wężowych nożyc",
       "kr_sha256": "d9582c4f17b7191fc4b30f154dca6fc85653659268f99f41a1017af9588243c7",
-      "en_sha256": "5a90fa4fceaf1faa4791ee189ba20c59a64f6901d5f61e0f49a6623440a96f0c",
-      "origin": "ai"
+      "en_sha256": "5a90fa4fceaf1faa4791ee189ba20c59a64f6901d5f61e0f49a6623440a96f0c"
     },
     "dataList[id=1121204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1528,10 +1526,9 @@
       "en_sha256": "13560533aae6f3bb1893c0c84988b5afd47aa94af50375ff38cda35855d8b240"
     },
     "dataList[id=1121204].levelList[level=1].name": {
-      "pl": "Kopnięcie z obrotu [反蹴]",
+      "pl": "Kopnięcie z obrotu",
       "kr_sha256": "2cb4274ccf9d1121ac86f7775f3557b3e2bbb89078a7a38d6f9ebcd5e43fa944",
-      "en_sha256": "754c4dd37b3906fe5d6148684e62762800e6b74e2c1372954698734c4b353d9b",
-      "origin": "ai"
+      "en_sha256": "754c4dd37b3906fe5d6148684e62762800e6b74e2c1372954698734c4b353d9b"
     },
     "dataList[id=1121204].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]<style=\"highlight\"></style>",
@@ -1544,10 +1541,9 @@
       "en_sha256": "38a314efc0df093eb1dd8ff5e4d9ad1a7c4f4c3e70934816453ed6f959985abd"
     },
     "dataList[id=1121204].levelList[level=4].name": {
-      "pl": "Kopnięcie z obrotu [反蹴]",
+      "pl": "Kopnięcie z obrotu",
       "kr_sha256": "2cb4274ccf9d1121ac86f7775f3557b3e2bbb89078a7a38d6f9ebcd5e43fa944",
-      "en_sha256": "754c4dd37b3906fe5d6148684e62762800e6b74e2c1372954698734c4b353d9b",
-      "origin": "ai"
+      "en_sha256": "754c4dd37b3906fe5d6148684e62762800e6b74e2c1372954698734c4b353d9b"
     },
     "dataList[id=1121301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Vibration] 1",
@@ -3170,340 +3166,284 @@
       "en_sha256": "476248322c56d7b714b6215529ecbe10cd15227920dc8656f65b131fa0d225df"
     },
     "dataList[id=1121701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik [ChargeRougeAlly] o 2",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +2)",
       "kr_sha256": "dae5c82c9138a92d23c16ed98e8ae38c100bedd3b3b6a29b198716d85e2e7196",
-      "en_sha256": "fdb6ff61ab310693c533879e7d13bf527e9626e2045214a45cac63741719927d",
-      "origin": "ai"
+      "en_sha256": "fdb6ff61ab310693c533879e7d13bf527e9626e2045214a45cac63741719927d"
     },
     "dataList[id=1121701].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik [ChargeRougeAlly] o 2",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +2)",
       "kr_sha256": "dae5c82c9138a92d23c16ed98e8ae38c100bedd3b3b6a29b198716d85e2e7196",
-      "en_sha256": "fdb6ff61ab310693c533879e7d13bf527e9626e2045214a45cac63741719927d",
-      "origin": "ai"
+      "en_sha256": "fdb6ff61ab310693c533879e7d13bf527e9626e2045214a45cac63741719927d"
     },
     "dataList[id=1121701].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=1121701].levelList[level=1].desc": {
-      "pl": "[StartBattle] Odzyskuje HP Sojusznik posiadający [RougeGregLink] równy 10% Maks. HP tego sojusznika (1 raz na turę)\n[WhenUse] Przy mniej niż 5 Licznika [ChargeRougeAlly] zużywa (2 x (5 - obecne Liczniki [ChargeRougeAlly]))% Maks. HP, aby zwiększyć Licznik [ChargeRougeAlly] do 5",
+      "pl": "[StartBattle] Sojusznik z efektem [RougeGregLink] odzyskuje HP równe 10% swoich maks. HP (1 raz na turę)\n[WhenUse] Jeśli [ChargeRougeAlly] na sobie ma licznik poniżej 5, zużywa HP równe 2 x (5 - obecny licznik [ChargeRougeAlly])% maks. HP i podnosi licznik [ChargeRougeAlly] do 5",
       "kr_sha256": "6edefd4dae9878c1325fb82478c04ff43cd3d64809f68d73c13f1da85afcbb7a",
-      "en_sha256": "829945eb4619ecf15bb6c1750b0af28654117dea44f6a085f09876cf5c912043",
-      "origin": "ai"
+      "en_sha256": "829945eb4619ecf15bb6c1750b0af28654117dea44f6a085f09876cf5c912043"
     },
     "dataList[id=1121701].levelList[level=1].name": {
-      "pl": "Pulsująca Nicią",
+      "pl": "Pulsująca nić",
       "kr_sha256": "29cf15fa283f390c89328168469f9c5526d2b4cb220b22171673dc3d422287b1",
-      "en_sha256": "e2a612e941bec534ccdb10de9e61424e01b11c0507cd677ea0d6fae6f4d1146d",
-      "origin": "ai"
+      "en_sha256": "e2a612e941bec534ccdb10de9e61424e01b11c0507cd677ea0d6fae6f4d1146d"
     },
     "dataList[id=1121701].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik [ChargeRougeAlly] o 2",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +2)",
       "kr_sha256": "dae5c82c9138a92d23c16ed98e8ae38c100bedd3b3b6a29b198716d85e2e7196",
-      "en_sha256": "fdb6ff61ab310693c533879e7d13bf527e9626e2045214a45cac63741719927d",
-      "origin": "ai"
+      "en_sha256": "fdb6ff61ab310693c533879e7d13bf527e9626e2045214a45cac63741719927d"
     },
     "dataList[id=1121701].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik [ChargeRougeAlly] o 2",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +2)",
       "kr_sha256": "dae5c82c9138a92d23c16ed98e8ae38c100bedd3b3b6a29b198716d85e2e7196",
-      "en_sha256": "fdb6ff61ab310693c533879e7d13bf527e9626e2045214a45cac63741719927d",
-      "origin": "ai"
+      "en_sha256": "fdb6ff61ab310693c533879e7d13bf527e9626e2045214a45cac63741719927d"
     },
     "dataList[id=1121701].levelList[level=2].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=1121701].levelList[level=2].desc": {
-      "pl": "[StartBattle] Odzyskuje HP Sojusznik posiadający [RougeGregLink] równy 10% Maks. HP tego sojusznika (1 raz na turę)\n[WhenUse] Przy mniej niż 5 Licznika [ChargeRougeAlly] zużywa (2 x (5 - obecne Liczniki [ChargeRougeAlly]))% Maks. HP, aby zwiększyć Licznik [ChargeRougeAlly] do 5\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 6+ Mocy [Laceration], Moc Monet +1</style>",
+      "pl": "[StartBattle] Sojusznik z efektem [RougeGregLink] odzyskuje HP równe 10% swoich maks. HP (1 raz na turę)\n[WhenUse] Jeśli [ChargeRougeAlly] na sobie ma licznik poniżej 5, zużywa HP równe 2 x (5 - obecny licznik [ChargeRougeAlly])% maks. HP i podnosi licznik [ChargeRougeAlly] do 5\n<style=\"highlight\">[WhenUse] Jeśli [Laceration] celu ma moc co najmniej 6: moc monety +1</style>",
       "kr_sha256": "443c66ae90a962b11a0f9f859b860c94c1be1ed1d5ea5fb13b382bef649b0d91",
-      "en_sha256": "9abdc11a70b96463539157f1b8cf6a64c6e4eab88eebd19293a68ffcaa2f3194",
-      "origin": "ai"
+      "en_sha256": "9abdc11a70b96463539157f1b8cf6a64c6e4eab88eebd19293a68ffcaa2f3194"
     },
     "dataList[id=1121701].levelList[level=2].name": {
-      "pl": "Pulsująca Nicią",
+      "pl": "Pulsująca nić",
       "kr_sha256": "29cf15fa283f390c89328168469f9c5526d2b4cb220b22171673dc3d422287b1",
-      "en_sha256": "e2a612e941bec534ccdb10de9e61424e01b11c0507cd677ea0d6fae6f4d1146d",
-      "origin": "ai"
+      "en_sha256": "e2a612e941bec534ccdb10de9e61424e01b11c0507cd677ea0d6fae6f4d1146d"
     },
     "dataList[id=1121701].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik [ChargeRougeAlly] o 2",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +2)",
       "kr_sha256": "dae5c82c9138a92d23c16ed98e8ae38c100bedd3b3b6a29b198716d85e2e7196",
-      "en_sha256": "fdb6ff61ab310693c533879e7d13bf527e9626e2045214a45cac63741719927d",
-      "origin": "ai"
+      "en_sha256": "fdb6ff61ab310693c533879e7d13bf527e9626e2045214a45cac63741719927d"
     },
     "dataList[id=1121701].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa własny Licznik [ChargeRougeAlly] o 2",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +2)",
       "kr_sha256": "dae5c82c9138a92d23c16ed98e8ae38c100bedd3b3b6a29b198716d85e2e7196",
-      "en_sha256": "fdb6ff61ab310693c533879e7d13bf527e9626e2045214a45cac63741719927d",
-      "origin": "ai"
+      "en_sha256": "fdb6ff61ab310693c533879e7d13bf527e9626e2045214a45cac63741719927d"
     },
     "dataList[id=1121701].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=1121701].levelList[level=4].desc": {
-      "pl": "[StartBattle] Odzyskuje HP Sojusznik posiadający [RougeGregLink] równy 10% Maks. HP tego sojusznika (1 raz na turę)\n[WhenUse] Przy mniej niż 5 Licznika [ChargeRougeAlly] zużywa (2 x (5 - obecne Liczniki [ChargeRougeAlly]))% Maks. HP, aby zwiększyć Licznik [ChargeRougeAlly] do 5\n<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 2 Mocy [ChargeRougeAlly] (maks. 2)</style>\n[WhenUse] Jeżeli cel ma 6+ Mocy [Laceration], Moc Monet +1",
+      "pl": "[StartBattle] Sojusznik z efektem [RougeGregLink] odzyskuje HP równe 10% swoich maks. HP (1 raz na turę)\n[WhenUse] Jeśli [ChargeRougeAlly] na sobie ma licznik poniżej 5, zużywa HP równe 2 x (5 - obecny licznik [ChargeRougeAlly])% maks. HP i podnosi licznik [ChargeRougeAlly] do 5\n<style=\"highlight\">[WhenUse] Moc końcowa +1 za każde 2 punkty mocy [ChargeRougeAlly] na sobie (maks. 2)</style>\n[WhenUse] Jeśli [Laceration] celu ma moc co najmniej 6: moc monety +1",
       "kr_sha256": "cd88bc256397a137b48ddd750a9b20f9c2b2c3e5a3d319ffacf3f21fa2786688",
-      "en_sha256": "ac0f3d611c7cd0c44b9c423505e98a2fe50e50478b4b92b361c0515f47c6a0cb",
-      "origin": "ai"
+      "en_sha256": "ac0f3d611c7cd0c44b9c423505e98a2fe50e50478b4b92b361c0515f47c6a0cb"
     },
     "dataList[id=1121701].levelList[level=4].name": {
-      "pl": "Pulsująca Nicią",
+      "pl": "Pulsująca nić",
       "kr_sha256": "29cf15fa283f390c89328168469f9c5526d2b4cb220b22171673dc3d422287b1",
-      "en_sha256": "e2a612e941bec534ccdb10de9e61424e01b11c0507cd677ea0d6fae6f4d1146d",
-      "origin": "ai"
+      "en_sha256": "e2a612e941bec534ccdb10de9e61424e01b11c0507cd677ea0d6fae6f4d1146d"
     },
     "dataList[id=1121702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +3 Licznika [ChargeRougeAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +3)",
       "kr_sha256": "d0f8ad7a0f6cc109c0cb3038d4df876b32212288dbc4d468c8bea58cdf309180",
-      "en_sha256": "c63b204ac1f5c6086c17ea7e184e72280574a89b87ececeb995263833f4a9cdd",
-      "origin": "ai"
+      "en_sha256": "c63b204ac1f5c6086c17ea7e184e72280574a89b87ececeb995263833f4a9cdd"
     },
     "dataList[id=1121702].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik [Laceration] celu o 2",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
-      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
-      "origin": "ai"
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
     },
     "dataList[id=1121702].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +3 Licznika [ChargeRougeAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +3)",
       "kr_sha256": "d0f8ad7a0f6cc109c0cb3038d4df876b32212288dbc4d468c8bea58cdf309180",
-      "en_sha256": "c63b204ac1f5c6086c17ea7e184e72280574a89b87ececeb995263833f4a9cdd",
-      "origin": "ai"
+      "en_sha256": "c63b204ac1f5c6086c17ea7e184e72280574a89b87ececeb995263833f4a9cdd"
     },
     "dataList[id=1121702].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=1121702].levelList[level=1].desc": {
-      "pl": "[StartBattle] Zwiększa Licznik [Charge] Sojuszników posiadających [RougeGregLink] o 4 (1 raz na turę)\n[StartBattle] Nakłada 1 [AttackUp] na wszystkie sojuszników Le Rouge albo Tożsamości sojuszników wyposażone w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)\n\n[WhenUse] Zużywa 4 Licznika [ChargeRougeAlly], aby zyskać Moc Końcowa +1",
+      "pl": "[StartBattle] Sojusznik z efektem [RougeGregLink]: [Charge] (licznik +4) (1 raz na turę)\n[StartBattle] Nakłada: [AttackUp] 1 na wszystkie sojusznicze Tożsamości Le Rouge lub z umiejętnością Żądzy, wliczając tę jednostkę (1 raz na turę)\n\n[WhenUse] Zużywa: [ChargeRougeAlly] (licznik 4), by zyskać moc końcową +1",
       "kr_sha256": "c18396a2562dca1a74ad803e4238163bd325ab4f8b402ba298ad8f1360a955a8",
-      "en_sha256": "cb8c1b34613fea16dba075ced1709fc76f52191533022bf338a6ceabb9279571",
-      "origin": "ai"
+      "en_sha256": "cb8c1b34613fea16dba075ced1709fc76f52191533022bf338a6ceabb9279571"
     },
     "dataList[id=1121702].levelList[level=1].name": {
-      "pl": "Tęsknotę i Pożądanie w Jedną Nić",
+      "pl": "Pragnienie i żądza w jednym włóknie",
       "kr_sha256": "a5ae0be43af9ecb6766cc8e43e1400bef47a0fce3cb56eab62409a9c1ea398fb",
-      "en_sha256": "2309a00e909f76d889b370f27aa2beb6faf6a170f49cc8e813b1d3be67f07df5",
-      "origin": "ai"
+      "en_sha256": "2309a00e909f76d889b370f27aa2beb6faf6a170f49cc8e813b1d3be67f07df5"
     },
     "dataList[id=1121702].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +3 Licznika [ChargeRougeAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +3)",
       "kr_sha256": "d0f8ad7a0f6cc109c0cb3038d4df876b32212288dbc4d468c8bea58cdf309180",
-      "en_sha256": "c63b204ac1f5c6086c17ea7e184e72280574a89b87ececeb995263833f4a9cdd",
-      "origin": "ai"
+      "en_sha256": "c63b204ac1f5c6086c17ea7e184e72280574a89b87ececeb995263833f4a9cdd"
     },
     "dataList[id=1121702].levelList[level=2].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik [Laceration] celu o 2",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
-      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
-      "origin": "ai"
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
     },
     "dataList[id=1121702].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +3 Licznika [ChargeRougeAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +3)",
       "kr_sha256": "d0f8ad7a0f6cc109c0cb3038d4df876b32212288dbc4d468c8bea58cdf309180",
-      "en_sha256": "c63b204ac1f5c6086c17ea7e184e72280574a89b87ececeb995263833f4a9cdd",
-      "origin": "ai"
+      "en_sha256": "c63b204ac1f5c6086c17ea7e184e72280574a89b87ececeb995263833f4a9cdd"
     },
     "dataList[id=1121702].levelList[level=2].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=1121702].levelList[level=2].desc": {
-      "pl": "[StartBattle] Zwiększa Licznik [Charge] Sojuszników posiadających [RougeGregLink] o 4 (1 raz na turę)\n[StartBattle] Nakłada 1 [AttackUp] na wszystkie sojuszników Le Rouge albo Tożsamości sojuszników wyposażone w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)\n\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 Mocy [Laceration] celu (maks. 2)</style>\n[WhenUse] Zużywa 4 Licznika [ChargeRougeAlly], aby zyskać Moc Końcowa +1",
+      "pl": "[StartBattle] Sojusznik z efektem [RougeGregLink]: [Charge] (licznik +4) (1 raz na turę)\n[StartBattle] Nakłada: [AttackUp] 1 na wszystkie sojusznicze Tożsamości Le Rouge lub z umiejętnością Żądzy, wliczając tę jednostkę (1 raz na turę)\n\n<style=\"highlight\">[WhenUse] Moc monety +1 za każde 6 punktów mocy [Laceration] celu (maks. 2)</style>\n[WhenUse] Zużywa: [ChargeRougeAlly] (licznik 4), by zyskać moc końcową +1",
       "kr_sha256": "f7c94ce7be22b532443c48fd2dad7ca2b9fd61968ae1381a676e0380ce27d088",
-      "en_sha256": "8ea2f14776a5765380a8f4f28fe52ee0b228a366f208bdceb96a0ee8fda5f4cb",
-      "origin": "ai"
+      "en_sha256": "8ea2f14776a5765380a8f4f28fe52ee0b228a366f208bdceb96a0ee8fda5f4cb"
     },
     "dataList[id=1121702].levelList[level=2].name": {
-      "pl": "Tęsknotę i Pożądanie w Jedną Nić",
+      "pl": "Pragnienie i żądza w jednym włóknie",
       "kr_sha256": "a5ae0be43af9ecb6766cc8e43e1400bef47a0fce3cb56eab62409a9c1ea398fb",
-      "en_sha256": "2309a00e909f76d889b370f27aa2beb6faf6a170f49cc8e813b1d3be67f07df5",
-      "origin": "ai"
+      "en_sha256": "2309a00e909f76d889b370f27aa2beb6faf6a170f49cc8e813b1d3be67f07df5"
     },
     "dataList[id=1121702].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +3 Licznika [ChargeRougeAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +3)",
       "kr_sha256": "d0f8ad7a0f6cc109c0cb3038d4df876b32212288dbc4d468c8bea58cdf309180",
-      "en_sha256": "c63b204ac1f5c6086c17ea7e184e72280574a89b87ececeb995263833f4a9cdd",
-      "origin": "ai"
+      "en_sha256": "c63b204ac1f5c6086c17ea7e184e72280574a89b87ececeb995263833f4a9cdd"
     },
     "dataList[id=1121702].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik [Laceration] celu o 2",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
-      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
-      "origin": "ai"
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
     },
     "dataList[id=1121702].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +3 Licznika [ChargeRougeAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +3)",
       "kr_sha256": "d0f8ad7a0f6cc109c0cb3038d4df876b32212288dbc4d468c8bea58cdf309180",
-      "en_sha256": "c63b204ac1f5c6086c17ea7e184e72280574a89b87ececeb995263833f4a9cdd",
-      "origin": "ai"
+      "en_sha256": "c63b204ac1f5c6086c17ea7e184e72280574a89b87ececeb995263833f4a9cdd"
     },
     "dataList[id=1121702].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=1121702].levelList[level=4].desc": {
-      "pl": "[StartBattle] Zwiększa Licznik [Charge] Sojuszników posiadających [RougeGregLink] o 4 (1 raz na turę)\n[StartBattle] Nakłada 1 [AttackUp] na wszystkie sojuszników Le Rouge albo Tożsamości sojuszników wyposażone w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)\n\n<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 2 Mocy [ChargeRougeAlly] (maks. 2)</style>\n[WhenUse] Moc Monet +1 za każde 6 Mocy [Laceration] celu (maks. 2)\n[WhenUse] Zużywa 4 Licznika [ChargeRougeAlly], aby zyskać Moc Końcowa +1",
+      "pl": "[StartBattle] Sojusznik z efektem [RougeGregLink]: [Charge] (licznik +4) (1 raz na turę)\n[StartBattle] Nakłada: [AttackUp] 1 na wszystkie sojusznicze Tożsamości Le Rouge lub z umiejętnością Żądzy, wliczając tę jednostkę (1 raz na turę)\n\n<style=\"highlight\">[WhenUse] Moc końcowa +1 za każde 2 punkty mocy [ChargeRougeAlly] na sobie (maks. 2)</style>\n[WhenUse] Moc monety +1 za każde 6 punktów mocy [Laceration] celu (maks. 2)\n[WhenUse] Zużywa: [ChargeRougeAlly] (licznik 4), by zyskać moc końcową +1",
       "kr_sha256": "1f03b8fd002887b727513bd0c9226f5d28fe57f3c07d2cf21af20e8f74d8d298",
-      "en_sha256": "91e8f311feec5cc8f4f82905ab63241e31c12ff44a437c75d2250d4e4ab2cb05",
-      "origin": "ai"
+      "en_sha256": "91e8f311feec5cc8f4f82905ab63241e31c12ff44a437c75d2250d4e4ab2cb05"
     },
     "dataList[id=1121702].levelList[level=4].name": {
-      "pl": "Tęsknotę i Pożądanie w Jedną Nić",
+      "pl": "Pragnienie i żądza w jednym włóknie",
       "kr_sha256": "a5ae0be43af9ecb6766cc8e43e1400bef47a0fce3cb56eab62409a9c1ea398fb",
-      "en_sha256": "2309a00e909f76d889b370f27aa2beb6faf6a170f49cc8e813b1d3be67f07df5",
-      "origin": "ai"
+      "en_sha256": "2309a00e909f76d889b370f27aa2beb6faf6a170f49cc8e813b1d3be67f07df5"
     },
     "dataList[id=1121703].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +8 Licznika [ChargeRougeAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +8)",
       "kr_sha256": "52d5dc803c744732435e239924d78ba152a9045169683c7982e4601211a53ac9",
-      "en_sha256": "42aeec07d4d03eac85db4c233a475eed7e135acea2a13a97cc84b63bdf855246",
-      "origin": "ai"
+      "en_sha256": "42aeec07d4d03eac85db4c233a475eed7e135acea2a13a97cc84b63bdf855246"
     },
     "dataList[id=1121703].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 1 [DefenseDown]",
+      "pl": "[OnSucceedAttack] Nakłada: [DefenseDown] 1",
       "kr_sha256": "8c0f1ae9fdbbe6e5c5c5b54d21548024f5787ee16f73341f349e18753ab347fa",
-      "en_sha256": "4d9a497c8471bedc786be5b526ed816ff514d01fedd2875c5b8be78ac920b06e",
-      "origin": "ai"
+      "en_sha256": "4d9a497c8471bedc786be5b526ed816ff514d01fedd2875c5b8be78ac920b06e"
     },
     "dataList[id=1121703].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=1121703].levelList[level=3].desc": {
-      "pl": "[StartBattle] Nakłada 2 [AttackUp] na siebie i sojusznika posiadającego [RougeGregLink]\n[StartBattle] Nakłada 2 [Enhancement] i 3 [RougeGregAutoHeal] na sojusznika posiadającego [RougeGregLink] (2 razy na turę)\n- Jeżeli ten sojusznik należy do Le Rouge, nakłada dodatkowo 2 [AttackDmgUp]\n\n[WhenUse] Przy 2+ Mocy [ChargeRougeAlly] Moc Końcowa +1\n[WhenUse] Jeżeli cel ma 6+ Mocy [Laceration], Moc Monet +1\n[WhenUse] Zadaje +30% obrażeń za każde 1 stosu [RougeGregWarmUp]\n\n[EndSkill] Zużywa do 15 Licznika [ChargeRougeAlly], nakładając tyle Licznika [Charge] na sojusznika posiadającego [RougeGregLink]\n- Jeżeli ten efekt przekroczył maksymalny limit Licznika [Charge] celu, odzyskuje on HP równy (nadwyżka)% Maks. HP",
+      "pl": "[StartBattle] Nakłada: [AttackUp] 2 na siebie i sojusznika z efektem [RougeGregLink]\n[StartBattle] Nakłada na sojusznika z efektem [RougeGregLink]: [Enhancement] 2, [RougeGregAutoHeal] 3 (2 razy na turę)\n- Sojusznik z Le Rouge dodatkowo: [AttackDmgUp] 2\n\n[WhenUse] Jeśli [ChargeRougeAlly] na sobie ma moc co najmniej 2: moc końcowa +1\n[WhenUse] Jeśli [Laceration] celu ma moc co najmniej 6: moc monety +1\n[WhenUse] Obrażenia +30% za każdy punkt efektu [RougeGregWarmUp] na sobie\n\n[EndSkill] Zużywa: [ChargeRougeAlly] (licznik do 15) i nakłada na sojusznika z efektem [RougeGregLink]: [Charge] (licznik + zużyta wartość)\n- Jeśli przekroczy to maks. licznik [Charge] celu, cel odzyskuje HP równe (nadwyżka)% swoich maks. HP",
       "kr_sha256": "adfd152c07d5fcd810e4ddddd8ce5e50578b3db45f0902a8d3e2482e94cb6e71",
-      "en_sha256": "72e695f38d39c1200f149eb8949281e7e6b3b98de7791b1824e3278af0043823",
-      "origin": "ai"
+      "en_sha256": "72e695f38d39c1200f149eb8949281e7e6b3b98de7791b1824e3278af0043823"
     },
     "dataList[id=1121703].levelList[level=3].name": {
-      "pl": "Olśniewająco Splątana Nić",
+      "pl": "Olśniewająco splątana nić",
       "kr_sha256": "2c90b42dba0032af78b9418fd21606b10dd2a4c18aa3da4525afecb3f95e4339",
-      "en_sha256": "1bf5418874f65d771c759cd5b6d2e3f080c1f188901bb686ba50a447e0423eaa",
-      "origin": "ai"
+      "en_sha256": "1bf5418874f65d771c759cd5b6d2e3f080c1f188901bb686ba50a447e0423eaa"
     },
     "dataList[id=1121703].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zyskuje +8 Licznika [ChargeRougeAlly]",
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeRougeAlly] (licznik +8)",
       "kr_sha256": "52d5dc803c744732435e239924d78ba152a9045169683c7982e4601211a53ac9",
-      "en_sha256": "42aeec07d4d03eac85db4c233a475eed7e135acea2a13a97cc84b63bdf855246",
-      "origin": "ai"
+      "en_sha256": "42aeec07d4d03eac85db4c233a475eed7e135acea2a13a97cc84b63bdf855246"
     },
     "dataList[id=1121703].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 1 [DefenseDown]",
+      "pl": "[OnSucceedAttack] Nakłada: [DefenseDown] 1",
       "kr_sha256": "8c0f1ae9fdbbe6e5c5c5b54d21548024f5787ee16f73341f349e18753ab347fa",
-      "en_sha256": "4d9a497c8471bedc786be5b526ed816ff514d01fedd2875c5b8be78ac920b06e",
-      "origin": "ai"
+      "en_sha256": "4d9a497c8471bedc786be5b526ed816ff514d01fedd2875c5b8be78ac920b06e"
     },
     "dataList[id=1121703].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 3",
       "kr_sha256": "bbed05824b047b12101c30042f117fb9f3984dc6e838850acfb8f02e10b79efe",
-      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9",
-      "origin": "ai"
+      "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=1121703].levelList[level=4].desc": {
-      "pl": "[StartBattle] Nakłada 2 [AttackUp] na siebie i sojusznika posiadającego [RougeGregLink]\n[StartBattle] Nakłada 2 [Enhancement] i 3 [RougeGregAutoHeal] na sojusznika posiadającego [RougeGregLink] (2 razy na turę)\n- Jeżeli ten sojusznik należy do Le Rouge, nakłada dodatkowo 2 [AttackDmgUp]\n\n[WhenUse] Moc Końcowa +1 za każde 2 Mocy [ChargeRougeAlly] (maks. 3)\n[WhenUse] Moc Monet +1 za każde 6 Mocy [Laceration] celu (maks. 2)\n[WhenUse] Zadaje +30% obrażeń za każde 1 stosu [RougeGregWarmUp]\n\n[EndSkill] Zużywa do 15 Licznika [ChargeRougeAlly], nakładając tyle Licznika [Charge] na sojusznika posiadającego [RougeGregLink]\n- Jeżeli ten efekt przekroczył maksymalny limit Licznika [Charge] celu, odzyskuje on HP równy (nadwyżka)% Maks. HP",
+      "pl": "[StartBattle] Nakłada: [AttackUp] 2 na siebie i sojusznika z efektem [RougeGregLink]\n[StartBattle] Nakłada na sojusznika z efektem [RougeGregLink]: [Enhancement] 2, [RougeGregAutoHeal] 3 (2 razy na turę)\n- Sojusznik z Le Rouge dodatkowo: [AttackDmgUp] 2\n\n[WhenUse] Moc końcowa +1 za każde 2 punkty mocy [ChargeRougeAlly] na sobie (maks. 3)\n[WhenUse] Moc monety +1 za każde 6 punktów mocy [Laceration] celu (maks. 2)\n[WhenUse] Obrażenia +30% za każdy punkt efektu [RougeGregWarmUp] na sobie\n\n[EndSkill] Zużywa: [ChargeRougeAlly] (licznik do 15) i nakłada na sojusznika z efektem [RougeGregLink]: [Charge] (licznik + zużyta wartość)\n- Jeśli przekroczy to maks. licznik [Charge] celu, cel odzyskuje HP równe (nadwyżka)% swoich maks. HP",
       "kr_sha256": "8f45e9e03b4f7bd3258149bac13e96ba1e5a6f363f7a84cb36fdb52962d3a9f8",
-      "en_sha256": "29efcfc42ab84b8de671b5f9260b90f673ae81612e124f8d1facfa21d3b3c32e",
-      "origin": "ai"
+      "en_sha256": "29efcfc42ab84b8de671b5f9260b90f673ae81612e124f8d1facfa21d3b3c32e"
     },
     "dataList[id=1121703].levelList[level=4].name": {
-      "pl": "Olśniewająco Splątana Nić",
+      "pl": "Olśniewająco splątana nić",
       "kr_sha256": "2c90b42dba0032af78b9418fd21606b10dd2a4c18aa3da4525afecb3f95e4339",
-      "en_sha256": "1bf5418874f65d771c759cd5b6d2e3f080c1f188901bb686ba50a447e0423eaa",
-      "origin": "ai"
+      "en_sha256": "1bf5418874f65d771c759cd5b6d2e3f080c1f188901bb686ba50a447e0423eaa"
     },
     "dataList[id=1121704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=1121704].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[SupportAlly]\nJeżeli celuje w sojusznika, ta Umiejętność staje się [CantDuel]\n\n[StartBattle] Zyskuje 2 [RougeGregAutoHeal] (1 raz na turę)\n[StartBattle] Zyskuje +4 Licznika [ChargeRougeAlly] (2 razy na turę)\n[StartBattle] Jeżeli celuje w sojusznika, stosuje Umiejętność „Wiązanie Luźnych Końców” na wskazanym sojuszniku (1 raz na turę)",
+      "pl": "[CanDuelGuard]\n[SupportAlly]\nPo wskazaniu sojusznika tą umiejętnością: [CantDuel]\n\n[StartBattle] Zyskuje: [RougeGregAutoHeal] 2 (1 raz na turę)\n[StartBattle] Zyskuje: [ChargeRougeAlly] (licznik +4) (2 razy na turę)\n[StartBattle] Po wskazaniu sojusznika używa na nim ‘Wiązania węzła’ (1 raz na turę)",
       "kr_sha256": "ef8b9bf1f5dbbacd5e157855ed580bc8cd9d2ab81cbc655da53fa173c1dfb0c4",
-      "en_sha256": "4d61caa96c3d46a3d0e1dcfdd59459cb49f0d9e1518342fb978cc69043d38551",
-      "origin": "ai"
+      "en_sha256": "4d61caa96c3d46a3d0e1dcfdd59459cb49f0d9e1518342fb978cc69043d38551"
     },
     "dataList[id=1121704].levelList[level=1].name": {
-      "pl": "Tam, gdzie Nić Splata Się",
+      "pl": "Splatanie nici",
       "kr_sha256": "24b113a6bdc0b91330eeb998d6e8d79a40171ebbe3b486ddc11d25cb97a077be",
-      "en_sha256": "25e404e9f69615f7c7b346eccd038f132cc361c4608115c7f7672649a585aef3",
-      "origin": "ai"
+      "en_sha256": "25e404e9f69615f7c7b346eccd038f132cc361c4608115c7f7672649a585aef3"
     },
     "dataList[id=1121704].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
-      "origin": "ai"
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=1121704].levelList[level=4].desc": {
-      "pl": "[CanDuelGuard]\n[SupportAlly]\nJeżeli celuje w sojusznika, ta Umiejętność staje się [CantDuel]\n\n[StartBattle] Zyskuje 2 [RougeGregAutoHeal] (1 raz na turę)\n<style=\"highlight\">[StartBattle] Nakłada +2 Licznika [Charge] na wszystkich sojuszników wyposażonych w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)</style>\n[StartBattle] Zyskuje +4 Licznika [ChargeRougeAlly] (2 razy na turę)\n[StartBattle] Jeżeli celuje w sojusznika, stosuje Umiejętność „Wiązanie Luźnych Końców” na wskazanym sojuszniku (1 raz na turę)",
+      "pl": "[CanDuelGuard]\n[SupportAlly]\nPo wskazaniu sojusznika tą umiejętnością: [CantDuel]\n\n[StartBattle] Zyskuje: [RougeGregAutoHeal] 2 (1 raz na turę)\n<style=\"highlight\">[StartBattle] Nakłada: [Charge] (licznik +2) na wszystkie sojusznicze Tożsamości z umiejętnością Żądzy, wliczając tę jednostkę (1 raz na turę)</style>\n[StartBattle] Zyskuje: [ChargeRougeAlly] (licznik +4) (2 razy na turę)\n[StartBattle] Po wskazaniu sojusznika używa na nim ‘Wiązania węzła’ (1 raz na turę)",
       "kr_sha256": "1f5b97db98cd9fa8a8ac5fc70c6fe49b4a05423e7396c97560c58a2f25d133dd",
-      "en_sha256": "ab38c14b663fc096e17676cdd6d8fd66ea482941e2ee2f71fb8e3f48bf3c9c7a",
-      "origin": "ai"
+      "en_sha256": "ab38c14b663fc096e17676cdd6d8fd66ea482941e2ee2f71fb8e3f48bf3c9c7a"
     },
     "dataList[id=1121704].levelList[level=4].name": {
-      "pl": "Tam, gdzie Nić Splata Się",
+      "pl": "Splatanie nici",
       "kr_sha256": "24b113a6bdc0b91330eeb998d6e8d79a40171ebbe3b486ddc11d25cb97a077be",
-      "en_sha256": "25e404e9f69615f7c7b346eccd038f132cc361c4608115c7f7672649a585aef3",
-      "origin": "ai"
+      "en_sha256": "25e404e9f69615f7c7b346eccd038f132cc361c4608115c7f7672649a585aef3"
     },
     "dataList[id=1121705].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\n[CantDuel]\nTa Umiejętność ma poniższe właściwości\n- Nie uruchamia Umiejętności obrony\n- Zewnętrzne efekty nie mogą ponownie jej użyć\n- Jej atak nie trafia\n\n[BeforeUse] Jeżeli celem jest sojusznik, zmienia rodzaj własnej Nići\n- [RougeGregRed] -> [RougeGregYellow]\n- [RougeGregYellow] -> [RougeGregBlue]\n- [RougeGregBlue] -> [RougeGregRed]\n\n[WhenUse] Jeżeli nie ma Nići, zyskuje [RougeGregRed]\n\n[EndSkill] Jeżeli celem jest sojusznik, nakłada na niego [RougeGregLink] i uruchamia poniższe efekty według posiadanej Nići\n- [RougeGregRed]: Zwiększa Licznik [Charge] celu o 6\n- [RougeGregYellow]: Nakłada 1 [Enhancement] i 1 [AttackDmgUp] na cel\n- [RougeGregBlue]: Odzyskuje 15% Maks. HP ona i cel",
+      "pl": "[CantIdentify]\n[CantDuel]\nDla tej umiejętności obowiązuje:\n- Nie wywołuje umiejętności obronnych\n- Nie można jej użyć ponownie efektem zewnętrznym\n- Ataki nie trafiają\n\n[BeforeUse] Jeśli cel to sojusznik, zmienia własną ‘nić’\n- [RougeGregRed] -> [RougeGregYellow]\n- [RougeGregYellow] -> [RougeGregBlue]\n- [RougeGregBlue] -> [RougeGregRed]\n\n[WhenUse] Bez żadnej nici zyskuje: [RougeGregRed]\n\n[EndSkill] Jeśli cel to sojusznik, nakłada: [RougeGregLink] i wywołuje efekt zależny od posiadanej nici\n- [RougeGregRed] : [Charge] celu: licznik +6\n- [RougeGregYellow] : nakłada: [Enhancement] 1, [AttackDmgUp] 1\n- [RougeGregBlue] : ta jednostka i cel odzyskują po 15% swoich maks. HP",
       "kr_sha256": "a1f974d888c15b48180523fe94a6d9076337ffe8c81f0566bd1b67173a448756",
-      "en_sha256": "017a2da202ce44dacb1f2dcb6292edee33e53bd97e6c1f312922e2547c0861df",
-      "origin": "ai"
+      "en_sha256": "017a2da202ce44dacb1f2dcb6292edee33e53bd97e6c1f312922e2547c0861df"
     },
     "dataList[id=1121705].levelList[level=1].name": {
-      "pl": "Wiązanie Luźnych Końców",
+      "pl": "Wiązanie węzła",
       "kr_sha256": "0f3a0ed68f92f2d9eb5793a12379a4666f2369dfd9eabcb07d24d27909607fd8",
-      "en_sha256": "4f660b8630aeacfc3f7719dc2dca82d96b1263a9554ccf5b23b498cfe9238a27",
-      "origin": "ai"
+      "en_sha256": "4f660b8630aeacfc3f7719dc2dca82d96b1263a9554ccf5b23b498cfe9238a27"
     },
     "dataList[id=1121706].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik [Laceration] celu o 2",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
       "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
-      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72",
-      "origin": "ai"
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
     },
     "dataList[id=1121706].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 1 [Laceration]",
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 1",
       "kr_sha256": "d682ba8189394bc77f79535ff626971d37784241da00aaa48a0030db194d8f4b",
-      "en_sha256": "a9a54e26a99267eb4c51322fd70f7b6a92b8a276ccb07af17f7a022744f9998d",
-      "origin": "ai"
+      "en_sha256": "a9a54e26a99267eb4c51322fd70f7b6a92b8a276ccb07af17f7a022744f9998d"
     },
     "dataList[id=1121706].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Zużywa 5 Licznika [ChargeRougeAlly], aby ponownie użyć tę monetę (1 raz na Umiejętność)",
+      "pl": "[OnSucceedAttack] Zużywa: [ChargeRougeAlly] (licznik 5) i używa tej monety ponownie (1 raz na umiejętność)",
       "kr_sha256": "f6adabfcbd71ec278c7f204093391f33a70eb6dffdb7a4f41579b440c48efd11",
-      "en_sha256": "a629ac9141ca80840aad9c01bce9cfe12c8b98f1d8443e6d186fe78055073db4",
-      "origin": "ai"
+      "en_sha256": "a629ac9141ca80840aad9c01bce9cfe12c8b98f1d8443e6d186fe78055073db4"
     },
     "dataList[id=1121706].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n\nPrzy trafieniu tą Umiejętnością odzyskuje 8% Maks. HP (1 raz na monetę)\n\n[WhenUse] Zyskuje +3 Licznika [ChargeRougeAlly]",
+      "pl": "[CantDuel]\n\nPo trafieniu tą umiejętnością odzyskuje 8% maks. HP (1 raz na monetę)\n\n[WhenUse] Zyskuje: [ChargeRougeAlly] (licznik +3)",
       "kr_sha256": "0935154d31a3156807e9c69a7c99f7999a2202b35d598b829ba6071551c8cd19",
-      "en_sha256": "89e668f69279ae22e8a01f115e60251c8da7459fd0cfb24e21ad69ce1100d744",
-      "origin": "ai"
+      "en_sha256": "89e668f69279ae22e8a01f115e60251c8da7459fd0cfb24e21ad69ce1100d744"
     },
     "dataList[id=1121706].levelList[level=1].name": {
-      "pl": "Wyciągnięcie Nići",
+      "pl": "Przędzenie",
       "kr_sha256": "abd0ab006bb463db5c416d60903859830cfcbd76de8d68d4b008bc2975134277",
-      "en_sha256": "18e390f52fbb70721b54e029fdd76f4fdb3a5df831035ba1ab4241614ff9ffe2",
-      "origin": "ai"
+      "en_sha256": "18e390f52fbb70721b54e029fdd76f4fdb3a5df831035ba1ab4241614ff9ffe2"
     }
   }
 }

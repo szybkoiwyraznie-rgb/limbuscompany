@@ -671,10 +671,9 @@
       "en_sha256": "aa938fb3bdab7f4f4bc1dba80bf8192385d6c2daee9f7265a3addc33b18ebf94"
     },
     "dataList[id=2060811].name": {
-      "pl": "Płacz łzami [泣淚]",
+      "pl": "Ronienie łez",
       "kr_sha256": "5b3679937cacc8215b5f5d00b2ccff9267d9a4e5661650c6181374993c150773",
-      "en_sha256": "d84193e1b738690dc4183d07ba966279ca820d1424a1b6d6932652f3b267b94c",
-      "origin": "ai"
+      "en_sha256": "d84193e1b738690dc4183d07ba966279ca820d1424a1b6d6932652f3b267b94c"
     },
     "dataList[id=2060911].desc": {
       "pl": "Na koniec tury zyskuje 1 zasób E.G.O tego z typów zużywanych przez E.G.O Wolę Być Sobą Hong Lu (Lenistwo, Przygnębienie, Pycha), którego ma najmniej\n\nObrażenia +1% za każdy utracony lub zużyty w tej walce punkt efektów [Cianjing], [SeniorCianjing] (maks. 15%)",
@@ -917,22 +916,19 @@
       "en_sha256": "8fdf095d71122c7f2c647a90cdf00c1553494f1894b19ca4563e582c5120166e"
     },
     "dataList[id=2081111].desc": {
-      "pl": "[AlwaysUseEGOPassive2081131]\nPrzy użyciu Podstawowej Umiejętności zyskuje 2 Siły [Breath], a Licznik [Breath] rośnie o 2\nGdy ta jednostka wejdzie przez Wejście Rezerwy lub Powrót, odzyskuje 15 Poczytalności, zyskuje 4 Siły [Breath], a Licznik [Breath] rośnie o 2\nGdy ta jednostka po raz pierwszy pojawi się w walce, 3 sojusznicze Tożsamości z <H Corp.> o najniższej Poczytalności odzyskują 15 Poczytalności\n\n[WhenUseEGOPassive]\nJeżeli ta jednostka jest [PersonalityBreath], na początku tury Licznik [Breath] rośnie o 1\nGdy inny sojusznik wejdzie przez Wejście Rezerwy lub Powrót, nakłada na niego 4 Siły [Breath] i zwiększa jego Licznik [Breath] o 2\n- Jeżeli cel należy do <H Corp.>, nakłada 2 [ParryingResultUp]\n\nPrzy trafieniu Podstawową Umiejętnością celu z [Burst] Licznik [Breath] rośnie o 1 (raz na Umiejętność)",
+      "pl": "[AlwaysUseEGOPassive2081131]\nPrzy użyciu umiejętności bazowej zyskuje: [Breath] (moc 2, licznik 2)\nPo wyjściu z rezerwy lub powrocie odzyskuje 15 pkt Poczytalności i zyskuje: [Breath] (moc 4, licznik 2)\nPrzy pierwszym pojawieniu się w walce 3 sojusznicze Tożsamości <H Corp.> z najniższą Poczytalnością odzyskują 15 pkt Poczytalności\n\n[WhenUseEGOPassive]\nJeśli to [PersonalityBreath], na początku tury: [Breath] (licznik +1)\nGdy inny sojusznik wychodzi z rezerwy lub wraca, nakłada na niego: [Breath] (moc 4, licznik 2)\n- Jeśli należy do <H Corp.>, nakłada: [ParryingResultUp] 2\n\nPo trafieniu umiejętnością bazową celu z efektem [Burst] zyskuje: [Breath] (licznik +1) (1 raz na umiejętność)",
       "kr_sha256": "f5214c0540e1252f5ed96c92702ad85d413c63abf83ab0c680590898f4b43078",
-      "en_sha256": "ae2d0eea67cceba87c9fb2177ce12488561cbaea3ba0827006811ff1fc272884",
-      "origin": "ai"
+      "en_sha256": "ae2d0eea67cceba87c9fb2177ce12488561cbaea3ba0827006811ff1fc272884"
     },
     "dataList[id=2081111].name": {
-      "pl": "Płacz łzami [泣淚]",
+      "pl": "Ronienie łez",
       "kr_sha256": "5b3679937cacc8215b5f5d00b2ccff9267d9a4e5661650c6181374993c150773",
-      "en_sha256": "d84193e1b738690dc4183d07ba966279ca820d1424a1b6d6932652f3b267b94c",
-      "origin": "ai"
+      "en_sha256": "d84193e1b738690dc4183d07ba966279ca820d1424a1b6d6932652f3b267b94c"
     },
     "dataList[id=2081111].summary": {
-      "pl": "Zyskuje [Breath]",
+      "pl": "Zyskuje: [Breath]",
       "kr_sha256": "5a39e2bb447ba2701207f6703599fba43d6f8f571d57b01019abb3144d10869e",
-      "en_sha256": "b389190f196255d0058668073dd92686a96ed5b2c5ffcfa5fe5da726b431e7f2",
-      "origin": "ai"
+      "en_sha256": "b389190f196255d0058668073dd92686a96ed5b2c5ffcfa5fe5da726b431e7f2"
     },
     "dataList[id=2090111].desc": {
       "pl": "Skuteczność Odzyskiwania Poczytalności +1, Skuteczność Utraty Poczytalności -1",
@@ -1150,10 +1146,9 @@
       "en_sha256": "2a722bfc16a9811f6eb37d02cf7b1236e32aac47ed463e95e6fc3c741ac8da4b"
     },
     "dataList[id=2100811].name": {
-      "pl": "Płacz łzami [泣淚]",
+      "pl": "Ronienie łez",
       "kr_sha256": "5b3679937cacc8215b5f5d00b2ccff9267d9a4e5661650c6181374993c150773",
-      "en_sha256": "d84193e1b738690dc4183d07ba966279ca820d1424a1b6d6932652f3b267b94c",
-      "origin": "ai"
+      "en_sha256": "d84193e1b738690dc4183d07ba966279ca820d1424a1b6d6932652f3b267b94c"
     },
     "dataList[id=2100911].desc": {
       "pl": "Na początku tury zyskuje: [ThatIsRhythm] 2\n\nPo zabiciu celu odzyskuje HP równe 5% maks. HP i 5 pkt Poczytalności (1 raz na turę)\n- Po zabiciu umiejętnością E.G.O - Harmony ten efekt jest podwojony\n\nJeśli Poczytalność spadła w tej turze, na koniec tury odzyskuje (4 + suma mocy [Combustion] i [Laceration] wszystkich wrogów / 10) pkt Poczytalności (maks. 10, w dół)",
@@ -1396,64 +1391,54 @@
       "en_sha256": "c1f1227d14d5c16bdf9190d14714d2f6bc98f422d573bb9707a5e2ed554d7bee"
     },
     "dataList[id=50003].desc": {
-      "pl": "[SynergyActivationConditions]\nwywołuje [SynergyActivationEffect] w zależności od liczby wyposażonych E.G.O „Płomień Czwartej Zapałki\" spełniających warunki z [SynergyActivationConditions_ForthMatchFlame] (wliczając Tożsamości nieuczestniczące w walce)\n\n[SynergyActivationEffect]\n(2) jeżeli w Oknie Składu wyposażono 3/5/7/10 lub więcej [PersonalityCombustion], E.G.O „Płomień Czwartej Zapałki\" zadaje +20%/+40%/+60%/+80% obrażeń\n- wliczając Tożsamości nieuczestniczące w walce\n- zadaje +20% obrażeń za każdego 1 celu poniżej Wagi Ataku tej Umiejętności E.G.O",
+      "pl": "[SynergyActivationConditions]\nPoniższy efekt działa zależnie od liczby wystawionych E.G.O Płomień Czwartej Zapałki, które spełniają [SynergyActivationConditions_ForthMatchFlame]\n(liczą się także Tożsamości niebiorące udziału w walce)\n\n[SynergyActivationEffect]\n(2) Jeśli w składzie jest co najmniej 3/5/7/10 [PersonalityCombustion],\nobrażenia E.G.O Płomień Czwartej Zapałki +20/40/60/80%\n- Liczą się także Tożsamości niebiorące udziału w walce\n- Obrażenia +20% za każdy cel poniżej wagi ataku tej umiejętności E.G.O",
       "kr_sha256": "0e50af1da8c83a6cd2e8059340c753927274a519979fff3d3c58eba4411131ac",
-      "en_sha256": "da6d46ed53eaa05af2ff95846724c140b3804697a254274ca71e4b7b25f5a41f",
-      "origin": "ai"
+      "en_sha256": "da6d46ed53eaa05af2ff95846724c140b3804697a254274ca71e4b7b25f5a41f"
     },
     "dataList[id=50003].name": {
       "pl": "Płomień Czwartej Zapałki",
       "kr_sha256": "55eb362802791c3473d6b71f5456ba7edffa5b2163152b0b9d1177fd46e51adf",
-      "en_sha256": "df22cf4f713d57cda1bb0a7643e9ac2156becbe2ed95aa459e3ece38a6e09e50",
-      "origin": "ai"
+      "en_sha256": "df22cf4f713d57cda1bb0a7643e9ac2156becbe2ed95aa459e3ece38a6e09e50"
     },
     "dataList[id=50003].summary": {
-      "pl": "(2) Umiejętności E.G.O „Płomień Czwartej Zapałki\" zadają więcej obrażeń[TabExplain]",
+      "pl": "(2) Obrażenia umiejętności E.G.O Płomień Czwartej Zapałki rosną[TabExplain]",
       "kr_sha256": "a0818cde0124a9bc78849e933bc4e9eb39ccfe020cb2b4107c9526ffa6219cf6",
-      "en_sha256": "27c714810dcb04bd0957d9892310e7cfb14af1d3612e6123c3f996ad114e28d7",
-      "origin": "ai"
+      "en_sha256": "27c714810dcb04bd0957d9892310e7cfb14af1d3612e6123c3f996ad114e28d7"
     },
     "dataList[id=50004].desc": {
-      "pl": "(3) na koniec ataku Umiejętności E.G.O „Płomień Czwartej Zapałki\", zwiększa Licznik [BurningMatch] wszystkich trafionych celów o 1 i losowo rozdziela 25 Siły [BurningMatch] między trafionych celów (uruchamia się 1 raz na turę na każde E.G.O)",
+      "pl": "(3) Po ataku umiejętnością E.G.O Płomień Czwartej Zapałki wszystkie trafione cele: [BurningMatch] (licznik +1), a 25 pkt mocy [BurningMatch] losowo dzieli się między trafione cele (1 raz na turę dla każdego E.G.O)",
       "kr_sha256": "2db84379527edffc5a78c3175e7fc2e391c2bf0e8b4281ff2f9b6c64be01df3d",
-      "en_sha256": "3b10810787c99c90abc2a2dfaa5b4bda1361729e6e34551077164e3a905866d4",
-      "origin": "ai"
+      "en_sha256": "3b10810787c99c90abc2a2dfaa5b4bda1361729e6e34551077164e3a905866d4"
     },
     "dataList[id=50004].name": {
       "pl": "Płomień Czwartej Zapałki",
       "kr_sha256": "55eb362802791c3473d6b71f5456ba7edffa5b2163152b0b9d1177fd46e51adf",
-      "en_sha256": "df22cf4f713d57cda1bb0a7643e9ac2156becbe2ed95aa459e3ece38a6e09e50",
-      "origin": "ai"
+      "en_sha256": "df22cf4f713d57cda1bb0a7643e9ac2156becbe2ed95aa459e3ece38a6e09e50"
     },
     "dataList[id=50004].summary": {
-      "pl": "(3) na koniec ataku Umiejętności E.G.O „Płomień Czwartej Zapałki\", nakłada [BurningMatch] na trafione cele",
+      "pl": "(3) Po ataku umiejętnością E.G.O Płomień Czwartej Zapałki nakłada na trafione cele: [BurningMatch]",
       "kr_sha256": "14d54e2e89cedc5a8aab012cde3bc278bbf31408a346eb52c0984d9360b131aa",
-      "en_sha256": "790501c85bd3951110dbbf526a3fa76c2d9563f163b075106b6dc8edad17c72d",
-      "origin": "ai"
+      "en_sha256": "790501c85bd3951110dbbf526a3fa76c2d9563f163b075106b6dc8edad17c72d"
     },
     "dataList[id=50009].desc": {
-      "pl": "Gdy E.G.O „Łzy Skażonej Krwi” ma wyposażone określona liczba jednostek, aktywują się poniższe efekty (liczą się też Tożsamości spoza pola walki)\n\n(2) Tożsamości <Ci, Którzy Władają> i <Ci, Którzy Służą>: Moc Starcia Podstawowych Umiejętności +1\nGdy HP Tożsamości <Ci, Którzy Władają> lub <Ci, Którzy Służą> spadnie w walce do Progu Przełamania lub niżej, nie ulega Przełamaniu, zyskuje 1 [YesdragonEnhance] i usuwa Próg Przełamania wyższy niż obecne HP (raz na walkę; nie dotyczy wymuszonego Przełamania)",
+      "pl": "Gdy E.G.O ‘Łzy Skażonej Krwi’ założy określona liczba osób, działa poniższy efekt (liczą się także Tożsamości niebiorące udziału w walce)\n\n(2) Siła starcia podstawowych umiejętności Tożsamości <Władający> i <Wspierający> +1\nGdy HP Tożsamości <Władający> lub <Wspierający> spadnie w walce do progu przełamania lub niżej, nie zostaje przełamana, zyskuje: [YesdragonEnhance] 1 i usuwa progi przełamania powyżej obecnego HP (1 raz na walkę, z wyłączeniem wymuszonego przełamania)",
       "kr_sha256": "86c2b5dc756d8e2913dbd041cae658968e8d261ba0865e92559019fc7bfbdf88",
-      "en_sha256": "a111c20650698e7b5c23d055b71a8af93444b48ed5662f83b8bc3ac6e84ab802",
-      "origin": "ai"
+      "en_sha256": "a111c20650698e7b5c23d055b71a8af93444b48ed5662f83b8bc3ac6e84ab802"
     },
     "dataList[id=50009].name": {
       "pl": "Fale zrodzone ze smoczych łez",
       "kr_sha256": "a72a60edf56e885508576b8d1fe75fa2153838f31cad765d7ab567e6b980901f",
-      "en_sha256": "ed2328b4dd4b8cdede027afc53e7dedf98f4bc32604e913571349634f10f9e9c",
-      "origin": "ai"
+      "en_sha256": "ed2328b4dd4b8cdede027afc53e7dedf98f4bc32604e913571349634f10f9e9c"
     },
     "dataList[id=50010].desc": {
-      "pl": "(3) Tożsamości <Ci, Którzy Władają> i <Ci, Którzy Służą>: Moc Końcowa Podstawowych Umiejętności +1\n\nLimit wyjść z Przełamania na walkę z efektu Synergii (2) +1\n\nZa każde łącznie 3 (Przełamania zapobieżone efektem Synergii (2) + Przełamania w walce) wszystkich Tożsamości <Ci, Którzy Władają> lub <Ci, Którzy Służą> wszystkie Tożsamości <Ci, Którzy Władają> i <Ci, Którzy Służą> zyskują 1 [YesdragonEnhance] (nie dotyczy wymuszonego Przełamania; liczy się też rezerwa)\n\nJeżeli ta Tożsamość ma cechę <Wschód>, przed rozpoczęciem ataku własną Umiejętnością E.G.O „Łzy Skażonej Krwi” zyskuje 1 [YesdragonEnhanceHead]",
+      "pl": "(3) Moc końcowa podstawowych umiejętności Tożsamości <Władający> i <Wspierający> +1\n\nLimit na walkę dla zniesienia przełamania z efektu synergii (2) +1\n\nZa każde łącznie 3 (przełamania powstrzymane efektem synergii (2) + przełamania w walce) wśród wszystkich Tożsamości <Władający> lub <Wspierający> wszystkie Tożsamości <Władający>, <Wspierający> zyskują: [YesdragonEnhance] 1 (bez wymuszonego przełamania; liczy się rezerwa)\n\nTożsamość <Wschód> przed atakiem umiejętnością własnego E.G.O ‘Łzy Skażonej Krwi’ zyskuje: [YesdragonEnhanceHead] 1",
       "kr_sha256": "3a8edf45b84e064acff3404e3517474711866d5a78c3dc8053bbe54db37822da",
-      "en_sha256": "ba7fce4330ba3b0cfa1d5429c65e1b09d626ff51abc5745e9e2233a4a23748a5",
-      "origin": "ai"
+      "en_sha256": "ba7fce4330ba3b0cfa1d5429c65e1b09d626ff51abc5745e9e2233a4a23748a5"
     },
     "dataList[id=50010].name": {
       "pl": "Fale zrodzone ze smoczych łez",
       "kr_sha256": "a72a60edf56e885508576b8d1fe75fa2153838f31cad765d7ab567e6b980901f",
-      "en_sha256": "ed2328b4dd4b8cdede027afc53e7dedf98f4bc32604e913571349634f10f9e9c",
-      "origin": "ai"
+      "en_sha256": "ed2328b4dd4b8cdede027afc53e7dedf98f4bc32604e913571349634f10f9e9c"
     }
   }
 }

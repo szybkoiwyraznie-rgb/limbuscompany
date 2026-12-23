@@ -111,10 +111,9 @@
       "en_sha256": "d4be3940d09f146c19edc1c1053d8983abda0f6933246f8df1d06e1ff8f24295"
     },
     "dataList[id=mainui_settings_ego_fast_forward_speed].content": {
-      "pl": "Szybkość przyspieszenia E.G.O",
+      "pl": "Tempo przyspieszenia E.G.O",
       "kr_sha256": "51e4a09e3942780d6f292da3c3f0defc87773b5efe33b9167fb8bbb8537be9bb",
-      "en_sha256": "21b9ae38f53ba03c83a0a549e5d1c8ca059ce02ade9cd2d1dd382042a0ffdc0f",
-      "origin": "ai"
+      "en_sha256": "21b9ae38f53ba03c83a0a549e5d1c8ca059ce02ade9cd2d1dd382042a0ffdc0f"
     },
     "dataList[id=mainui_settings_ego_presentation].content": {
       "pl": "Animacja E.G.O",

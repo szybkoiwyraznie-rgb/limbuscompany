@@ -1871,8 +1871,8 @@ ZAYIN
 
 **Pasywki:**
 
-- **Porzucony stary parasol** — Gdy ta jednostka zostanie pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
-W następnej turze wszystkie części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.
+- **Porzucony stary parasol** — Po śmierci Grzesznik, który dokonał zabicia, zyskuje w następnej turze Przyspieszenie 2.
+Nakłada na następną turę na wszystkie części Włóczęgi Lisa Spętanie 2 i Odłamki Parasola 1.
 
 #### Wróżkowy Dżentelmen
 

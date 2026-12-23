@@ -1041,16 +1041,14 @@
       "en_sha256": "33655260f5edb93b53c940218a35a60c4b56dc00634c70ba20e75c3a109158b5"
     },
     "dataList[id=BulletJoesu].desc": {
-      "pl": "- Szczególna amunicja\n- Maks.: 6\n- Zużywając, przy trafieniu nadaje głównemu celowi Wygarbowanych Więźniów równe zużytej wartości\n- Tego Pocisku nie można zyskać ani zwiększyć jego wartości efektami zewnętrznymi, poza „Uzupełnieniem Personelu”\n- Ten efekt nie znika, nawet gdy wartość spadnie do 0",
+      "pl": "- Specjalna Amunicja\n- Maks. wartość: 6\n- Gdy trafi po zużyciu, nakłada na główny cel Wygarbowanego Więźnia w liczbie równej zużytej wartości\n- Tej amunicji nie można zyskać ani zwiększyć efektami zewnętrznymi poza Uzupełnieniem Kadr\n- Ten efekt nie wygasa, gdy wartość spadnie do 0",
       "kr_sha256": "7f839b41b36a6c4c0fe0f3175114c7c68e4153e4911d81056e69031ab05f3bdf",
-      "en_sha256": "d99bbf4e59321d77ed7c5f8294953242885f3e0a72616a91aa2416f0fa5a5128",
-      "origin": "ai"
+      "en_sha256": "d99bbf4e59321d77ed7c5f8294953242885f3e0a72616a91aa2416f0fa5a5128"
     },
     "dataList[id=BulletJoesu].name": {
-      "pl": "Pocisk - Więzień",
+      "pl": "Amunicja - Więzień",
       "kr_sha256": "c9d0a8e5fdb80926d08cc092199ada3707a8f42d313ce5df4d6025afa752603d",
-      "en_sha256": "d42bf164b544c765e97379b03c20f63035466254f063b8d3ee5e4314a7fd9e9b",
-      "origin": "ai"
+      "en_sha256": "d42bf164b544c765e97379b03c20f63035466254f063b8d3ee5e4314a7fd9e9b"
     },
     "dataList[id=BulletPropellantAlly].desc": {
       "pl": "- Specjalna Amunicja\n- Gdy łączne zużycie nabojów Tygrysiego Znaku i Srogiego Tygrysiego Znaku wyniesie co najmniej 8, Gwiazda Odwrotu Niebios z pasywki zmienia się w Shin - Gwiazdę Odwrotu Niebios\n- Maks. wartość: 12",
@@ -1118,22 +1116,19 @@
       "en_sha256": "926c5b4314047434601585221956407b3818b5f1cda70febda6e25d04f204e4c"
     },
     "dataList[id=BurningMatch].desc": {
-      "pl": "- Maks. Mocy/Licznika: 100/4\n- Po otrzymaniu trafienia Umiejętnością nadającą Moc, Licznik lub Szczególne Oparzenie, na zakończeniu ataku tej Umiejętności zyskuje 5 Mocy (raz na Umiejętność)\n- Na koniec tury zyskuje 1 Licznika\n- Przy 4 Liczników otrzymuje (Moc x Licznik + 44) obrażeń Gniewu, po czym ten efekt znika",
+      "pl": "- Maks. moc/licznik: 100/4\n- Po zakończeniu ataku umiejętności nakładającej moc Oparzenia, licznik Oparzenia lub specjalne Oparzenie, którą przyjęto, moc +5 (1 raz na umiejętność)\n- Na koniec tury licznik +1\n- Przy liczniku 4 otrzymuje (moc x licznik + 44) obrażeń od Gniewu i ten efekt wygasa",
       "kr_sha256": "e9d08e197cfa6a45dbb96fe3c2d1a734a77faa5d1cea14a59c661425071f70ca",
-      "en_sha256": "d8c4a2824aa5f14be60f96eda8c11fd287a1148f94adb52e6d4ccea84befc1d2",
-      "origin": "ai"
+      "en_sha256": "d8c4a2824aa5f14be60f96eda8c11fd287a1148f94adb52e6d4ccea84befc1d2"
     },
     "dataList[id=BurningMatch].flavor": {
-      "pl": "Gdy trzeci płomyk zapałki zgasł, a czwarty rozpłonął….",
+      "pl": "‘Kiedy gaśnie trzecia zapałka i zapala się czwarta....’",
       "kr_sha256": "4f0d60381b2915f6b51bb0b4857eca7e2fd7c8129925b779b1307b78f5ac8265",
-      "en_sha256": "d41ecc62e9f786988e393c831004de7258e3d2500e230059a74330874cc53bb0",
-      "origin": "ai"
+      "en_sha256": "d41ecc62e9f786988e393c831004de7258e3d2500e230059a74330874cc53bb0"
     },
     "dataList[id=BurningMatch].name": {
       "pl": "Płomień Czwartej Zapałki",
       "kr_sha256": "55eb362802791c3473d6b71f5456ba7edffa5b2163152b0b9d1177fd46e51adf",
-      "en_sha256": "df22cf4f713d57cda1bb0a7643e9ac2156becbe2ed95aa459e3ece38a6e09e50",
-      "origin": "ai"
+      "en_sha256": "df22cf4f713d57cda1bb0a7643e9ac2156becbe2ed95aa459e3ece38a6e09e50"
     },
     "dataList[id=BurningWoundYisangMask].desc": {
       "pl": "- Poziom ataku +2, poziom obrony -2\n- Obrażenia otrzymywane z ataków jednostronnych -10%",
@@ -1156,10 +1151,9 @@
       "en_sha256": "de9171b9884bac5004601a98479fa39e56d3c9817005775b9b28d3a2ae91d3d3"
     },
     "dataList[id=BurstPoison].desc": {
-      "pl": "- Wartość bazowa: 5\n- Obrzęd Śmierci\n- Gdy Rozerwanie zostanie wywołane przez trafienie krytyczne celu, maleje o 1\n- Tracąc stosy z tego efektu, zyskuje 1 Spadek Poziomu Ataku lub 1 Spadek Poziomu Obrony (maks. 3 razy na turę)\n- Tracąc stosy z tego efektu, przy wartości 0 otrzymuje obrażenia Obżarstwa równe Mocy Rozerwania\n※ Ten efekt nie odświeża się.",
+      "pl": "- Wartość bazowa: 5\n- Wyrok\n- Gdy krytyczne trafienie celu wywoła Rozerwanie, -1\n- Gdy wartość maleje od efektu wzmocnienia, zyskuje Spadek Poziomu Ataku 1 lub Spadek Poziomu Obrony 1 (maks. 3 razy na turę)\n- Jeśli przy tym spadnie do 0, otrzymuje obrażenia od Obżarstwa równe mocy Rozerwania\n※ Ten efekt się nie odświeża.",
       "kr_sha256": "4a7be19ef2a5db798768f86213eb152307167c6bc5ffd74a10afa2a55480588b",
-      "en_sha256": "ad3b14c7f8c604bb67f6d9fb9535069cf3e33fd311497af8f982696834fd37fe",
-      "origin": "ai"
+      "en_sha256": "ad3b14c7f8c604bb67f6d9fb9535069cf3e33fd311497af8f982696834fd37fe"
     },
     "dataList[id=BurstPoison].name": {
       "pl": "Wyrok [Jad]",
@@ -2557,22 +2551,19 @@
       "en_sha256": "fab7fac02ae2fbb833ee3c03e4930152a520d9755e26b540b8f594d77daabee5"
     },
     "dataList[id=DrunkAwakeningAlly].desc": {
-      "pl": "- Podstawowe Umiejętności ataku zadają głównemu celowi +20% obrażeń Krytycznych",
+      "pl": "- Obrażenia krytyczne zadawane głównemu celowi podstawowymi umiejętnościami ataku +20%",
       "kr_sha256": "0c2784fdb08187e9f08153b2d142dd39f3e39f803835d575267911a587785b00",
-      "en_sha256": "43c3c5d8deaa9c4faf24eb85572c1c03187ec62c1ec792dd4b9490e4e2c6b47b",
-      "origin": "ai"
+      "en_sha256": "43c3c5d8deaa9c4faf24eb85572c1c03187ec62c1ec792dd4b9490e4e2c6b47b"
     },
     "dataList[id=DrunkAwakeningAlly].flavor": {
-      "pl": "Choć w upojeniu wszystko się chwieje, spadająca córka zawsze jest wyraźna.",
+      "pl": "Choć od trunku wszystko się chwieje, tylko moja spadająca córka zawsze staje mi przed oczami wyraźnie.",
       "kr_sha256": "0be57c47265f5842cefa051e454f5d9d3b7557e136e462c6eae25cc88fa91794",
-      "en_sha256": "4d2e1a17c76b06967438b3953369bbb62e2733707ee889d61bab9acd8c907b2c",
-      "origin": "ai"
+      "en_sha256": "4d2e1a17c76b06967438b3953369bbb62e2733707ee889d61bab9acd8c907b2c"
     },
     "dataList[id=DrunkAwakeningAlly].name": {
       "pl": "Przebudzenie Umysłu [Upojenie]",
       "kr_sha256": "68d6278a3151cc885f5c922df6390a87cf4a224a918b216b8652aaf2bc02a370",
-      "en_sha256": "da01e64976558d2b34a22fb60c91afff0119dc1519f9d62c5fd1146028a7d2bc",
-      "origin": "ai"
+      "en_sha256": "da01e64976558d2b34a22fb60c91afff0119dc1519f9d62c5fd1146028a7d2bc"
     },
     "dataList[id=DuelDeclaration].desc": {
       "pl": "Gdy postać, która nałożyła Wyzwanie na Pojedynek, jest w starciu z celem tego efektu: siła starcia +1; po trafieniu atakiem zyskuje na następną turę Przyspieszenie 1. (Maks. 4 razy na turę) Efekt znika, gdy nakładający nałoży go na inny cel. Wyzwanie od innej postaci zastępuje dotychczasowe.",
@@ -3350,16 +3341,14 @@
       "en_sha256": "7b9a7cc36227688c97c720679c8943013899731717cee6e2b5e61dda8cb1aefe"
     },
     "dataList[id=GoldBuffet].desc": {
-      "pl": "- Maks.: 1\n- Poziom Obrony +3\n- Przy pierwszym Przełamaniu w tej walce na koniec tury dochodzi do siebie z Przełamania (poza wymuszonym Przełamaniem; raz na walkę)",
+      "pl": "- Maks. wartość: 1\n- Poziom obrony +3\n- Jeśli w tej walce zostanie przełamana po raz pierwszy, na koniec tury wychodzi z przełamania (z wyjątkiem wymuszonego przełamania; 1 raz na walkę)",
       "kr_sha256": "2a17185aff4d109614411583426073e51f9e55fef9d053ab37e59f7af792e457",
-      "en_sha256": "cb4b7c5c15db3e9d6a4af24a551a1a3525804545bdb43b099279c5c4d7cb5a6b",
-      "origin": "ai"
+      "en_sha256": "cb4b7c5c15db3e9d6a4af24a551a1a3525804545bdb43b099279c5c4d7cb5a6b"
     },
     "dataList[id=GoldBuffet].name": {
       "pl": "Złoty Całun",
       "kr_sha256": "9626a0272cc24916ebd90d09f78258a1e32fb3e218c9483b0a4011ed97dd67b7",
-      "en_sha256": "af7d5652d5fd2c75f289c37e6ad152b6c2bba54d981c2b442b25412b129bb32f",
-      "origin": "ai"
+      "en_sha256": "af7d5652d5fd2c75f289c37e6ad152b6c2bba54d981c2b442b25412b129bb32f"
     },
     "dataList[id=GoldenOpportunity].desc": {
       "pl": "- Jeśli na polu bitwy jest Uczeń Serdecznego Palca z Domu Pająków Faust, na początku tury zyskuje Ochronę 2\n- Na koniec tury wartość maleje o 2",
@@ -3507,10 +3496,9 @@
       "en_sha256": "398be3f180997e28329c805d67d3053a5ea454d72e14e499e488bdaae57c3593"
     },
     "dataList[id=HeishouComboCountHonglu].desc": {
-      "pl": "- Maks.: 11\n- Władca Hongyuan Hong Lu zyskuje wzmocnienia zależnie od Heishou, z którym wykonał połączenie\n- Efekty się kumulują\n\n· Wataha Heishou - Przodownik Gałęzi Wu Yi Sang: przy trafieniu ostatnią Monetą Podstawowej Umiejętności wywołuje 1 Wybuch Drżenia (raz na turę)\n· Wataha Heishou - Przodownik Gałęzi Mao Faust: otrzymywane obrażenia od Umiejętności -5%\n· Wataha Heishou - Gałąź Wei Don Quixote: nałożenie Umiejętnością Siły lub Licznika Rozerwania nakłada 1 Zatonięcia (do 3 razy na turę)\n· Wataha Heishou - Gałąź Mao Ryōshū: jeśli Szybkość przewyższa cel, zadawane obrażenia +5%\n· Wataha Heishou - Przodownik Gałęzi Si Meursault: Moc Końcowa Podstawowych Umiejętności +2; po wydaniu Czcigodnego Rozkazu sojuszniczej Tożsamości z H Corp. nakłada na nią 2 Wzrostu Obrażeń; gdy sojusznicza Tożsamość z H Corp. wejdzie przez Wejście Rezerwy lub Powrót, nakłada na nią 2 Wzrostu Obrażeń\n· Wataha Heishou - Przodownik Gałęzi You Heathcliff: przy trafieniu atakiem własną Podstawową Umiejętnością zadaje temu wrogowi obrażenia Gniewu równe 5% zadanych mu obrażeń Obżarstwa\n· Wataha Heishou - Gałąź Si Rodion: trafienie krytyczne nakłada 1 Rozerwania (do 3 razy na turę)\n· Wataha Heishou - Gałąź You Sinclair: nałożenie Umiejętnością Siły lub Licznika Rozerwania nakłada 1 Oparzenia (do 3 razy na turę)\n· Wataha Heishou - Gałąź Mao Outis: trafienie atakiem niekwestionowanym zwiększa Licznik Rozerwania o 1 (raz na turę)\n· Wataha Heishou - Gałąź Si Gregor: zadanie obrażeń Rozerwaniem zyskuje 1 Licznik Oddechu (raz na turę)",
+      "pl": "- Maks. wartość: 11\n- Władca Hongyuan Hong Lu wzmacnia się zależnie od Heishou, z którymi przeprowadzono połączoną akcję\n- Wzmocnienia się kumulują\n\n· Przodownik Gałęzi Wu Heishou - Yi Sang: po trafieniu ostatnią monetą podstawowej umiejętności 1 Wybuch Drżenia (1 raz na turę)\n· Przodownik Gałęzi Mao Heishou - Faust: obrażenia otrzymywane od umiejętności -5%\n· Heishou z Gałęzi Wei - Don Quixote: nakładając umiejętnością moc lub licznik Rozerwania, nakłada Zatonięcie 1 (3 razy na turę)\n· Heishou z Gałęzi Mao - Ryōshū: jeśli własna szybkość jest wyższa niż celu, obrażenia +5%\n· Przodownik Gałęzi Si Heishou - Meursault: moc końcowa podstawowych umiejętności +2; wydając rozkaz Wedle Rozkazu sojuszniczej Tożsamości H Corp., nakłada Wzrost Obrażeń 2; gdy sojusznicza Tożsamość H Corp. wejdzie z rezerwy lub wróci, nakłada Wzrost Obrażeń 2\n· Przodownik Gałęzi You Heishou - Heathcliff: po trafieniu wroga podstawową umiejętnością zadaje obrażenia od Gniewu równe 5% zadanych obrażeń od Obżarstwa\n· Heishou z Gałęzi Si - Rodion: przy trafieniu krytycznym nakłada Rozerwanie 1 (3 razy na turę)\n· Heishou z Gałęzi You - Sinclair: nakładając umiejętnością moc lub licznik Rozerwania, nakłada Oparzenie 1 (3 razy na turę)\n· Heishou z Gałęzi Mao - Outis: przy trafieniu atakiem jednostronnym licznik Rozerwania rośnie o 1 (1 raz na turę)\n· Heishou z Gałęzi Si - Gregor: po zadaniu obrażeń od Rozerwania zyskuje licznik Oddechu 1 (1 raz na turę)",
       "kr_sha256": "85122ee85ef96f773b32465d50056197bc4389c99b36ee5f4d1fd00b6d7b2ab6",
-      "en_sha256": "108d81b2d5d0a975ada220796195a1351285bd3a24af56d2d62ded6413b0ea35",
-      "origin": "ai"
+      "en_sha256": "108d81b2d5d0a975ada220796195a1351285bd3a24af56d2d62ded6413b0ea35"
     },
     "dataList[id=HeishouComboCountHonglu].name": {
       "pl": "Skażenie Pigułkami Heishou",
@@ -3648,16 +3636,14 @@
       "en_sha256": "adacbd99f47861c14fe5b96bca3c2c66879a36f16db5ad32774820684da0cf37"
     },
     "dataList[id=Hoegwangbanjo].desc": {
-      "pl": "- Przy użyciu „Pijacki sen, rozkołysane fale” HP tej jednostki nie spada poniżej 10 aż do końca ataku tej Umiejętności",
+      "pl": "- Przy użyciu ‘Pijackiego snu, rozkołysanych fal’ HP nie spada poniżej 10 do końca ataku tej umiejętności",
       "kr_sha256": "f49ecabbe2049626e47baaa077aa7036b75a9345b4d88d92464fbca07db001ed",
-      "en_sha256": "e96bc2d82be333ffc393057d70ad00d52431b4271b17ef38f1a10844196bdc43",
-      "origin": "ai"
+      "en_sha256": "e96bc2d82be333ffc393057d70ad00d52431b4271b17ef38f1a10844196bdc43"
     },
     "dataList[id=Hoegwangbanjo].name": {
-      "pl": "Rozkołysane fale [浪浪]",
+      "pl": "Rozkołysane Fale",
       "kr_sha256": "3d61d11a53dd9261cafd6ff5f42ffb681e08a7a02977ddbc57405eb732586e93",
-      "en_sha256": "ed834517cb253375f1f3edad35ed0c555d688d5d5f40ff5c7aaade82524f258c",
-      "origin": "ai"
+      "en_sha256": "ed834517cb253375f1f3edad35ed0c555d688d5d5f40ff5c7aaade82524f258c"
     },
     "dataList[id=Hohenheim_LowMorale].desc": {
       "pl": "Na początku tury zyskuje Podatność 1 i Osłabienie Leczenia Poczytalności 2",
@@ -4400,16 +4386,14 @@
       "en_sha256": "ac4dcb26237206bb655d2dd07ed9c33d1556668fea0f9466b6e5165d512b7d8d"
     },
     "dataList[id=MoodooJoesu].desc": {
-      "pl": "- Maks.: 6\n- Poziom Ataku -(wartość / 3) (zaokrąglona w górę)\n- Poziom Obrony -(wartość / 2) (zaokrąglona w górę)\n- Na koniec tury maleje o 1",
+      "pl": "- Maks. wartość: 6\n- Poziom ataku -(wartość/3) (z zaokrągleniem w górę)\n- Poziom obrony -(wartość/2) (z zaokrągleniem w górę)\n- Na koniec tury wartość -1",
       "kr_sha256": "1c82ecd2ae539014383c09057a1e1c773bc2018db7c51dcb238dc0f90f60ee2c",
-      "en_sha256": "06553bce5c45afc185df785f28ca40cf948b69e14b94ecfa944c5c792748742b",
-      "origin": "ai"
+      "en_sha256": "06553bce5c45afc185df785f28ca40cf948b69e14b94ecfa944c5c792748742b"
     },
     "dataList[id=MoodooJoesu].name": {
       "pl": "Wygarbowany Więzień",
       "kr_sha256": "785b2e474dfd43bf6ac19b370516f61b2cb0bd500967ad7d870b9f0b377590c8",
-      "en_sha256": "60a533d5fbfc4b153c209ae9ad10e912b41668b4beb9f73201d0eb106a82aaa7",
-      "origin": "ai"
+      "en_sha256": "60a533d5fbfc4b153c209ae9ad10e912b41668b4beb9f73201d0eb106a82aaa7"
     },
     "dataList[id=MoonLight].desc": {
       "pl": "Niektóre umiejętności zużywają Blask Księżyca, by wywołać dodatkowe działanie",
@@ -4422,16 +4406,14 @@
       "en_sha256": "79191631cbf1cad7c8dd661880a1e63533a426640ec6c647aa8354228413f2cb"
     },
     "dataList[id=MoreJoesu].desc": {
-      "pl": "- Efekt stosowany do Pocisku - Więzień\n- Zużywa Liczniki Zachowania, aż wartość Pocisku - Więzień osiągnie maksimum (zyskuje 1 Pocisku - Więzień za każde 2 zużyte Liczniki Zachowania)\n- Nie aktywuje się, gdy Liczników Zachowania jest mniej niż 2",
+      "pl": "- Efekt dotyczący Amunicji - Więźnia\n- Zużywa licznik Zachowania, aż Amunicja - Więzień osiągnie maksimum; za każde 2 zużyte punkty licznika zyskuje 1 Amunicję - Więźnia\n- Nie działa, jeśli licznik Zachowania wynosi mniej niż 2",
       "kr_sha256": "97ede8d4fdcfc5e68bf8566fc4bcd9f129d05cf49f97ba6678dc33b85c660988",
-      "en_sha256": "f4ccf002ce2f202f04d51e497698f46f4dc7b597032b7991f95ba2d4a7fddd2d",
-      "origin": "ai"
+      "en_sha256": "f4ccf002ce2f202f04d51e497698f46f4dc7b597032b7991f95ba2d4a7fddd2d"
     },
     "dataList[id=MoreJoesu].name": {
-      "pl": "Uzupełnienie Personelu",
+      "pl": "Uzupełnienie Kadr",
       "kr_sha256": "d973ce758a3edcde9efba033302b297bf1eeb2d36144889e88779195e53c1425",
-      "en_sha256": "bf2bbcfebd7f089a440fc73a84ee35fc33bec58702137bc3174054e84033afd4",
-      "origin": "ai"
+      "en_sha256": "bf2bbcfebd7f089a440fc73a84ee35fc33bec58702137bc3174054e84033afd4"
     },
     "dataList[id=Muckworm].desc": {
       "pl": "Na koniec tury otrzymuje obrażenia od Obżarstwa równe wartości, licznik Krwawienia rośnie o 1, a wartość spada o 1",
@@ -4744,16 +4726,14 @@
       "en_sha256": "a3794644e5f289a121c1bf31919730474b28f6102605e71e9ece235dfa9819bc"
     },
     "dataList[id=Paju].desc": {
-      "pl": "- Otrzymuje +10% obrażeń od Rozerwania\n- Otrzymuje +10% obrażeń od Tożsamości Rozerwania lub Tożsamości Oddechu\n- Znika na koniec tury",
+      "pl": "- Obrażenia otrzymywane od efektu Rozerwanie +10%\n- Obrażenia otrzymywane od Tożsamości Rozerwania lub Oddechu +10%\n- Znika na koniec tury",
       "kr_sha256": "1ba13f9585bdb3db8a6f38d570352d629312892c2d5608c95bef8f60dfa75cf1",
-      "en_sha256": "c511fba81ccd5df0bfdba5f218ad2c6d165d522bcf1629c8104d6e41af1cd96c",
-      "origin": "ai"
+      "en_sha256": "c511fba81ccd5df0bfdba5f218ad2c6d165d522bcf1629c8104d6e41af1cd96c"
     },
     "dataList[id=Paju].name": {
-      "pl": "Zgubny Toast",
+      "pl": "Zgubny Trunek",
       "kr_sha256": "8c5fb12f9a7df092d3e395a6174c46157e0d64b10a40f90b0c5a2903e116775b",
-      "en_sha256": "0c21376eba2eba22b9e1ed16b293ca10a46bf76e343118ad66accdc89ca3d7d3",
-      "origin": "ai"
+      "en_sha256": "0c21376eba2eba22b9e1ed16b293ca10a46bf76e343118ad66accdc89ca3d7d3"
     },
     "dataList[id=ParadeConcentration].desc": {
       "pl": "- Maks. wartość: 4\n- Obrażenia otrzymywane od umiejętności typu Żądza +10%\n· Jeśli celem ataku jest Tożsamość należąca do <La Manchalandu>, otrzymywane obrażenia +20% niezależnie od typu umiejętności\n· Przy maks. wartości obrażenia zadawane Tożsamościom <La Manchalandu> -20%\n- Po zakończeniu umiejętności, która trafiła lub została przyjęta, maleje o 1",
@@ -5376,10 +5356,9 @@
       "en_sha256": "f183cb0fcd8b615cf5129599c1cb591aaf305fee39a48a91b90449b8a65e7035"
     },
     "dataList[id=RougeFamilySinclair].desc": {
-      "pl": "Gdy sojusznicy Le Rouge poza tą jednostką spełnią warunki, aktywują następujące efekty\n- Efekty pozostają aktywne nawet, jeśli dany sojusznik polegnie\n\nHaute Couture::Boutique du Rouge Ishmael\n- Jeśli Ishmael jest w stanie Nowych Szat, maks. HP Sinclaira rośnie o 10%. Przy trafieniu bazową Umiejętnością ataku Sinclair regeneruje HP równe 5% swojego maks. HP (zaokrąglona w górę, 5 razy na turę)\n\nHaute Couture::Król Szycia Le Rouge Heathcliff\n- Przy trafieniu monetami Umiejętności „La Demande” zyskuje 1 Licznik Pulsacji i regeneruje 5% HP\n\nHaute Couture::Le Rouge B2F Gniazdo Klębu Gregor\n- Maksimum Liczników Pulsacji +5\nZyskuje 5 Liczników Pulsacji przed użyciem Umiejętności „La Voracité” i „La Castration”",
+      "pl": "Gdy inny sojusznik Le Rouge spełni warunek, aktywują się efekty:\n- Efekt trwa nawet po śmierci tej postaci\n\nHaute Couture::Boutique du Rouge Ishmael\n- Jeśli ma stan Nowa Odsłona, własne maks. HP +10%. Po trafieniu podstawowym atakiem odzyskuje HP równe 5% maks. HP (z zaokrągleniem w górę, 5 razy na turę)\n\nHaute Couture::Król Szycia Le Rouge Heathcliff\n- Po trafieniu monetą umiejętności ‘La Demande’ zyskuje 1 licznik Pulsowania i odzyskuje HP równe 5% maks. HP\n\nHaute Couture::Gniazdo Kłębków Le Rouge, poziom -2, Gregor\n- Maks. licznik Pulsowania +5\nPrzed użyciem umiejętności ‘La Voracité’ i ‘La Castration’ zyskuje 5 licznika Pulsowania",
       "kr_sha256": "2cca8c41be511dc80b06cbd3b2e94491b81efb9082ed209119ffd0cc6837f5c1",
-      "en_sha256": "e9a6aa5a98764152150f6666ebf296ed24a25e0596e1e9d4e9881e733163a1f4",
-      "origin": "ai"
+      "en_sha256": "e9a6aa5a98764152150f6666ebf296ed24a25e0596e1e9d4e9881e733163a1f4"
     },
     "dataList[id=RougeFamilySinclair].name": {
       "pl": "Szkarłatna Kołyska",
@@ -5387,76 +5366,64 @@
       "en_sha256": "64050bfdc29b2b35d278253a798175190d4d0dcb66976d41e0b2a95e304f6d20"
     },
     "dataList[id=RougeGregAutoHeal].desc": {
-      "pl": "- Maks.: 3\n- Przy utracie HP regeneruje 6% HP i traci 1 wartości tego efektu",
+      "pl": "- Maks. wartość: 3\n- Gdy traci HP, odzyskuje 6% maks. HP, a wartość tego efektu -1",
       "kr_sha256": "137ca4ab7791a00669933d3cac723a5d1635478de84b6c66d2d9505f76057072",
-      "en_sha256": "41332bbbdecb5ea082a1e4fc9c2de3b71770bfb88fcbc4d1da6cea82c0cc0937",
-      "origin": "ai"
+      "en_sha256": "41332bbbdecb5ea082a1e4fc9c2de3b71770bfb88fcbc4d1da6cea82c0cc0937"
     },
     "dataList[id=RougeGregAutoHeal].name": {
-      "pl": "Zaszyty",
+      "pl": "Ścieg",
       "kr_sha256": "1c892d5aa92357a5abbce7f575e907a3c2df3418371de12acffe0f396d9736fa",
-      "en_sha256": "888f7ce2597379879052a542e54cb031f1a2bcdc2ae49053f7a3424b5e40ed96",
-      "origin": "ai"
+      "en_sha256": "888f7ce2597379879052a542e54cb031f1a2bcdc2ae49053f7a3424b5e40ed96"
     },
     "dataList[id=RougeGregBlue].desc": {
-      "pl": "- Przy regenerowaniu własnego HP regeneruje HP sojusznikowi z Połączoną Nicią w takiej samej ilości (łącznie z nadwyżką ponad maks. HP)",
+      "pl": "- Gdy odzyskuje HP, sojusznik z Połączoną Nicią odzyskuje tyle samo HP (wliczając nadwyżkę ponad maks. HP)",
       "kr_sha256": "5fb0762ebedab3d4717875e9de5a82627b579b4488c93de892579c825989ad9e",
-      "en_sha256": "d5f0955fec00d2f1b948c33b262e4f74d07a4924903298a30c17d88b2d6190e7",
-      "origin": "ai"
+      "en_sha256": "d5f0955fec00d2f1b948c33b262e4f74d07a4924903298a30c17d88b2d6190e7"
     },
     "dataList[id=RougeGregBlue].name": {
       "pl": "Błękitna Nić Ukojenia",
       "kr_sha256": "ce41716a88e0201411dab724f1b849bff02f1ed98f7c2cf208fef9a74f8c1ce4",
-      "en_sha256": "00403f0454230b641577cef015ac0865b1bcac688afa51f38d2c825e5b4ce39b",
-      "origin": "ai"
+      "en_sha256": "00403f0454230b641577cef015ac0865b1bcac688afa51f38d2c825e5b4ce39b"
     },
     "dataList[id=RougeGregLink].desc": {
-      "pl": "Znika, gdy nadający się wycofa, polegnie lub przeniesie ten efekt na inną jednostkę.",
+      "pl": "- Wygasa, gdy postać, która go nałożyła, wycofa się lub zginie albo nałoży ten efekt na inny cel.",
       "kr_sha256": "9f63bf22eb39a922f4431655456ccab7a329c68450bcf07cbed9ad084bf6e107",
-      "en_sha256": "181b809f3b6af5388920b882955e408f7295158f624009489c40f9603b1674fa",
-      "origin": "ai"
+      "en_sha256": "181b809f3b6af5388920b882955e408f7295158f624009489c40f9603b1674fa"
     },
     "dataList[id=RougeGregLink].name": {
       "pl": "Połączona Nić",
       "kr_sha256": "1a569f3601b6f0e95a2d4e8f9e04a22a7431272717cfd4dca1c305efd06dc67d",
-      "en_sha256": "a489eecc76bc6b665e7c91980c1105b695e8fd6d982a90500fd8db65c25d6f39",
-      "origin": "ai"
+      "en_sha256": "a489eecc76bc6b665e7c91980c1105b695e8fd6d982a90500fd8db65c25d6f39"
     },
     "dataList[id=RougeGregRed].desc": {
-      "pl": "- Jeśli jednostka zyskała Liczniki Pulsacji ponad maksimum, nadaje Liczniki Ładunku równe nadwyżce sojusznikom z Połączoną Nicią (do 10 na turę)",
+      "pl": "- Licznik Pulsowania zyskany ponad własne maksimum przechodzi na sojusznika z Połączoną Nicią jako licznik Ładunku, w liczbie równej nadwyżce (maks. 10 na turę)",
       "kr_sha256": "aed5fb7a009c28e46883c9acf3629afd188b3f822aae5dc167e5e0262d360071",
-      "en_sha256": "9961c41428c35743ae5117a12e705f8de03a9599c24f722ce71acc2c50cde0e3",
-      "origin": "ai"
+      "en_sha256": "9961c41428c35743ae5117a12e705f8de03a9599c24f722ce71acc2c50cde0e3"
     },
     "dataList[id=RougeGregRed].name": {
-      "pl": "Czerwona Nić Pożądania",
+      "pl": "Szkarłatna Nić Pożądania",
       "kr_sha256": "5a2ef2efe50f9b14b8b08b75cd34a2214cd51ff7f434c4df4a734a343661b8a6",
-      "en_sha256": "f67b1c7299fe79b6616fe9bc1198e92d76887578a64342f79715260eabbb1e7d",
-      "origin": "ai"
+      "en_sha256": "f67b1c7299fe79b6616fe9bc1198e92d76887578a64342f79715260eabbb1e7d"
     },
     "dataList[id=RougeGregWarmUp].desc": {
-      "pl": "- Maks.: 2\n- Zadaje +5% obrażeń Umiejętnościami za każdą wartość (łącznie z Umiejętnościami E.G.O)",
+      "pl": "- Maks. wartość: 2\n- Za każdy punkt wartości obrażenia własnych umiejętności +5% (także umiejętności E.G.O)",
       "kr_sha256": "fe1fc89b64710d3d17e29eb0a860ce6901fac8afc493f04121c7afb0343e926b",
-      "en_sha256": "a1598899f9bdc9f41d3a7ae627dfd64de4dac9b1b0bb9ef35cb39bc988de5156",
-      "origin": "ai"
+      "en_sha256": "a1598899f9bdc9f41d3a7ae627dfd64de4dac9b1b0bb9ef35cb39bc988de5156"
     },
     "dataList[id=RougeGregWarmUp].name": {
-      "pl": "Czerwony Węzeł",
+      "pl": "Szkarłatna Więź",
       "kr_sha256": "0457abb1ee39c442ad0bf908fc01a3651d363386fc05395fbc931c70d5511868",
-      "en_sha256": "2a15207c87aff7b38b10cedc670ad485779bc530f65195e66564213f049e1a24",
-      "origin": "ai"
+      "en_sha256": "2a15207c87aff7b38b10cedc670ad485779bc530f65195e66564213f049e1a24"
     },
     "dataList[id=RougeGregYellow].desc": {
-      "pl": "- Sojusznicy z Połączoną Nicią zadają +(liczba Rezonansów Żądzy x 5)% obrażeń Umiejętnościami (maks. 20%)",
+      "pl": "- Obrażenia umiejętności sojusznika z Połączoną Nicią +(rezonans Żądzy x 5)% (maks. 20%)",
       "kr_sha256": "d4cf305a6124adb665f077f3a8203ce8de1f7fd4cc9e0593357a4ad7da928caf",
-      "en_sha256": "b02817da38351712163050068d11305837c3aa3dc0726c361efecd7b7cfa887b",
-      "origin": "ai"
+      "en_sha256": "b02817da38351712163050068d11305837c3aa3dc0726c361efecd7b7cfa887b"
     },
     "dataList[id=RougeGregYellow].name": {
-      "pl": "Złota Nić Tęsknoty",
+      "pl": "Złota Nić Urazy",
       "kr_sha256": "f7063248ec02ff6d309f15f35ea99f77cda21e546f10f22a3e3d19a2a25570a4",
-      "en_sha256": "221d9f4e331ef85825e164bc4b66b2d2c0a85273ceae4cf42e42c51fb31ea021",
-      "origin": "ai"
+      "en_sha256": "221d9f4e331ef85825e164bc4b66b2d2c0a85273ceae4cf42e42c51fb31ea021"
     },
     "dataList[id=RougeIshmaelCocoon].desc": {
       "pl": "- Maks. wartość : 2\n- Szybkość stale wynosi 1 \n- Obrażenia otrzymywane od umiejętności -50%\n- Po uzyskaniu natychmiast usuwa progi przełamania, a w stanie przełamania z niego wychodzi\n- Na początku tury zyskuje Prowokację 10\n- Po przyjęciu ciosu zyskuje 1 licznik Pulsowania (maks. 20 razy na turę)\n- Na koniec tury maleje o 1\n- Nie można się wycofać\n- Nie wchodzi w Korozję E.G.O, lecz w zwykły stan Paniki (mogą ją objąć efekty zmieniające Panikę)\n- W tym stanie nie można wybrać umiejętności obronnej innej niż ‘Jak każe głos, chętnie zamykam się w sobie’ ani umiejętności E.G.O",
@@ -5489,64 +5456,54 @@
       "en_sha256": "a401db2859958b5b0cb14aef36a780497df174e4053887d72f1f69250b4049ba"
     },
     "dataList[id=RuleDontA].desc": {
-      "pl": "- <color=#ff0000>Na początku walki</color> jeśli główny cel skrajnie lewej <color=#ff0000>Umiejętności Ataku na slotach Umiejętności tej jednostki jest wrogiem Le Noir</color>, aktywują się następujące efekty (wliczając jednostki wsparcia)\n· Zyskuje 1 Naruszenia Zasad garbarni\n· Ten efekt znika\n- Na koniec tury ten efekt znika",
+      "pl": "- <color=#ff0000>Na początku walki</color>, jeśli <color=#ff0000>wróg wskazany pierwszą od lewej umiejętnością ataku</color> w slotach tej jednostki należy do Le Noir, aktywują się efekty (liczy się główny cel; też jednostki wsparcia)\n· Zyskuje Złamanie Zasad Garbarni 1\n· Ten efekt wygasa\n- Na koniec tury ten efekt wygasa",
       "kr_sha256": "6e631e0a6136c68abb39f9bab293419e7cf2073011d5cfdcac7f27889392e2b6",
-      "en_sha256": "3c26bf696b95869ccf0157f63ec959954cffdf4f92ca1015084ca9d5b6826234",
-      "origin": "ai"
+      "en_sha256": "3c26bf696b95869ccf0157f63ec959954cffdf4f92ca1015084ca9d5b6826234"
     },
     "dataList[id=RuleDontA].name": {
-      "pl": "Zasada: Zakaz Namierzania Le Noir",
+      "pl": "Zasada: zakaz wskazywania Le Noir",
       "kr_sha256": "bf5a016ce54592e9e5ee676e3d71120fc716d5286da4f22bde928968eb981da2",
-      "en_sha256": "b20fdb5942886ce5e2be6a43f5b653249313b5f5aff1707b9eb37571b6727488",
-      "origin": "ai"
+      "en_sha256": "b20fdb5942886ce5e2be6a43f5b653249313b5f5aff1707b9eb37571b6727488"
     },
     "dataList[id=RuleDontB].desc": {
-      "pl": "- <color=#ff0000>Na początku walki</color> jeśli Umiejętność wroga namierzanego przez skrajnie lewą <color=#ff0000>Umiejętność Ataku na slotach Umiejętności tej jednostki jest Umiejętnością Ataku</color>, aktywują się następujące efekty (wliczając jednostki wsparcia)\n· Zyskuje 1 Naruszenia Zasad garbarni\n· Ten efekt znika\n- Na koniec tury ten efekt znika",
+      "pl": "- <color=#ff0000>Na początku walki</color>, jeśli <color=#ff0000>pierwsza od lewej umiejętność ataku w slotach wskazuje wroga, którego umiejętność jest atakiem</color>, aktywują się efekty (liczy się główny cel; też jednostki wsparcia)\n· Zyskuje Złamanie Zasad Garbarni 1\n· Ten efekt wygasa\n- Na koniec tury ten efekt wygasa",
       "kr_sha256": "c0f94f66ba55d805af2ecc792b20fd64e85056f16592c88cfd75d8b43f903496",
-      "en_sha256": "0ec894bb1c120b05813bf0398907e8a05a5e688b71a05100ba619f261fedf8a8",
-      "origin": "ai"
+      "en_sha256": "0ec894bb1c120b05813bf0398907e8a05a5e688b71a05100ba619f261fedf8a8"
     },
     "dataList[id=RuleDontB].name": {
-      "pl": "Zasada: Zakaz Namierzania Umiejętności Ataku",
+      "pl": "Zasada: zakaz wskazywania ataków",
       "kr_sha256": "fefe415ec6a604a661369ac235ae71f270bcb0e0f9bfe43a833796b8936f6b34",
-      "en_sha256": "702b8ae9c2f486384d293f3206b5a15a7c726484eb7b08404c2ef0801d335808",
-      "origin": "ai"
+      "en_sha256": "702b8ae9c2f486384d293f3206b5a15a7c726484eb7b08404c2ef0801d335808"
     },
     "dataList[id=RuleDontC].desc": {
-      "pl": "- <color=#ff0000>Na początku walki</color> jeśli Umiejętność wroga namierzanego przez skrajnie lewą <color=#ff0000>Umiejętność Ataku na slotach Umiejętności tej jednostki jest Umiejętnością Obrony</color>, aktywują się następujące efekty (wliczając jednostki wsparcia)\n· Zyskuje 1 Naruszenia Zasad garbarni\n· Ten efekt znika\n- Na koniec tury ten efekt znika",
+      "pl": "- <color=#ff0000>Na początku walki</color>, jeśli <color=#ff0000>pierwsza od lewej umiejętność ataku w slotach wskazuje wroga, którego umiejętność jest obronna</color>, aktywują się efekty (liczy się główny cel; też jednostki wsparcia)\n· Zyskuje Złamanie Zasad Garbarni 1\n· Ten efekt wygasa\n- Na koniec tury ten efekt wygasa",
       "kr_sha256": "2dc71e87daa8bb486ebfc52dbbf6ca9e9a1adcb74c83dbc38611844f81bfcb0c",
-      "en_sha256": "c4ce6ec5542d8b62ab3a94efd8cbe9daf71084327878beb6859ee36526343727",
-      "origin": "ai"
+      "en_sha256": "c4ce6ec5542d8b62ab3a94efd8cbe9daf71084327878beb6859ee36526343727"
     },
     "dataList[id=RuleDontC].name": {
-      "pl": "Zasada: Zakaz Namierzania Umiejętności Obrony",
+      "pl": "Zasada: zakaz wskazywania obrony",
       "kr_sha256": "eff06c807a3b2041c88b2e424e5e8d67ab2fe5f80bac078911b37a3cd00268c8",
-      "en_sha256": "bf45cd2ef6580d858e49dc6c8bf8ff89b9c77b76f6b26e419469dacab7d6a0cf",
-      "origin": "ai"
+      "en_sha256": "bf45cd2ef6580d858e49dc6c8bf8ff89b9c77b76f6b26e419469dacab7d6a0cf"
     },
     "dataList[id=RuleSanction].desc": {
-      "pl": "- Maks.: 5",
+      "pl": "- Maks. wartość: 5",
       "kr_sha256": "dae9c28bc0f4eda68e2a2d50eeb69c7cf1fd1a0e88b2a936174459a79d506f13",
-      "en_sha256": "55e5a4911d132a35161705588366046e9a732eccbd81801661b246bcebd3e29b",
-      "origin": "ai"
+      "en_sha256": "55e5a4911d132a35161705588366046e9a732eccbd81801661b246bcebd3e29b"
     },
     "dataList[id=RuleSanction].name": {
-      "pl": "Kara za Naruszenie Zasad",
+      "pl": "KaraZaZłamanieZasad",
       "kr_sha256": "ff6693177221d93085d8f93c90e090c040afdd355cf98f47258ed38e33e80694",
-      "en_sha256": "cdd3876ec69f4ff73878faceb392d1883686c357f644d9bebc30faed5eeff557",
-      "origin": "ai"
+      "en_sha256": "cdd3876ec69f4ff73878faceb392d1883686c357f644d9bebc30faed5eeff557"
     },
     "dataList[id=RuleViolation].desc": {
-      "pl": "- Maks.: 3\n- Otrzymuje +(wartość x 5)% obrażeń od bazowych Umiejętności ataku Haute Couture::Le Noir B3F Izba Suszenia Yi Sang\n- Otrzymuje +(wartość x 20)% obrażeń od Umiejętności „Punishing Burnishing Finishing” Haute Couture::Le Noir B3F Izba Suszenia Yi Sang\n- Po śmierci tej jednostki na początku następnej tury nadaje ten efekt sojusznikowi (części) z najwyższym maks. HP rdzenia (wartość przechodzi dalej; sojusznicy niemożliwi do namierzenia są wykluczeni; nie przechodzi do następnej fali)\n- Na początku tury znika, jeśli wroga Haute Couture::Le Noir B3F Izba Suszenia Yi Sang nie ma na polu",
+      "pl": "- Maks. wartość: 3\n- Obrażenia otrzymywane od podstawowych umiejętności ataku Yi Sanga (Haute Couture:: Suszarnia Le Noir, poziom -3) +(wartość x 5)%\n- Obrażenia otrzymywane od jego umiejętności ‘Punishing Burnishing Finishing’ +(wartość x 20)%\n- Jeśli ta jednostka zginęła, na początku następnej tury nakłada ten efekt na sojusznika (część) z najwyższym maks. HP korpusu (wartość zostaje zachowana, sojusznicy, których nie można wskazać, są pomijani; nie przechodzi do następnej fali)\n- Jeśli na początku tury nie ma wrogiego Yi Sanga (Haute Couture:: Suszarnia Le Noir, poziom -3), ten efekt wygasa",
       "kr_sha256": "80b26213763bd470a2eb0f2e7871c7416a31bfb70acff18fde853dbdf3b6eacb",
-      "en_sha256": "a863b0400fa8d768786b704595b18caf78fb4b7aa5a313356e06e52af3e2e0dc",
-      "origin": "ai"
+      "en_sha256": "a863b0400fa8d768786b704595b18caf78fb4b7aa5a313356e06e52af3e2e0dc"
     },
     "dataList[id=RuleViolation].name": {
-      "pl": "Naruszenie Zasad garbarni",
+      "pl": "Złamanie Zasad Garbarni",
       "kr_sha256": "70f3a6a04a794eebd0560134f27c998e4edac49bc4b3f9a5e00594a109800c34",
-      "en_sha256": "dee6fd2ce23835a05b978ff02d4e4dfe26337e268cda3a2f1d805736f4863f21",
-      "origin": "ai"
+      "en_sha256": "dee6fd2ce23835a05b978ff02d4e4dfe26337e268cda3a2f1d805736f4863f21"
     },
     "dataList[id=RunSinclair].desc": {
       "pl": "- Po otrzymaniu obrażeń sprowadzających HP do 10 przez całą tę turę HP nie spada poniżej 10\n- Na koniec tury, w której zadziałał powyższy efekt, wychodzi z przełamania i opuszcza walkę (nie dotyczy przełamania wymuszonego, nie liczy się jako śmierć; w walkach bez możliwości odwrotu opuszczenie walki nie następuje, a efekt znika na koniec tury)\n\n- W walce ciągłej przy wycofaniu przekazuje liczbę swoich slotów rezerwowemu, zostaje zastąpiony i trafia na koniec listy rezerwy\n  (bez dostępnego rezerwowego w następnej turze opuszcza walkę. Powroty następują w kolejności wycofań)\n- Po powrocie do walki usuwa wszystkie nałożone efekty poza częścią z nich, zachowując HP i Poczytalność z chwili wycofania\n  (Poczytalność poniżej 0 zostaje wyzerowana)",
@@ -5584,16 +5541,14 @@
       "en_sha256": "c91217be093ab3d9bc1ce3917ed89c8c74d60bada735eea6ca2fa9fb9c3931a3"
     },
     "dataList[id=SamjaeGeombeop].desc": {
-      "pl": "- Poziom Ataku +2\n- Podstawowe Umiejętności zadają +(60/liczba Monet)% obrażeń (zaokrąglone w dół)\n- Znika na koniec tury",
+      "pl": "- Poziom ataku +2\n- Obrażenia podstawowych umiejętności +(60/liczba monet)% (z zaokrągleniem w dół)\n- Znika na koniec tury",
       "kr_sha256": "c7ab930f3b90e1cd68bb9055dc8bf66d3df2c626c89cb8dddf71663f57405e62",
-      "en_sha256": "cb24177dddc809e2deb64f5bf0977218b4d2109e256b429ae8282c1c1d2feb30",
-      "origin": "ai"
+      "en_sha256": "cb24177dddc809e2deb64f5bf0977218b4d2109e256b429ae8282c1c1d2feb30"
     },
     "dataList[id=SamjaeGeombeop].name": {
-      "pl": "Sztuka Miecza Rozkołysanych Fal",
+      "pl": "Szermierka Rozkołysanych Fal",
       "kr_sha256": "a7f102adf782e62799bf33543826365623d896f7bff97d6ed28707f71c310650",
-      "en_sha256": "f03b87288908af4583e17ea5e7ab961348f4b0355aed2de15732551e9a7476b2",
-      "origin": "ai"
+      "en_sha256": "f03b87288908af4583e17ea5e7ab961348f4b0355aed2de15732551e9a7476b2"
     },
     "dataList[id=SatisfyingEsteemNeeds].desc": {
       "pl": "- Obrażenia umiejętności ze Znakiem Nakazu +7,5%\n- Obrażenia zadawane celowi Nakazu +7,5%",
@@ -5971,16 +5926,14 @@
       "en_sha256": "1b3177af2bb09e265df0da55068e1acef48f8d87a46664a508c1fdff7ed342d6"
     },
     "dataList[id=SipOfAlcoholAlly].desc": {
-      "pl": "- Maks.: 12\n- Gdy wartość tego efektu rośnie, jej Licznik Oddechu rośnie o 1\n- Na koniec walki jej Licznik Oddechu rośnie o (wartość/2) (maks. 4, zaokr. w dół)\n- Na koniec tury zyskuje (wartość/2) Pośpiechu w następnej turze (maks. 3, zaokr. w dół)\n- Na koniec tury za każdy punkt wartości odzyskuje 1% Maks. HP (maks. 8%)",
+      "pl": "- Maks. wartość: 12\n- Gdy wartość tego efektu rośnie, licznik Oddechu +1\n- Na koniec walki licznik Oddechu +(wartość/2) (maks. 4, z zaokrągleniem w dół)\n- Na koniec tury zyskuje na następną turę Przyspieszenie (wartość/2) (maks. 3, z zaokrągleniem w dół)\n- Na koniec tury za każdy punkt wartości odzyskuje 1% maks. HP (maks. 8%)",
       "kr_sha256": "0342582ce30e561318bfed4a4840fafa4f4f607b3bac8bfd4a02737e4f158527",
-      "en_sha256": "7e34d94d4ab0559ffa0f879addac353d3e8856664ed5204205e128336cdce853",
-      "origin": "ai"
+      "en_sha256": "7e34d94d4ab0559ffa0f879addac353d3e8856664ed5204205e128336cdce853"
     },
     "dataList[id=SipOfAlcoholAlly].name": {
-      "pl": "Łyczek (眞)",
+      "pl": "Łyk (Prawdziwy)",
       "kr_sha256": "d59d33636c8ba54f0dd38d58301d3a206e595164de97d126dfc8235ad8e3eeaa",
-      "en_sha256": "ae9703e55b3b8824612f3d7258b1bc9e0439b483c371e3603335992ad2ef2c28",
-      "origin": "ai"
+      "en_sha256": "ae9703e55b3b8824612f3d7258b1bc9e0439b483c371e3603335992ad2ef2c28"
     },
     "dataList[id=SkillPowerUp].desc": {
       "pl": "Moc bazowa umiejętności rośnie o wartość efektu",
@@ -6063,28 +6016,24 @@
       "en_sha256": "83533120491140176d9b0ab12fd1a3b41a4210dff7c50dcdd74c4136458f966d"
     },
     "dataList[id=SnakeHeatMeursault].desc": {
-      "pl": "- Maks.: 20\n- Poziom Ataku +1 za każde 10 stosów\n- Można zyskać do 10 stosów na turę",
+      "pl": "- Maks. wartość: 20\n- Za każde 10 punktów wartości poziom ataku +1\n- Na turę można zyskać maks. 10",
       "kr_sha256": "7f11e490206e195cb903312f15cf46e7532429d755a6fbffde46446ce131db1a",
-      "en_sha256": "4b0cdcfed06ffd06f0774472c008224b31fe2df7d3df345b9ca5e1d21edc488a",
-      "origin": "ai"
+      "en_sha256": "4b0cdcfed06ffd06f0774472c008224b31fe2df7d3df345b9ca5e1d21edc488a"
     },
     "dataList[id=SnakeHeatMeursault].name": {
-      "pl": "Głowa Węży w Mroku Nocy [伯巳暗夜]",
+      "pl": "Mroczna Noc Pierwszego Węża",
       "kr_sha256": "111fdaa93b8f20cb9ed344ebcf26aa1f760b99ee85294f31996a31d10e64e625",
-      "en_sha256": "cedd201721f3913159a9ec2e75bef2741c30e78392024e3e4783c2f8f6a3ed97",
-      "origin": "ai"
+      "en_sha256": "cedd201721f3913159a9ec2e75bef2741c30e78392024e3e4783c2f8f6a3ed97"
     },
     "dataList[id=SnakePoison].desc": {
-      "pl": "- Maks.: 2\n- Moc Starcia -1\n- Poziom Ataku -1\n- Poziom Obrony -1\n- Na koniec tury maleje o 1",
+      "pl": "- Maks. wartość: 2\n- Siła starcia -1\n- Poziom ataku -1\n- Poziom obrony -1\n- Na koniec tury -1",
       "kr_sha256": "5d2b8b60004e9de44257b2edd355fdfcc6e3ad2e3d94080493d8cea8df406248",
-      "en_sha256": "c2b7a776a9d6aaae216ca0cf849e8817f814071305e6292e9d6789e94b55f661",
-      "origin": "ai"
+      "en_sha256": "c2b7a776a9d6aaae216ca0cf849e8817f814071305e6292e9d6789e94b55f661"
     },
     "dataList[id=SnakePoison].name": {
       "pl": "Jad Węża",
       "kr_sha256": "03d29478c793e1f74475ac8f3440493f13e805a2501b0d2a4c27c2b3925ce0cd",
-      "en_sha256": "421e2b2a6797ace883f8a722b6d5ca40015002f6b1120f7aa2510878bdc48bc3",
-      "origin": "ai"
+      "en_sha256": "421e2b2a6797ace883f8a722b6d5ca40015002f6b1120f7aa2510878bdc48bc3"
     },
     "dataList[id=SnakeStance].desc": {
       "pl": "Maks. wartość: 3\nKoniec tury: w następnej Oddech 3 i licznik Oddechu +2\nPodst. umiejętność ataku na cel z Rozerwaniem: Oddech 5\nNa koniec tury maleje o 1",
@@ -7187,28 +7136,24 @@
       "en_sha256": "5365d5a63df4ada03b030101ef596f08e329c242405d053b12244534f10f5b92"
     },
     "dataList[id=YesdragonBloodAlly].desc": {
-      "pl": "- Maks.: 1\n- Przy trafieniu Podstawową Umiejętnością ataku nakłada 1 Skażonych Krwawych Łez (10 razy na turę)",
+      "pl": "- Maks. wartość: 1\n- Po trafieniu podstawową umiejętnością ataku nakłada Łzę Skażonej Krwi 1 (10 razy na turę)",
       "kr_sha256": "f06008af57d0348f9d3e4520c1acdad2a14b252f1a2637c6fe8c0713d00968ad",
-      "en_sha256": "e88e7f0d33346363e556f90fba80d73b82338cd8f3261f6d87f072fbba1341a1",
-      "origin": "ai"
+      "en_sha256": "e88e7f0d33346363e556f90fba80d73b82338cd8f3261f6d87f072fbba1341a1"
     },
     "dataList[id=YesdragonBloodAlly].name": {
       "pl": "Zbierający się deszcz",
       "kr_sha256": "2731cf6759bf00736d3de2d52e97ab64f833b5eabcfcad8db53830cf6c761317",
-      "en_sha256": "7a049099f2e781d647fe644e335ad9b6ac0a3b7e72ee06c3ccda8595853f39ab",
-      "origin": "ai"
+      "en_sha256": "7a049099f2e781d647fe644e335ad9b6ac0a3b7e72ee06c3ccda8595853f39ab"
     },
     "dataList[id=YesdragonBlood].desc": {
-      "pl": "- Maks.: 10\n- Otrzymuje +(wartość)% obrażeń od Podstawowych Umiejętności nakładających Siłę lub Licznik Rozerwania\n- Na koniec tury maleje o 1",
+      "pl": "- Maks. wartość: 10\n- Obrażenia otrzymywane od podstawowych umiejętności nakładających moc lub licznik Rozerwania +(wartość)%\n- Na koniec tury -1",
       "kr_sha256": "2885e429e19a84f3a8513ae692b100256f6149d9402d7960df38d712734cf39a",
-      "en_sha256": "584e9abdba4d2a73f9d2143760219093584f41cdd6804e88dc169c8bddf01235",
-      "origin": "ai"
+      "en_sha256": "584e9abdba4d2a73f9d2143760219093584f41cdd6804e88dc169c8bddf01235"
     },
     "dataList[id=YesdragonBlood].name": {
-      "pl": "Skażone Krwawe Łzy",
+      "pl": "Łza Skażonej Krwi",
       "kr_sha256": "0cb3025c39c8a3956a23b98c88ae16bd1ea00413f594c929ddb2c184eee52fd0",
-      "en_sha256": "06bb558e270b79f6dbbd40a13ea1622dba3248e5950a7560976dbdb41bb20e16",
-      "origin": "ai"
+      "en_sha256": "06bb558e270b79f6dbbd40a13ea1622dba3248e5950a7560976dbdb41bb20e16"
     },
     "dataList[id=YesdragonBurst].name": {
       "pl": "Brzytwiasty Cierń",
@@ -7216,40 +7161,34 @@
       "en_sha256": "61d5e1042e7a7ebb2681f4c5b57f5650782a5f771c1c02f7bacdde7800085aea"
     },
     "dataList[id=YesdragonEnhanceHead].desc": {
-      "pl": "- Maks.: 1\n- Gdy otrzyma obrażenia, które zredukowałyby HP poniżej 1, do końca tej tury HP nie spada poniżej 1, a jednostka wychodzi z Przełamania spowodowanego obrażeniami (raz na walkę)\n· Następnie do końca tej tury nie ulega Przełamaniu ani nie ginie od obrażeń, a na samym końcu tej tury używa Umiejętności Przebudzenia E.G.O „Łzy Skażonej Krwi”\n· Po zakończeniu tej Umiejętności odzyskuje 60% Maks. HP, po czym zyskuje Zbierający się deszcz [積雨]\n· Dla Hong Lu aktywuje się jako „Łzy Skażonej Krwi - Koniec”, a po zakończeniu tej Umiejętności usuwa Klin Grzebiący Kwiaty\n· Dla Sinclaira po zakończeniu tej Umiejętności usuwa Zakaz\n· Dla Ishmael po zakończeniu tej Umiejętności usuwa Klin Grzebiący Kwiaty - Wiosna\n· Jeżeli jednostka ma Klin Grzebiący Kwiaty lub Klin Grzebiący Kwiaty - Wiosna, ten efekt aktywuje się pierwszy.\n· E.G.O aktywowane tym efektem nie zużywa zasobów E.G.O.\n\n- Do E.G.O „Łzy Skażonej Krwi” stosuje się poniższe efekty\n· Zadawane obrażenia +30%\n· Przed rozpoczęciem ataku: zadawane obrażenia +10% za każdy cel ataku mniej niż Waga Ataku tej Umiejętności",
+      "pl": "- Maks. wartość: 1\n- Po otrzymaniu obrażeń, które sprowadziłyby HP poniżej 1, HP do końca tury nie spada poniżej 1, a przełamanie wywołane obrażeniami zostaje usunięte (1 raz na walkę)\n· Do końca tej tury obrażenia nie przełamują ani nie zabijają tej jednostki, a na końcu kolejności tej tury używa umiejętności przebudzenia E.G.O ‘Łzy Skażonej Krwi’\n· Po jej zakończeniu odzyskuje 60% maks. HP i zyskuje Zbierający się deszcz\n· U Hong Lu aktywuje się jako Łzy Skażonej Krwi - Koniec, a po tej umiejętności znika Klin Grzebiący Kwiaty\n· U Sinclaira po tej umiejętności znika Odmowa\n· U Ishmael po tej umiejętności znika Klin Grzebiący Kwiaty - Wiosna\n· Jeśli ma Klin Grzebiący Kwiaty lub Klin Grzebiący Kwiaty - Wiosna, ten efekt działa jako pierwszy.\n· E.G.O aktywowane tym efektem nie zużywa zasobów E.G.O.\n\n- E.G.O Łzy Skażonej Krwi zyskuje:\n· Obrażenia +30%\n· Przed atakiem obrażenia +10% za każdy cel mniej niż waga ataku tej umiejętności",
       "kr_sha256": "2d0416dba7fb167279bc6655e5789c6fd9dd0f033beb0e8662a5cde714a8c15c",
-      "en_sha256": "c05d6d93f710639e8315ac8c931f26d97f1609316c418d3b8eb272b7ace9a702",
-      "origin": "ai"
+      "en_sha256": "c05d6d93f710639e8315ac8c931f26d97f1609316c418d3b8eb272b7ace9a702"
     },
     "dataList[id=YesdragonEnhanceHead].name": {
-      "pl": "Samotny bój - Władca [孑孑單身-君]",
+      "pl": "Samotny Bój - Władca",
       "kr_sha256": "e09e55b74cbd2f643c4cb2411cda6b3c1c0dd267f9f4aa241f00ef03f62fead9",
-      "en_sha256": "d39bf0efca56301615cb6e538136444e05dff13eed8da046f579ddc4bda916ae",
-      "origin": "ai"
+      "en_sha256": "d39bf0efca56301615cb6e538136444e05dff13eed8da046f579ddc4bda916ae"
     },
     "dataList[id=YesdragonEnhance].desc": {
-      "pl": "- Maks.: 2\n- Otrzymywane obrażenia -5% za każdy punkt wartości\n\n- Jeżeli ta Tożsamość ma cechy <Wschód> i <Ci, Którzy Służą>:\n· Moc Końcowa Podstawowych Umiejętności ataku +1\n· Przy wartości 2 Podstawowe Umiejętności ataku zadają +20% obrażeń\n\n- Jeżeli ta Tożsamość ma cechy <Wschód> i <Ci, Którzy Władają>:\n· Przy użyciu Podstawowej Umiejętności ataku Licznik Oddechu tej jednostki rośnie o 1\n· Moc Końcowa Podstawowych Umiejętności ataku +(wartość)\n· Przy użyciu Umiejętności 3: Moc Końcowa +(wartość) za każde 2 negatywne efekty na głównym celu (maks. 4)",
+      "pl": "- Maks. wartość: 2\n- Za każdy punkt wartości otrzymywane obrażenia -5%\n\n- Jeśli jest Tożsamością <Wschód> i zarazem <Wspierający>:\n· Moc końcowa podstawowych umiejętności ataku +1\n· Przy wartości 2 obrażenia zadawane podstawowymi umiejętnościami ataku +20%\n\n- Jeśli jest Tożsamością <Wschód> i zarazem <Władający>:\n· Przy użyciu podstawowej umiejętności ataku licznik Oddechu +1\n· Moc końcowa podstawowych umiejętności ataku +(wartość)\n· Przy użyciu Umiejętności 3: za każde 2 negatywne efekty głównego celu moc końcowa +(wartość) (maks. 4)",
       "kr_sha256": "12d7e087be5a2d61730a067ceb868b21cc1c21e72f2e70b07f550c15f1205ad3",
-      "en_sha256": "441586295d8ecc2b4b612c51937a4e62c2c896d9b3b14f7cad25c72e18d81942",
-      "origin": "ai"
+      "en_sha256": "441586295d8ecc2b4b612c51937a4e62c2c896d9b3b14f7cad25c72e18d81942"
     },
     "dataList[id=YesdragonEnhance].name": {
-      "pl": "Smocze Zawłaszczenie [龍取]",
+      "pl": "Smoczy Chwyt",
       "kr_sha256": "5e218c414761918847093ce07c42291e46ae291049ffb59cde7a1d624d80a9dd",
-      "en_sha256": "e9b3ab6462d9e9fe81a6cc5e5fa18752b796357b4068b657dc16605036525986",
-      "origin": "ai"
+      "en_sha256": "e9b3ab6462d9e9fe81a6cc5e5fa18752b796357b4068b657dc16605036525986"
     },
     "dataList[id=YesdragonHarpoon].desc": {
-      "pl": "- Maks.: 1\n- Monety skrajnie lewej Podstawowej Umiejętności ataku na panelu tej jednostki stają się Monetami Niezniszczalnymi\n- Na początku tury zyskuje 3 Wzrosty Poziomu Ataku i 3 Spadki Poziomu Obrony\n- Znika po śmierci lub Odwrocie\n\n- Gdy w tej turze otrzyma obrażenia, które zredukowałyby HP poniżej 1, do końca tej tury HP nie spada poniżej 1, a jednostka wychodzi z Przełamania spowodowanego obrażeniami\nNastępnie do końca tej tury nie ulega Przełamaniu ani nie ginie od obrażeń, a na samym końcu tej tury używa Umiejętności Przebudzenia E.G.O „Łzy Skażonej Krwi”. Po zakończeniu tej Umiejętności usuwa Klin Grzebiący Kwiaty - Wiosna\n\n- Jeżeli na koniec tury otrzymała obrażenia, które zredukowałyby HP poniżej 1, w następnej turze używa Umiejętności Przebudzenia E.G.O „Łzy Skażonej Krwi” zgodnie z Szybkością",
+      "pl": "- Maks. wartość: 1\n- Monety pierwszej od lewej podstawowej umiejętności ataku na panelu sterowania stają się Niezniszczalnymi Monetami\n- Na początku tury zyskuje Wzrost Poziomu Ataku 3 i Spadek Poziomu Obrony 3\n- Znika po śmierci lub odwrocie\n\n- Po otrzymaniu w tej turze obrażeń, które sprowadziłyby HP poniżej 1, HP do końca tury nie spada poniżej 1, a przełamanie wywołane obrażeniami zostaje usunięte\nDo końca tej tury obrażenia nie przełamują ani nie zabijają tej jednostki, a na końcu kolejności tej tury używa umiejętności przebudzenia E.G.O ‘Łzy Skażonej Krwi’. Po jej zakończeniu Klin Grzebiący Kwiaty - Wiosna znika\n\n- Jeśli na koniec tury otrzyma obrażenia sprowadzające HP poniżej 1, w następnej turze używa umiejętności przebudzenia E.G.O ‘Łzy Skażonej Krwi’ w kolejności według szybkości",
       "kr_sha256": "1df7f350fb280644df0e006be4d7ac83ebc97d4b4b8b2728de640adc6adf3758",
-      "en_sha256": "fe60ae7931d1f0232f09a9f688c6dc1bf2005e1c84b0f9909e8ef545ba624a03",
-      "origin": "ai"
+      "en_sha256": "fe60ae7931d1f0232f09a9f688c6dc1bf2005e1c84b0f9909e8ef545ba624a03"
     },
     "dataList[id=YesdragonHarpoon].name": {
-      "pl": "Klin Grzebiący Kwiaty - Wiosna [埋花櫼-春]",
+      "pl": "Klin Grzebiący Kwiaty - Wiosna",
       "kr_sha256": "c9d88df5c2e5c87c4c1296785bf274332231760b658aac3c08367dbde7615b5d",
-      "en_sha256": "dc8c3e7523adfeeb93b9eecf6560ebe45a52c504bf361b6730e484494568e664",
-      "origin": "ai"
+      "en_sha256": "dc8c3e7523adfeeb93b9eecf6560ebe45a52c504bf361b6730e484494568e664"
     },
     "dataList[id=YesdragonNodie].desc": {
       "pl": "Po otrzymaniu w tej turze obrażeń, które sprowadziłyby HP do 0, HP do końca tury nie spada poniżej 1, a stan przełamania wywołany obrażeniami zostaje usunięty.\nJeśli powyższy efekt zadziałał, na koniec tury jednostka ginie.\nEfekt znika po śmierci, odwrocie lub na koniec tury",

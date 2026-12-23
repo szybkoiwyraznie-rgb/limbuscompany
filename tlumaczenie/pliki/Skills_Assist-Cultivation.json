@@ -56,10 +56,9 @@
       "en_sha256": "da39c1a3003317d0cbccadc635f4ce1950d5b41156d987008a9c2f9ae2ea71a5"
     },
     "dataList[id=40000502].levelList[level=1].desc": {
-      "pl": "Może przekierować atak na siebie niezależnie od Szybkości\n[WhenUse] Moc Monet +1 za każde 3 [Breath] (maks. 3)\n[WhenUse] Moc Bazowa +3 za każdy negatywny efekt celu (maks. 9)\n[WhenUse] zyskuje 5 [Agility] w następnej turze (raz na turę)\n[WhenUse] zyskuje 10 [Breath], a Licznik [Breath] rośnie o 2",
+      "pl": "Może zmienić cel ataku na siebie niezależnie od szybkości\n[WhenUse] Moc monety +1 za każde 3 punkty efektu [Breath] (maks. 3)\n[WhenUse] Moc bazowa +3 za każdy negatywny efekt celu (maks. 9)\n[WhenUse] Zyskuje na następną turę: [Agility] 5 (1 raz na turę)\n[WhenUse] Zyskuje: [Breath] 10 (licznik +2)",
       "kr_sha256": "0f0b859c36da7975cc3907f9e72da64be8f7191157764a3e44577177f9de773c",
-      "en_sha256": "0815235339cb57b8c5db71ab586bebce8303b2e1b8dd4b2b654780614d851226",
-      "origin": "ai"
+      "en_sha256": "0815235339cb57b8c5db71ab586bebce8303b2e1b8dd4b2b654780614d851226"
     },
     "dataList[id=40000502].levelList[level=1].name": {
       "pl": "Pijacki sen, rozkołysane fale",

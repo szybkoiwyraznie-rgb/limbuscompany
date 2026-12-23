@@ -1241,10 +1241,9 @@
       "en_sha256": "64d00d00682e9fd88ea3c458efc6fa5b17fcce22c49296967967e7df3a9fb67d"
     },
     "dataList[id=1021201].levelList[level=1].name": {
-      "pl": "Błyskawiczny krok [瞬步]",
+      "pl": "Błyskawiczny krok",
       "kr_sha256": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
-      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589",
-      "origin": "ai"
+      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589"
     },
     "dataList[id=1021201].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] 1<style=\"highlight\"></style>",
@@ -1267,10 +1266,9 @@
       "en_sha256": "ad22fc5279b2ecddf55f1d54883c32d71817d6e935b35c2036c56d44b04f47d3"
     },
     "dataList[id=1021201].levelList[level=2].name": {
-      "pl": "Błyskawiczny krok [瞬步]",
+      "pl": "Błyskawiczny krok",
       "kr_sha256": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
-      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589",
-      "origin": "ai"
+      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589"
     },
     "dataList[id=1021201].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] 1<style=\"highlight\"></style>",
@@ -1293,10 +1291,9 @@
       "en_sha256": "11b7e282fa70f1a253f2ba704a98e3cfe369195a1ce7236a3526ee28eebb4d53"
     },
     "dataList[id=1021201].levelList[level=4].name": {
-      "pl": "Błyskawiczny krok [瞬步]",
+      "pl": "Błyskawiczny krok",
       "kr_sha256": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
-      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589",
-      "origin": "ai"
+      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589"
     },
     "dataList[id=1021202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)",
@@ -1534,10 +1531,9 @@
       "en_sha256": "7ac9414de3548df86f0aa5c9e574ac37c8981c616ebb6278fa32690a3eaca69f"
     },
     "dataList[id=1021205].levelList[level=3].name": {
-      "pl": "Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur [雲解顯現]",
+      "pl": "Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur",
       "kr_sha256": "c936f81894f04907163a648fbdd136e1a6e14bb3db1046a37d95834d177ef2d5",
-      "en_sha256": "2da0c5ce9c8039a7ed7d78cffaf315158ca3a3390bdaeaef67e9dccdc0026550",
-      "origin": "ai"
+      "en_sha256": "2da0c5ce9c8039a7ed7d78cffaf315158ca3a3390bdaeaef67e9dccdc0026550"
     },
     "dataList[id=1021205].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)<style=\"highlight\"></style>",
@@ -1590,10 +1586,9 @@
       "en_sha256": "747122204fc39a7c1d911eebe951a0ea8738fcd41f58f6551d58388fd9ba2271"
     },
     "dataList[id=1021205].levelList[level=4].name": {
-      "pl": "Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur [雲解顯現]",
+      "pl": "Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur",
       "kr_sha256": "c936f81894f04907163a648fbdd136e1a6e14bb3db1046a37d95834d177ef2d5",
-      "en_sha256": "2da0c5ce9c8039a7ed7d78cffaf315158ca3a3390bdaeaef67e9dccdc0026550",
-      "origin": "ai"
+      "en_sha256": "2da0c5ce9c8039a7ed7d78cffaf315158ca3a3390bdaeaef67e9dccdc0026550"
     },
     "dataList[id=1021206].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1606,10 +1601,9 @@
       "en_sha256": "bb374b59f571fe5b62da2cc7861ae79fd2bf6139da79ca15a0b3c234ada05f31"
     },
     "dataList[id=1021206].levelList[level=1].name": {
-      "pl": "Błyskawiczna osłona [超速護衛]",
+      "pl": "Błyskawiczna osłona",
       "kr_sha256": "b92e82dad6803c72a587b4783c670310d6c113a9bfaf29ec13904892ff766851",
-      "en_sha256": "71d5f81f2f3c83f475aeff85783e9dc23d556c10cc012cbbd045de2eaca3dad5",
-      "origin": "ai"
+      "en_sha256": "71d5f81f2f3c83f475aeff85783e9dc23d556c10cc012cbbd045de2eaca3dad5"
     },
     "dataList[id=1021206].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]<style=\"highlight\"></style>",
@@ -1622,10 +1616,9 @@
       "en_sha256": "e6632e77575d5eac9fd49412541a2d14df476ab6a2000beb5e5a533d3f055b05"
     },
     "dataList[id=1021206].levelList[level=4].name": {
-      "pl": "Błyskawiczna osłona [超速護衛]",
+      "pl": "Błyskawiczna osłona",
       "kr_sha256": "b92e82dad6803c72a587b4783c670310d6c113a9bfaf29ec13904892ff766851",
-      "en_sha256": "71d5f81f2f3c83f475aeff85783e9dc23d556c10cc012cbbd045de2eaca3dad5",
-      "origin": "ai"
+      "en_sha256": "71d5f81f2f3c83f475aeff85783e9dc23d556c10cc012cbbd045de2eaca3dad5"
     },
     "dataList[id=1021301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Laceration] 1",

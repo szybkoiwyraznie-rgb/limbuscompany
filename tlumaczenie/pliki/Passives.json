@@ -586,10 +586,9 @@
       "en_sha256": "363335cff74b351b954de8a13238cdd47b22cecc8aa170e700aa9ab85395140f"
     },
     "dataList[id=1011403].name": {
-      "pl": "Przodownik w awangardzie [筆頭先鋒]",
+      "pl": "Przodownik w awangardzie",
       "kr_sha256": "b6143a0f3e6252fe7cad840b04c56eea62d574935171a87926b1000648c144dd",
-      "en_sha256": "941f38c10673592b767b5dadd8dd58d9751f2549d73b0be0cf9d7d2bb715bbf2",
-      "origin": "ai"
+      "en_sha256": "941f38c10673592b767b5dadd8dd58d9751f2549d73b0be0cf9d7d2bb715bbf2"
     },
     "dataList[id=1011411].desc": {
       "pl": "Po spełnieniu poniższych warunków zyskuje: [BreakthroughHorse] 1\n- Na początku ataku szybkość wyższa od celu o co najmniej 2\n- Gdy [VibrationExplosion] z własnych umiejętności (w tym E.G.O) aktywuje się 2 razy\n- Po wygranym starciu przy posiadaniu efektu [LegStrengthHorseYisang]\n※ Na turę można zyskać najwyżej: [BreakthroughHorse] 3; umiejętność ‘Półksiężycowe ścięcie Czarnego Wichru’ go nie daje\n\n<style=\"highlight\">Dopóki ma Tarczę, poziom obrony rośnie o (wartość Tarczy / 10) (maks. 5, z zaokrągleniem w dół)</style>",
@@ -752,64 +751,54 @@
       "en_sha256": "5ea21f79b0c6d66eaddb30c722a99b47cf1b04727749b3bdb36a46bf4fa1e2d4"
     },
     "dataList[id=1011701].desc": {
-      "pl": "Przy 3+ Mocy [ChargeNoirAlly] ostatnia moneta Umiejętności bazowego ataku zamienia się w [SuperCoin] przy użyciu\n\nZa każdy [BulletJoesu] zdobyty przez [MoreJoesu] odzyskuje 2% HP tej jednostki (maks. 10% na turę)\n- Jeżeli ten efekt odzyskał HP ponad Maks., nadwyżkę zyskuje jako Tarczę w następnej turze",
+      "pl": "Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3, przy użyciu podstawowej umiejętności ataku ostatnia moneta zmienia się w: [SuperCoin]\n\nZa każdy punkt efektu [BulletJoesu] zyskany dzięki efektowi [MoreJoesu] odzyskuje HP równe 2% maks. HP (maks. 10% na turę)\n- Jeśli leczenie przekroczy maks. HP, nadwyżka daje Tarczę na następną turę",
       "kr_sha256": "ecfa572fda2d17641eb4b0320fa1a89e96940abfc93c48081e9334cfd22e86de",
-      "en_sha256": "28d0db8d06a8b7702921dc9fcd38b8c155a4ec86cc532b5ab763dd536d5289f7",
-      "origin": "ai"
+      "en_sha256": "28d0db8d06a8b7702921dc9fcd38b8c155a4ec86cc532b5ab763dd536d5289f7"
     },
     "dataList[id=1011701].name": {
       "pl": "Pokutny embossing",
       "kr_sha256": "da8ca3f9935edd1ac6dd258e291ab8f81e63819d4b4502db1e7d5d5332fbdcf4",
-      "en_sha256": "c64c6ed64667088c214624c015dfe3e84646fe3fe6fce977056df1b142c57d9e",
-      "origin": "ai"
+      "en_sha256": "c64c6ed64667088c214624c015dfe3e84646fe3fe6fce977056df1b142c57d9e"
     },
     "dataList[id=1011702].desc": {
-      "pl": "Zawsze aktywne: Rozpoczyna spotkania z 6 [BulletJoesu]\n\nNa koniec tury przy mniej niż 6 [BulletJoesu] wykonuje [MoreJoesu]\n\nNa początku monety zużywającej [BulletJoesu], jeżeli brakuje [BulletJoesu], otrzymuje (brakująca wartość × 3)% obrażeń HP (wliczając obrażenia Tarczy) i zyskuje brakującą ilość [BulletJoesu]\n- Ten efekt nie powoduje Przełamania ani nie obniża HP poniżej 1\n\nZyskuje 1 Mocy [ChargeNoirAlly] za każde skumulowane zużycie 10 Licznika [ChargeNoirAlly] w tym spotkaniu",
+      "pl": "Zawsze aktywne: posiada [BulletJoesu] 6\n\nNa koniec tury, jeśli [BulletJoesu] na sobie jest poniżej 6: [MoreJoesu]\n\nJeśli na początku monety zużywającej efekt [BulletJoesu] brakuje go, otrzymuje obrażenia HP (liczą się też obrażenia Tarczy) równe (brakująca wartość x 3)% maks. HP i zyskuje brakującą wartość efektu [BulletJoesu]\n- Ten efekt nie wprawia w przełamanie i nie obniża HP poniżej 1\n\nZa każde łącznie 10 punktów licznika [ChargeNoirAlly] zużytych w walce zyskuje: [ChargeNoirAlly] (moc 1)",
       "kr_sha256": "b076707f45f1b4d81e76e9b9d916bfc8e261cb28c6cecacf79a06bb4b6ba450f",
-      "en_sha256": "d8809ff6245a115b1d3bd164cc8df55a857476e63909287c04a71c98869072e9",
-      "origin": "ai"
+      "en_sha256": "d8809ff6245a115b1d3bd164cc8df55a857476e63909287c04a71c98869072e9"
     },
     "dataList[id=1011702].name": {
       "pl": "Pozyskiwanie surowej skóry: grzech pierworodny",
       "kr_sha256": "90ec32f837c4597766bf698bab4af502a1c921299959be9ee11684f25775ab47",
-      "en_sha256": "7ca3353c0bdd5499ba762b51d6d2c23d3f3c3dab42ec9fcd78d12cf44736d2de",
-      "origin": "ai"
+      "en_sha256": "7ca3353c0bdd5499ba762b51d6d2c23d3f3c3dab42ec9fcd78d12cf44736d2de"
     },
     "dataList[id=1011703].desc": {
-      "pl": "Na początku tury, jeżeli żaden wróg nie ma 3 [RuleViolation], nakłada losowo jedną z poniższych zasad na 1 wroga z wyposażoną Umiejętnością ataku (w walkach skupionych: na losową część)\n- [RuleDontA]\n- [RuleDontB]\n- [RuleDontC]\n\nZasada jest nakładana priorytetowo na wroga, którego ta jednostka najpóźniej zaatakowała jako główny cel; jeżeli takiego wroga brak lub zginął, priorytetowo na wroga z najwyższym Maks. HP Rdzenia (poza wrogami niemożliwymi do wskazania)\n\nPrzy spełnieniu któregokolwiek z warunków zyskuje 1 [RuleSanction] i +4 Licznika [ChargeNoirAlly]\n- Gdy cel naruszy zasadę nałożoną przez tę jednostkę\n- Gdy na początku tury istnieje wróg z 3 [RuleViolation]\n\nPrzy 3+ [RuleSanction] na koniec Umiejętności bazowego ataku wykonuje „Punishing Burnishing Finishing” jako Atak bez oporu na celu z największym [RuleViolation] na polu (raz na turę; w walkach skupionych na części)",
+      "pl": "Na początku tury, jeśli żaden wróg nie ma efektu [RuleViolation] o wartości 3, nakłada na 1 wroga z umiejętnością ataku jedną z losowo wybranych zasad (w walce skupionej na losową część):\n- [RuleDontA]\n- [RuleDontB]\n- [RuleDontC]\n\nZasada trafia najpierw na wroga, który był ostatnio głównym celem ataku tej jednostki, a jeśli go nie ma lub nie żyje, na wroga z najwyższym maks. HP korpusu (z wyłączeniem niecelowalnych)\n\nPo spełnieniu jednego z warunków zyskuje: [RuleSanction] 1 oraz [ChargeNoirAlly] (licznik +4)\n- Cel łamie nałożoną przez tę jednostkę zasadę\n- Na początku tury jakiś wróg ma efekt [RuleViolation] o wartości 3\n\nJeśli [RuleSanction] na sobie wynosi co najmniej 3, po zakończeniu podstawowej umiejętności ataku atakuje jednostronnie umiejętnością ‘Punishing Burnishing Finishing’ cel z najwyższą wartością efektu [RuleViolation] na polu walki (1 raz na turę, w walce skupionej liczone wg części)",
       "kr_sha256": "4a4926d49be3e847c1432075d7a94ae4887a63def2db61cfccdebb3548b6eacd",
-      "en_sha256": "378b00cb69b590655674f16fe2b3c42b152c95b03d0e3d1ca88365fd013ecaba",
-      "origin": "ai"
+      "en_sha256": "378b00cb69b590655674f16fe2b3c42b152c95b03d0e3d1ca88365fd013ecaba"
     },
     "dataList[id=1011703].name": {
       "pl": "Zasady garbarni",
       "kr_sha256": "9e1bf915c514fa9dbc4bcb765ba332b999dc72a6f20e56b129d5d4b98b0ceb9f",
-      "en_sha256": "10383dd0ed81f67c056ef68d2ce8f3211162d7ef7c4af4369a87a90754bbba68",
-      "origin": "ai"
+      "en_sha256": "10383dd0ed81f67c056ef68d2ce8f3211162d7ef7c4af4369a87a90754bbba68"
     },
     "dataList[id=1011711].desc": {
-      "pl": "Przy 3+ Mocy [ChargeNoirAlly] ostatnia moneta Umiejętności bazowego ataku zamienia się w [SuperCoin] przy użyciu\n\nZa każdy [BulletJoesu] zdobyty przez [MoreJoesu] odzyskuje <style=\"highlight\">4</style>% HP tej jednostki (maks. <style=\"highlight\">20</style>% na turę)\n- Jeżeli ten efekt odzyskał HP ponad Maks., nadwyżkę zyskuje jako Tarczę w następnej turze",
+      "pl": "Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3, przy użyciu podstawowej umiejętności ataku ostatnia moneta zmienia się w: [SuperCoin]\n\nZa każdy punkt efektu [BulletJoesu] zyskany dzięki efektowi [MoreJoesu] odzyskuje HP równe <style=\"highlight\">4%</style> maks. HP (maks. <style=\"highlight\">20%</style> na turę)\n- Jeśli leczenie przekroczy maks. HP, nadwyżka daje Tarczę na następną turę",
       "kr_sha256": "ce9f3318109408546cc4ba1f35e878c7326abfb8ff30e130031ce6fd76a9d035",
-      "en_sha256": "eeeef6fea494747243dab2cca4ec9a1b2341cac582cf5ed5c05b36c37bb43534",
-      "origin": "ai"
+      "en_sha256": "eeeef6fea494747243dab2cca4ec9a1b2341cac582cf5ed5c05b36c37bb43534"
     },
     "dataList[id=1011711].name": {
       "pl": "Pokutny embossing",
       "kr_sha256": "da8ca3f9935edd1ac6dd258e291ab8f81e63819d4b4502db1e7d5d5332fbdcf4",
-      "en_sha256": "c64c6ed64667088c214624c015dfe3e84646fe3fe6fce977056df1b142c57d9e",
-      "origin": "ai"
+      "en_sha256": "c64c6ed64667088c214624c015dfe3e84646fe3fe6fce977056df1b142c57d9e"
     },
     "dataList[id=1011721].desc": {
-      "pl": "Na koniec walki 1 sojusznik [PersonalityCharge] z najmniejszym Licznikiem [Charge] zyskuje +1 Licznika [Charge] (jeżeli Tożsamość sojusznika należy do Sisyphe, zamiast tego zyskuje +2 Licznika [Charge])\n- Nie wchodzi w interakcje z unikalnym [Charge] o stałej Mocy",
+      "pl": "Na koniec walki 1 sojusznik [PersonalityCharge] z najniższym licznikiem [Charge]: licznik +1 (jeśli to Tożsamość Syzyfa: zamiast tego licznik +2)\n- Nie dotyczy specjalnego Ładunku o stałej mocy",
       "kr_sha256": "215b1fafd6a3050a11599f94c772c0264451f54ab0934a354dda8e8955d0825b",
-      "en_sha256": "b1e020caa1eb467cb4e418be886e737a67cb9372168e6390e30260681d740f99",
-      "origin": "ai"
+      "en_sha256": "b1e020caa1eb467cb4e418be886e737a67cb9372168e6390e30260681d740f99"
     },
     "dataList[id=1011721].name": {
-      "pl": "Różnica Między Zasadą a Prawem",
+      "pl": "Różnica między zasadą a prawem",
       "kr_sha256": "7b7afb024f9e90b961fb4cae9a6622a7d65a405c4f6536b4dc67eb61744cce2f",
-      "en_sha256": "56aef903aef033ded60d4d5db3f446f71850ddc08ef024153e2bb0c08a2dc69c",
-      "origin": "ai"
+      "en_sha256": "56aef903aef033ded60d4d5db3f446f71850ddc08ef024153e2bb0c08a2dc69c"
     },
     "dataList[id=1020101].desc": {
       "pl": "Obrażenia zadawane celowi z negatywnym efektem +10%",
@@ -1187,10 +1176,9 @@
       "en_sha256": "51996779147bfdfd467032354cf7203016ba427dd80a22ca59bb21982ef4fbfc"
     },
     "dataList[id=1021203].name": {
-      "pl": "Gwiazda Dociekań Niebios [天究星]",
+      "pl": "Gwiazda Dociekań Niebios",
       "kr_sha256": "daae749b90c12e31b8621c4b6eda5b27a63beae4a4427f1654f2ba52fd8acc70",
-      "en_sha256": "5bd71a14154709aa3ef3350b795fd548bb42303d264c8619fafaa1c9c9cc96ed",
-      "origin": "ai"
+      "en_sha256": "5bd71a14154709aa3ef3350b795fd548bb42303d264c8619fafaa1c9c9cc96ed"
     },
     "dataList[id=1021221].desc": {
       "pl": "Gdy najszybszy sojusznik zada obrażenia od efektu [Burst], zyskuje na następną turę: [AttackUp] 1 (maks. 3 razy na turę)",
@@ -1198,10 +1186,9 @@
       "en_sha256": "037ae6d59710cefb70efed12d819159ef2c675e10327f9b65a8cc8b86b32147f"
     },
     "dataList[id=1021221].name": {
-      "pl": "Błyskawiczne ostrze [快刀]",
+      "pl": "Błyskawiczne ostrze",
       "kr_sha256": "012a902128f65ede41e8e5f1cdd4b56904f2cfbcd7582233c85b4a51a261411d",
-      "en_sha256": "e5785403989f3ff97b1edc0ad3c29918118beb6c1cc3dec32d0e480f9fad8293",
-      "origin": "ai"
+      "en_sha256": "e5785403989f3ff97b1edc0ad3c29918118beb6c1cc3dec32d0e480f9fad8293"
     },
     "dataList[id=1021301].desc": {
       "pl": "Jeśli [ArrowShiFau] na sobie wynosi 4: gdy zyskuje moc efektu [Breath] z efektów podstawowych umiejętności ataku, zyskuje też: [Breath] (licznik +1) (2 razy na walkę; limit odnawia się, gdy [ArrowShiFau] spadnie do 3)\nPo użyciu umiejętności ‘Lśnienie łuku’ przy [AimForTheGoal] co najmniej 2 zyskuje na następną turę: [SlashDamageUp] 1",
@@ -1834,10 +1821,9 @@
       "en_sha256": "86054dc384df8d4da5b827fbcb76a2282f649d48d9acd7623e08aea5b6e041d2"
     },
     "dataList[id=1031301].name": {
-      "pl": "Wybuchowy taran [發破角碎]",
+      "pl": "Wybuchowy taran",
       "kr_sha256": "6c4fcbfd31c00acedb4238d6c08212763725bba0d282792e4501e2196aa9301f",
-      "en_sha256": "629f873a4efc0b87ef277fcab17564eab78f1bc0befbdfe5d2a01e468e30bda2",
-      "origin": "ai"
+      "en_sha256": "629f873a4efc0b87ef277fcab17564eab78f1bc0befbdfe5d2a01e468e30bda2"
     },
     "dataList[id=1031301].summary": {
       "pl": "Obrażenia rosną proporcjonalnie do efektów [Burst], [Sinking] celu\nJeśli ma efekt [GrownHorns], rosną obrażenia ostatniej monety umiejętności podstawowych",
@@ -1865,10 +1851,9 @@
       "en_sha256": "e7a459a022f5b4761ede1febd824d63615b0ab4de564194e5bfaddbbf1d5ac1a"
     },
     "dataList[id=1031311].name": {
-      "pl": "Wybuchowy taran [發破角碎]",
+      "pl": "Wybuchowy taran",
       "kr_sha256": "6c4fcbfd31c00acedb4238d6c08212763725bba0d282792e4501e2196aa9301f",
-      "en_sha256": "629f873a4efc0b87ef277fcab17564eab78f1bc0befbdfe5d2a01e468e30bda2",
-      "origin": "ai"
+      "en_sha256": "629f873a4efc0b87ef277fcab17564eab78f1bc0befbdfe5d2a01e468e30bda2"
     },
     "dataList[id=1031311].summary": {
       "pl": "Obrażenia rosną proporcjonalnie do efektów [Burst], [Sinking] celu\nJeśli ma efekt [GrownHorns], rosną obrażenia ostatniej monety umiejętności podstawowych",
@@ -3336,40 +3321,34 @@
       "en_sha256": "a3f852d7b0feaf5f209789fe752a36c0cf06bdd568c7bad433d76c68f09bd95d"
     },
     "dataList[id=1051601].desc": {
-      "pl": "Zyskuje [SnakeHeatMeursault] równy wartości [BurstPoison] celu zmniejszonej przez sojuszników, łącznie z tą jednostką\nNa koniec walki zyskuje [SnakeHeatMeursault] równy własnemu Licznikowi [Breath] (maks. 3)\n\nZadawane obrażenia +5% za każdy [SnakeStance] na tej jednostce (maks. 15%)\nJeżeli cel ma [BurstPoison], zadawane obrażenia +5%",
+      "pl": "Zyskuje [SnakeHeatMeursault] o wartości równej temu, o ile ta jednostka i sojusznicy zmniejszą [BurstPoison] celu\nNa koniec walki zyskuje [SnakeHeatMeursault] o wartości równej licznikowi [Breath] na sobie (maks. 3)\n\nObrażenia +5% za każdy punkt efektu [SnakeStance] na sobie (maks. 15%)\nJeśli cel ma efekt [BurstPoison]: obrażenia +5%",
       "kr_sha256": "253e98e4c6d0e38a3d9630f9674dd2437c45f3a8bf2633625903be5bd79f78c4",
-      "en_sha256": "125931488ed6b362d42d2dcbd62f3fc171e3be8a8f3cb83be227aa795f969c2c",
-      "origin": "ai"
+      "en_sha256": "125931488ed6b362d42d2dcbd62f3fc171e3be8a8f3cb83be227aa795f969c2c"
     },
     "dataList[id=1051601].name": {
       "pl": "Mutacja Heishou [Si] / Przodownik Gałęzi Si",
       "kr_sha256": "ffb2a32772fb1a6f4cd9a61fc7313aa019cec75fdf17dcf79b87c9dad18c6884",
-      "en_sha256": "d9f47b08084185e137b7a5182e1b1c39be62a455a7252b0512a75bfb8d5c72b6",
-      "origin": "ai"
+      "en_sha256": "d9f47b08084185e137b7a5182e1b1c39be62a455a7252b0512a75bfb8d5c72b6"
     },
     "dataList[id=1051602].desc": {
-      "pl": "Gdy Władca Hongyuan Hong Lu uruchomi [HeishouCombo], zyskuje poniższe efekty jako [HeishouComboCountHonglu]:\n- Moc Końcowa Podstawowych Umiejętności +2\n- Jeżeli rozkazał [HeishouCombo] sojuszniczej Tożsamości z <H Corp.>, nakłada na nią 2 [AttackDmgUp]\n- Jeżeli sojusznicza Tożsamość z <H Corp.> weszła przez Wejście Rezerwy lub Powrót, nakłada na nią 2 [AttackDmgUp]\n\nW turze, w której ta jednostka weszła na pole przez Wejście Rezerwy lub Powrót, zyskuje 3 [SnakeStance], a Licznik [Breath] rośnie o 3",
+      "pl": "Gdy z Hong Lu (Władca Hongyuan) aktywuje się [HeishouCombo], Hong Lu (Władca Hongyuan) dzięki efektowi [HeishouComboCountHonglu] zyskuje:\n- Moc końcowa umiejętności bazowych +2\n- Po wydaniu rozkazu [HeishouCombo] sojuszniczej Tożsamości <H Corp.> nakłada na nią: [AttackDmgUp] 2\n- Po wyjściu z rezerwy lub powrocie sojuszniczej Tożsamości <H Corp.> nakłada na nią: [AttackDmgUp] 2\n\nW turze wejścia z rezerwy lub powrotu zyskuje: [SnakeStance] 3, [Breath] (licznik +3)",
       "kr_sha256": "5ab1c530e9c5c26f91cbb199c6a4ca035f29abbe2eebf79beddde1bbac6a525c",
-      "en_sha256": "9ee3943d774790ebf59ee5dd1b2fd2a03b7f5adb03fccc17b49d2e614abffd4a",
-      "origin": "ai"
+      "en_sha256": "9ee3943d774790ebf59ee5dd1b2fd2a03b7f5adb03fccc17b49d2e614abffd4a"
     },
     "dataList[id=1051602].name": {
-      "pl": "Z mrocznego lasu wychyla się kieł [暗林出牙]",
+      "pl": "Z mrocznego lasu wysuwa się kieł",
       "kr_sha256": "47a5878083df8e1dac34d7ed3d07ac7bf6dadae124a3fe22cd70cbe7f15f8996",
-      "en_sha256": "2f42ce5a04f7d8c88ac19c1fec8d6ee3580a4fa6e1c3652c730cdcd340d12cbd",
-      "origin": "ai"
+      "en_sha256": "2f42ce5a04f7d8c88ac19c1fec8d6ee3580a4fa6e1c3652c730cdcd340d12cbd"
     },
     "dataList[id=1051621].desc": {
-      "pl": "Na początku walki Licznik [Breath] 1 sojuszniczej Tożsamości przydzielonej najwcześniej rośnie o 2",
+      "pl": "Na początku walki 1 sojusznicza Tożsamość najwcześniejsza w składzie: [Breath] (licznik +2)",
       "kr_sha256": "d69a875332d93524f7d8da02612ced276958f2d612741ad4a7d7681cf42654a8",
-      "en_sha256": "577db3acd88a2d7cc1dce527241d36f4141cd23fac5ebe1ed3cc487fba3ed2f3",
-      "origin": "ai"
+      "en_sha256": "577db3acd88a2d7cc1dce527241d36f4141cd23fac5ebe1ed3cc487fba3ed2f3"
     },
     "dataList[id=1051621].name": {
-      "pl": "By pojmać zbójców, pojmij ich króla [擒賊擒王]",
+      "pl": "Chcąc rozbić bandę, pojmij herszta",
       "kr_sha256": "88db0231b35b42593c2c22dd58642bc5523a9c942b1ec831beec53f7b1968711",
-      "en_sha256": "e837c5900ab9c2c747c522fc485272911a64739a83c79b47c24c3a09f3e67213",
-      "origin": "ai"
+      "en_sha256": "e837c5900ab9c2c747c522fc485272911a64739a83c79b47c24c3a09f3e67213"
     },
     "dataList[id=1060101].desc": {
       "pl": "Na początku następnej tury odzyskuje 6 pkt Poczytalności",
@@ -4402,10 +4381,9 @@
       "en_sha256": "0b6a07bcd6d4b3ef028f27f5dc2d79784aaaac61372a8cdbc3f8d7b5fa2f01f7"
     },
     "dataList[id=1071402].name": {
-      "pl": "Kogut bojowy [鬪鷄]",
+      "pl": "Kogut bojowy",
       "kr_sha256": "5634c0e562fecb24938336cf6b077788d05f801f17fbac10207e369f345798cb",
-      "en_sha256": "68c4543f002a28265a8dc7de41a285d97969447455bd8b7c079d5801cb9d29e4",
-      "origin": "ai"
+      "en_sha256": "68c4543f002a28265a8dc7de41a285d97969447455bd8b7c079d5801cb9d29e4"
     },
     "dataList[id=1071403].desc": {
       "pl": "Gdy w tej walce obrażenia miałyby sprowadzić HP do 0, nie przyjmuje ich, a HP utrzymuje się na 1 do końca tej tury\nPotem na początku następnej tury odzyskuje HP równe (20 + efekt [Combustion] na sobie)% maks. HP, a [Combustion] na sobie znika (maks. 49%, 1 raz na walkę)",
@@ -6113,10 +6091,9 @@
       "en_sha256": "f581d97940ca224e88318d7cf5d0ccc1c6049fa68a2de64b45464e36075e45fe"
     },
     "dataList[id=1101402].name": {
-      "pl": "Kogut bojowy [鬪鷄]",
+      "pl": "Kogut bojowy",
       "kr_sha256": "5634c0e562fecb24938336cf6b077788d05f801f17fbac10207e369f345798cb",
-      "en_sha256": "68c4543f002a28265a8dc7de41a285d97969447455bd8b7c079d5801cb9d29e4",
-      "origin": "ai"
+      "en_sha256": "68c4543f002a28265a8dc7de41a285d97969447455bd8b7c079d5801cb9d29e4"
     },
     "dataList[id=1101421].desc": {
       "pl": "Gdy sojusznik o najwyższej szybkości swoją umiejętnością nakłada na wroga moc efektu [Combustion] lub [Burst], nakłada: [Combustion], [Burst] (moc 1) (1 raz na turę)",
@@ -6344,52 +6321,44 @@
       "en_sha256": "b65094dd44c6116f4374e24358e170ab16da0ff682aee0ec504240d3c8fc7d16"
     },
     "dataList[id=1101801].desc": {
-      "pl": "Na początku walki nakłada [SamjaeGeombeop] na tę jednostkę i na (najwyższy Rezonans) innych sojuszniczych Tożsamości z <H Corp.> przydzielonych najwcześniej (maks. 8)\n\nNa początku walki nakłada [Paju] na wszystkich wrogów (w walce skupionej: części)",
+      "pl": "Na początku walki nakłada: [SamjaeGeombeop] na siebie i (najwyższy rezonans) sojuszniczych Tożsamości <H Corp.> (poza tą) najwcześniejszych w składzie (maks. 8)\n\nNa początku walki nakłada: [Paju] na wszystkich wrogów (w walce skupionej liczone wg części)",
       "kr_sha256": "7e5e93df01d6917ccb4a66319fb32a6296f3b880c7e6a5e310dfa1bc4f8ef517",
-      "en_sha256": "64dd2b129c2383edf4a6958aa62e5acc60000330032f4708d90adba27307b1f6",
-      "origin": "ai"
+      "en_sha256": "64dd2b129c2383edf4a6958aa62e5acc60000330032f4708d90adba27307b1f6"
     },
     "dataList[id=1101801].name": {
       "pl": "Nauki Pijanej Dłoni",
       "kr_sha256": "99eae8fa4a7346acd28bd2c086c33c2436d5be3cff950516d8992d1de8ac88b5",
-      "en_sha256": "c6b7e40c89b19df77c6a7f9e89adf56d5db7ed0d0bb35768d5d1f3e8f9c95e48",
-      "origin": "ai"
+      "en_sha256": "c6b7e40c89b19df77c6a7f9e89adf56d5db7ed0d0bb35768d5d1f3e8f9c95e48"
     },
     "dataList[id=1101802].desc": {
-      "pl": "Na początku tury, jeżeli ta jednostka nie ma [DrunkAwakeningAlly], a ma co najmniej 8 [SipOfAlcoholAlly], zużywa 8 [SipOfAlcoholAlly] i zyskuje [DrunkAwakeningAlly]\n\nW turze, w której ta jednostka weszła na pole przez Wejście Rezerwy lub Powrót, zyskuje 4 [SipOfAlcoholAlly]\n\nGdy otrzymuje rozkaz ataku nieopartego od pasywki „Władca Heishou” Władcy Hongyuan Hong Lu, liczy się jako frakcja <Wataha Heishou> lub <Ród Jia>",
+      "pl": "Jeśli na początku tury nie ma efektu [DrunkAwakeningAlly], a [SipOfAlcoholAlly] na sobie wynosi co najmniej 8, zużywa: [SipOfAlcoholAlly] 8 i zyskuje: [DrunkAwakeningAlly]\n\nW turze wejścia z rezerwy lub powrotu zyskuje: [SipOfAlcoholAlly] 4\n\nPrzy rozkazie ataku jednostronnego z pasywki ‘Władca Heishou’ Hong Lu (Władca Hongyuan) liczy się jako członek <Heishou> lub <Rodu Jia>",
       "kr_sha256": "4e2fa0827b9dc73cbc04904ff90fe0bba9e46c004d8fbf8ee7f065ff0a45c778",
-      "en_sha256": "f78f75802ce157ade2b67ed661c042d3c2d603fb5fdd8ed47ad7c86317694b8d",
-      "origin": "ai"
+      "en_sha256": "f78f75802ce157ade2b67ed661c042d3c2d603fb5fdd8ed47ad7c86317694b8d"
     },
     "dataList[id=1101802].name": {
-      "pl": "Ze starego, mocnego, mętnego wina… wypłynie czysta esencja.",
+      "pl": "Ze starego, mocnego mętnego wina… wypłynie czysta woda.",
       "kr_sha256": "d98125ff6af197038ad51024ab66aa75b9bd5504d240ed0cf1d83cc42c6970a8",
-      "en_sha256": "855f53456342e39a2888146483a7c5cbf1462679c06a80b98c3ca2cae6f05c89",
-      "origin": "ai"
+      "en_sha256": "855f53456342e39a2888146483a7c5cbf1462679c06a80b98c3ca2cae6f05c89"
     },
     "dataList[id=1101811].desc": {
-      "pl": "Na początku walki nakłada [SamjaeGeombeop] na tę jednostkę i na (1 + najwyższy Rezonans) innych sojuszniczych Tożsamości z <H Corp.> przydzielonych najwcześniej (maks. 8)\n\nNa początku walki nakłada [Paju] na wszystkich wrogów (w walce skupionej: części)",
+      "pl": "Na początku walki nakłada: [SamjaeGeombeop] na siebie i (1 + najwyższy rezonans) sojuszniczych Tożsamości <H Corp.> (poza tą) najwcześniejszych w składzie (maks. 8)\n\nNa początku walki nakłada: [Paju] na wszystkich wrogów (w walce skupionej liczone wg części)",
       "kr_sha256": "843d30988fdb12a708b289c1ff41cf54394bc4563c32c79221712f01da2c597c",
-      "en_sha256": "b8611dbf66c04b8e8d5e4502e0427fef86fe5d85a5322853e860579ba2805b5d",
-      "origin": "ai"
+      "en_sha256": "b8611dbf66c04b8e8d5e4502e0427fef86fe5d85a5322853e860579ba2805b5d"
     },
     "dataList[id=1101811].name": {
       "pl": "Nauki Pijanej Dłoni",
       "kr_sha256": "99eae8fa4a7346acd28bd2c086c33c2436d5be3cff950516d8992d1de8ac88b5",
-      "en_sha256": "c6b7e40c89b19df77c6a7f9e89adf56d5db7ed0d0bb35768d5d1f3e8f9c95e48",
-      "origin": "ai"
+      "en_sha256": "c6b7e40c89b19df77c6a7f9e89adf56d5db7ed0d0bb35768d5d1f3e8f9c95e48"
     },
     "dataList[id=1101821].desc": {
-      "pl": "1 sojusznicza Tożsamość przydzielona najwcześniej zadaje +(odsetek utraconego HP tego sojusznika/2)% obrażeń Podstawowymi Umiejętnościami ataku nakładającymi Siłę lub Licznik [Burst] (maks. 20%, zaokrąglone w dół)",
+      "pl": "1 sojusznicza Tożsamość najwcześniejsza w składzie: obrażenia zadawane podstawowymi umiejętnościami ataku, które nakładają moc lub licznik [Burst], +(utracony procent HP tego sojusznika/2)% (maks. 20%, z zaokrągleniem w dół)",
       "kr_sha256": "23fb6b67184ff52b12bc59ef58c568dae605d4620bf22e92f02e71bf45eaee41",
-      "en_sha256": "736809b0dea2e4b4c650873e517215a536bf86a9e0624d1148208d3ccd468f8f",
-      "origin": "ai"
+      "en_sha256": "736809b0dea2e4b4c650873e517215a536bf86a9e0624d1148208d3ccd468f8f"
     },
     "dataList[id=1101821].name": {
       "pl": "Pijacki trening",
       "kr_sha256": "1c93b8808d50e4c50770df89e45941b31c021f9e38e8d4511b2a56b4edbb6aa2",
-      "en_sha256": "c64ae213773be627cb56febc3301677327527628822fdd4409c3bb77f0a451a2",
-      "origin": "ai"
+      "en_sha256": "c64ae213773be627cb56febc3301677327527628822fdd4409c3bb77f0a451a2"
     },
     "dataList[id=1110101].desc": {
       "pl": "Gdy Poczytalność celu jest poniżej 0: obrażenia +10%",
@@ -7632,52 +7601,44 @@
       "en_sha256": "059e73e55695060db07b28172f7bcb8764c51b190bdd44cebad9fd9dd9f03a2d"
     },
     "dataList[id=1121701].desc": {
-      "pl": "Na początku walki zyskuje 1 [RougeGregAutoHeal]\nNa początku walki zwiększa Licznik [ChargeRougeAlly] o Rezonans Żądzy (maks. 7)",
+      "pl": "Na początku walki zyskuje: [RougeGregAutoHeal] 1\nNa początku walki: [ChargeRougeAlly] (licznik + rezonans Żądzy) (maks. 7)",
       "kr_sha256": "6d9fed26dc09f0ba0bc2c8fff8b57ba4de0837fe1185949aa9e0d5d09fe621e5",
-      "en_sha256": "1dd51b87de53018c40755f3b54946a45cc58f1baa88afaa2e4fd5346cf0953ce",
-      "origin": "ai"
+      "en_sha256": "1dd51b87de53018c40755f3b54946a45cc58f1baa88afaa2e4fd5346cf0953ce"
     },
     "dataList[id=1121701].name": {
-      "pl": "Dobrze, zatem kręcę kołowrotkiem.",
+      "pl": "Może zakręcę kołowrotkiem",
       "kr_sha256": "400b3fa7950f46c7a12f8f67c3e03a8a76265d98b0bf06383830052371bbe4f1",
-      "en_sha256": "6ed90436b6ec49f464bf653ab320dd2ae777548ef8e63388ac32bd7f852fc41f",
-      "origin": "ai"
+      "en_sha256": "6ed90436b6ec49f464bf653ab320dd2ae777548ef8e63388ac32bd7f852fc41f"
     },
     "dataList[id=1121702].desc": {
-      "pl": "Zyskuje 1 Mocy [ChargeRougeAlly] za każde łączne zużycie 10 Licznika [ChargeRougeAlly] podczas walki\n\nJeżeli Haute Couture::Szkarłatny Bóg Le Rouge Sinclair jest na polu bitwy, nakłada 1 [GoldBuffet]\n\nNa początku tury, przy maksymalnej wartości [RougeGregWarmUp], sojusznik Tożsamości Haute Couture::Szkarłatny Bóg Le Rouge Sinclair zyskuje poniższe efekty podczas stanu [TransformSinclair] (1 raz na spotkanie)\n\n- Zyskuje 1 [RougeFamilySinclair]\n- Maksymalny limit Licznika [ChargeRougeAlly] +5\n- Zyskuje +5 Licznika [ChargeRougeAlly] przed użyciem Umiejętności „La Voracité” i „La Castration”",
+      "pl": "Za każde łącznie 10 punktów licznika [ChargeRougeAlly] zużytych w walce zyskuje: [ChargeRougeAlly] (moc 1)\n\nJeśli w walce jest Sinclair (Haute Couture:: Szkarłatny Bóg Le Rouge), nakłada: [GoldBuffet] 1\n\nGdy na początku tury [RougeGregWarmUp] na sobie ma maks. wartość, to dopóki sojuszniczy Sinclair (Haute Couture:: Szkarłatny Bóg Le Rouge) ma efekt [TransformSinclair], zyskuje poniższe efekty (1 raz na walkę)\n\n- Zyskuje: [RougeFamilySinclair] 1\n- Maks. licznik [ChargeRougeAlly] +5\n- Przed użyciem umiejętności ‘La voracité’ i ‘La castration’ zyskuje: [ChargeRougeAlly] (licznik +5)",
       "kr_sha256": "28eacbf0751b773cf274ff39dfc4e6b6f8d731cfdad685a977abf9b6fc79ffb4",
-      "en_sha256": "8d5ff8e016b6c217489fff97e59c93414ead90afcb11f4155aba488d9aec5a65",
-      "origin": "ai"
+      "en_sha256": "8d5ff8e016b6c217489fff97e59c93414ead90afcb11f4155aba488d9aec5a65"
     },
     "dataList[id=1121702].name": {
-      "pl": "Nowy Głos... Nowy, <i>Szkarłatny</i> Głos",
+      "pl": "Nowo słyszany Szkarłatny Głos",
       "kr_sha256": "d1e4ba2713368274e384a90d4950fbc3b704787bd997586a216f37a47b5f3b0a",
-      "en_sha256": "63f19256d01cd5cb48552a9aa376f1e0e3325654308ae62b6dad8354c4312fa0",
-      "origin": "ai"
+      "en_sha256": "63f19256d01cd5cb48552a9aa376f1e0e3325654308ae62b6dad8354c4312fa0"
     },
     "dataList[id=1121703].desc": {
-      "pl": "Efekty zużywające HP z jej podstawowych Umiejętności nie Przełamują jej ani nie obniżają HP poniżej 1 (przy 1 HP efekty podstawowych Umiejętności zużywające HP uruchamiają się bez zużycia)\n\nNa koniec ataku Umiejętnością Żądzy użytej na wrogu przez sojusznika posiadającego [RougeGregLink] stosuje Umiejętność „Wyciągnięcie Nići” na głównym celu tego ataku (1 raz na turę)\n- Jeżeli główny cel już zginął, stosuje „Wyciągnięcie Nići” na losowym wrogu\n- Stosując „Wyciągnięcie Nići” tym efektem zyskuje 1 [RougeGregWarmUp]",
+      "pl": "Utrata HP z efektów własnych umiejętności bazowych nie wprawia w przełamanie i nie obniża HP poniżej 1 (przy HP równym 1 działają też efekty umiejętności bazowych wywoływane zużyciem HP)\n\nPo ataku umiejętnością typu Żądza użytą na wroga przez sojusznika z efektem [RougeGregLink] używa na głównym celu tego ataku umiejętności ‘Przędzenie’ (1 raz na turę)\n- Jeśli główny cel zginął, używa jej na losowym wrogu\n- Po użyciu ‘Przędzenia’ z tego efektu zyskuje: [RougeGregWarmUp] 1",
       "kr_sha256": "1910129bea015acf9ef2ffcd08a5134c3b6bf0a4dc9e679aa0a130f5004e95df",
-      "en_sha256": "76c851804349e7ea0bba1ba09c170542c6debbea92c9bff6cde8755833ea4c15",
-      "origin": "ai"
+      "en_sha256": "76c851804349e7ea0bba1ba09c170542c6debbea92c9bff6cde8755833ea4c15"
     },
     "dataList[id=1121703].name": {
-      "pl": "Kłębek Splątany w Węzeł",
+      "pl": "Zawile splątany motek",
       "kr_sha256": "ab2ac9226cdd811b356df226b8e4f06f1d7eab851ac960bbaee084e08aa8db38",
-      "en_sha256": "1f260e66509905337793cb8887ce0242387cb7f2da5ded70adf53f40bc81a356",
-      "origin": "ai"
+      "en_sha256": "1f260e66509905337793cb8887ce0242387cb7f2da5ded70adf53f40bc81a356"
     },
     "dataList[id=1121721].desc": {
-      "pl": "Na początku walki nakłada 1 [RougeGregAutoHeal] na 1 Sojusznika z najniższym procentem HP",
+      "pl": "Na początku walki nakłada: [RougeGregAutoHeal] 1 na 1 sojusznika z najniższym procentem obecnego HP",
       "kr_sha256": "3fdf9670c47e3eb78998d6eac985eb55688b9b608c4dfd14c66da020219cb598",
-      "en_sha256": "c462a06b272ce447a85901c2d77f596cb3eaa97316530f9c6324ac5b4a9ff037",
-      "origin": "ai"
+      "en_sha256": "c462a06b272ce447a85901c2d77f596cb3eaa97316530f9c6324ac5b4a9ff037"
     },
     "dataList[id=1121721].name": {
-      "pl": "Łatanie",
+      "pl": "Przeszycie",
       "kr_sha256": "0a16a0945f76584eca8e15fc547c12f9918354a1e8a1cd7c84e389879699b029",
-      "en_sha256": "16f9697c3474d3d1a9e25abda76e90f1da6fc43aa426a108b7bc264e3449cb00",
-      "origin": "ai"
+      "en_sha256": "16f9697c3474d3d1a9e25abda76e90f1da6fc43aa426a108b7bc264e3449cb00"
     },
     "dataList[id=999901].desc": {
       "pl": "Na koniec tury nakłada na następną turę na wrogów z HP co najmniej 50% maks. HP: [Binding] 3.\nJeśli wróg chcący użyć umiejętności na tej jednostce ma uszczuplone HP, zyskuje: [Reduction] 1 za każde 20% pozostałego HP tej postaci.",

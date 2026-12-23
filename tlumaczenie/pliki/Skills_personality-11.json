@@ -1411,10 +1411,9 @@
       "en_sha256": "64d00d00682e9fd88ea3c458efc6fa5b17fcce22c49296967967e7df3a9fb67d"
     },
     "dataList[id=1111201].levelList[level=1].name": {
-      "pl": "Błyskawiczny krok [瞬步]",
+      "pl": "Błyskawiczny krok",
       "kr_sha256": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
-      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589",
-      "origin": "ai"
+      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589"
     },
     "dataList[id=1111201].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] 1",
@@ -1437,10 +1436,9 @@
       "en_sha256": "6d40fe8c4cbf8316ae2c861b7c921ba04157785b60ef06626e37f30190bc2209"
     },
     "dataList[id=1111201].levelList[level=2].name": {
-      "pl": "Błyskawiczny krok [瞬步]",
+      "pl": "Błyskawiczny krok",
       "kr_sha256": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
-      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589",
-      "origin": "ai"
+      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589"
     },
     "dataList[id=1111201].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] 1",
@@ -1463,10 +1461,9 @@
       "en_sha256": "295e93c68012fa3395b91a7080434f40da3cf5dfa3966f2485868693731e909e"
     },
     "dataList[id=1111201].levelList[level=4].name": {
-      "pl": "Błyskawiczny krok [瞬步]",
+      "pl": "Błyskawiczny krok",
       "kr_sha256": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
-      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589",
-      "origin": "ai"
+      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589"
     },
     "dataList[id=1111202].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "Jeśli własna szybkość wynosi co najmniej 10: obrażenia +10%",
@@ -1484,10 +1481,9 @@
       "en_sha256": "64d00d00682e9fd88ea3c458efc6fa5b17fcce22c49296967967e7df3a9fb67d"
     },
     "dataList[id=1111202].levelList[level=1].name": {
-      "pl": "Zabójcze pchnięcie [刺殺]",
+      "pl": "Zabójcze pchnięcie",
       "kr_sha256": "94c362e30342f2ac274f44ea134b7aadf6cbce6ae387ffb392af322af5d8bcab",
-      "en_sha256": "6edb327afadf846a57d0fb10c6a08ca7ecfb52df33a8e4a1c0f6728a75b82ea8",
-      "origin": "ai"
+      "en_sha256": "6edb327afadf846a57d0fb10c6a08ca7ecfb52df33a8e4a1c0f6728a75b82ea8"
     },
     "dataList[id=1111202].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "<style=\"highlight\">[OnSucceedAttack] Nakłada: [Burst] (licznik +1)</style>",
@@ -1510,10 +1506,9 @@
       "en_sha256": "e7af3257838df6eb358043f3d882c1e38cc77dace9b294a072ed5a49760ff293"
     },
     "dataList[id=1111202].levelList[level=2].name": {
-      "pl": "Zabójcze pchnięcie [刺殺]",
+      "pl": "Zabójcze pchnięcie",
       "kr_sha256": "94c362e30342f2ac274f44ea134b7aadf6cbce6ae387ffb392af322af5d8bcab",
-      "en_sha256": "6edb327afadf846a57d0fb10c6a08ca7ecfb52df33a8e4a1c0f6728a75b82ea8",
-      "origin": "ai"
+      "en_sha256": "6edb327afadf846a57d0fb10c6a08ca7ecfb52df33a8e4a1c0f6728a75b82ea8"
     },
     "dataList[id=1111202].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)<style=\"highlight\"></style>",
@@ -1541,10 +1536,9 @@
       "en_sha256": "0d006e8f568d69c1e245c229031a369f11c964a6c63128bfc25498cd0bfc3ae8"
     },
     "dataList[id=1111202].levelList[level=4].name": {
-      "pl": "Zabójcze pchnięcie [刺殺]",
+      "pl": "Zabójcze pchnięcie",
       "kr_sha256": "94c362e30342f2ac274f44ea134b7aadf6cbce6ae387ffb392af322af5d8bcab",
-      "en_sha256": "6edb327afadf846a57d0fb10c6a08ca7ecfb52df33a8e4a1c0f6728a75b82ea8",
-      "origin": "ai"
+      "en_sha256": "6edb327afadf846a57d0fb10c6a08ca7ecfb52df33a8e4a1c0f6728a75b82ea8"
     },
     "dataList[id=1111203].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] 1",
@@ -1577,10 +1571,9 @@
       "en_sha256": "6a78440fcb25b5c403f019fac300a12a5c76ff4b15b63caf4f6b408f9023c61d"
     },
     "dataList[id=1111203].levelList[level=3].name": {
-      "pl": "Rzeźnicze ostrze z wyrytą klątwą [刻呪殺劍]",
+      "pl": "Rzeźnicze ostrze z wyrytą klątwą",
       "kr_sha256": "149cb2d2cedff80759ed74d773a31e171a545e8e8fc78daa6ddc2a51392a2569",
-      "en_sha256": "bff5e69621e6c01ce3b1c337f72a3cf55922d1624e361e2debbb947c17011442",
-      "origin": "ai"
+      "en_sha256": "bff5e69621e6c01ce3b1c337f72a3cf55922d1624e361e2debbb947c17011442"
     },
     "dataList[id=1111203].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] 1",
@@ -1618,10 +1611,9 @@
       "en_sha256": "c9c782d11db91bdfffd49251efc7d2be01ecb176d5d722c37642f929ef20c341"
     },
     "dataList[id=1111203].levelList[level=4].name": {
-      "pl": "Rzeźnicze ostrze z wyrytą klątwą [刻呪殺劍]",
+      "pl": "Rzeźnicze ostrze z wyrytą klątwą",
       "kr_sha256": "149cb2d2cedff80759ed74d773a31e171a545e8e8fc78daa6ddc2a51392a2569",
-      "en_sha256": "bff5e69621e6c01ce3b1c337f72a3cf55922d1624e361e2debbb947c17011442",
-      "origin": "ai"
+      "en_sha256": "bff5e69621e6c01ce3b1c337f72a3cf55922d1624e361e2debbb947c17011442"
     },
     "dataList[id=1111204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)",

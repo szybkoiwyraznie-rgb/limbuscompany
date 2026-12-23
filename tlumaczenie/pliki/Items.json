@@ -936,10 +936,9 @@
       "en_sha256": "c2b5dc741aee9ec28dd09d8d1af49f1d7fb5c7c4168394f50afb925f9c541010"
     },
     "dataList[id=20035].desc": {
-      "pl": "Występuje rzadko; tuż po zdobyciu zamienia się w 20 Wstępów do Zhi, Yong, Ren.\n\n<color=#a16a3b>Zwój napełniony wiedzą przekazywaną w sekrecie. Pozwala czytelnikowi, z pominięciem podstaw, błyskawicznie przyswoić pożądaną wiedzę i umiejętności. Nikt jeszcze nie wie, czy osobliwość tkwi w samym zwoju, w tych znakach, czy w tuszu, którym je zapisano. Dla tych, co pożądają Tajnego Zwoju, zasada i metoda nie mają znaczenia. Lecz jedzenie połknięte w pośpiechu staje w gardle i wraca — taki porządek rzeczy. Zawsze strzeż się tego, co ponad twoją miarę. - Pewien Mistrz</color>",
+      "pl": "Zdarza się rzadko; po zdobyciu od razu zamienia się w 20 egzemplarzy podstaw Zhi, Yong, Ren.\n\n<color=#a16a3b>Zwój z wiedzą przekazywaną w sekrecie. Lekceważąc podstawy, pozwala czytającemu błyskawicznie opanować upragnioną wiedzę i technikę. Nie wiadomo jeszcze, czy niezwykłość tkwi w samym zwoju, w piśmie, czy w tuszu, którym je skreślono. Tym, którzy pożądają tajnych ksiąg, zasada i sposób działania są obojętne. Lecz kto je łapczywie, ten się zadławi i zwróci. Zawsze strzeż się tego, co przerasta twoją miarę. - pewien mistrz</color>",
       "kr_sha256": "55edbaa3bdc4496a71b5495f02aa14c3962a271af0f5d60f7868f0ad8f4712ca",
-      "en_sha256": "522a6dcb94a4db1f0d6f10947dcbdd8d4b32820e5155a4d8cc37230f7f542de6",
-      "origin": "ai"
+      "en_sha256": "522a6dcb94a4db1f0d6f10947dcbdd8d4b32820e5155a4d8cc37230f7f542de6"
     },
     "dataList[id=20035].name": {
       "pl": "Tajny zwój, który udaje, że nim nie jest",
@@ -1432,22 +1431,19 @@
       "en_sha256": "4ffae2f80398d28e8688c04e09b0fe3965fc68cbfe016805161dc1b618ddc9bb"
     },
     "dataList[id=752].desc": {
-      "pl": "Po użyciu można wybrać jednego z Komentatorów dostępnych w ograniczonym zakresie Wymiany Yi Sanga w menu Ekstrakcji.\n(※ Komentatorzy Nocy Walpurgii są niedostępni)\n(※ Zakres wymiany: Komentatorzy wydani do końca Sezonu 8)",
+      "pl": "Po użyciu możesz wybrać i zdobyć jednego z komentatorów dostępnych w Wymianie Ideału w wydobyciu, w ramach zakresu objętego wymianą.\n(※ Komentatorów Nocy Walpurgii zdobyć w ten sposób nie można)\n(※ Zakres wymiany: komentatorzy wydani przed końcem sezonu 8)",
       "kr_sha256": "6be1c51dcdd3057bf2840a86eb6c4443fdeae810f85b61923bf60784f315829d",
-      "en_sha256": "14c64cc26e6048f12cc2f636ebf0d6eca39d26306f8e2634b737e3481a2f4ec2",
-      "origin": "ai"
+      "en_sha256": "14c64cc26e6048f12cc2f636ebf0d6eca39d26306f8e2634b737e3481a2f4ec2"
     },
     "dataList[id=752].flavor": {
-      "pl": "Skrytka z nagraniami Komentatorów, którzy donoszą o stanie pola bitwy.\n\n„Hej, więc… na niektórych taśmach są nagrania głosów ludzi dawno martwych. Skąd te głosy?”\n„Mówili, że złapali i zamknęli kilka — takich, co się do sytuacji przydają — głosów zaobserwowanych z tamtej strony Światów Lustra.”\n„Znowu lustro? Lustro to, lustro tamto — równie dobrze moglibyście lustrem załatwić wszystko, ta firma!”\n„A czy już tak nie robimy?”\n„…Racja, ale… czy myśleliśmy kiedyś o cenie tej technologii…?”",
+      "pl": "Skrytka z nagraniami komentatorów, którzy informują o sytuacji w walce.\n\n‘Na tych taśmach są też głosy zmarłych. Jak to nagrali?’\n‘Podobno wyłapali i uwięzili co lepsze dźwięki zaobserwowane po drugiej stronie lustrzanych światów.’\n‘Znowu lustro? To już w tej firmie wszystko można załatwić lustrem.’\n‘A czy już się tego nie robi?’\n‘…No to jaka jest cena tej technologii?’",
       "kr_sha256": "7990298afcb32b08f827b0182f243344d8c0ba260194f6a40432a8c77052e14d",
-      "en_sha256": "234dd394cedfbe9fe5a93cc24efe8d68dfed187e929c390b0d337b15db88471e",
-      "origin": "ai"
+      "en_sha256": "234dd394cedfbe9fe5a93cc24efe8d68dfed187e929c390b0d337b15db88471e"
     },
     "dataList[id=752].name": {
-      "pl": "Bilet Wyboru Komentatora [Wymiana Yi Sanga] (Konstrukcja Schematów Beta)",
+      "pl": "Wybór komentatora [Wymiana Ideału] (Budowa schematu Beta)",
       "kr_sha256": "392014c8922b8e915c3bb3630a57201b7946fc1a7ce4cf22273156d2233cb2e8",
-      "en_sha256": "839f335fc6343e4ef51392f9653312352fc7bb802f24be892880e2a7e572986c",
-      "origin": "ai"
+      "en_sha256": "839f335fc6343e4ef51392f9653312352fc7bb802f24be892880e2a7e572986c"
     },
     "dataList[id=9900].desc": {
       "pl": "Służy do tworzenia wyglądu do projekcji Tożsamości.\n\n<color=#a16a3b>Nici utkane ze światła zebrano i zwinięto w kłębek.\nNa nici światła wszystko jest połączone: gdy drgnie jedna, drży i ta daleka.\nTak wszystko zostało utkane z własnych, połączonych drgań.\nDlatego szata z nici, która zmienia wygląd, wcale nie jest czczym wymysłem.</color>",

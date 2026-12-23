@@ -2056,10 +2056,9 @@
       "en_sha256": "bba4074e2584735669f45b37598f8d70a7cafda170a988c23e9e58436df3caec"
     },
     "dataList[id=1031301].levelList[level=1].name": {
-      "pl": "Przełamanie [突破]",
+      "pl": "Przełamanie",
       "kr_sha256": "226632ef99ff006f0dbc6f1a6c8a2f0dad3387c92393ba4dbc9c4ec22476e31a",
-      "en_sha256": "d5828193daf5a5e97b2538842031d30d8b7da4ba212fbdba7022989dbe1dac22",
-      "origin": "ai"
+      "en_sha256": "d5828193daf5a5e97b2538842031d30d8b7da4ba212fbdba7022989dbe1dac22"
     },
     "dataList[id=1031301].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)<style=\"highlight\"></style>",
@@ -2087,10 +2086,9 @@
       "en_sha256": "8334c3f4a57f46f98fa3af2a9378e439a78516743064229e41443f97cd0333ae"
     },
     "dataList[id=1031301].levelList[level=2].name": {
-      "pl": "Przełamanie [突破]",
+      "pl": "Przełamanie",
       "kr_sha256": "226632ef99ff006f0dbc6f1a6c8a2f0dad3387c92393ba4dbc9c4ec22476e31a",
-      "en_sha256": "d5828193daf5a5e97b2538842031d30d8b7da4ba212fbdba7022989dbe1dac22",
-      "origin": "ai"
+      "en_sha256": "d5828193daf5a5e97b2538842031d30d8b7da4ba212fbdba7022989dbe1dac22"
     },
     "dataList[id=1031301].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)<style=\"highlight\"></style>",
@@ -2118,10 +2116,9 @@
       "en_sha256": "595ee4357f535989f635d7dca08eeaeab9b8604a2d82c2656a77cdfd38e26d25"
     },
     "dataList[id=1031301].levelList[level=4].name": {
-      "pl": "Przełamanie [突破]",
+      "pl": "Przełamanie",
       "kr_sha256": "226632ef99ff006f0dbc6f1a6c8a2f0dad3387c92393ba4dbc9c4ec22476e31a",
-      "en_sha256": "d5828193daf5a5e97b2538842031d30d8b7da4ba212fbdba7022989dbe1dac22",
-      "origin": "ai"
+      "en_sha256": "d5828193daf5a5e97b2538842031d30d8b7da4ba212fbdba7022989dbe1dac22"
     },
     "dataList[id=1031302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)",
@@ -2144,10 +2141,9 @@
       "en_sha256": "bba4074e2584735669f45b37598f8d70a7cafda170a988c23e9e58436df3caec"
     },
     "dataList[id=1031302].levelList[level=1].name": {
-      "pl": "Niepowstrzymany impet [破竹之勢]",
+      "pl": "Niepowstrzymany impet",
       "kr_sha256": "86f6a8bce676bb2124f266316a65ec1780576b48d694610c7ec4489f7716b304",
-      "en_sha256": "40013b81b1bd011e65695b0b210f6e1ae352062966b03dd67f954b975119ed3f",
-      "origin": "ai"
+      "en_sha256": "40013b81b1bd011e65695b0b210f6e1ae352062966b03dd67f954b975119ed3f"
     },
     "dataList[id=1031302].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)<style=\"highlight\"></style>",
@@ -2180,10 +2176,9 @@
       "en_sha256": "ccd3a7bfcfe93cabd815d9f0070d5e9363688142697265b60736018e7f44777f"
     },
     "dataList[id=1031302].levelList[level=2].name": {
-      "pl": "Niepowstrzymany impet [破竹之勢]",
+      "pl": "Niepowstrzymany impet",
       "kr_sha256": "86f6a8bce676bb2124f266316a65ec1780576b48d694610c7ec4489f7716b304",
-      "en_sha256": "40013b81b1bd011e65695b0b210f6e1ae352062966b03dd67f954b975119ed3f",
-      "origin": "ai"
+      "en_sha256": "40013b81b1bd011e65695b0b210f6e1ae352062966b03dd67f954b975119ed3f"
     },
     "dataList[id=1031302].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)<style=\"highlight\"></style>",
@@ -2216,10 +2211,9 @@
       "en_sha256": "780580457fdbe42e52ab94b281c6fd7f31c3600689d1df699e42704f4af73d81"
     },
     "dataList[id=1031302].levelList[level=4].name": {
-      "pl": "Niepowstrzymany impet [破竹之勢]",
+      "pl": "Niepowstrzymany impet",
       "kr_sha256": "86f6a8bce676bb2124f266316a65ec1780576b48d694610c7ec4489f7716b304",
-      "en_sha256": "40013b81b1bd011e65695b0b210f6e1ae352062966b03dd67f954b975119ed3f",
-      "origin": "ai"
+      "en_sha256": "40013b81b1bd011e65695b0b210f6e1ae352062966b03dd67f954b975119ed3f"
     },
     "dataList[id=1031303].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +1)",

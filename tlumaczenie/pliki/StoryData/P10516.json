@@ -1,0 +1,594 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Gdy otworzyłem oczy o pianiu kogutów, z wężowego ramienia sączył się wężowy jad i moczył posłanie.",
+      "kr_sha256": "28e433cdfb78d0482101f6489518e12ddbdd03308860a8c9b8ec6207ee709251",
+      "en_sha256": "21457a21e236505d73a8ef80afb71e7d1c3e84f110c7e01e504c7c3ba742f597"
+    },
+    "dataList[id=100].content": {
+      "pl": "wyrzucam zwinięte w splot wężowe ramię na koniec swego spojrzenia.",
+      "kr_sha256": "403ef9444d51edae76ce7154983cb8377c5c86c63d38ebdb52f2cb7b88d1e411",
+      "en_sha256": "092f4561558153d985dc9b3eb6e53f58ab59faa362932118577949595713280c"
+    },
+    "dataList[id=101].content": {
+      "pl": "Niecałe dziesięć kroków; jeśli doliczyć długość wężowej włóczni, głowa spadnie w okamgnieniu.",
+      "kr_sha256": "22cb007ba47e0817e18a9a80381fc80717b7c3c32d6894f1aab5a5d8693efda6",
+      "en_sha256": "08213f2592626078ae50e8549d60ec9d28347b0b65a19a981c271921216f8031"
+    },
+    "dataList[id=102].content": {
+      "pl": "Obracam lewy bark i nadgarstek o pół paliczka w prawo.",
+      "kr_sha256": "288b5c66c8d7a8d99e81f0c44e8a188dda6b78759f146cac59a25d38c4ce8896",
+      "en_sha256": "6e47f81dd91ad530a5b4ef33fca5c5978a46307b1db46c7e0b89674bad4180b7"
+    },
+    "dataList[id=103].content": {
+      "pl": "Przez tę drobną różnicę wężowe ramię, które mknęło prosto, zakreśla szeroki łuk i przeciska się między drzewami.",
+      "kr_sha256": "73ca6122b7fd78c534828e3b688d2f92497a056fbb2098dc9c1ee63ead573e71",
+      "en_sha256": "0fbfd40731e045388c8ac422d165761e2e2a7e21f443fcf37da981f6cda469f7"
+    },
+    "dataList[id=104].content": {
+      "pl": "W mgnieniu oka ostrze wężowej włóczni śmiga jak wąż porywający zdobycz i głowa Shi Dazhena spada na ziemię wraz z okolicznymi drzewami i toczy się po niej.",
+      "kr_sha256": "5209d0b651a3cc13b88d96ecedb449a83e67ed7daa81d751384808d31fd8049d",
+      "en_sha256": "77fe1d5301aac705cfe531c58cce3b9b7b8b161ae5ff89bee8480d04bba37f93"
+    },
+    "dataList[id=105].content": {
+      "pl": "Zarazem szyja, w którą wsiąkł jad Wyroku, zaczyna szybko gnić.",
+      "kr_sha256": "3b7467a9f62e06f5135e73f7221463d85d0ef540549699667de7c06989988c88",
+      "en_sha256": "e98d56e4130670f06621f380c7b2c4749338c8a554d12bc426143f7addcb6d99"
+    },
+    "dataList[id=106].content": {
+      "pl": "Heishou…! Szybko, zawiadomić wszystkich! Zakradł się wąż!",
+      "kr_sha256": "c288e76bfd604447e22a303d1cb47583e535bf754edf71d5677ce21f8cfec5ce",
+      "en_sha256": "3b606f201a306058fed3099614fca1231ee9a4d24c7e5688dc77b9dcc2bb8cac"
+    },
+    "dataList[id=107].content": {
+      "pl": "Daremny krzyk błąka się pośród gęstych drzew.",
+      "kr_sha256": "d1c8e5839122ef173278070a21efc61c4469b1c3322b818e5fe4ab961bcddce7",
+      "en_sha256": "d286c5f64de987fd5e5b288ea3a03e53f859d998fe8c323e0544116bf8c850ea"
+    },
+    "dataList[id=108].content": {
+      "pl": "Nie może nie być daremny.",
+      "kr_sha256": "cca950ff1f4acf8055a3f2d86cf0d59d2ccc56ae66a299dc0a4e58705365f89f",
+      "en_sha256": "169699bb5755c896661a7d692b6bcb350605001ceda3b9514fe3ed1864b992ae"
+    },
+    "dataList[id=109].content": {
+      "pl": "Indygowa Gwardia Jia już przedtem mierzyła się z Heishou i dobrze wie, że jest na straconej pozycji, a ja nie zamierzam krzyżować z nimi zabójczych ciosów.",
+      "kr_sha256": "50d87c51ee359968eb6f42938c59ffb044abc436c97ce69aa287251ca195508d",
+      "en_sha256": "0c9b63bfd768a5282aa36fe91677c2b8efd734a67a6f9434404616a7ee2c1e9c"
+    },
+    "dataList[id=10].content": {
+      "pl": "Wie bowiem, że w przeciwieństwie do innych Heishou moja pamięć nie tępieje łatwo.",
+      "kr_sha256": "b1dd8445c176a7b264b3255ebf48b53c0597bdb024be1ca58854940df5c977b9",
+      "en_sha256": "779f14b6e935aef6cb982a3761d7e51e3a1507198730450ffb7f4b73497eb465"
+    },
+    "dataList[id=110].content": {
+      "pl": "Po prostu bezszelestnie wyślizguję się przygotowaną drogą odwrotu.",
+      "kr_sha256": "bfb92112c241ba7c3ffa0ade6354a582c0da3d7809db3b869cfa3183dfd69906",
+      "en_sha256": "a00f8fc26534394e565c352c0020181f44686ff2402741272d49ea378904131b"
+    },
+    "dataList[id=111].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=112].content": {
+      "pl": "Gdy otworzyłem oczy o pianiu kogutów, z wężowego ramienia sączył się wężowy jad i moczył posłanie.",
+      "kr_sha256": "28e433cdfb78d0482101f6489518e12ddbdd03308860a8c9b8ec6207ee709251",
+      "en_sha256": "21457a21e236505d73a8ef80afb71e7d1c3e84f110c7e01e504c7c3ba742f597"
+    },
+    "dataList[id=113].content": {
+      "pl": "Czy wykonywałem nocą zadanie?",
+      "kr_sha256": "f5998415ef1cfb36c6d36d1a1ecd914eddc112753d263286e303c1c21b286bbd",
+      "en_sha256": "095872b916e88d72cf5e37c113ad047ee655fc9d34239302488b47e4201d2521"
+    },
+    "dataList[id=114].content": {
+      "pl": "Buty zwrócone są ku posłaniu, ostrze wężowej włóczni dotyka podłogi, a przewód słuchowy jest wilgotny od roztopionego Robaka.",
+      "kr_sha256": "cac383cb04f98f8ef37cae52db7161a57dd56a6e1b7efbaf5ee683200c4da4bc",
+      "en_sha256": "85101830b951997cfe1ac8242c80b3237bdaeb4b6a95ada1597ce1e52f838d0f"
+    },
+    "dataList[id=115].content": {
+      "pl": "Tak.",
+      "kr_sha256": "12bf9f726164a3d01929d74bd0f4c9d2ed3628804e9e464adffe81a65e424b2b",
+      "en_sha256": "13386818998bd3faef483f9ad5ff759a409caadeef9d14068251dd257e5703e5"
+    },
+    "dataList[id=116].content": {
+      "pl": "Choćby nie zostało mi żadne wspomnienie, nie ma w tym nic złego.",
+      "kr_sha256": "526b60728eb3542254e98f053ed814f027616aefcaac99e3e8404f576812189f",
+      "en_sha256": "4fddcd645a37454e5999daeb575e08c90b9b737f10b855ca5c2c867eb0201fbc"
+    },
+    "dataList[id=117].content": {
+      "pl": "Rozkaz naszego pana został wykonany.",
+      "kr_sha256": "0e4b84bac22038049bf1a787ee4d83e611d558f925eaf81f0d3fd75bd804e81a",
+      "en_sha256": "723ecbdb1f4eaa51905ffd57700bd5b780ba3cff823daeee53ebf52143fa5734"
+    },
+    "dataList[id=11].content": {
+      "pl": "Robaka stworzono pierwotnie nie po to, by wspomnienia wpisywać, lecz by je wymazywać, toteż sposób ten zapewne dobrze służy swemu celowi.",
+      "kr_sha256": "ea4303e17ad1ddc73160761a03f775ca33aac0220872ab423b1f839c6d27c8e6",
+      "en_sha256": "abe3bf8f4fe5a1f308fe5b244bbdde15caeba1ff24a7aadd22bca2393937df3d"
+    },
+    "dataList[id=12].content": {
+      "pl": "Owijam dłoń świeżym bandażem, zrywam talizman z wierzchu i wyjmuję Robaka z dzbana.",
+      "kr_sha256": "b578412923998cbf8c4138f2f839a1e617796f6f840e69f0993b43d81e7a7c94",
+      "en_sha256": "d9ad8070e205b1d925516871a6ac451057e9f81bbb03ba9a527016e2d471cc85"
+    },
+    "dataList[id=13].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=14].content": {
+      "pl": "Wydobyto go chyba ze starego zarządcy, który przez długie lata służył rodowi Shi.",
+      "kr_sha256": "2aae85b6affa3d7880cc4adc83346b54e2ffaee09f528bd1bc96a596df49adaf",
+      "en_sha256": "fb458e9b5ffe428b81ea9b0d694ffc02319d2b43cd77c7c63309a27b6b5a95b8"
+    },
+    "dataList[id=15].content": {
+      "pl": "Jego znakiem rozpoznawczym była bowiem wyjątkowo wydatna brodawka w lewym kąciku ust.",
+      "kr_sha256": "c769bba2af36111e96ab820652f2a3997d26b45217838cf4288f4a405f959a40",
+      "en_sha256": "7eb3ca844df1ce26ab6229724ffc85ea4e18e063b1b9a9328d4755517e7ebf12"
+    },
+    "dataList[id=16].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=17].content": {
+      "pl": "Gdy wkładam Robaka do ucha, sączą się we mnie wpisane w niego informacje.",
+      "kr_sha256": "a27770272a75a960b792ff127a82333f1176a30088bc4fc25c74d3bad512a178",
+      "en_sha256": "cf0a6b76c07a8cf3e935fff39c09ccb10e96635af33f5ecfea0103d9eeac43eb"
+    },
+    "dataList[id=18].content": {
+      "pl": "…Zimno dziś. Proszę już wracać do środka.",
+      "kr_sha256": "bef8c40948b7f07f02db2fc89d5cfdd69bd4733e622f0953aa51330a65b8d649",
+      "en_sha256": "162d722de3d7dd2e37855fa5c3276cabb561eb002368a0404534b12248baf604"
+    },
+    "dataList[id=19].content": {
+      "pl": "Mimo to… należy cię chyba odprowadzić w ostatnią drogę, prawda?",
+      "kr_sha256": "67867082bc7c4621c089e66a7085422ae4b0a89799a8463a48001873df8d0710",
+      "en_sha256": "248d71440ffca35ae4d6bb6653904fb426c727480fb1cb57011d123d80b4744b"
+    },
+    "dataList[id=1].content": {
+      "pl": "Czy wykonywałem nocą zadanie?",
+      "kr_sha256": "f5998415ef1cfb36c6d36d1a1ecd914eddc112753d263286e303c1c21b286bbd",
+      "en_sha256": "095872b916e88d72cf5e37c113ad047ee655fc9d34239302488b47e4201d2521"
+    },
+    "dataList[id=20].content": {
+      "pl": "Hm…",
+      "kr_sha256": "bcd5ceaa52b48ff5436d730ef5261c7e11d0c7bbf936c66aef4462c37670fd19",
+      "en_sha256": "1939549d25007b1e8d69f967b45d3de55cfc9d183473045126b476a02e181328"
+    },
+    "dataList[id=21].content": {
+      "pl": "To już ostatni raz w tym ogrodzie.",
+      "kr_sha256": "2db33f520ccb9b1ca3d78a37a620ed9ecabeadd1ccd7df392c29a4b664ac61f4",
+      "en_sha256": "100965a185ec3b9cc799d5d5bf61a712a7726c686310308ff317f9e0adb41bca"
+    },
+    "dataList[id=22].content": {
+      "pl": "Cóż ty wygadujesz.",
+      "kr_sha256": "a208ccf4f66429746925e9f78c0606bfbb2398dce9adb9bcfe25ca3fc4eaa4ac",
+      "en_sha256": "d6d7bb1039de753e2a71ec13007bc3eb73cf3c002d3e96edd9bd35bb135cb620"
+    },
+    "dataList[id=23].content": {
+      "pl": "Odwiedzaj nas czasem. Gdy dasz znać, że przyjdziesz, zastawię stół i będę czekał. I żonę przyprowadź.",
+      "kr_sha256": "043896a35b8a2bb592e4eee6351a9d0b17b588240f03c634575c7b15d5dd508b",
+      "en_sha256": "ad985f7aaabddbc31a93af4b2b8be6f4db515a96da95c5b15af4a38b0c20770b"
+    },
+    "dataList[id=24].content": {
+      "pl": "…Dziękuję. …Już tęsknię za zapachem piwonii.",
+      "kr_sha256": "7574852716b7c3dee960f5074b3e2e2eb65b9343697d77661d9de119519aad68",
+      "en_sha256": "52956d8d7fdbcc8f33425074aea116cafd05a63a885336d50740808a7378fd99"
+    },
+    "dataList[id=25].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=26].content": {
+      "pl": "Gdy pierwszy raz przekroczyłem próg rodu Shi, też było tak chłodno jak dziś, a księżyc w pełni świecił wyjątkowo jasno…",
+      "kr_sha256": "53d42a6031e829e801b461709d16e250def8936ed9a4f455f933a5b0fbb3e3b9",
+      "en_sha256": "ca91e05db4f7f5e28dae6fd1414a2b95b5ead703e77600528b3852203b37311a"
+    },
+    "dataList[id=27].content": {
+      "pl": "Pełnia.",
+      "kr_sha256": "d939d52ab6afb3c7b16ca1a22628170c1518b44d3e20cceb8a219af93181ab9a",
+      "en_sha256": "b3d1c19687372a31f3dd2706b6f3db3eb4feb69b92c489017a2037af253abbbc"
+    },
+    "dataList[id=28].content": {
+      "pl": "Skoro tak, trzeba będzie to załatwić dziś w nocy.",
+      "kr_sha256": "d8bd7781dfe1e9a58602bcc2707a28d0f1cf252141cc33a2a6838d12e7415f14",
+      "en_sha256": "16217f47ee7b998e181d06ca29a2c4ff767edd4fc1e46dc93486c2e20bc005c6"
+    },
+    "dataList[id=29].content": {
+      "pl": "Bo w kratach okna wisi księżyc w pełni.",
+      "kr_sha256": "8215a38b5890a325d9b7d425156c70b99c555229ba7769347cf6c06c70e004a4",
+      "en_sha256": "257d9bdb1f7563fd323cecf0287cd7a64f42f65a70c146c9936b3b30097a060a"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nie.",
+      "kr_sha256": "9e97b12e266448d8f9b26d642ae5ffa7ad855805d2002d434ee1857e097773be",
+      "en_sha256": "5ccb3658471bb462355c67eb399fde2abfb9894a40b5187c47c6056c7484fd04"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ścieram szmatą wężowy jad, który wyciekł mi z ramienia, wyjmuję nowy bandaż i owijam ramię.",
+      "kr_sha256": "41197fdf2fe800515ad1d012d3c1176f853a406d5f6ca7aa0a88bbf5679c002a",
+      "en_sha256": "dc2826050c44fde82d3a2b75f7900d35df70f0a3a5428d500154b15dce282bc9"
+    },
+    "dataList[id=31].content": {
+      "pl": "…",
+      "kr_sha256": "40db5ba1c714e314fc4bcde885de45ff7909918e5e9c35f4422e7b567626c785",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=32].content": {
+      "pl": "Wymachuję wężowym ramieniem na próbę.",
+      "kr_sha256": "c91fc92862d28aafc0cedca0ad44b74f5d6a35cb547f347b439494d786fe175e",
+      "en_sha256": "73bafe983181ef76cfd59ecbf46754c71a474866339d4be22e96e9424b1fbd03"
+    },
+    "dataList[id=33].content": {
+      "pl": "Choć przyszła już pora, by zanurzyć ciało w pigułce, wciąż porusza się tak gładko, że lepiej być nie może.",
+      "kr_sha256": "fb60ce7b3da18b8bbf5f7d29e8f595016a84fad270b8110acdc6fb854edb6ad6",
+      "en_sha256": "ba6b12036e6388bbfdbe31e1cd266df8c24e0eb3348befb95530630b23e98258"
+    },
+    "dataList[id=34].content": {
+      "pl": "Czemu ród Shi nie ma prywatnego wojska jak Indygowa Gwardia Jia?",
+      "kr_sha256": "c3ba7fde1f9548fa0e3e18cb9171b71974c2ea54a7f6c2c68913d71802f97bfd",
+      "en_sha256": "5b9b2a0a5f9b4e4d7469d1e5f30df728ebd5b69871a46f8ce40694354173562a"
+    },
+    "dataList[id=35].content": {
+      "pl": "Panicz ma przecież krzepkich ludzi, biegłych w sprawach Robaków.",
+      "kr_sha256": "0f680bc094cde28156ff2f01e21cf4cd32aa70de5c864fb8a40c762ac9b3dad7",
+      "en_sha256": "acdea5b51d070378c37439f4211a28672d50890dbc2afc92fcf8cd9ef9cb59e0"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ha. Czyż nie są niczym w porównaniu z Indygową Gwardią Jia?",
+      "kr_sha256": "f2c49b6a3635962dd475a3709580cf3a4b479d0c9121656df1e9146638d70154",
+      "en_sha256": "0745248160805fd6899186fabe7b52f75ca38747757daaac8a7326bb82df2c3d"
+    },
+    "dataList[id=37].content": {
+      "pl": "Khm… Niegdyś i ród Shi miał takie wojsko, ale po tamtej sprawie nie jest już tak potężny jak dawniej i trudno mu utrzymać siły podobnej wielkości.",
+      "kr_sha256": "8650314ebc5afecd25934d531ea59d4b4e29ce187bf5b3239424d49e50709d2e",
+      "en_sha256": "39d54c1ea96478b98e06d44c86beb9a2061992d70a9c1ea3bdf4a4d965daca21"
+    },
+    "dataList[id=38].content": {
+      "pl": "…Przeklinam to, że urodziłem się w rodzie Shi. Gdybym przyszedł na świat w rodzie Jia… mógłbym sięgać po godność głowy rodu.",
+      "kr_sha256": "86b574be93b810357e2e79de26fdfbe88b71fae55d3ff2e4045549d6ce422e0a",
+      "en_sha256": "d65ebe3735f800f382bda6a7fc6b9ee46d9a576305415b7d0a27a8d744fcccf4"
+    },
+    "dataList[id=39].content": {
+      "pl": "Paniczu…! Proszę tak nie mówić, nawet w żartach!",
+      "kr_sha256": "416de3005aa039a14495956f8190f154c5b79b0de463c9101d78653efc598897",
+      "en_sha256": "21d48a5748c181a7542b661eef8b8a302371796b13d336a0850f78910369ea59"
+    },
+    "dataList[id=3].content": {
+      "pl": "Buty zwrócone są ku drzwiom, ostrze wężowej włóczni mierzy w sufit, a przewód słuchowy jest suchy.",
+      "kr_sha256": "48c39dd2b0e9ce6f7797e86517d4fdcb499f1a82c264fda556ea23f02af85856",
+      "en_sha256": "d097fbbb5448b94f2ff6d2cb4702d3d4f6f9030d537026fce3ece17431ee8aaf"
+    },
+    "dataList[id=40].content": {
+      "pl": "Indygowa Gwardia Jia.",
+      "kr_sha256": "4de5fac839756541edad1421af86ce86503edcfb372d0589e0986bc400e93beb",
+      "en_sha256": "f1dc0df1540d86ffc988eb8c81cda101f97fb7220bedfece71af0f0774c7ea66"
+    },
+    "dataList[id=41].content": {
+      "pl": "Czyżby zostały jeszcze jej niedobitki?",
+      "kr_sha256": "99feefa139a5d1b4bdb5ae94a91baf818280254830dfb436bbe0848f088a3a64",
+      "en_sha256": "466e6c21bc37faeb0c110efa869711056f891daaa349d6478f003cb87ab2dee9"
+    },
+    "dataList[id=42].content": {
+      "pl": "Sprawdzam wężową włócznię, opartą przy posłaniu.",
+      "kr_sha256": "16b34a25112cdbaab4afd3c8cffd8e39026954364ae87a561f2ee58ba6d6e01b",
+      "en_sha256": "cc6e2c71f3bf2e0ff3e1f14183060b7c9391b701c61cb2b8614b0cf4f214dce4"
+    },
+    "dataList[id=43].content": {
+      "pl": "Naostrzyłem ją przed snem, więc z ostrzem nie będzie kłopotu.",
+      "kr_sha256": "f6a781b18d0bd3225967feb4bd3776111fbabcdd52610251b2487d9ebd61b453",
+      "en_sha256": "efb7af20de95949559af97fae5b806859cb5d1d3b4c3685dab30651d5f34863a"
+    },
+    "dataList[id=44].content": {
+      "pl": "Wyjmuję z dzbana od naszego pana talizman z dziwnymi znakami.",
+      "kr_sha256": "a1adfece6e4ab8410e52696fe6e364a0465e974705032b8edcd670b4e031d323",
+      "en_sha256": "8ef3d2a06250c36acb4a37cf37938bafa71dc5a3566d12171b1ee56c3f3eadb2"
+    },
+    "dataList[id=45].content": {
+      "pl": "Gdy owijam nim drzewce wężowej włóczni, wyryty na nim Wyrok rozjarza się purpurą.",
+      "kr_sha256": "a4b39be084b0864b0e380c45e00fe9bce37c2fac8ba0ad4065e1c2efa6cfd504",
+      "en_sha256": "42ffe2ac6d18e9315ad6882aef668d42474a9538873ec8e2f73b501633d7c012"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ojej, paniczu! Nie wolno tam wchodzić samemu!",
+      "kr_sha256": "169b09e927228c6cb258f7c0a3de8c328c1af10c41ad963194b83be83793812b",
+      "en_sha256": "19adeda9fbbe84afa53f643070ec955b0a6466f1cd4e98af919d0c1b32bed1cf"
+    },
+    "dataList[id=47].content": {
+      "pl": "Hm? Czemu?",
+      "kr_sha256": "9e0245bec393ef562a10dbc4ce5dcef127d82f2b1271d481ff345cdd6f174ef3",
+      "en_sha256": "9ddea6143491438a2dd012ee9873ce1f9890d907cbb96353b55798203edb57c3"
+    },
+    "dataList[id=48].content": {
+      "pl": "Od dawien dawna to miejsce zwą lasem, w którym osiadły chmury, i dniem i nocą wisi tu gęsta mgła.",
+      "kr_sha256": "41f271dc5cecc95a58bd6922656ed243f2260cc8213633ccab165b11a39de85d",
+      "en_sha256": "a9dee9ccdfa16cd4b2e969b136d4bc84e0282c8dfbc88bea0c3204222ccf5fb8"
+    },
+    "dataList[id=49].content": {
+      "pl": "Nawet dorosły łatwo tu zabłądzi, jeśli nie zna drogi, a panicz idzie bez słowa…!",
+      "kr_sha256": "c27cf71463efa53748a55d1f796cc1974eff1c216697aa54315ff7caf1c87d91",
+      "en_sha256": "f563819003f026692b389c5506b7c0e33e8d2ede59ff1de721b81c4c3d2d4970"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=50].content": {
+      "pl": "Gdyby się pani dowiedziała, oberwałbym jak nic.",
+      "kr_sha256": "dde91d2f9871939345050d0d88115b2c809c62c1ae408c1b40d9a718c0a54a05",
+      "en_sha256": "93f2b7a0c7fa6a4b6d23591898018cb2ba479c24895e28e759791f5084fac4e8"
+    },
+    "dataList[id=51].content": {
+      "pl": "Przepraszam… ale mój latawiec spadł tam do środka.",
+      "kr_sha256": "ae97b74a9bed4b0ccf3c266cf54074afb39266261ebc5761e03111b0595847fc",
+      "en_sha256": "28463b3eff3128631e7f8b3e3d9880c0e03f0b0f56d42d0e28372b264577beb6"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ojej… W takim razie pójdzie panicz ze starym sługą tylko do tamtego drzewa, a jeśli go nie będzie, wracamy.",
+      "kr_sha256": "ff44d0eaf5aa77687a05f227d2a5c79c330dd079a0b847136027fb51d9f9efc7",
+      "en_sha256": "5f606f0c0394e8a5dc3731be19ea8b2a2ef551fe9a4edd45292730cfd4112b96"
+    },
+    "dataList[id=53].content": {
+      "pl": "Jeśli latawca panicza tam nie ma, kupię nowy.",
+      "kr_sha256": "fb5944721d437b4d2186018d2c35c58a002fe947e9afce42e58db0e3a0e34b5f",
+      "en_sha256": "4b8a58a142df68bbcceabbebd062211243c6e2d5f2ac642167841e946bb6344a"
+    },
+    "dataList[id=54].content": {
+      "pl": "Naprawdę…? To super!",
+      "kr_sha256": "ea1d8d5ca21bd8ddad9377c7ed004537296a6482daad57df3159b6045dba8b9c",
+      "en_sha256": "78a2a70ac895f269427bc396af2860e4bb855f199f310aedb490a2a841339e1b"
+    },
+    "dataList[id=55].content": {
+      "pl": "He, he, to proszę nie puszczać mojej ręki… No, tędy…",
+      "kr_sha256": "20d47a27ffe224180ec34275069ed99ae7f6a1d292f655be0508df1727e5e154",
+      "en_sha256": "b3d3f47bcb87794ecdb87e5c5dcf6d41cd669c4a4ebed5398369f4fad1cffe32"
+    },
+    "dataList[id=56].content": {
+      "pl": "Las, w którym osiadły chmury. Las Osiadłych Chmur.",
+      "kr_sha256": "7cb6ad7931a7feff44ad5df62dda5bd9fd56284dcbae23970c2738f1cac09ef8",
+      "en_sha256": "51b378d8f3e72fe311ddefe71d2a824c4cd3b55e876c0eb43bbc1af4e185a0fd"
+    },
+    "dataList[id=57].content": {
+      "pl": "Las na południowy wschód od sali obrad Daguanyuan.",
+      "kr_sha256": "9b6fb4e90052dd44a3f1fd0e909c28aa675eeab728365c1c0201aad0e4c0780f",
+      "en_sha256": "ec03c92c3cd08ebcb0b3a4fa9d481dd53a4c166fbf9349d5c02a84ebc2094209"
+    },
+    "dataList[id=58].content": {
+      "pl": "Spośród lasów Daguanyuan ten ma wyjątkowo gęstą mgłę i drzewa tak zbite, że nawet w biały dzień trudno określić kierunek po słońcu.",
+      "kr_sha256": "93065f65597fccb4630a29ed40573f6d11be9a9453bd5edb2690bcdd1488ba06",
+      "en_sha256": "d82ca16860d39a37d8e644953d9f19726b205237fbdc2b0cdf31eac79a09b866"
+    },
+    "dataList[id=59].content": {
+      "pl": "Hm… Przodowniku, może zacznę szykować węże?",
+      "kr_sha256": "8aa83d566bec87ebbcbad1ea33df2cee93a937b4e5508a0742d932ebf7623a4b",
+      "en_sha256": "d076aff525cf306a8bc0a655f438845793de61de5c7245787d3545324d7b46f7"
+    },
+    "dataList[id=5].content": {
+      "pl": "E, Przodowniku. Jakiś zając z białą czupryną to przyniósł.",
+      "kr_sha256": "42ecfdd771d48faabddb8abbfe62d3aa5e7be24746f11327ea0555d960476a3f",
+      "en_sha256": "7828f26356c9b6bde9c64fa4e5621588887e1d05b6c5da5110a92aed4f4bbcff"
+    },
+    "dataList[id=60].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=61].content": {
+      "pl": "Na razie nie ma takiej potrzeby.",
+      "kr_sha256": "5a8a8ed7f1b9805fc483cdcb63641b34142e1824f191cc130c68420c6d3c1342",
+      "en_sha256": "0ac4167506ee839ff41502a5e3186331349844892ce26f9019cab8628ee9c5cc"
+    },
+    "dataList[id=62].content": {
+      "pl": "Drzew jest tu wiele, lecz węże poukrywane wszędzie tylko wzbudziłyby czujność.",
+      "kr_sha256": "9fab21fd87b66019accbc378014ce83d91c6ca2ad3e547aea74cf19f314af0d2",
+      "en_sha256": "76f4bae8534eeb8a83f4fe08896aefd9dd00919d8d6f273c586ee84de6ea4e1a"
+    },
+    "dataList[id=63].content": {
+      "pl": "Jia Mu raczyła sama nadać mu imię.",
+      "kr_sha256": "21c5f0d84d789f0c2818398d698edf89d69f4f807da340ecd937349d5ec7f67a",
+      "en_sha256": "a07b62c6d77c10bb7bb1d830d9135bf766ecafae70410e4e2d54c0f42d21675b"
+    },
+    "dataList[id=64].content": {
+      "pl": "No, otwórz.",
+      "kr_sha256": "6259adf3321fb78a0e4784df9be84226097e06f5d25526cf3ad6722e9adeb6ac",
+      "en_sha256": "72b4bcc22e0fa7be6e410fa3581ede34981c44bb4a59e75b69bf5e90c5726c55"
+    },
+    "dataList[id=65].content": {
+      "pl": "Sama Jia Mu?",
+      "kr_sha256": "5bc2f25f0c46a7ec93d75a5cd464ffbf54c35802b7f53495116ae735d08dd239",
+      "en_sha256": "e275ff1913714a403cc73bcc8f1acd0b01041601923e41508e96ea947aef3eab"
+    },
+    "dataList[id=66].content": {
+      "pl": "…Dazhen. Zaiste, piękne imię.",
+      "kr_sha256": "d79c3b256357d060771e645787e3afa61d49f3c3f77f09f9ad890553af82a53e",
+      "en_sha256": "90b45aef2ff2158c7820cd1411129584bffea4b34b75fd64c4d782c27ec7f788"
+    },
+    "dataList[id=67].content": {
+      "pl": "A jakże, skoro sama Jia Mu je nadała. Ten maluch jakby wiedział, jak ważna to chwila: nawet nie zapłakał, tylko spał spokojnie.",
+      "kr_sha256": "c20031ae94b16f68570ecbeabf966fd64ff60e592a1f51efdffcc2fff4cf0da9",
+      "en_sha256": "0462f88aab9bc53fc0be821cc673958ac7253e1c8f4f635c005dbe069001916a"
+    },
+    "dataList[id=68].content": {
+      "pl": "Taki bystry, zanim jeszcze postawił pierwszy krok… Ten stary sługa będzie u boku małego panicza i dołoży wszelkich starań, by mu służyć.",
+      "kr_sha256": "cbd45f75823ce526420cdbfc237177fba6fe9b21b789cd1a0307c486c4a25396",
+      "en_sha256": "845e84c3554e128c8f9e84eaf0d3ee63d154d6aaa100aa62e2922772baabc4b2"
+    },
+    "dataList[id=69].content": {
+      "pl": "Zawsze ci jestem wdzięczny. …Ale.",
+      "kr_sha256": "74cb2890a19c20d55cc0b20f72f2f97b1166d2fbf447d24137422854f9bf8e17",
+      "en_sha256": "e36feb5ca5b8d66cc36d3d1dffbadf40f498ddea2590d3d56ef679ec2b71412d"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wąż podał mi dzban, niewiele większy od piędzi, który dostał od Przodownika Gałęzi Mao.",
+      "kr_sha256": "5dfe131a6e230e26bae73c9e7bda3e6dc4b381cd4ad9cef96c4a28ef593ea20f",
+      "en_sha256": "a8b30df99bdbca17c62ef1a4927c027533c125ff5ec9c52a998da99c66b222f3"
+    },
+    "dataList[id=70].content": {
+      "pl": "Czy gość, który miał przybyć z Q Corp., już raczył przyjść?",
+      "kr_sha256": "c78987d32d409e7dcc3c634f495b36ed324ddaca913aba2769338623239dba8a",
+      "en_sha256": "968340d2ce50391c5a289bb317cd904a9f416b405ee1e49e1b7c000d926a16f3"
+    },
+    "dataList[id=71].content": {
+      "pl": "Przybył z kwadrans temu, przyjmuje go pani domu. Stół nakryty, proszę więc szybko wejść do środka.",
+      "kr_sha256": "f932708b19cda8cf18c799825f9f471742262ca2af4b58944acc88b8827bc14c",
+      "en_sha256": "9f28d8cb704d0b9c0080787215cd0fe07fb2a87eb8510d139fb2b2d9f1a931eb"
+    },
+    "dataList[id=72].content": {
+      "pl": "Shi Dazhen i… Q Corp.",
+      "kr_sha256": "d05b768ba0e3328ff8e0a175d6ff49601dcb7616293ec9e296e94c1191f7c153",
+      "en_sha256": "e40957732c92009dcd99d6984caa308e05e043153635538f20028acdd220e065"
+    },
+    "dataList[id=73].content": {
+      "pl": "‘Pełnia, w Lesie Osiadłych Chmur, pod strażą Indygowej Gwardii Jia, ściąć Shi Dazhena, jeśli padnie nazwa Q Corp.’",
+      "kr_sha256": "231fa1ca663985532097c25c9a88196cc5e8e68e37daf9767b1910670c02c896",
+      "en_sha256": "98350f1b591881a08bff2877a9bbcd260fbcaef80db163b5c21cbc7d0018064b"
+    },
+    "dataList[id=74].content": {
+      "pl": "Robak milknie, a ja rozważam rozkaz naszego pana.",
+      "kr_sha256": "b390f3b30b68deb1cabe3fec5b2b0b07ab80d9b49007dedeb1a5e89574bfcf7b",
+      "en_sha256": "4b80f28b3a4d650ecc2293475665f1a8aa6b4e954ec2d197f194fc209e63a8d7"
+    },
+    "dataList[id=75].content": {
+      "pl": "Skoro nie kazał ściąć także Indygowej Gwardii Jia, widać chce ich zostawić przy życiu, żeby Hongyuan się o tym dowiedziało.",
+      "kr_sha256": "c529e634a6a4329ad2017d37819c5ef64f83ce85da893efbb80bcb6e1b957099",
+      "en_sha256": "710e775dc868b13ec97690d7983103e1cbf40394da8d88aa97921ccb55891329"
+    },
+    "dataList[id=76].content": {
+      "pl": "…Wystarczę sam.",
+      "kr_sha256": "a0072c64f8ab36bab56249ae265c7f5414363aa7853560141eddec5da6c28843",
+      "en_sha256": "1f02bf17451a846ee1083f6a1aff1bd414f33555bd45ff6229ac28a61ef83e4e"
+    },
+    "dataList[id=77].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=78].content": {
+      "pl": "Ale jeśli nie przyszedł osobny rozkaz, żebyś szedł osobiście, to może najpierw… odwiedziłbyś Niebiańskiego Starszego…?",
+      "kr_sha256": "26b71f647f316f7fab0e9afaa7a3f76964f897ecf3ba5564b409ba1dc2f62b91",
+      "en_sha256": "0599b2b59494efa550d954ee7a6eb55ae1061b307f1bc79f5e7cb2335900732e"
+    },
+    "dataList[id=79].content": {
+      "pl": "No… bo wyglądasz kiepsko. Ja jeszcze nie chcę zostać następnym Przodownikiem.",
+      "kr_sha256": "d544ab9c35582a017a38b54e9dee26829d9caf4fafdd84ddf43d5cef6f758f15",
+      "en_sha256": "4e6b0f652246fcf1346c57efd2f31021c4e7ed5324883f14cce809f344f62c29"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Nasz pan wydał rozkaz?",
+      "kr_sha256": "3c8758a538ecd52fed3bd3ab97bd89cb6c394fb650783ee62ceb8350cd93daec",
+      "en_sha256": "803cdd52030ca1e9dd4dc360f34639405211947eb2cf17fef0a4b56a00a1e03a"
+    },
+    "dataList[id=80].content": {
+      "pl": "…Wąż chyba zauważył posłanie przesiąknięte wężowym jadem.",
+      "kr_sha256": "84a2b970d324f2570633077e915e55646ca03cbc4836c8ed31d84ed289719192",
+      "en_sha256": "2eda04391d81e24ae05d5da7bc519dce57214efa5428c5ced70e7364a5b52153"
+    },
+    "dataList[id=81].content": {
+      "pl": "Troska? To niemożliwe.",
+      "kr_sha256": "c45cb7bdbdb6d26401f171a18fe24000b76f7a2aa7d9ad9f5a85ba3e9010b5cf",
+      "en_sha256": "0c320cd0f1aa688e75713c014824c966071ea7aa13f8f2c32e40af459be0187e"
+    },
+    "dataList[id=82].content": {
+      "pl": "Ten wąż przyjął pigułkę sześć razy; może okazywać wyuczoną troskę, ale prawdziwe uczucia nie mogą się w nią mieszać.",
+      "kr_sha256": "f4d9e18518e817f2ae70b28c7fdc23ddd2278f9082e9cb2542bf2bba97d47885",
+      "en_sha256": "6734d54bde9e301d63d81491e702778ee8074cad0c9a0b2b6b9bf330864011fa"
+    },
+    "dataList[id=83].content": {
+      "pl": "Najpierw był młyn, a teraz cisza, aż mnie nosi. No i przy okazji podszkoliłbym tamtego węża.",
+      "kr_sha256": "26b5e5863044e55f59cbb27a7ec1e0e5190ab96b3cd6a7bfe03139d35f9ee71f",
+      "en_sha256": "c078962f982e383d08b754f03128ac826ca0bfb8b6600e50f74105536334f035"
+    },
+    "dataList[id=84].content": {
+      "pl": "Pójdę sam. Nasz pan nie wspomniał, by puszczać węże.",
+      "kr_sha256": "986d3571fc9e165ba3792a8828404e9f9b9f472d40868ffc778b759ba80950cd",
+      "en_sha256": "3df8bc0fbd7a9fe621174935febe0ad088861a7aa5225390012c8373ef79795c"
+    },
+    "dataList[id=85].content": {
+      "pl": "Gdy tylko się rozwidni, weź nowych węży i idź do Niebiańskiego Starszego po pigułki.",
+      "kr_sha256": "d3e9e4e3edaec7ff1bffde7efae9886bb389a1d1e333eefd8f16383d278377a1",
+      "en_sha256": "c76dfe9b2733210322df80575e080b78f7b56c900bf8522a8dd0b033ae49948e"
+    },
+    "dataList[id=86].content": {
+      "pl": "No… skoro Przodownik tak chce.",
+      "kr_sha256": "82d2807bd5b9716028b01cb201001eefe503f18e9f93960382e56d437d456afa",
+      "en_sha256": "f6407097b6523a54b564f190b392e4468178ef349274a0be1c1d6d5727c47ef3"
+    },
+    "dataList[id=87].content": {
+      "pl": "Wąż wychodzi za drzwi, powłócząc nogami, jakby z żalem.",
+      "kr_sha256": "a62c40d1e6f401d19e30d9fcdaf47ff856dc4efd9213afa9c699ca0de9aba658",
+      "en_sha256": "b93811e5fa64050fb96b272bf25ca6d4190f32bfa5796b6b32fab4525ca55839"
+    },
+    "dataList[id=88].content": {
+      "pl": "Kończę wkładać bambusowy kapelusz, owijam szyję szalem i ruszam do Lasu Osiadłych Chmur.",
+      "kr_sha256": "32b9ed1829daa2a10a67bed52db373a6e4d4ac020d66644e2c7b11b87b6a6c5f",
+      "en_sha256": "f5cb198dcfb87233b3645a677cae15cbdcf5216c574d87dd22ba0c7666477321"
+    },
+    "dataList[id=89].content": {
+      "pl": "W Hongyuan postępuje się po hongyuańsku.",
+      "kr_sha256": "dd3dcbba37eba2415f20748d33a0ec7cbc93f112fc5dd429d8cca028f14385ae",
+      "en_sha256": "bea55a98af3a4041f4882975696b62d9e49a6b4400b7c728ee334a8dfbb4dbf8"
+    },
+    "dataList[id=8].content": {
+      "pl": "Na dzbanie przyklejono talizman, który niszczy go przy próbie otwarcia siłą; można się więc było domyślić, że w środku jest Robak.",
+      "kr_sha256": "fd6e6f535ba1ba2f6c597faf76e21cdb7578cba5c007965c6237d556ef1615bf",
+      "en_sha256": "e4281debb3649229b7c1a33cb16f5bf2c7896254f265268d44449efa2e1278ad"
+    },
+    "dataList[id=90].content": {
+      "pl": "Od dawien dawna, gdy głową rodu zostaje smarkacz, czyż nie muszą wkroczyć starsi?",
+      "kr_sha256": "c141921890bf3bc28bc7c1a712c32fadb14ec679bcfa5918b7ec0c4370f9550f",
+      "en_sha256": "f54cb020fe43d697f07a7e33e2c64f5784ff6a10c396e1e6b6da34698410f24a"
+    },
+    "dataList[id=91].content": {
+      "pl": "Racja, ale żeby oprócz Indygowej Gwardii Jia stawiły się też inne siły, trzeba jeszcze trochę czasu.",
+      "kr_sha256": "9f6f7598c95f2a21f526b0617abe91e8244b5dea197edcce120658dd88b1f0a9",
+      "en_sha256": "824e92d6d749e581d113e5e471d1d556416bacf610e919e6d8d8f9ede34ab3b2"
+    },
+    "dataList[id=92].content": {
+      "pl": "Cel rozmawia o czymś z kimś, kto wygląda na dowódcę Indygowej Gwardii Jia.",
+      "kr_sha256": "590cec9a65745134a6db950a26cde32691f49eaaf052bb171350d513b074ec9a",
+      "en_sha256": "0cf72604a2771e010fa1e042931721276284b063738325fa42f064c04c5d5549"
+    },
+    "dataList[id=93].content": {
+      "pl": "Zwykle o tej odległości, w zasięgu węża, już powinienem był machnąć wężową włócznią… Teraz jednak zwijam się w splot i czekam.",
+      "kr_sha256": "2274b4e71be7bff024a7e7099ad70799dd8ad81ef154dd0797703a78bd7365c2",
+      "en_sha256": "232e4bf8128fb8fd4e4e1e1f89e070e74366b89f17349d4ad34ae1b5beb28766"
+    },
+    "dataList[id=94].content": {
+      "pl": "Bo nie nadeszła jeszcze chwila wyznaczona przez naszego pana.",
+      "kr_sha256": "3a618cd6fa6b8ba3ff5e94d0363513621eded51a7a88102332385eaf21736dd3",
+      "en_sha256": "699f5c83a4b1766747912c76a43cd09ee69e2eaa786756ade37d74def506f14f"
+    },
+    "dataList[id=95].content": {
+      "pl": "Indygowa Gwardia Jia zdoła się przecież oprzeć nawet Heishou, nieprawdaż?",
+      "kr_sha256": "ac82aca255c28eec42b5d5435384e671acc6fc25a4a925056613bcac55bbe9a4",
+      "en_sha256": "5e681206602b9e29560c7aafeae895d0993f0d08f9df301a873e9554e54ac33b"
+    },
+    "dataList[id=96].content": {
+      "pl": "Choć pewne straty będą.",
+      "kr_sha256": "afc8d103f842badefa204ed00faf960fab6c1572a42389ad505aa345758abef7",
+      "en_sha256": "065a06451ef8ffe0ffca0cbc45da4de1ec06d4d0b1362288111a07884af8c895"
+    },
+    "dataList[id=97].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "095a3e32f2239e579df5fc641e994cc09d528003da2e2df0c146a8b342abf069"
+    },
+    "dataList[id=98].content": {
+      "pl": "Prośby o współdziałanie do Q Corp. i X Corp. już wysłane; jeśli ruszymy pierwsi i damy sygnał, wejdą do Hongyuan z zewnątrz i od środka, a wtedy przyciśniemy głowę rodu.",
+      "kr_sha256": "ba5fcf9b546d9164a647d7a30dd7ebacfe2f01baeb0ba60660dca3cc64716df6",
+      "en_sha256": "603790344e1d18afb7785a8ef3bee2da259b28a335f7459d4c5bdbd010918dca"
+    },
+    "dataList[id=99].content": {
+      "pl": "Gdy wreszcie z jego ust padło słowo, które wyznaczył nasz pan…",
+      "kr_sha256": "d4e03c06943a55c3de0aac6c8536310c8f2cd1b29cb02564f6344563b3edb472",
+      "en_sha256": "997305a5abb828617ff28661498a4dfc561cb9b4b3304f7c3b6f428060ad85cd"
+    },
+    "dataList[id=9].content": {
+      "pl": "Gdy nasz pan chce mi wydać tajny rozkaz, posługuje się Robakiem.",
+      "kr_sha256": "6cb893a9ed1d322ab3bf5381acd0b00305036ae4b6bb6eae2b2d38121173fa29",
+      "en_sha256": "590c722fa8d2ab533570c9035bcf85f44cb0274966e0bda3ae486e4dbcd66ec8"
+    }
+  }
+}

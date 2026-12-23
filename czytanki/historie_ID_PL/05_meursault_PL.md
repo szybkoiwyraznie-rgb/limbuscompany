@@ -795,124 +795,124 @@ Wydaje mi się… że powstałoby lepsze dzieło.
 
 ## P10516 — Wataha Heishou - Przodownik Gałęzi Si
 
-Woke near cockcrow to find that the venom from my serpent arm has seeped through and soaked the bedding.
-I considered whether I had been made to carry out a mission overnight.
-No, I hadn't.
-There was numerous evidence refuting that supposition: the shoes pointed toward the door, the edge of the shemao toward the ceiling, and there is no dampness in the ear canal.
-**Meursault** (*Wataha Heishou - Przodownik Gałęzi Si*): .......
-**Gregor** (*Wataha Heishou - Gałąź Si*): Here you go, Adept bud. A white-furred hare came by and told me to hand this over to you.
-The snake passed me a jar a little over a handspan in size. He had taken delivery of it from the Adept of Mao.
-**Meursault:** ... A command from our lord.
-It was protected by an expunging talisman, an apparatus that would destroy its content were it to be forced open. One could reasonably assume that the said content is an Anamnaworm.
-When my lord has clandestine orders for me, they come by way of an Anamnaworm,
-for he is aware that my memories are not as easily tarnished as those of other Heishous.
-It is a reasonable use of the tool, for the initial purpose for the development of Anamnaworms was to delete memories, not to engrave them.
-I wrapped a fresh bandage over my hand, peeled off the talisman, then removed the Anamnaworm from the jar.
-**Meursault:** .......
-The memories within this Anamnaworm must have been drained from the old steward of the Shi family, who has—had—served them for many years.
-The steward, too, had a rather prominent wart on the left corner of his mouth.
-**Meursault:** ...!
-I insert the Anamnaworm into my ear canal. The information contained within the worm flows into me.
-**Stary kamerdyner** (*Ród Shi*): ... It's gotten quite chilly outside, Young Master. You needn't see me off; else you'll catch cold.
-**???** (*Ród Shi*): Still... I don't mind. I would much prefer to catch cold than fail to watch my dear old friend depart our home one last time.
-**Stary kamerdyner:** Hmmh...
-**Stary kamerdyner:** I suppose today will be the last day I'll ever get to walk this garden.
-**???:** Oh, don't say such things.
-**???:** Please, do visit me from time to time. Just give us the word, and we'll set a veritable feast to welcome you as our guest. And bring your missus, too.
-**Stary kamerdyner:** ... Thank you. ... Ah, the aroma of peony has already taken on a nostalgic tinge to me.
-**???:** …….
-**Stary kamerdyner:** I remember the night when I first crossed the threshold of the Shi family manor. There was the same chill in the air, and the beam of the full moon illuminated the gardens just as it does tonight.
-Full moon.
-Then the deed must be done tonight.
-I glanced at the full moon gleaming through the bars on my window.
-I took a piece of cloth to wipe off the snake venom that had seeped from my arm, and wrapped a layer of fresh bandages over it.
-**Meursault:** .......
-I test the swing of my Serpent Arm.
-It bends and slithers as smoothly as ever, as though I weren't due for a Bolus bath. I feel no hindrance.
-**???:** Why is it that the Shi family has no private army like the Jialan Guards?
-**Stary kamerdyner:** Young Master, you have a young and robust band of mercenaries, all quite adept with using the charge axe.
-**???:** Hah. Set them beside the Jialan Guards and what do they amount to?
-**Stary kamerdyner:** *cough* The... Shi family too, had a private army once. But we are still reeling from the aftershock of the incident, and have been unable to maintain a force of such size.
-**???:** ... I curse my luck, then. Had I been born a Jia, not a Shi, I would have had a real shot at becoming the Family Hierarch!
-**Stary kamerdyner:** Young Master...! Jest or not, please be aware of the gravity of your words!
-The Jialan Guards?
-It seems some of its remnants are yet to be hunted down.
-A shemao is leaning on the wall adjacent to the bed; I had left it there last night.
-I sharpened it before going to sleep. It will slice without catching.
-There is something else inside the jar. A glyph talisman.
-I enfold the shemao with the talisman, and the inscribed Deathrite responds with a purple glow.
-**Stary kamerdyner:** Oh, Young Master! Young Master! You mustn't wander in there alone!
-**???:** Eh? Why not?
-**Stary kamerdyner:** These woods are where the clouds have sunk to the earth, Young Master. You'll lose your way in the thick fog that persists under daylight and moonlight alike.
-**Stary kamerdyner:** Even grown-ups oft get turned around unless they know their way. And off you went without a word...!
-**Stary kamerdyner:** Mistress would be furious should she learn of this!
-**???:** Sorry... But my string snapped, and the kite flew that-a way.
-**Stary kamerdyner:** Oh dear... Very well, Young Master. Then how would you like to go searching for the kite, right up to that tree there with this old servant of yours? But no farther—if the search yields nothing, then we'll return.
-**Stary kamerdyner:** I will gladly buy you a new kite should it come to that.
-**???:** Whoa, really...? OK!
-**Stary kamerdyner:** *chuckle* Then let us begin our search. Don't let go of my hand, now...
-The woods where the clouds have sunk to the earth... The Shenxiayun forest.
-It lies to the southeast of the Daguanyuan Assembly Hall.
-Shenxiayun's dense foliage and stubborn curtain of fog, which refuses to lift even in daylight, made it infamous even among the vast woods of Daguanyuan for how unnavigable it was.
-**Gregor:** Hm... So? Should I gather the other snakes for a mission?
-**Meursault:** …….
-**Meursault:** There is no need. Not yet.
-Hearing snakes slithering through bush and thicket will only put the target on guard.
-**???:** None other than the venerable Jia Mu herself has bestowed this child with a name.
-**???:** Now, open it.
-**Stary kamerdyner:** The venerable Jia Mu herself?
-**Stary kamerdyner:** ... "Dazhen"—that is a good name.
-**???:** As expected of her wisdom. I must say, I'm already impressed by this child's intuition! He remained silent and stoic throughout the entire naming ceremony without making even a peep.
-**Stary kamerdyner:** What a bright Young Master he is. This old servant of yours is humbled to have been given a task of such importance—I will do all that is within my power and see that he grows up properly.
-**???:** And I am ever grateful for your service. Now...
-**???:** ... about the guest hailing from Q Corp.
-**Stary kamerdyner:** Mistress received the guest about a teatime ago upon his arrival. Let us return inside—we have prepared a meal so that you may discuss business over it.
-Shi Dazhen, and... Q Corp.
-"Under the full moon's light, at the Shenxiayun forest, protected by the Jialan Guards, is Shi Dazhen. Should Q Corp. be mentioned, kill Dazhen."
-The Anamnaworm falls still. I take a moment to contemplate upon my lord's command.
-My lord issued no command to slay the Jialan Guards. I infer they are to live so word of the deed may reach every corner of Hongyuan.
-**Meursault:** ... This should be within the competence of a single snake.
-**Gregor:** .......
-**Gregor:** I'm still of the opinion that, unless you were explicitly ordered to do this alone, you should first visit the... uh, the Xianren first.
-**Gregor:** You, uh... You're not looking so good, chief. Can't say I'm all that eager to become the next Adept yet.
-... He must have noticed that my bed was drenched in snake venom.
-Is this concern? Unlikely.
-The Bolus has been administered to this snake six times. It may reproduce the outward signs of concern from practice, without any genuine emotion those signs would suggest.
-**Gregor:** Just asking, you know, things've been pretty slow lately. I'd like to get some real exercise. Could be a nice opportunity for that snake from the other day to get some field training.
-**Meursault:** I will do this alone. Our lord has not commanded us to move as a pack.
-**Meursault:** At the first light of dawn, take the new snakelets and visit the revered Xianren for their Boluses.
-**Gregor:** Alright... Whatever you say, Adept.
-The snake saunters out of my room, disappointed by my reply.
-I leave my chamber, a bamboo hat on my head and a scarf around my neck. My destination is the Shenxiayun forest.
-**Shi Dazhen** (*Ród Shi*): In Hongyuan, one must do as its tradition dictates.
-**Shi Dazhen:** And tradition dictates that, should a youth still wet behind his ears ascend to the seat of the Hierarch, it falls to the seniors to rise to the occasion.
-**Strażnik Jialan** (*Straż Jialan*): I see no fault in that, in principle. We must, however, bide our time until the forces other than the Jialan Guards are prepared, and that takes time.
-The target is speaking to someone who appears to be the head of the Jialan Guards.
-Already the target lies within reach of the snake. Though I would normally have swung the shemao by now, I remain in hiding, the snake coiled to strike.
-I still await the moment my lord has commanded.
-**Shi Dazhen:** The Jialan Guards can hold their ground against the Heishou Packs, can't they?
-**Shi Dazhen:** Though there are likely to be some losses.
-**Strażnik Jialan:** .......
-**Shi Dazhen:** We have already reached out to both Q Corp. and X Corp. for their hands in this task—we need only take the first action, and that should be sufficient signal for them to breach the walls of Hongyuan, pressuring the new Hierarch inside out.
-I hear the word my lord has indicated,
-and the coiled snake arm springs forth, following my gaze.
-We are but ten steps apart. With the reach of shemao—a polearm by its own right—it shouldn't be too difficult to cut off his head.
-I snap my left shoulder a half-finger joint angle to the right. The musculature surrounding the brachial nerve ripples—
-—and all of the force in the burst of that straight trajectory whips around and draws a swift, wide arc, cutting through the bushes.
-In a flash, the blade of the shemao slices through Shi Dazhen and the surrounding greenery like a snake snatching its prey. The decapitated head tumbles through the air for a moment, then falls to the ground.
-Black rot rapidly devours his head from the cross-section of his neck, the Deathrite venom necrotizing all that it touches.
-**Strażnik Jialan:** A Heishou beast...! Alert the men! Snakes have infiltrated the forest!
-The Jialan Guard's cry echoes helplessly between the branches and leaves.
-And helpless is all that it can be.
-The Jialan Guards had already contended frequently enough with the Heishou to know that they are at a disadvantageous position, and I had no intention of trading deaths with them.
-I slink away through the escape route I had eyed earlier.
-**Meursault:** .......
-Woke near cockcrow to find that the venom from my serpent arm has seeped through and soaked the bedding.
-I considered whether I had been made to carry out a mission overnight.
-There was numerous evidence to consider: the shoes pointed toward the bed, the edge of the shemao toward the floor, and there is the dampness of liquefied Anamnaworm in my ear canal.
-Yes, I had.
-Though I have no memory of carrying out a mission, it does not matter.
-Because I have carried out the task as my lord has commanded.
+Gdy otworzyłem oczy o pianiu kogutów, z wężowego ramienia sączył się wężowy jad i moczył posłanie.
+Czy wykonywałem nocą zadanie?
+Nie.
+Buty zwrócone są ku drzwiom, ostrze wężowej włóczni mierzy w sufit, a przewód słuchowy jest suchy.
+**Meursault** (*Wataha Heishou - Przodownik Gałęzi Si*): …
+**Gregor** (*Wataha Heishou - Gałąź Si*): E, Przodowniku. Jakiś zając z białą czupryną to przyniósł.
+Wąż podał mi dzban, niewiele większy od piędzi, który dostał od Przodownika Gałęzi Mao.
+**Meursault:** …Nasz pan wydał rozkaz?
+Na dzbanie przyklejono talizman, który niszczy go przy próbie otwarcia siłą; można się więc było domyślić, że w środku jest Robak.
+Gdy nasz pan chce mi wydać tajny rozkaz, posługuje się Robakiem.
+Wie bowiem, że w przeciwieństwie do innych Heishou moja pamięć nie tępieje łatwo.
+Robaka stworzono pierwotnie nie po to, by wspomnienia wpisywać, lecz by je wymazywać, toteż sposób ten zapewne dobrze służy swemu celowi.
+Owijam dłoń świeżym bandażem, zrywam talizman z wierzchu i wyjmuję Robaka z dzbana.
+**Meursault:** …
+Wydobyto go chyba ze starego zarządcy, który przez długie lata służył rodowi Shi.
+Jego znakiem rozpoznawczym była bowiem wyjątkowo wydatna brodawka w lewym kąciku ust.
+**Meursault:** …!
+Gdy wkładam Robaka do ucha, sączą się we mnie wpisane w niego informacje.
+**Stary zarządca** (*Ród Shi*): …Zimno dziś. Proszę już wracać do środka.
+**???** (*Ród Shi*): Mimo to… należy cię chyba odprowadzić w ostatnią drogę, prawda?
+**Stary zarządca:** Hm…
+**Stary zarządca:** To już ostatni raz w tym ogrodzie.
+**???:** Cóż ty wygadujesz.
+**???:** Odwiedzaj nas czasem. Gdy dasz znać, że przyjdziesz, zastawię stół i będę czekał. I żonę przyprowadź.
+**Stary zarządca:** …Dziękuję. …Już tęsknię za zapachem piwonii.
+**???:** …
+**Stary zarządca:** Gdy pierwszy raz przekroczyłem próg rodu Shi, też było tak chłodno jak dziś, a księżyc w pełni świecił wyjątkowo jasno…
+Pełnia.
+Skoro tak, trzeba będzie to załatwić dziś w nocy.
+Bo w kratach okna wisi księżyc w pełni.
+Ścieram szmatą wężowy jad, który wyciekł mi z ramienia, wyjmuję nowy bandaż i owijam ramię.
+**Meursault:** …
+Wymachuję wężowym ramieniem na próbę.
+Choć przyszła już pora, by zanurzyć ciało w pigułce, wciąż porusza się tak gładko, że lepiej być nie może.
+**???:** Czemu ród Shi nie ma prywatnego wojska jak Indygowa Gwardia Jia?
+**Stary zarządca:** Panicz ma przecież krzepkich ludzi, biegłych w sprawach Robaków.
+**???:** Ha. Czyż nie są niczym w porównaniu z Indygową Gwardią Jia?
+**Stary zarządca:** Khm… Niegdyś i ród Shi miał takie wojsko, ale po tamtej sprawie nie jest już tak potężny jak dawniej i trudno mu utrzymać siły podobnej wielkości.
+**???:** …Przeklinam to, że urodziłem się w rodzie Shi. Gdybym przyszedł na świat w rodzie Jia… mógłbym sięgać po godność głowy rodu.
+**Stary zarządca:** Paniczu…! Proszę tak nie mówić, nawet w żartach!
+Indygowa Gwardia Jia.
+Czyżby zostały jeszcze jej niedobitki?
+Sprawdzam wężową włócznię, opartą przy posłaniu.
+Naostrzyłem ją przed snem, więc z ostrzem nie będzie kłopotu.
+Wyjmuję z dzbana od naszego pana talizman z dziwnymi znakami.
+Gdy owijam nim drzewce wężowej włóczni, wyryty na nim Wyrok rozjarza się purpurą.
+**Stary zarządca:** Ojej, paniczu! Nie wolno tam wchodzić samemu!
+**???:** Hm? Czemu?
+**Stary zarządca:** Od dawien dawna to miejsce zwą lasem, w którym osiadły chmury, i dniem i nocą wisi tu gęsta mgła.
+**Stary zarządca:** Nawet dorosły łatwo tu zabłądzi, jeśli nie zna drogi, a panicz idzie bez słowa…!
+**Stary zarządca:** Gdyby się pani dowiedziała, oberwałbym jak nic.
+**???:** Przepraszam… ale mój latawiec spadł tam do środka.
+**Stary zarządca:** Ojej… W takim razie pójdzie panicz ze starym sługą tylko do tamtego drzewa, a jeśli go nie będzie, wracamy.
+**Stary zarządca:** Jeśli latawca panicza tam nie ma, kupię nowy.
+**???:** Naprawdę…? To super!
+**Stary zarządca:** He, he, to proszę nie puszczać mojej ręki… No, tędy…
+Las, w którym osiadły chmury. Las Osiadłych Chmur.
+Las na południowy wschód od sali obrad Daguanyuan.
+Spośród lasów Daguanyuan ten ma wyjątkowo gęstą mgłę i drzewa tak zbite, że nawet w biały dzień trudno określić kierunek po słońcu.
+**Gregor:** Hm… Przodowniku, może zacznę szykować węże?
+**Meursault:** …
+**Meursault:** Na razie nie ma takiej potrzeby.
+Drzew jest tu wiele, lecz węże poukrywane wszędzie tylko wzbudziłyby czujność.
+**???:** Jia Mu raczyła sama nadać mu imię.
+**???:** No, otwórz.
+**Stary zarządca:** Sama Jia Mu?
+**Stary zarządca:** …Dazhen. Zaiste, piękne imię.
+**???:** A jakże, skoro sama Jia Mu je nadała. Ten maluch jakby wiedział, jak ważna to chwila: nawet nie zapłakał, tylko spał spokojnie.
+**Stary zarządca:** Taki bystry, zanim jeszcze postawił pierwszy krok… Ten stary sługa będzie u boku małego panicza i dołoży wszelkich starań, by mu służyć.
+**???:** Zawsze ci jestem wdzięczny. …Ale.
+**???:** Czy gość, który miał przybyć z Q Corp., już raczył przyjść?
+**Stary zarządca:** Przybył z kwadrans temu, przyjmuje go pani domu. Stół nakryty, proszę więc szybko wejść do środka.
+Shi Dazhen i… Q Corp.
+‘Pełnia, w Lesie Osiadłych Chmur, pod strażą Indygowej Gwardii Jia, ściąć Shi Dazhena, jeśli padnie nazwa Q Corp.’
+Robak milknie, a ja rozważam rozkaz naszego pana.
+Skoro nie kazał ściąć także Indygowej Gwardii Jia, widać chce ich zostawić przy życiu, żeby Hongyuan się o tym dowiedziało.
+**Meursault:** …Wystarczę sam.
+**Gregor:** …
+**Gregor:** Ale jeśli nie przyszedł osobny rozkaz, żebyś szedł osobiście, to może najpierw… odwiedziłbyś Niebiańskiego Starszego…?
+**Gregor:** No… bo wyglądasz kiepsko. Ja jeszcze nie chcę zostać następnym Przodownikiem.
+…Wąż chyba zauważył posłanie przesiąknięte wężowym jadem.
+Troska? To niemożliwe.
+Ten wąż przyjął pigułkę sześć razy; może okazywać wyuczoną troskę, ale prawdziwe uczucia nie mogą się w nią mieszać.
+**Gregor:** Najpierw był młyn, a teraz cisza, aż mnie nosi. No i przy okazji podszkoliłbym tamtego węża.
+**Meursault:** Pójdę sam. Nasz pan nie wspomniał, by puszczać węże.
+**Meursault:** Gdy tylko się rozwidni, weź nowych węży i idź do Niebiańskiego Starszego po pigułki.
+**Gregor:** No… skoro Przodownik tak chce.
+Wąż wychodzi za drzwi, powłócząc nogami, jakby z żalem.
+Kończę wkładać bambusowy kapelusz, owijam szyję szalem i ruszam do Lasu Osiadłych Chmur.
+**Shi Dazhen** (*Ród Shi*): W Hongyuan postępuje się po hongyuańsku.
+**Shi Dazhen:** Od dawien dawna, gdy głową rodu zostaje smarkacz, czyż nie muszą wkroczyć starsi?
+**Członek Indygowej Gwardii Jia** (*Indygowa Gwardia Jia*): Racja, ale żeby oprócz Indygowej Gwardii Jia stawiły się też inne siły, trzeba jeszcze trochę czasu.
+Cel rozmawia o czymś z kimś, kto wygląda na dowódcę Indygowej Gwardii Jia.
+Zwykle o tej odległości, w zasięgu węża, już powinienem był machnąć wężową włócznią… Teraz jednak zwijam się w splot i czekam.
+Bo nie nadeszła jeszcze chwila wyznaczona przez naszego pana.
+**Shi Dazhen:** Indygowa Gwardia Jia zdoła się przecież oprzeć nawet Heishou, nieprawdaż?
+**Shi Dazhen:** Choć pewne straty będą.
+**Członek Indygowej Gwardii Jia:** …
+**Shi Dazhen:** Prośby o współdziałanie do Q Corp. i X Corp. już wysłane; jeśli ruszymy pierwsi i damy sygnał, wejdą do Hongyuan z zewnątrz i od środka, a wtedy przyciśniemy głowę rodu.
+Gdy wreszcie z jego ust padło słowo, które wyznaczył nasz pan…
+wyrzucam zwinięte w splot wężowe ramię na koniec swego spojrzenia.
+Niecałe dziesięć kroków; jeśli doliczyć długość wężowej włóczni, głowa spadnie w okamgnieniu.
+Obracam lewy bark i nadgarstek o pół paliczka w prawo.
+Przez tę drobną różnicę wężowe ramię, które mknęło prosto, zakreśla szeroki łuk i przeciska się między drzewami.
+W mgnieniu oka ostrze wężowej włóczni śmiga jak wąż porywający zdobycz i głowa Shi Dazhena spada na ziemię wraz z okolicznymi drzewami i toczy się po niej.
+Zarazem szyja, w którą wsiąkł jad Wyroku, zaczyna szybko gnić.
+**Członek Indygowej Gwardii Jia:** Heishou…! Szybko, zawiadomić wszystkich! Zakradł się wąż!
+Daremny krzyk błąka się pośród gęstych drzew.
+Nie może nie być daremny.
+Indygowa Gwardia Jia już przedtem mierzyła się z Heishou i dobrze wie, że jest na straconej pozycji, a ja nie zamierzam krzyżować z nimi zabójczych ciosów.
+Po prostu bezszelestnie wyślizguję się przygotowaną drogą odwrotu.
+**Meursault:** …
+Gdy otworzyłem oczy o pianiu kogutów, z wężowego ramienia sączył się wężowy jad i moczył posłanie.
+Czy wykonywałem nocą zadanie?
+Buty zwrócone są ku posłaniu, ostrze wężowej włóczni dotyka podłogi, a przewód słuchowy jest wilgotny od roztopionego Robaka.
+Tak.
+Choćby nie zostało mi żadne wspomnienie, nie ma w tym nic złego.
+Rozkaz naszego pana został wykonany.
 
 
 ---

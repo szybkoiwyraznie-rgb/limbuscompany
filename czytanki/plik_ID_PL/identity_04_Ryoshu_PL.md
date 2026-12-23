@@ -1413,7 +1413,7 @@ Season 5: Oblivion [Nocne Zamiatanie] · Heishou, Wataha Heishou - Gałąź Mao,
 | Słowa kluczowe            | Rozerwanie                                                                 |
 | Data aktualizacji         | 20250320                                                                   |
 
-#### Umiejętność 1 (×3): Błyskawiczny krok [瞬步]
+#### Umiejętność 1 (×3): Błyskawiczny krok
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |

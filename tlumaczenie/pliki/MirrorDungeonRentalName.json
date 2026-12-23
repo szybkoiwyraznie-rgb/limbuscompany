@@ -168,8 +168,12 @@
     "dataList[id=40].content": {
       "pl": "Ładunek",
       "kr_sha256": "01de6fca3ec9d54ab901f983b4c115125301648cb571f70cfe5074dde2b26b86",
-      "en_sha256": "ff9f88ce353a222860a9f826971a2b2ee3da6b06c696d67537285890506d4bda",
-      "origin": "ai"
+      "en_sha256": "ff9f88ce353a222860a9f826971a2b2ee3da6b06c696d67537285890506d4bda"
+    },
+    "dataList[id=41].content": {
+      "pl": "Rozerwanie",
+      "kr_sha256": "ac357921c019ff11e7b60482d18a11b05ab4d836cff3ffb869e35519d3dbc388",
+      "en_sha256": "45ab2e3f28dc2a998a91a20f134145ba90d81ff41568475d64ead25238e24d00"
     },
     "dataList[id=4].content": {
       "pl": "Drżenie, Oparzenie, Rozerwanie, Oddech, Ładunek",

@@ -1542,7 +1542,7 @@ Season 5: Oblivion [Nocne Zamiatanie] · Heishou, Wataha Heishou - Gałąź Mao,
 | Słowa kluczowe            | Rozerwanie                                                                 |
 | Data aktualizacji         | 20250320                                                                   |
 
-#### Umiejętność 1 (×3): Błyskawiczny krok [瞬步]
+#### Umiejętność 1 (×3): Błyskawiczny krok
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1564,7 +1564,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
 Moneta 2: [Przy trafieniu] Przy szybkości 10+: 1 ponowne użycie monety (1 raz na umiejętność)
 
-#### Umiejętność 2 (×2): Zabójcze pchnięcie [刺殺]
+#### Umiejętność 2 (×2): Zabójcze pchnięcie
 
 | Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1589,7 +1589,7 @@ Moneta 1: [Przy trafieniu] Zyskuje na następną turę: [Przyspieszenie] 1 (2 ra
 Moneta 2: Jeśli własna szybkość wynosi co najmniej 10: obrażenia +30%  
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)
 
-#### Umiejętność 3 (×1): Rzeźnicze ostrze z wyrytą klątwą [刻呪殺劍]
+#### Umiejętność 3 (×1): Rzeźnicze ostrze z wyrytą klątwą
 
 | Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |

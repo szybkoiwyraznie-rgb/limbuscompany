@@ -323,26 +323,22 @@
     "dataList[id=10117].desc": {
       "pl": "Siedemnasta Tożsamość Yi Sanga",
       "kr_sha256": "b966c84cf68c02760a73b3090915d1ea0b58a381cd6b7636c7e903089b00dbdd",
-      "en_sha256": "8bbfe136bf5489febec9ed868ccc50109eae88bdce2b3a2d9c35a0b7fabc1ad9",
-      "origin": "ai"
+      "en_sha256": "8bbfe136bf5489febec9ed868ccc50109eae88bdce2b3a2d9c35a0b7fabc1ad9"
     },
     "dataList[id=10117].name": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
-      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
-      "origin": "ai"
+      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f"
     },
     "dataList[id=10117].nameWithTitle": {
       "pl": "Yi Sang",
       "kr_sha256": "e6e77b83100b28e797f155f37162ee0a171cb2b4193e24205fbc9debf6cca32e",
-      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f",
-      "origin": "ai"
+      "en_sha256": "ede46a6556f58fcd83c48b4ae8b59fd1146a044b6b4efe8e310e42e25ef9b48f"
     },
     "dataList[id=10117].title": {
-      "pl": "Haute Couture::\nLe Noir B3F Suszarnia",
+      "pl": "Haute Couture::\nSuszarnia Le Noir, poziom -3",
       "kr_sha256": "5edbcde81704980cc101cd6e677010bf06bd5885457a1483ad5a6a36f56b9a63",
-      "en_sha256": "dd1413cae0ca4465c56c600767058380035b5a1d2964ed99e16b0ee0e4987c64",
-      "origin": "ai"
+      "en_sha256": "dd1413cae0ca4465c56c600767058380035b5a1d2964ed99e16b0ee0e4987c64"
     },
     "dataList[id=10201].desc": {
       "pl": "Tożsamość nr 1: Faust",
@@ -1607,26 +1603,22 @@
     "dataList[id=10516].desc": {
       "pl": "Szesnasta Tożsamość Meursaulta",
       "kr_sha256": "72b0825f47f698a33049c38afe1f033233972959bf7fab54b4aa32badf8cb2ed",
-      "en_sha256": "1113cf7552de50ad989f0df3e1a34889b345f862159dce986a6ba726acbfc7a8",
-      "origin": "ai"
+      "en_sha256": "1113cf7552de50ad989f0df3e1a34889b345f862159dce986a6ba726acbfc7a8"
     },
     "dataList[id=10516].name": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
-      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
-      "origin": "ai"
+      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe"
     },
     "dataList[id=10516].nameWithTitle": {
       "pl": "Meursault",
       "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
-      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
-      "origin": "ai"
+      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe"
     },
     "dataList[id=10516].title": {
       "pl": "Wataha Heishou -\nPrzodownik Gałęzi Si",
       "kr_sha256": "6163382d99df468a892d26a06e4f9e6e417659bd354872c038e1f9be6c27c23c",
-      "en_sha256": "8e4c680dbfece9e5197b580c321fed838c2ceec03fb521c5da9b9972467018a7",
-      "origin": "ai"
+      "en_sha256": "8e4c680dbfece9e5197b580c321fed838c2ceec03fb521c5da9b9972467018a7"
     },
     "dataList[id=10601].desc": {
       "pl": "Tożsamość nr 1: Hong Lu",
@@ -3311,26 +3303,22 @@
     "dataList[id=11018].desc": {
       "pl": "Osiemnasta Tożsamość Sinclaira",
       "kr_sha256": "024fa1d346d7694645ed0f085a624fb06d4a806cf48020f14ef9abf59b82b4a5",
-      "en_sha256": "dfdf479815af740f0ec025f40adaa218a7ee6f79721578bac13e9ea71109f011",
-      "origin": "ai"
+      "en_sha256": "dfdf479815af740f0ec025f40adaa218a7ee6f79721578bac13e9ea71109f011"
     },
     "dataList[id=11018].name": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
-      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
-      "origin": "ai"
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
     },
     "dataList[id=11018].nameWithTitle": {
       "pl": "Sinclair",
       "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
-      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
-      "origin": "ai"
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871"
     },
     "dataList[id=11018].title": {
-      "pl": "Nocny Wędrowiec Pijanej Dłoni",
+      "pl": "Nocny Wędrowiec\nPijanej Dłoni",
       "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
-      "en_sha256": "998e074d175047c129e8d50ede7e6f7a3e6fbafb48e418a1cd1d2df963b27247",
-      "origin": "ai"
+      "en_sha256": "998e074d175047c129e8d50ede7e6f7a3e6fbafb48e418a1cd1d2df963b27247"
     },
     "dataList[id=11101].desc": {
       "pl": "Tożsamość nr 1: Outis",
@@ -3975,26 +3963,22 @@
     "dataList[id=11217].desc": {
       "pl": "Siedemnasta Tożsamość Gregora",
       "kr_sha256": "6cd062d918d4f6e0ee2c5abc3ef0dd1558b9aa4d4e2fcf56309c118668bb99aa",
-      "en_sha256": "824b929b5d7d95ebc7b952638ada79a17f2a1de9cff18d5722db5cb35f6013ab",
-      "origin": "ai"
+      "en_sha256": "824b929b5d7d95ebc7b952638ada79a17f2a1de9cff18d5722db5cb35f6013ab"
     },
     "dataList[id=11217].name": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
-      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
-      "origin": "ai"
+      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e"
     },
     "dataList[id=11217].nameWithTitle": {
       "pl": "Gregor",
       "kr_sha256": "4ebcc8275825abfd08fe88d8abcbfb1643d12082ab7223d1605df8850e42189e",
-      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e",
-      "origin": "ai"
+      "en_sha256": "203badbe14debb8e33e848efeeb804dd7d9c4dee3cdc6acdd7ec9584a886ff4e"
     },
     "dataList[id=11217].title": {
-      "pl": "Haute Couture::\nLe Rouge B2F Kłębowisko Kłębek",
+      "pl": "Haute Couture::\nGniazdo Kłębków Le Rouge, poziom -2",
       "kr_sha256": "bcab51160bd80d19ba65958532371bd8b2174de80cb050456e7f8ca32436e11e",
-      "en_sha256": "30b6e39c858794d4b784d9a83c49809792c9dcfdd4bdaa22dbe36c2079fa25f6",
-      "origin": "ai"
+      "en_sha256": "30b6e39c858794d4b784d9a83c49809792c9dcfdd4bdaa22dbe36c2079fa25f6"
     },
     "dataList[id=40501].desc": {
       "pl": "Bój odbić][ićbdo jóB - nagroda limitowana z Pamięci doświadczeń",

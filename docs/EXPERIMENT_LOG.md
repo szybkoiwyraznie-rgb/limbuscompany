@@ -3941,3 +3941,50 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Ograniczenia:** 816 liści pozostaje po angielsku — w większości pozycje
   pominięte przy imporcie (zmieniony tekst źródłowy w nowszym buildzie gry);
   uzupełni je następna zwrotka. Patch wymaga testu w grze przez właściciela.
+
+## E-143 · 2026-12-17 · Paczki przyrostowe Tłumacza (LC_PL12.1–.4) — patch v57, Czytanki v64
+
+- **Rodzaj dowodu:** `LC_PL_przyrostowe.zip` z Dysku właściciela (`573 239` B,
+  SHA-256 `8c1aa36d…9e3a4`; „pakiety przyrostowe były w innym miejscu”) — cztery
+  zwrotki przyrostowe wg buildów: `PL_delta_26917622/` (20 plików),
+  `PL_delta_27030324/` (11), `PL_delta_27283367/` (28), `PL_delta_27436545/` (11);
+  razem 70 plików `.md`.
+- **Diagnoza przed importem:** zwrotka pełna `LC_PL12` pokrywała 89 665 adresów
+  widoków, a paczki przyrostowe wnosiły **3 300+ adresów, których w niej nie
+  było** (stąd 816 liści po angielsku i 9 440 z tekstem AI w patchu v56).
+  Największa luka: `PL_delta_26917622` — 1 499 adresów nieobecnych w LC_PL12.
+- **Import (`--allow-older-package`, 0 błędów):** `.1` 1 722 przetłumaczone
+  + 217 powtórzeń (1 988 adresów, 93 ostrzeżenia), `.2` 417 + 29 (446, 15),
+  `.3` 1 529 + 247 (1 860, 28), `.4` 167 + 94 (261, 0) — `.4` to dokładnie
+  pakiet przyrostowy `27283367 → 27436545` (E-132), dotąd niezaimportowany.
+- **Rejestr:** `LC_PL12.1`, `LC_PL12.2`, `LC_PL12.3` **przed** `LC_PL12`
+  (starsze buildy — nie nadpisują jego późniejszego brzmienia, tylko uzupełniają
+  luki), `LC_PL12.4` **po** `LC_PL12` (najnowszy build). `rebuild_store.py
+  --write` + `--check` bajt w bajt.
+- **Magazyn (MANIFEST):** plików `2 416 → 2 425`, adresów `170 021 → 170 810`,
+  **Tłumacz `160 581 → 164 654`**, AI `9 440 → 6 156`.
+- **Patch v57:** `dist/LCB_PL_Polski_27436545_v57.zip` — `7 418 593` B,
+  SHA-256 `4fa223d0…8fa266e`, 2 451 plików JSON (2 425 zmienionych),
+  **`195 554 / 195 581` = `99,986%`** liści po polsku (Tłumacz `189 398`,
+  AI `6 156`, fallback EN **`27`**), fabuła `88 107 / 88 134` = `99,97%`,
+  0 znaczników diagnostycznych. Wobec v56 (`194 765 / 195 581`, Tłumacz
+  `185 228`, AI `9 440`, EN `816`): **+789 liści**.
+- **Co zostało (27 liści EN):** 21 × `dataList[id=-1].content` — techniczne
+  znaczniki skryptu scenariusza (`Episode S0_1`, `Thwack`, `딩동댕동 (학교 종소리)`),
+  których paczka nie zawiera (pomija `id=-1`); 2 nazwy mówców RPG bez wpisu
+  w magazynie; 4 pojedyncze `teller`/`title`/`place` bez wpisu w słowniku.
+- **Co zostało (6 156 liści AI):** już **wyłącznie nazwy mówców** — 5 987
+  `speaker` w dialogach RPG/Anomalii i 169 `teller`. To nie są osobne pozycje
+  paczki (mówcy jadą w `mowcy-rpg-i-anomalii.md` jako słownik); AI wpisało je
+  wcześniej: 5 117 zgodnych z brzmieniem Tłumacza, 4 630 to po prostu imiona
+  (`Dante`, `Ishmael`), **870 ma starsze brzmienie AI** (np. „Klient Tylko
+  Oglądający” zamiast jego „Oglądający klient”).
+- **Czytanki v64:** `dist/LCB_Czytanki_PL_2026-12-17_v64.zip` — 112 plików MD,
+  `3 025 161` B, SHA-256 `4e4a085c…19fb0b` (v63: `3 033 621` B); 25 plików
+  zmienionych wobec v63 (fabuła Canto IX/X, Notatki Dantego, META, deploymenty).
+  Reguła E-141 zachowana (114 bloków dziennika, 0 wolnych wierszy w opisach).
+- **Testy:** `run_tests.py` **155/155**, `check_repository.py` OK
+  (11 432 wpisy indeksu).
+- **Ograniczenia:** 870 nazw mówców do wyrównania ze słownikiem Tłumacza
+  (propozycja: słownik wygrywa z wpisem AI dla `speaker`/`teller`) — do decyzji
+  właściciela; 21 znaczników `id=-1` świadomie po angielsku.

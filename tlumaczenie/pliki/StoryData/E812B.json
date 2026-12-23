@@ -25,6 +25,11 @@
       "kr_sha256": "511804dcee05af442592f884097f3f5053a6913206a844c449e9bbc2581d156d",
       "en_sha256": "5d27c45752d9565e1c3fb54a582d6ed4ca6a5425d9fea794a1dd520d773aebb0"
     },
+    "dataList[id=104].content": {
+      "pl": "Ha, ha, a pani, Rodio, chyba nie dostała łupnia w swojej koronnej dziedzinie?",
+      "kr_sha256": "1c55e3093a6c88fbcf2921c648936cf893d02941c85f8b38fc52e9ba6601b271",
+      "en_sha256": "32940651bbfc44d4c63b01433fdf88daff593026373c213fc60b88076fa68c50"
+    },
     "dataList[id=105].content": {
       "pl": "Hm… no…",
       "kr_sha256": "e76193e065b64291b9047dd11af6899d6e43ed54d0ac0c28ee8d5f3aed98c08f",

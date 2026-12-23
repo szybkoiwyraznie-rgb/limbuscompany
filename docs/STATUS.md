@@ -1,9 +1,33 @@
 # Status
 
-Stan na **2026-12-17** (E-133…E-142).
+Stan na **2026-12-17** (E-133…E-143).
 
 ## Gdzie jesteśmy
 
+- **Paczka do gry — patch v57:** `LCB_PL_Polski_27436545_v57.zip` (Dysk,
+  folder kanału; `7 418 593` B, SHA-256 `4fa223d0…8fa266e`, build Steam
+  **`27436545`**): 2 451 plików JSON (2 425 zmienionych), **`195 554 / 195 581`
+  = `99,986%`** liści po polsku (Tłumacz **`189 398`**, AI `6 156` — już tylko
+  nazwy mówców, fallback EN **`27`**), fabuła `88 107 / 88 134` = `99,97%`,
+  0 znaczników diagnostycznych. Źródło: paczki przyrostowe **LC_PL12.1–LC_PL12.4**
+  (E-143) — tym razem zaimportowane; wobec v56 (`194 765`, EN `816`) **+789 liści**.
+- **E-143 (2026-12-17): paczki przyrostowe Tłumacza LC_PL12.1–.4** —
+  `LC_PL_przyrostowe.zip` z Dysku (`573 239` B, SHA-256 `8c1aa36d…9e3a4`) ma
+  cztery zwrotki przyrostowe wg buildów (`26917622` 20 plików, `27030324` 11,
+  `27283367` 28, `27436545` 11 — ten ostatni to niezaimportowany dotąd pakiet
+  `27283367 → 27436545` z E-132). Import `--allow-older-package`: 0 błędów,
+  3 855 przetłumaczonych + 587 odziedziczonych powtórzeń; rejestr:
+  `LC_PL12.1`–`.3` przed `LC_PL12` (starsze buildy tylko uzupełniają luki),
+  `LC_PL12.4` po nim. Magazyn: MANIFEST adresów `170 021 → 170 810`
+  (Tłumacz `160 581 → 164 654`, AI `9 440 → 6 156`), plików `2 416 → 2 425`;
+  `rebuild_store --check` bajt w bajt. Po angielsku zostało 27 liści — 21 to
+  techniczne znaczniki `dataList[id=-1].content` (`Episode S0_1`, `Thwack`),
+  których paczka nie zawiera, 2 nazwy mówców RPG i 4 nazwy bez wpisu
+  w słowniku. Testy 155/155.
+- **Czytanki PL v64:** `LCB_Czytanki_PL_2026-12-17_v64.zip` — 112 plików MD,
+  `3 025 161` B, SHA-256 `4e4a085c…19fb0b`, na Dysku obok v63; 25 plików
+  zmienionych wobec v63 (fabuła Canto IX/X, Notatki Dantego, META,
+  deploymenty), reguła E-141 zachowana — E-143.
 - **Paczka do gry — patch v56:** `LCB_PL_Polski_27436545_v56.zip` (Dysk,
   folder kanału; `7 434 295` B, SHA-256 `b22132dd…0af79b000a4d`, build Steam
   **`27436545`**): 2 451 plików JSON (2 420 zmienionych), **`194 765 / 195 581`
@@ -204,7 +228,7 @@ Stan na **2026-12-17** (E-133…E-142).
   komentatorzy bitwy, dymki wrogów) i **`73 137` wpisów AI**
   (`"origin": "ai"`), `1 272` mówców/tytułów/miejsc Tłumacza (+ `111` AI).
   Magazyn jest **pochodną `zwrotki/REJESTR.json`** (`P01-P50`, `LC_PL1`–`7`, `LC_PL7.1`, `LC_PL8`, `LC_PL9`,
-  `LC_PL10`, `LC_PL11`, `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K17`, `B04`, `K18`–`K23`, `B05`, `K24`, `K25`, `K26`, `LC_PL12`) — CI sprawdza zgodność bajt w bajt (D-13).
+  `LC_PL10`, `LC_PL11`, `LC_PL12`, `LC_PL12.1`–`LC_PL12.4`, `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K17`, `B04`, `K18`–`K23`, `B05`, `K24`, `K25`, `K26`, `LC_PL12`) — CI sprawdza zgodność bajt w bajt (D-13).
 - **Audyt po pierwszym wydaniu (E-125):** wydanie `pl-build-2-c364e53f`
   odtworzone lokalnie bajt w bajt (oba ZIP-y), `rebuild_store.py --write`
   bez różnic, 0 adresów spoza `index/`, 0 pustych `PL:`, 0 hangul w treści

@@ -1,0 +1,499 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…To zdumiewające. ObserwacjaNiecodziennegoZjawiska.",
+      "kr_sha256": "855354f5baf8d356c2b2385192e2993b3fd0a29d7c662a6309187ec6965c29f8",
+      "en_sha256": "9b070a74ad5a2a4f91be7e1450294824c979740e5e19e7d552d766d386a9121b"
+    },
+    "dataList[id=10].content": {
+      "pl": "Nie, nie ma pan na co tu czekać, tylko…",
+      "kr_sha256": "37992e47eeb3b92d20347d2f2a011a22b8f46e9fd040ab1aa51e47e5bff0223a",
+      "en_sha256": "0ee724ded9eef7c78045495e8e5615803b6d80502376490c4a733caa52568bcc"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Chwila, czy to pan jest menedżerem tego piętra?",
+      "kr_sha256": "ab3f39224a605840be88daa44aa9bd8d1897f4affa11578ea2c2b243efcfd587",
+      "en_sha256": "ac55696e24ecb37ee7334fa86f13b59ed791786ad3f0d57c34be7a3292039b13"
+    },
+    "dataList[id=12].content": {
+      "pl": "Bez wątpienia. Wynikałoby stąd, że nie wiedział pan, kim jestem. CiekawośćWywołanaZwykłymWykryciemAnomalii.",
+      "kr_sha256": "98835a98f9403f61b40ffae3a8308ed633656f5cfff5a577c5a17789177ba7ce",
+      "en_sha256": "23cbed8ae373a603c36531f46efd59dc75ea7cc95ee7ed892241f0ba9f027f5d"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ostatnio spotkałem sporo menedżerów pięter i zauważyłem… że jak się szuka najdziwniejszej rzeczy na danym piętrze, to zwykle okazuje się nią menedżer.",
+      "kr_sha256": "d256142c6ef7df7b4bfd73117401761bf89787c19464df8e74c045366596582b",
+      "en_sha256": "8b54b17e601280dd7e87c272a91b6fa727c47625f1b1f7d7c16ab4b3805eee90"
+    },
+    "dataList[id=14].content": {
+      "pl": "Dziwny? Ja jestem dziwny? WątpliwośćCzyToDziwnośćIdealna.",
+      "kr_sha256": "67c81c3b291b3863a9ff7f989522f0ac0f672bde866fbb703346cd581a2bfee1",
+      "en_sha256": "30cd28a54c05a37616101632d25263ef10beda978d25f83039d56622a99a152b"
+    },
+    "dataList[id=15].content": {
+      "pl": "…Najdziwniejszy z nich wszystkich.",
+      "kr_sha256": "d5002a51baecd9458388092c7bf95476f6eafb35adfc78bc16b39ac65cf5e0e9",
+      "en_sha256": "14a7b4e4a11284328dd9ed1e9fc9f224af5303a05a519c4b6d7f7a125126dc67"
+    },
+    "dataList[id=16].content": {
+      "pl": "Hmmm.",
+      "kr_sha256": "854344d7cf1adbb96b92dd9ca3ccda499df3668370245e63c1c33b174002a0e8",
+      "en_sha256": "e224b1086d55c8c081ae68ecf1c3ca54286d12e2f962e0de0f87baaca0e96631"
+    },
+    "dataList[id=17].content": {
+      "pl": "Coś mi się zdaje, że jest z tego dziwnie zadowolony, i trochę mi z tym nieswojo, ale na razie…",
+      "kr_sha256": "ab4f0277ccefdd61d507d7ad15953994e3ab3603c130f6cfa0b0a725f0cc4ffb",
+      "en_sha256": "a7e11b8f11e7cc880db0ce850408e7fb62df2f192e17955466ef5b996c7d733f"
+    },
+    "dataList[id=18].content": {
+      "pl": "…przyszedłem tu przecież po to, żeby zdobyć dużo skóry.",
+      "kr_sha256": "4a239ac550ce8f3294a075343a4798cb84940c5cb5df24bc4f59ce0cb5534977",
+      "en_sha256": "c86ee0348ee8ff19b52fd7fc396013b478044f724f1460fe803514e53bee9973"
+    },
+    "dataList[id=19].content": {
+      "pl": "W każdym razie przyszedłem po skórę.",
+      "kr_sha256": "c270360e651116858a2066ca760ceaefa8decf26584ec45800fbbe2d0945e264",
+      "en_sha256": "4a96d29757e22a6873e87deb1e94fbe4a5421f2d51d6ed879b944909f22a2ed6"
+    },
+    "dataList[id=1].content": {
+      "pl": "Długie schody ruchome zawiodły mnie w miejsce wilgotne i ciemne.",
+      "kr_sha256": "daa571f4232fcf9bcea6a5a9f3e281195236cc329670c4fc29667a76a871cc4c",
+      "en_sha256": "6d4a1a878a7c20243ab1118e8457c74f1810bb6625f258cae951ea31b8ac7471"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ho, ho. Jakiej skóry panu trzeba? JeśliZlecenieEkspresoweToNiechybnieZDopłatą.",
+      "kr_sha256": "462942685c4987018933d5fb2eb6fafff2a108acd69f4f6ecf66539e45130988",
+      "en_sha256": "59333a3598499665a041bdcb0593d48c6f40dcaa3221b8e5dead274e4f2528ff"
+    },
+    "dataList[id=21].content": {
+      "pl": "Już to zadziwia, że obcy, który tak jak pan nie stał się manekinem, osobiście zstąpił aż na poziom -3, a cóż dopiero, że nie sięgnął po skórę krążącą na wyższych piętrach, lecz przybył tu sam.",
+      "kr_sha256": "10a670e4a43a23d99f1ce6f5f27bd009507f24fc76a5e465483fcadae1eee8a4",
+      "en_sha256": "df73c35defd3c66d03908d984df8f64e1556f8463a6ed7bf06c2b5b08766982d"
+    },
+    "dataList[id=22].content": {
+      "pl": "No bo ostatnio… przez Le Rouge skóry nigdzie nie zostaje. Co oni chcą z niej zrobić…",
+      "kr_sha256": "71c76d3bc01b8f6792571ccf3305df890444e6ca2f643f5ded8f9371b6f5a2ee",
+      "en_sha256": "98639b444d111ae6e35e85c981b8f04977b4a448987ded166907a9908e2b1242"
+    },
+    "dataList[id=23].content": {
+      "pl": "Gdziekolwiek w domu towarowym by była, duży płat czy ścinek z rogu, zgarniają wszystko do ostatka… Ach, co ja to chciałem zrobić? A, w każdym razie… nie mogę zrobić tego, co chcę.",
+      "kr_sha256": "e29d648cb3509a142ee78192928a5f0cec74899ed15205adbd3d7084bcafe3b5",
+      "en_sha256": "91e5e4a27dcc86aec27b8a621a7595f6aa8d463063de136f695b94bd9f87dc10"
+    },
+    "dataList[id=24].content": {
+      "pl": "Eee… a to nie są resztki skóry? Ten ścinek, co leży obok pana. Choćby to…",
+      "kr_sha256": "097170d95e673325a2fcabb4177f5f82fb0614b5e3feeefb4b3d03fc0d37e2e3",
+      "en_sha256": "6803241b80312d006e943fdf9aa244a4e022afc782ff4c61bec02e4e9203721e"
+    },
+    "dataList[id=25].content": {
+      "pl": "Stać. Ostrzeżenie.",
+      "kr_sha256": "b5a120d71fad79c5b25ddf31ee6cefbdce8124eedaf99a12d4d4fc7c0707b0f2",
+      "en_sha256": "f69634ab2f1130710a93d52cf56866eedd9c990ebedcad7e7e98c4ae5fe9e1dd"
+    },
+    "dataList[id=26].content": {
+      "pl": "Słucham…? Nie, zapłacę gałkami ocznymi, jeśli trzeba. Nie myślałem, że za coś takiego zażąda pan gałek, ale…",
+      "kr_sha256": "52bde4425bf5c359443a9be63b1140ed40cd4693de709ca0aefae9c6c7aa9737",
+      "en_sha256": "77885a88cb26aa2293dea954826b3df05ad5be61aea477b3d5f4d02456b242f2"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nie, nie. Nie o to chodzi; rzecz w tym, że tego nie sprzedam, choćby mi pan przyniósł miliardy gałek ocznych. JakżeNazwaćIdealnymCośNiepoddaneNadzorowi.",
+      "kr_sha256": "67acd08f05dac48e6944380683cb8fe4cba4e1084770c9c8ecf8517a5e6fa741",
+      "en_sha256": "9e4183573f0cb4675fcdd99a2031082fc7b37dc351980b0c4c76d990d34df4ea"
+    },
+    "dataList[id=28].content": {
+      "pl": "…To jest aż tak drogie?",
+      "kr_sha256": "2ea733414b1481b0eeb59c6167456e1b638e2bf622bbf69c0e7fbd18a975c506",
+      "en_sha256": "6d3916dae5fd25fef7b8ee225463ea4f434cf32cc7ac96617bbedbd0eb27870c"
+    },
+    "dataList[id=29].content": {
+      "pl": "Pomyślałem, że może lekceważy mnie, bo wyglądam na naiwniaka, i chce mnie oskubać, więc odezwałem się z lekką złością i rozdrażnieniem, ale…",
+      "kr_sha256": "5603720bcbeb5427137d9a9eed103cec0f2c6c9ab9d2aafa3d764617728fc79e",
+      "en_sha256": "c61b7db1ec8eafb94af72dc1edc2bf354761466c6bc0b6493f837ec785f5f55b"
+    },
+    "dataList[id=2].content": {
+      "pl": "W powietrzu zalegał gryzący, zatęchły zapach, a chyba i ostra, kłująca w nos woń chemikaliów.",
+      "kr_sha256": "b3b830510c8c0917b27a88dc0cc5901b8fce881e757227ba298bd06ab0e25577",
+      "en_sha256": "f2cb495d8cf6e849e5bfc42b22fbac1b49dadd4e11914b65ebfb8a129497d235"
+    },
+    "dataList[id=30].content": {
+      "pl": "Skrobak sprzed pięciu sezonów, odpowiedzialny za skórę w kolorze pieczonego kasztana, niech stawi się przede mną. ZaniedbanyObowiązekNatychmiastoweUwięzienie.",
+      "kr_sha256": "e070f98228cab8a4cd947018b7e31ac9ff4484026258f47e0b33ec3436db1d58",
+      "en_sha256": "f06750b8b7110286a4bb41923b8d88a5e95b3969fe9e15eef357f82210c7c844"
+    },
+    "dataList[id=31].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=32].content": {
+      "pl": "Moje polecenie brzmiało, że w obrocie skórą wszystko, od początku do końca, ma bezwzględnie pozostawać pod nadzorem. Czyż nie zostało to zapamiętane bez cienia błędu? WątpliwośćCoDoNiewiadomejWielkościIntelektu.",
+      "kr_sha256": "698866f64c6599d39c1574a89f5777da2d20ff60ba25551ca946b364f3b24852",
+      "en_sha256": "2a85fa40954e78c15fbfc5212d35e6e05d7613edc2955c539a5ec1771c2f1a77"
+    },
+    "dataList[id=33].content": {
+      "pl": "Tak… a-ale…",
+      "kr_sha256": "63dccc5c2258f2af6ac77313e43e590aea45d5e4c447f1f217d9e5bc29b71d1c",
+      "en_sha256": "8b378033bd25b8aa5149dce3e1ba9a62c6a4a5fdb9fb8f6b83f32001154f4718"
+    },
+    "dataList[id=34].content": {
+      "pl": "Wymówki są dalekie od ideału. UwięzienieWCiemnymZaułku.",
+      "kr_sha256": "8b34f5473a6047c3129444a57679db5361e1c511138a0971e7b4b29ce27a6132",
+      "en_sha256": "f21fd76190cb9b6526f52827db551ca71b5783ada1ece6bbe31b5d433f6f7a25"
+    },
+    "dataList[id=35].content": {
+      "pl": "N-nie! Nie!!!!",
+      "kr_sha256": "1dd3de98c8de8d124dbfbc617ebb1e7e8a998037b42d11ec25aa06f8aad46a07",
+      "en_sha256": "163486edae2712e435d0ef1d6d1334c396c43b5ec60ac9f62aeace144310021c"
+    },
+    "dataList[id=36].content": {
+      "pl": "Skórzana rękawiczka drżała i unosiła drobne nóżki, jakby chciała się jeszcze z czegoś tłumaczyć, ale on podniósł ją, jak była, i wepchnął do ciemnego pomieszczenia z tyłu.",
+      "kr_sha256": "238cc0e26c3a74cd194e3b30d1f89e708cc9feb79c23394c195d8073a1490fb6",
+      "en_sha256": "30f16e8822930a007c917770c967aab8648cca081ef79407cfbfc7124d4eb52f"
+    },
+    "dataList[id=37].content": {
+      "pl": "Jak pan zaobserwował. Ta skóra to nieszczęsna rzecz, o której nie sposób już ustalić, gdzie odpadła i na której drodze obrotu się zagubiła. ToZnaczyŻeWymknęłaSięNadzorowi.",
+      "kr_sha256": "d4a5f7733c6983a7487b72e109722fe8097ff7f6fd95c6fb90f627ebd7e5a90d",
+      "en_sha256": "5648d1abe4bd6339950558c577b293c9d7e877ae9d6198e09ba82cc3d5df0ed5"
+    },
+    "dataList[id=38].content": {
+      "pl": "Jako zarządca nadzorujący to piętro nie mogę sprzedawać takich odrzutów. Pozostaje mi liczyć, że pan to zrozumie.",
+      "kr_sha256": "0fa1a2d8fb94c279bd876f567b9753eac9fff48606b6dd04c54e90d79496f5b1",
+      "en_sha256": "3484c22d622c06e05a1f82c62a5f87f90c68b4e792fe43a07719dc9c3ea232b5"
+    },
+    "dataList[id=39].content": {
+      "pl": "A… no tak… Ach, ale gdybym ją po prostu podniósł i zabrał, bez kupowania…",
+      "kr_sha256": "9d2dbec711eec4f0658c2eb0f073a416c620ba8741caba252af2cca4c679e913",
+      "en_sha256": "f910302aedd9d67c38d305b353971ff9d338e71e0e71d9f3a45b7f71d2487025"
+    },
+    "dataList[id=3].content": {
+      "pl": "A teraz…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "ce1361dd0603157551694d8581489dcb67487d8f8398b10746b693d27472a709"
+    },
+    "dataList[id=40].content": {
+      "pl": "Skóra, której nie sprzedano, nie może wznieść się ku wyższym piętrom. Niedopuszczalne.",
+      "kr_sha256": "8266668920e2e35969d03135d1888917dedf84b677bccee36d33965d44c2ed75",
+      "en_sha256": "070efaac74d33d37e205e68e51fad8da1adbdad017f13143b93c8c1a39aafa05"
+    },
+    "dataList[id=41].content": {
+      "pl": "Tak samo skóra niepoddana nadzorowi nie może wznieść się ku wyższym piętrom. Niedopuszczalne.",
+      "kr_sha256": "9f12502f4debb13f6aa57120c8b0975ebbac43ae0bcf23112ad9091f70eaa27f",
+      "en_sha256": "0556abfe7a93e1c534fb6dec12e60c789297700949ce7d78e93334ac38d4025e"
+    },
+    "dataList[id=42].content": {
+      "pl": "W jego oczach płonęła obłąkańcza pewność i nagle poczułem, jak przechodzą mnie ciarki.",
+      "kr_sha256": "3ad457c9660b3aadf6ab5f61e75d3527600cc3f72d179790fe72d5be8a0d9fa0",
+      "en_sha256": "449d989e86311793ad3208c47c2072330f465dd48e1a9a1ed270dc516ee64d51"
+    },
+    "dataList[id=43].content": {
+      "pl": "Mówił pan, że na wyższych piętrach wpływy Le Rouge są ogromne i że wymiatają do cna skórę na ubrania. JednaUwaga.",
+      "kr_sha256": "45fc3b2180cd267f47c4521d295b3a1e927cb9cc5ca2888c26d1931ae6e6f4ac",
+      "en_sha256": "919e8f053421cc0b90dd49b8cf8dfb7afca000e4436f7ddf914ef61735ba6fe2"
+    },
+    "dataList[id=44].content": {
+      "pl": "Sądzę, że to rzecz całkiem odmienna. Albowiem oni jedynie połykają i spożywają skórę, to jest wciąż tylko pożądają i zgarniają. CzyZatapiającySięWPożądaniuDoznajePrzesytu.",
+      "kr_sha256": "f64f85410fa3ef064fbd716da58d499b0230f63563d2dc36d5d32597b0cc554e",
+      "en_sha256": "a0f567d5b48cd93ff6e5878afdb36c20cef4efbc7f2189e33848b21c913775ee"
+    },
+    "dataList[id=45].content": {
+      "pl": "I dopiero wtedy dostrzegłem skrawki tkaniny, które łączyły płaty skóry okrywające jego ciało.",
+      "kr_sha256": "9aad97ff514d16e6beea3b8a579e8c3a304930c22375ee523ca2bc220fb5d60d",
+      "en_sha256": "74cbfaebf4af6815198a44040a02ebbe22709755f18887fb7517336c46246b90"
+    },
+    "dataList[id=46].content": {
+      "pl": "Skoro tak… to i menedżer poziomu -3 wybrał którąś ze stron.",
+      "kr_sha256": "55277b091e1c82e6779ebb9bacb3d20cba6f1b53f4898ed1d776dcf84ff7dc3f",
+      "en_sha256": "e1ddb0b80f5e87dfc26682799ca5960d810db0aba5b63c8138001273befeb449"
+    },
+    "dataList[id=47].content": {
+      "pl": "Menedżer, którego spotkałem na poziomie -2, też był dziwakiem. Wyglądał łagodnie, ale dało się w nim wyczuć szaleństwo, które drgało, próbując się wydostać.",
+      "kr_sha256": "0af204ac9b40a71b62e1d8af9ecfa11fe7bc777aaf9d5b9ee474f1f709d298c9",
+      "en_sha256": "ce9d5fd63ee3149da528b7f0a5bc7ac211d254da3767c1c6f302f6288d3ddcd3"
+    },
+    "dataList[id=48].content": {
+      "pl": "Wybrał Le Rouge… i miałem wrażenie, że dopiero wtedy mógł wreszcie wypuścić szaleństwo, które trzymał pod kluczem.",
+      "kr_sha256": "3d7e9fa0f4d98c95e90a116aa05aaa8f16fa41dab7b2b6264336aa2b5ad22659",
+      "en_sha256": "0eb76b9b9d4ee02e97a5986912335894344a814f431c03c973f32ebe3c2e3f06"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ten tutaj też…",
+      "kr_sha256": "e84878f8a5767df86c7db62609673c6ff53e3a74ee0e720308f4274649402564",
+      "en_sha256": "5510b7e109910ac19ff4f60ffcd1286ec594bfa1506220170c8dfd9f496e4890"
+    },
+    "dataList[id=4].content": {
+      "pl": "Doprawdy dawno nie zdarzyło się, by stoczył się tu ktoś tak obcy. Przyznam, że w duchu jestem pełen oczekiwań. WymaganeWyjątkoweUsunięcieObiektuDoUtylizacji.",
+      "kr_sha256": "07f66d0cdf2f2e2dd69eadd0a6d32e8212eda36085fdfcf722aacc2048b0f8e1",
+      "en_sha256": "0794d98a06e43eed66a9c60f20c62eaf0e4356cd02d8078a0e0b47c19db3c63f"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ja zaś… mam dość. Po prostu mi się przejadło.",
+      "kr_sha256": "a4ec0945a097ce1cc04a597b198a6e51273c866a2330a9b6f3f817dce1b18075",
+      "en_sha256": "716e7ef5e23670ca9280a08e90962cef1c83fd27f49d77748171af270fbbfe06"
+    },
+    "dataList[id=51].content": {
+      "pl": "Trudno mi przyjąć, że skóra, którą pod ścisłym nadzorem wysyłałem w górę, rzeczy, w których zapisano wspomnienia życia, staje się ledwie jednym posiłkiem dla tych, co łapczywie ją pożerają. CierpliwośćDobiegaKresuWespółZmierzamKuSzczytowiGniewu.",
+      "kr_sha256": "353051fc8488fb72594cfa3324b4b583e30be671b7825edc1e70aaad933c6698",
+      "en_sha256": "71bc37c42e91c201b0a17b6512581a6e018e2dfc810aff5d73ddfbdcf8741710"
+    },
+    "dataList[id=52].content": {
+      "pl": "Postanowiłem przeto objąć nadzorem całą skórę w domu towarowym.",
+      "kr_sha256": "6e69ba85dd2451a5986594f2c74e1228ec7e69eb6fc90e36566af4aec0893325",
+      "en_sha256": "1c42464786a14a2be3c0f0418ef39e98cfa76cfcc18c9da964bc30626da59059"
+    },
+    "dataList[id=53].content": {
+      "pl": "Od tego nadzoru uczynię wszelako wyjątki. CennaIdealnaSprzedażDlaCennegoIdealnegoNabywcyZnającegoWartość.",
+      "kr_sha256": "6da75a603ecc101f60bb71928e58c583b57ec02c900600030433bf89e65559cb",
+      "en_sha256": "af0079bd12b1524bbd5c00f42e4c81e26462169b51f1d0b4180ac4a201e85a58"
+    },
+    "dataList[id=54].content": {
+      "pl": "Lecz pan niedbale potraktował ścinek skóry. Toteż nigdy nie dane panu będzie zgłębić, co kryje się po wewnętrznej stronie wyjątku.",
+      "kr_sha256": "d81c902554addf683acf89b087855fada82ebea0df849fcd76edd04b3a521a04",
+      "en_sha256": "01943185f219cb17e8b13834547d47cd8d9071dba0567b0d3279ab75deb81d59"
+    },
+    "dataList[id=55].content": {
+      "pl": "…Cóż dopiero, gdy tak cenną rzecz tuli pan w zanadrzu: należy ją niezwłocznie odebrać i objąć nadzorem…!",
+      "kr_sha256": "17a9e2e0856f5872d52c7dff5e8c5ca0a12f33f078be0b78a849c484c14dca7c",
+      "en_sha256": "bc076f3a673799789595c9624ab7ad5e753c2100aca372498e1bd9e51bb798a3"
+    },
+    "dataList[id=56].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=57].content": {
+      "pl": "Wy-wyczuł Złotą Skórę!",
+      "kr_sha256": "fb124d312e5c5d9429bf80e7a292cabf4e8b6be09166e37c1c30fd5ee8ebe4a5",
+      "en_sha256": "754e3b066783e0c8be519f5c4fefbdfead87115af10369cc5fe38ceb8193cd03"
+    },
+    "dataList[id=58].content": {
+      "pl": "W mgnieniu oka jego postawa obróciła się w napastliwą.",
+      "kr_sha256": "70259c47f4c66f12408e811dab7e7c7e2e396581e2d50dc4462ee42bd7442802",
+      "en_sha256": "a6537ae325d3dffbcaafd940946ec1c58999cfa14b324d0c6c2387430f21618a"
+    },
+    "dataList[id=59].content": {
+      "pl": "Z czegoś na kształt rozłożonego parasola wysypały się chmarą rzeczy, o których nie sposób było pojąć, jak się tam mieściły, i rzuciły się na mnie…",
+      "kr_sha256": "782f6cdf9c95fdae49a50aa876d35ebf9dcba9d6b81c4e91dbff9128b673c74c",
+      "en_sha256": "f53955b13896208b89bf85a34cdfab41845ee3d6bb3ecba589a3da7281039815"
+    },
+    "dataList[id=5].content": {
+      "pl": "Przede mną stał ktoś o osobliwym sposobie mówienia.",
+      "kr_sha256": "e2c112622c80ef6e04ff0f2596419ee9a091a3035064b14213888357d4a333a7",
+      "en_sha256": "8e7620cf2aa82d4b3a29fc65eda8868c3d962f19c46eb67149a3f9eae38fd491"
+    },
+    "dataList[id=60].content": {
+      "pl": "Inni mieszkańcy, którzy przed chwilą patrzyli, jak jednego z nich zamknięto, zaczęli razem pełznąć ku mnie, jakby chcieli się choć trochę przypodobać.",
+      "kr_sha256": "00c2a2cedd73d396e376261b1bf87111bc6ca9f4a1501e92cafb12f33e1c56dc",
+      "en_sha256": "b53b7b3e69ac82e12bc50cb7e5b4f8935cff90bf384f43271e0f67951f2e6b59"
+    },
+    "dataList[id=61].content": {
+      "pl": "Może to i lepiej, pomyślałem.",
+      "kr_sha256": "1cfa20131839bc91f291f85289941dcaa829026c8e34a32d6e5ec6eb4d51f718",
+      "en_sha256": "029671de3a98b8e9b5196ea9cd54707dff97c0711a76a8deb9ed888c1d82042b"
+    },
+    "dataList[id=62].content": {
+      "pl": "Moje “dzieło” nabrało już jakiego takiego kształtu, a kiedy ostatnio użyłem go na poziomie -2, sprawiło się całkiem nieźle.",
+      "kr_sha256": "913a90a5d867f18115c0838f35e57c50f33e9d0122d4948ad32c96c8614a837b",
+      "en_sha256": "6310c86141d906e273380f261d378256c22dc558568f4a335c7b651a196c5418"
+    },
+    "dataList[id=63].content": {
+      "pl": "Ale…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ach, mankiety!",
+      "kr_sha256": "a25cd5986920b7d67213946e5169d6eb71e4b61db637d45da3f81a5a49dd5132",
+      "en_sha256": "9282d15099b604fe819140ab74ce72b529f98e5dda01669aa75e6e068e56ad2c"
+    },
+    "dataList[id=65].content": {
+      "pl": "Ugh… Jednak trzeba było wszyć stalowe druty? Nie wytrzymuje ataku wielu naraz i się rozpada…",
+      "kr_sha256": "f2e6e9b523cc8aaca69969673f92588913a24e285de8f93b3fb880904b2355e4",
+      "en_sha256": "79a159fb1ef57c93b34b27ca76613c57bac8e74cc201382d93287d393e17fdf9"
+    },
+    "dataList[id=66].content": {
+      "pl": "Może dlatego, że wciąż było niedokończone, a może dlatego, że musiałem walczyć z tak wieloma… Nie pozostało mi nic innego, jak pospiesznie się wycofać.",
+      "kr_sha256": "9abb3f530522d4af99b27bd99fb2e7d854c5f2730f313823a6147fcb13e5fe47",
+      "en_sha256": "cface61a6970c686e1712390975e87199b5b8a52a68c5399c7889da2eaf59d05"
+    },
+    "dataList[id=67].content": {
+      "pl": "A1… C7… E21… Mijam niezliczone filary i zbiegam coraz głębiej.",
+      "kr_sha256": "5f779d90b01eb54f68e2a180f0d988350f576f41aefedcf138cd54b51482ffea",
+      "en_sha256": "2f5cc9bf171f176ce83414fccabd5025dff1db716b59c89af73c4679fc502e7b"
+    },
+    "dataList[id=68].content": {
+      "pl": "Co robić? Mogę jeszcze raz użyć mojego dzieła, ale ze wszystkimi naraz nie…",
+      "kr_sha256": "0bea0e5edb053f7428015c49af502decc1457969aac6dc5f2bcaa78aab3250ef",
+      "en_sha256": "df385fa0104020b41012d20d1cfeb75d99fbb867be4bf37453dc7de0d887ca85"
+    },
+    "dataList[id=69].content": {
+      "pl": "Ach…!",
+      "kr_sha256": "6bcfd5be19f3fba5695e65c7fe510eb82b8ffc992b8ff1ca070f3944bbcfdeef",
+      "en_sha256": "95d25562dc2ee0139c03b1f6e1f329f0e18a6db105c4d7a58726f5fbbc951290"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ty jesteś…",
+      "kr_sha256": "bae68e749680de0bac07efe8bdaf2e383d30e39a44d094a6fd659f70c5a3fc67",
+      "en_sha256": "feb39452d8afe79fc32a44f919723814831207adfa5f3375e4a812fc60965b0c"
+    },
+    "dataList[id=70].content": {
+      "pl": "Wtedy dłoń, którą w biegu podpierałem się o ścianę, jakby natrafiła na jakieś ciepłe światło.",
+      "kr_sha256": "efffb91f9302a3b7650c7c6e35fbf3c83ca21c71b4c98e97bcef92737901a8e5",
+      "en_sha256": "40af89ad7e9e3c7764fba02cc0d8914a031536e66f26e22db688ab474f933ca4"
+    },
+    "dataList[id=71].content": {
+      "pl": "Nieznany mi wzór, a w nim wzbierające ciepłe światło.",
+      "kr_sha256": "75339ef526da5bdee6e20c3b2cac50739e3b70ede8f9971b1ae818e71b008386",
+      "en_sha256": "d9d2de0bb1c167c7f7a00c4a0f8ff7c5de07880f22f2bc1f85228044067e12cf"
+    },
+    "dataList[id=72].content": {
+      "pl": "…Uznałem, że to jest ludzki los.",
+      "kr_sha256": "6b5ea214eae011e7b68208d2c55df288f355a857149dfad4dab2aa4357276294",
+      "en_sha256": "93dbe90104982ebc4bcdb962f9a587e15d3e2b1abdfde91ff80d1cabeb3776b9"
+    },
+    "dataList[id=73].content": {
+      "pl": "Był tam wypisany tekst. Taki sam jak te, które widziałem na innych piętrach: zdawał się kryć opowieść z zewnątrz.",
+      "kr_sha256": "dd507f58b31974254965aa42d4785cae7ef174423cc2961f11b69306643f0e5a",
+      "en_sha256": "36758485fbc7cc82965dc5f11d5e1fa67760abe704a8cd0aa70cba57ded73ece"
+    },
+    "dataList[id=74].content": {
+      "pl": "Wciąż nie wiem, co znaczy, ale ciągle jakby coś poruszał w mojej głowie…",
+      "kr_sha256": "22e57ec54b0282e6ab2bdac4b2358b88155ef29772d520f7214608d2263eda23",
+      "en_sha256": "8c037b6f7b9e28fc5355a0a0baba228b8845c2ee9fd36e65034f412c4feeecea"
+    },
+    "dataList[id=75].content": {
+      "pl": "…I tak się złożyło, że miało to kształt drzewa.",
+      "kr_sha256": "81791ba6ba2f78373c353fee4103bffc1fddd509fd34f311956e5286fcd09117",
+      "en_sha256": "eaa8b00f55b54ad8a32225ee56bc7bbf6b26545cce97539a807fabf709167822"
+    },
+    "dataList[id=76].content": {
+      "pl": "Drzewo nazywa się…",
+      "kr_sha256": "ef2f945c9ea0cf550fd0f0358208065ce2d60fcda02abb3e09216989a1122d04",
+      "en_sha256": "c4910cd6afa59033697b5f871d56f75486dcbaed45433e76b63c6cf7729b4acf"
+    },
+    "dataList[id=77].content": {
+      "pl": "Olbrzymom już powiedzieliśmy, a my sami też będziemy regularnie sprawdzać twój stan, ale…",
+      "kr_sha256": "0a0f87f0c6882cbd98e83446693106f8e5b38b74aaf6af45f49c680182d3590c",
+      "en_sha256": "158c1f7263320ccb9070691c0d8a3eb1142e6273a969afebc00707779b5eca6f"
+    },
+    "dataList[id=78].content": {
+      "pl": "…Nie mogłyby przejść choćby wspomnienia?",
+      "kr_sha256": "9996031f0642be743b53ee61aa44c08f0c542d1a9367a4b15f9b43b1d10ff01d",
+      "en_sha256": "f2abea5590266cc1ff512b1b632d02e28e2e56c9adeda6987430a1b45367ce4f"
+    },
+    "dataList[id=79].content": {
+      "pl": "Jeśli przejdą też wspomnienia, umysł zestarzeje się zbyt szybko.",
+      "kr_sha256": "64fcc0bb3574107351c7d91bd25f13de58972fd880cc7e98975e380f5a225101",
+      "en_sha256": "ad2683c8186301d8dd4ea0bde1df481658c9b3558ab729c30bd2869ec05fcdb3"
+    },
+    "dataList[id=7].content": {
+      "pl": "Mówi. Czyli to istota rozumna… Nie kieruje się żądzą ani popędem, lecz spokojnie ogarnia sytuację. ObserwacjaIOczekiwaniaWobecAnomaliiStrukturyBytuAnomalnego.",
+      "kr_sha256": "a8e78877f524bfa71fba994340eb9142927bbcdb83deaf29e4fbde5a83cd818f",
+      "en_sha256": "8a0505991b5ee5d918483a4c08aa8bb0735abedb49e7b7eeab437ee21b8d3bdb"
+    },
+    "dataList[id=80].content": {
+      "pl": "No niby tak… ale wtedy nic nie zostanie…",
+      "kr_sha256": "6a43a23cf0239f50e6b3c9063f0fc04503bd919d75d2a7320fdffa50b64436a8",
+      "en_sha256": "495e26796a7971eb48e3914c88ed150c75e3eaa60b31715c8005c97749183603"
+    },
+    "dataList[id=81].content": {
+      "pl": "Naprawdę ci to nie przeszkadza?",
+      "kr_sha256": "e114c9623b93de390a2e9ac18f5c8d1747657d71a89023148df1122f22b0499f",
+      "en_sha256": "cac66bbbd70fe60e7e6afb56fdd89f46ea0e75d597a0166fb6361391c88d0730"
+    },
+    "dataList[id=82].content": {
+      "pl": "Nie przeszkadza. Nawet jeśli wspomnienia znikną…",
+      "kr_sha256": "ca2582385d51f85bfb738281d8cbbf0a82caa926672f8ae524053f519bd0611b",
+      "en_sha256": "44c9ebec66f063b3c60e541de96d85edf0509d72a0596763f1d0f0ad8695941f"
+    },
+    "dataList[id=83].content": {
+      "pl": "…doświadczenie zostanie.",
+      "kr_sha256": "178362f6d080c550d4d3c8118f091a3720de6b6204bd9217eadb0889a627191b",
+      "en_sha256": "31d486ea95da1e8cb0967ba50f3ef1c2df64cd61f656565c4bc51e3ca724084d"
+    },
+    "dataList[id=84].content": {
+      "pl": "Co to… co to było?!",
+      "kr_sha256": "ae27ed238d48d33bfab42ea6ce5bb4ee44df61d999752f8ed44da7e02b810729",
+      "en_sha256": "f4dfa552938f10a30bf50583415f89886adf375845498a1a9d33c95d09d8318a"
+    },
+    "dataList[id=85].content": {
+      "pl": "Coś do mnie wpłynęło. Wspomnienie? A może doświadczenie?",
+      "kr_sha256": "c2009b6896276af27a2cdc965b6a5f16fced41356620a3a28f385c468f40d936",
+      "en_sha256": "6f5f5ddfefb361c4220e02f274827fe2b20e899f432179f53315abceeaf9725b"
+    },
+    "dataList[id=86].content": {
+      "pl": "A jeśli nie… uczucie?",
+      "kr_sha256": "d0d4c7b825d13c09d8756e570cde434a9dfffa8edbdd6ab50fcaa989f99f8aa6",
+      "en_sha256": "17c7b67b49de79b0b097e211e8826436f286a11fedf5c3c64202b2533d9c975e"
+    },
+    "dataList[id=87].content": {
+      "pl": "Czy to też są rzeczy, które kiedyś myślałem…?",
+      "kr_sha256": "c093e22b566ed10af1433af0f4acc534d76d0b03aee43c43f8e6e92063568268",
+      "en_sha256": "ed92c9668dd64f9c8caec8fc4e852a92f8e111653d8ca538507befbed7717280"
+    },
+    "dataList[id=88].content": {
+      "pl": "Kiedy? Gdzie…?",
+      "kr_sha256": "c87408d1f248a80b5bfc9eb724df11f6a814c2663d689051f2fd1e4947d9c877",
+      "en_sha256": "991ba8df58e807cd2d0dde3d9d88b7a9525d4d2c5588ea40d1fde541cc73a6c7"
+    },
+    "dataList[id=89].content": {
+      "pl": "…Na zewnątrz?",
+      "kr_sha256": "f7395f6a67e7c3bbbc1619bebda30d376cc6d954facdaa06fba44cc8c2ae67cd",
+      "en_sha256": "5a8c05fdfc31d26d561527b64ad60d6f6060703ac42b4324ca7fd7667a39fdea"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ugh… Cze-czemu pan podchodzi tak blisko?",
+      "kr_sha256": "ce5191a7daf873f153674f341e140821b47448d8ee518b75ff6e9b34cc92e606",
+      "en_sha256": "58963233ab7e9fd71d659429b900c2a92227dbe4667bb5bde1c5fcffbb270ed1"
+    },
+    "dataList[id=90].content": {
+      "pl": "W głowie mam zamęt. Zamęt, ale…",
+      "kr_sha256": "8b82303dffff4b3d1c39351d4ffd282bb2eac10d9d5adc35fdaaeab04483bd80",
+      "en_sha256": "d276f8ed7a68e95ff8035fb010b0caf809286efab9b54fce1e8dc129578ef1d8"
+    },
+    "dataList[id=91].content": {
+      "pl": "Doświadczenie zostaje… Tak, to prawda.",
+      "kr_sha256": "3977ba5115e85cb529301f47bbff949d8ad24ec411d3d7847763dc38a1f7c495",
+      "en_sha256": "b88fcfcd305c890ea1f2bff71097271671ff010049705ef97b6107fd64c810ec"
+    },
+    "dataList[id=92].content": {
+      "pl": "Doświadczenie, na którym muszę się teraz skupić.",
+      "kr_sha256": "b2e3d091b01e5efda951e5095a4911e6ab0682a11be1f504ae8bf6ad900b47f6",
+      "en_sha256": "596a9fc4d59b3f87ca59970ed4625e61980d9584957f388e5c8ec0a427bec548"
+    },
+    "dataList[id=93].content": {
+      "pl": "To… doświadczenie walki z tym menedżerem, nawet jeśli moje dzieło się rozpadnie.",
+      "kr_sha256": "1ff2b6e9f004cbf4ad6521bff9f0e001557903d648b89a78d391c85c2648f9a2",
+      "en_sha256": "85450216a74f552102f26953c2b7f380a1c07438ba0c4f3fadfb8a86396a0694"
+    },
+    "dataList[id=94].content": {
+      "pl": "Choćby miało się rozpaść, jeśli zostanie doświadczenie, zdołam je odtworzyć.",
+      "kr_sha256": "e1434d88ecbc814d0003095d477bac7671723de36c73210887f1cbd9fafcae4c",
+      "en_sha256": "b13025659e8e083fbc0e6761277e61beb533e853a1cd6daf123ac8490e31e64e"
+    },
+    "dataList[id=95].content": {
+      "pl": "Ooo, stawia pan opór? FascynującaReakcjaOdwracalna.",
+      "kr_sha256": "3a85d1c62a20788622eb8033eb9ed69cbd8701e3865cc8206ded11a79776b7f5",
+      "en_sha256": "61d4cfd94a390c4414f825cc8c3340a3262f89ff3ef64656d2a00f01a76233aa"
+    },
+    "dataList[id=96].content": {
+      "pl": "I dopiero wtedy zrozumiałem…",
+      "kr_sha256": "a589e6d77c3a78c19579b86cd82230ec87c1b2f6ec48fb164810959ef66354ee",
+      "en_sha256": "8de15826069e81ea9e43f562455a5311897cbe22f1f50e276dc0b1e00a0c4b54"
+    },
+    "dataList[id=97].content": {
+      "pl": "…?!",
+      "kr_sha256": "5837932c5118335f74b4c932cb23a8b212d0becc970867112068cb9c4af3a102",
+      "en_sha256": "4ce7d7ea23033a5cdb07d6c46ae83ab37d2e292b05ce23112e312ff596ffaf00"
+    },
+    "dataList[id=98].content": {
+      "pl": "…jak bliskie ukończenia stało się moje dzieło.",
+      "kr_sha256": "b83354587f511326c8e16108ab608a54d53678f4883645a1ba8f1a43907e0a33",
+      "en_sha256": "c4eb36501bba4012885693ac4cd4432399775db27a3277b506cc9f9dc969ee00"
+    },
+    "dataList[id=9].content": {
+      "pl": "Czyż istnieje lepszy sposób na drobiazgową obserwację? OczekiwanieNaIdealnąMetodęZgłębiania.",
+      "kr_sha256": "5750f70d5ed42f444c1c4a6c12dbfb18c67565b90932186b5d5ea89f46334d20",
+      "en_sha256": "c3cabeda2e78a69e3fbf18bb04fbd9e7a521f7b6563cc605a59a73166b1460df"
+    }
+  }
+}

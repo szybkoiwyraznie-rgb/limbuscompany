@@ -151,10 +151,9 @@
       "en_sha256": "d4f5876434dfc44ded565e692622b52e31ca92924adc897751bb8a38fc2ac36d"
     },
     "dataList[id=40000101].levelList[level=5].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Binding] w następnej turze",
+      "pl": "[OnSucceedAttack] Nakłada na następną turę: [Binding] 3",
       "kr_sha256": "c3921d543b05347df8976bb130a4f834f8f63aceb86f6508cdf03806dca571c1",
-      "en_sha256": "2cabb642d4d4ae34b6479ffe41f3b42eeac2c20de28780c8b73ebe60a48ba6bb",
-      "origin": "ai"
+      "en_sha256": "2cabb642d4d4ae34b6479ffe41f3b42eeac2c20de28780c8b73ebe60a48ba6bb"
     },
     "dataList[id=40000101].levelList[level=5].coinlist[#1].coindescs[#3].desc": {
       "pl": "[CriticalOnSucceedAttack] Ponownie używa tej monety (maks. 2 razy)",
@@ -720,6 +719,11 @@
       "pl": "[BeforeAttack] Za każde 3 negatywne efekty celu: waga ataku +1 (maks. 2)\n[WhenUse] Jeśli cel ma co najmniej 5 negatywnych efektów: moc bazowa +5\n[WhenUse] Za każde 3 w sumie ([Burst] + licznik [Burst]) celu: moc monety +1 (maks. 5)\n[WinDuel] [Burst] (licznik +2)\n[WhenUse] Zyskuje: [Breath] 5, [Breath] (licznik +2)",
       "kr_sha256": "02d417e0d89963b6d464d7b02b90d57afbefd14591affc6b497a2283b442bee1",
       "en_sha256": "c448eb26c72f8f6a05aa314cfd9981b9a1172e5aaca28f7f6e8b43f7e546337a"
+    },
+    "dataList[id=40000103].levelList[level=5].name": {
+      "pl": "Szkarłatna wiosna: forma 5 - Kwiat",
+      "kr_sha256": "a2b76056bdc4a5764452e459221170c5d7dab7fa483f4c95b1e1795c174afa29",
+      "en_sha256": "c664e42a1c9b2168e35af8531a0a51ceb1d61c124289c9179f68339bd190367f"
     },
     "dataList[id=40000104].levelList[level=1].desc": {
       "pl": "[OnSucceedEvade] Zyskuje na następną turę: [Breath] 1 (maks. 3 razy na umiejętność)",

@@ -6,10 +6,9 @@
       "en_sha256": "160541228e6d0c7926559ea5e6cea1bf984f97c9e2291681b9decb8b755fa577"
     },
     "dataList[id=UnitKeyword_BIG_BROTHER_PAST].content": {
-      "pl": "<color=#7d7d7d><s>Wielki brat</s></color>",
+      "pl": "<color=#7d7d7d><s>Wielki Brat</s></color>",
       "kr_sha256": "0c8600381081cd0aa5b015beeac3f20a9e2cc47a2340512da5ed7375706d7289",
-      "en_sha256": "31934a5a6934183a194af897fdc67e12aa29d39018598ab8cfab5e01cf945164",
-      "origin": "ai"
+      "en_sha256": "31934a5a6934183a194af897fdc67e12aa29d39018598ab8cfab5e01cf945164"
     },
     "dataList[id=UnitKeyword_EMPEROR_OF_PESTS].content": {
       "pl": "Cesarz szkodników",
@@ -44,8 +43,7 @@
     "dataList[id=UnitKeyword_MAESTRO_FORMER].content": {
       "pl": "<color=#7d7d7d><s>Maestro</s></color>",
       "kr_sha256": "1cbe9234928adca6ada8b32ee6cadba8986d4aac01d63ef4a25c895712b963e3",
-      "en_sha256": "83e840f9874a576f0a4c737fad3ae33f26432e0e59d5a6e74f571d28bc0bbdad",
-      "origin": "ai"
+      "en_sha256": "83e840f9874a576f0a4c737fad3ae33f26432e0e59d5a6e74f571d28bc0bbdad"
     },
     "dataList[id=UnitKeyword_ROYAL].content": {
       "pl": "Ród królewski",
@@ -53,10 +51,9 @@
       "en_sha256": "a843fa0bbda9464a562e189eb2c88c7b0ccba2d733890a2d0a195f97cf15fa12"
     },
     "dataList[id=UnitKeyword_SEVENFAMILIES_CANCELED].content": {
-      "pl": "<color=#7d7d7d><s>Siedem Rodzin</s></color>",
+      "pl": "<color=#7d7d7d><s>Siedem Wielkich Rodzin</s></color>",
       "kr_sha256": "dcb8a574c0c601dc423509b678eabb1b91d1551d779ffd1533825fe9b8ff06c7",
-      "en_sha256": "238f8d74d0fd09253c5b8808cd4cc8a588bc78f18d4e4fadeb5457d5c71f3f0a",
-      "origin": "ai"
+      "en_sha256": "238f8d74d0fd09253c5b8808cd4cc8a588bc78f18d4e4fadeb5457d5c71f3f0a"
     },
     "dataList[id=UnitKeyword_SIGN_FUTURE].content": {
       "pl": "Znak [Przyszłość]",
@@ -74,10 +71,9 @@
       "en_sha256": "a032d04645b2c6bddde32b41242a6217fb760a05a46304e0673c339e6083cb35"
     },
     "dataList[id=UnitKeyword_UNDERBOSS_FIRED].content": {
-      "pl": "<color=#7d7d7d><s>Sottocapo</s></color>",
+      "pl": "<color=#7d7d7d><s>Underboss</s></color>",
       "kr_sha256": "1bed77bcfbb5489c3b49e6381764260d31d698c86db44f6741a152db15ef50c2",
-      "en_sha256": "07ec544b9c1ecf331f611c568e45acb8597f0a6452e79f2d213b83adaf60e7e6",
-      "origin": "ai"
+      "en_sha256": "07ec544b9c1ecf331f611c568e45acb8597f0a6452e79f2d213b83adaf60e7e6"
     },
     "dataList[id=UnitKeyword_WAR_HERO].content": {
       "pl": "Bohater wojenny",

@@ -61,10 +61,9 @@
       "en_sha256": "90750fb8cf15e330cd17981a072538dc2e5c2d9022eef42c7a2d082329652225"
     },
     "dataList[id=854001].desc": {
-      "pl": "Gdy ta jednostka zostanie pokonana przez Tożsamość, pokonująca ją postać zyskuje 2 Pośpiechu w następnej turze.\nW następnej turze wszystkie części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.",
+      "pl": "Gdy tę jednostkę zabije Tożsamość, w następnej turze zabójca zyskuje Przyspieszenie 2.\nNakłada na następną turę na wszystkie części Włóczęgi Lisa: Spętanie 2, Odłamki Parasola 1.",
       "kr_sha256": "11346646a17e2789eb26a8a323f24a76d7d2790dedd82ac305ca241ae1f1b0da",
-      "en_sha256": "83bf8df678570a26bcf62563b9bb7e1d7fb61eed0be926a7ea0eb15a996e9857",
-      "origin": "ai"
+      "en_sha256": "83bf8df678570a26bcf62563b9bb7e1d7fb61eed0be926a7ea0eb15a996e9857"
     },
     "dataList[id=854001].name": {
       "pl": "Porzucony stary parasol",

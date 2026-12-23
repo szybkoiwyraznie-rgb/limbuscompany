@@ -1,5 +1,75 @@
 {
   "entries": {
+    "dataList[id=40004401].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 6",
+      "kr_sha256": "eecd73005ff9b46fef5e6178a5bc9a565862d5a1e13c7564899c45b9de51d534",
+      "en_sha256": "7f20798a4548facf9d767076a66cc6858a2134da8eda338637a3372c346446fe"
+    },
+    "dataList[id=40004401].levelList[level=1].desc": {
+      "pl": "[WhenUse] Nakłada: [Burst] (licznik +2)\n[WhenUse] Nakłada na wszystkich Grzeszników: [Breath] 5, [Breath] (licznik +3)",
+      "kr_sha256": "be390e1d6e29f468d11856f5f0ac8e0b6a499838f01495d2cc64bf04c8c95a73",
+      "en_sha256": "51ae21b4a98f82529999d180b48c64c6fdeb3fefe3a9e153d3aab1cb29d23627"
+    },
+    "dataList[id=40004401].levelList[level=1].name": {
+      "pl": "Wyrównanie oddechu",
+      "kr_sha256": "fc38f67fe540b3646723bdb4bdd6d8743285acc64b124c3a091d40766158500f",
+      "en_sha256": "eb9e7da29a3302a2d9b1fc78405322272c9d5bcf72990b11f39039e6d007570c"
+    },
+    "dataList[id=40004402].levelList[level=1].desc": {
+      "pl": "[SupportAlly]\n[CantChangeTarget]\nCelem jest <color=#ff6000><mark color=#ff000040><b><u>zdolny do działania Grzesznik o najwcześniejszej pozycji w składzie[TabExplain]</color></mark></b></u>\n[EndSkill] Jeśli cel to sojusznik, nakłada: [AttackDmgUp] 2, [AttackUp] 3",
+      "kr_sha256": "c49d269f3b5ba9f3f4846e5e4c97ee1adde7988b9304ea652a5a8e74067cb6bd",
+      "en_sha256": "371064419100a940bafe399d6dec9f9d80c378353d7c752ad0ebd527cdb9b43d"
+    },
+    "dataList[id=40004402].levelList[level=1].name": {
+      "pl": "Pomocna dłoń",
+      "kr_sha256": "726d845fdfa62434873b04d4d34db7e0a92483aa61f59e065f8e161864dab87e",
+      "en_sha256": "2566ecd44ecd1879a64c315d10a2fe87571e9c6a28ca9a60312108bebb78f7b9"
+    },
+    "dataList[id=40004403].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 6",
+      "kr_sha256": "eecd73005ff9b46fef5e6178a5bc9a565862d5a1e13c7564899c45b9de51d534",
+      "en_sha256": "7f20798a4548facf9d767076a66cc6858a2134da8eda338637a3372c346446fe"
+    },
+    "dataList[id=40004403].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [VulnerableShieldChun] 4",
+      "kr_sha256": "50b30ea3bc1ee1ae76f6280ecc42bfd6a95d625b6323d5991666fbe2d4f1c39d",
+      "en_sha256": "3e1c8856837dda89cf85530b2fd85b7baf87ae9e3fa823c0b18e7c977a0831c4"
+    },
+    "dataList[id=40004403].levelList[level=1].desc": {
+      "pl": "[WhenUse] Nakłada: [Burst] (licznik +2)\n[WhenUse] Nakłada na wszystkich Grzeszników: [Breath] 5, [Breath] (licznik +3)",
+      "kr_sha256": "be390e1d6e29f468d11856f5f0ac8e0b6a499838f01495d2cc64bf04c8c95a73",
+      "en_sha256": "51ae21b4a98f82529999d180b48c64c6fdeb3fefe3a9e153d3aab1cb29d23627"
+    },
+    "dataList[id=40004403].levelList[level=1].name": {
+      "pl": "Rozbicie formy",
+      "kr_sha256": "c4b22f36cfc0d1b56c7833b180d70c11291522217c76c46b0c90cc48e2761423",
+      "en_sha256": "98d0312ba336fd28bec36126611d49311f4e75b965392b4cb78daa74b6369c4e"
+    },
+    "dataList[id=40004404].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 7 (licznik +2)",
+      "kr_sha256": "9ba36b6ce6a3ddce7f32bd63b9dc6c64f1e442de5cf4c01e69a57d96d9fc7996",
+      "en_sha256": "6f5c6f16ae199741478ee7ffa47cf74b0d5d8add3831f7e30f0775056a2cef14"
+    },
+    "dataList[id=40004404].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada na następną turę: [Vulnerable] 4",
+      "kr_sha256": "b5a782fb06e0cbac8f2acc811d68daaefece8b2bc244495b18d8b6fa96b2e013",
+      "en_sha256": "4990a0bc38ce85265d5ca60d5d81a2c7e6806e4f6a5a4a57419d29f2d369a84b"
+    },
+    "dataList[id=40004404].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[CriticalOnSucceedAttack] Obrażenia +300%",
+      "kr_sha256": "6222206bef8baa8211448b25a454f9a62b4ad3af6380bbd7a0a374aaf343f4c1",
+      "en_sha256": "da39c1a3003317d0cbccadc635f4ce1950d5b41156d987008a9c2f9ae2ea71a5"
+    },
+    "dataList[id=40004404].levelList[level=1].desc": {
+      "pl": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>Celem tej umiejętności jest Nocny Wędrowiec Pijanej Dłoni</color></mark></b></u>\n[WhenUse] Nakłada: [Burst] (licznik +2)\n[WhenUse] Zyskuje: [Breath] 10, [Breath] (licznik +2)\n[StartDuel] Szansa na orła własnych monet: 100%",
+      "kr_sha256": "c6b3021880760901eed813282d5e517f7322988a84055647b1a41d9076b657e4",
+      "en_sha256": "ddb4a9be9ae5a9f3756c3cdcce3d7dfc0e57a3ee39ce6727a91f374445434450"
+    },
+    "dataList[id=40004404].levelList[level=1].name": {
+      "pl": "Pijacki sen, rozkołysane fale",
+      "kr_sha256": "717cfa061993cbdfb00eb91796582d1a0c6f48169290d6692eaa528ddef6ae9b",
+      "en_sha256": "5e64a75eec1a7b220891009f74c412b2ea8917bec05b831e73da4da79e6e1b34"
+    },
     "dataList[id=500101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Dodatkowe obrażenia od Uderzenia: 3",
       "kr_sha256": "29b31205115168d18a1d280708e452caef2010a51505623f32f536d506f7490e",
@@ -899,6 +969,506 @@
       "pl": "Wsparcie dzikim tygrysim pociskiem",
       "kr_sha256": "ecee0bd70d5cf67b139d604b2c455c69991fe2c68ddb4885ea51ca793b3a9d16",
       "en_sha256": "932c682270fe97e59df00a69ea29de658e839d67fd80b40c12670b4469e2b04a"
+    },
+    "dataList[id=502101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=502101].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
+      "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
+    },
+    "dataList[id=502101].levelList[level=1].desc": {
+      "pl": "[WhenUse] Zyskuje: [Breath] 5",
+      "kr_sha256": "b90ea47d79b0af750507108d3f639a8298d85d65b11fc9c129594bcc06326bac",
+      "en_sha256": "906d388a7b381fbcc46dce3172f382f0d9d7a28a824584478f4db52dc299a9a3"
+    },
+    "dataList[id=502101].levelList[level=1].name": {
+      "pl": "Cięcie z obrotu",
+      "kr_sha256": "609db63246a60dabc6795c4ec0bab4ceebf404b3df299e03b983b4a4b378c556",
+      "en_sha256": "d1e4309f8457a33d2ce2c2018147d982e2961a985e3ff9a71b7f3eeaede0f59d"
+    },
+    "dataList[id=502102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
+      "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
+    },
+    "dataList[id=502102].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=502102].levelList[level=1].desc": {
+      "pl": "[WhenUse] Zyskuje: [Breath] (licznik +3)",
+      "kr_sha256": "322a27c0fc70e8d51993d5991b49b98cf01e9b080b4ecc4a7f86c3c208a8042b",
+      "en_sha256": "fdb64a16af3ed89ec85bc757afcabd33fc4f0ce65ab5fbeb32dc8dc0fe13e314"
+    },
+    "dataList[id=502102].levelList[level=1].name": {
+      "pl": "Picie na rozwartą gardziel",
+      "kr_sha256": "e38c43b2195d1dce7920781bc973a549a4f10f810959cbdaabccd51a511ffcce",
+      "en_sha256": "d010fe4f50888cd9e11b7a671b3a25b0f7d67a2f08c89d57d8c9ca44ee998988"
+    },
+    "dataList[id=502103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502103].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=502103].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502103].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=502103].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502103].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=502103].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Laceration] (licznik +3)",
+      "kr_sha256": "bf4d250968ea760396b427742fcb6408e72f719c64e0498da3e0cb5e8a7d8a81",
+      "en_sha256": "461bdcff5a9ab17e2e57e3f17749421e90b7d86a78548ddb8480f3d3333df093"
+    },
+    "dataList[id=502103].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc końcowa +1 za każde 3 punkty sumy mocy [Laceration] celu i mocy [Breath] na sobie (maks. 3)\n[WhenUse] Zyskuje: [Breath] 5\n[DefeatDuel] Obrażenia -80%, a obrażenia tej umiejętności nie przełamują celu",
+      "kr_sha256": "2a23d4818fd4e929b445cabb972b6ac58e04b1e4a4f702d3938a21c3ff00df37",
+      "en_sha256": "475cfc1ea575d266361ec45b328c2c23bc9a9c542f7e3560e5ffeedd6f16c8f4"
+    },
+    "dataList[id=502103].levelList[level=1].name": {
+      "pl": "Wodospad trunku",
+      "kr_sha256": "b3ffd2419886c0f106f59ad4b69ce94fdaf85c2d86e1724f3b6d2b32267357ad",
+      "en_sha256": "958847bbb98865540a31203009a18ae7939b002dd28f018a71bd412586fcce16"
+    },
+    "dataList[id=502104].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502104].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
+      "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
+    },
+    "dataList[id=502104].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502104].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=502104].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502104].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
+      "pl": "Obrażenia +1% za każdy punkt sumy mocy i licznika [Laceration] celu (maks. 20%)",
+      "kr_sha256": "4810f61f7d691c8b34bedd5348a47524bbe4032b191fcd3b87e6183fb4a19236",
+      "en_sha256": "f4d9215eff8a566afa78527a77943a0e5700d7501e47a69d4141b97cb28aeb1d"
+    },
+    "dataList[id=502104].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Ta moneta zostaje użyta ponownie 1 raz</color></mark></b></u> (1 raz na umiejętność)",
+      "kr_sha256": "d54a506af333d73c792f04542a29c9403618b0aeb8f04b18356fc42867d86862",
+      "en_sha256": "9701c6f2ff71cf0a9ade8c1702404caba23ee6e06030f1b789c896d657ffdc2a"
+    },
+    "dataList[id=502104].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc końcowa +1 za każde 3 punkty sumy mocy [Laceration] celu i mocy [Breath] na sobie (maks. 3)\n[DefeatDuel] Obrażenia -80%, a obrażenia tej umiejętności nie przełamują celu",
+      "kr_sha256": "5e33d33eb45d9429cae71356a1437928165f32b0ff366fe0904777f759a3e38d",
+      "en_sha256": "e52bca0c3bb6982a0cb8e307428e237e66ad4188c84c2dc39217152a6b1ada73"
+    },
+    "dataList[id=502104].levelList[level=1].name": {
+      "pl": "Pochwycenie",
+      "kr_sha256": "e277dc2d35904494dc650dcdf0827160d09054670ae98d53fbef398dc4a50187",
+      "en_sha256": "e057a19a6efbb233172e4ab85ad9332b7e56e73be1f4854b010f3cb704e70b49"
+    },
+    "dataList[id=502105].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "Obrażenia +1% za każdy punkt sumy mocy i licznika [Laceration] głównego celu (maks. 100%)",
+      "kr_sha256": "aa5ddf356370a777b6877270cc6b2fa3305babf27c8104f83a05966bbc74ac0b",
+      "en_sha256": "754aae7223f7903ed24c45de93d22eca597ab93243bed6d7a69aa105da8a7d94"
+    },
+    "dataList[id=502105].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "Obrażenia +10% za każdy punkt efektu [DrunkBlood] celu (maks. 50%)",
+      "kr_sha256": "aec31e7d16d1090d965c2b618bdc6fa0264338d5efcb0199494770fdf8946651",
+      "en_sha256": "812ee1072e13ee7586cba225ccb16bc82727f22957c8cef212fd92930e237f2a"
+    },
+    "dataList[id=502105].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Obrażenia od Żądzy równe ([DrunkBlood] celu x 5)% końcowych obrażeń tej monety",
+      "kr_sha256": "d578b534b96283576cefc92afcb65be99a85a0ec8938af577f273e98a115a360",
+      "en_sha256": "a6a0100cc1a2f78bac16db037e483a1f72ad3f8a7bdf92e6616c09295c16f88d"
+    },
+    "dataList[id=502105].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc końcowa +1 za każde 3 punkty sumy mocy [Laceration] celu i mocy [Breath] na sobie (maks. 4)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Jeśli główny cel ma efekt [DrunkBlood]</color></mark></b></u>, wszystkie monety tej umiejętności zmieniają się w: [SuperCoin]\n[DefeatDuel] Obrażenia -80%, a obrażenia tej umiejętności nie przełamują celu",
+      "kr_sha256": "3084198e7ad1750bf872b774a954b5db53b7b50570881e6e7b86c4cdeeb77aa6",
+      "en_sha256": "19a9b6b7dc401530b40d6213a99785d8671479502ce6fa3d2939be7a1b967d49"
+    },
+    "dataList[id=502105].levelList[level=1].name": {
+      "pl": "Ostateczne ścięcie",
+      "kr_sha256": "c82988c3568ac87e06281e1474e2d7656ffa0a4351a5dc33a91a9d748f1944a1",
+      "en_sha256": "0dddf664507f597478419242451df711ac6eaee67a2e82a0eaeb9e40385e55a8"
+    },
+    "dataList[id=502106].levelList[level=1].desc": {
+      "pl": "[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Za każdego żyjącego sojusznika poza sobą:</color></mark></b></u> moc bazowa +3 (maks. 12)\n[OnSucceedEvade] Zyskuje: [Breath] 3\n[EndBattle] Zyskuje: [Breath] (licznik +2)",
+      "kr_sha256": "11aba3c546c04969f60c173502f0e6457edb769cc754c59a26446b0329e8ce9f",
+      "en_sha256": "8755441e23abc9e673a67575ac2c3e36b5542a692e3521cd35a07a8a8abb07bb"
+    },
+    "dataList[id=502106].levelList[level=1].name": {
+      "pl": "Pijacki krok cienia",
+      "kr_sha256": "f05e739963b41a80237d2194db5032e391d28d4691a43a44c518a8c48eb737af",
+      "en_sha256": "f1a8b885d98a5a4e2f44e4faf94af2b88e6fff982eafb175a60d6c1d1766d215"
+    },
+    "dataList[id=502107].levelList[level=1].desc": {
+      "pl": "[SupportAlly]\nCelem jest sojusznik <color=#ff6000><mark color=#ff000040><b><u>Wataha Heishou - Gałąź Si</color></mark></b></u> z najniższym HP (bez celu umiejętność przepada)\n[CantChangeTarget]\n[EndSkill] Jeśli cel to sojusznik, <color=#ff6000><mark color=#ff000040><b><u>nakłada: [Vulnerable] 5</color></mark></b></u>",
+      "kr_sha256": "c1c43962b45f0cdb1dc556288076ceffbbf040876a548df980c7eca1b3564a19",
+      "en_sha256": "e3d45917b50678be413488fc5fb06be89f7a9824950c4f845c16997e96ac5514"
+    },
+    "dataList[id=502107].levelList[level=1].name": {
+      "pl": "Szykuj się na łowy na węże",
+      "kr_sha256": "cf4ba3c90ed5c40aa63ef74f4872ec051c9667caa3075f9eda4c96cd48a4215e",
+      "en_sha256": "9c3b1d001421c618ee72c2d2bcc3d2bf6abbec99ebcd7289cd543525843e6783"
+    },
+    "dataList[id=502201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 4",
+      "kr_sha256": "5aa7402f26c3d0ee14a6ed8f34541115abcff47bb62e1b8368aeb3b99f18f7ee",
+      "en_sha256": "8b1367ff62f67bd7be5e8cd4f61c8bc80eb6eaa0f84657c2a3285e3d246b0041"
+    },
+    "dataList[id=502201].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [BurstPoison], nakłada: [Burst] (licznik +2)",
+      "kr_sha256": "cb095d3cc27b2b4605443f07987556083f647c8a62534c8785f203a4a79ec566",
+      "en_sha256": "5808138b27073453a165ceacc2dda337cf5fa60dc808ce5568cb9c56a115438e"
+    },
+    "dataList[id=502201].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc końcowa +1 za każde 6 punktów sumy mocy [Breath] na sobie i mocy [Burst] celu (maks. 2)\n[WhenUse] Zyskuje: [Breath] (licznik +4)",
+      "kr_sha256": "b90348060bc9f87e88d1b97d1cc55ccdbfb8b4c9f5d4fab87795cc7b0925c13c",
+      "en_sha256": "b2fa473215e21a184144de902d60bbfdac5ed7480c3040abf1a7565fe452ddde"
+    },
+    "dataList[id=502201].levelList[level=1].name": {
+      "pl": "Wydłużające się ramię",
+      "kr_sha256": "ca4470205498a5d1b24c541d6c831560f65891aa9817104d6656b84c780c0aec",
+      "en_sha256": "3dc8273862b57c8c11796349e51739bf463c2aa6985bc97d68a4a06de1759cf1"
+    },
+    "dataList[id=502202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +3)",
+      "kr_sha256": "b5a7880a26d2a849c0af4d42f2f3bed99f365ba68bee852e0933bbd3b775faee",
+      "en_sha256": "def411e0029fc653c2c0d9ee156167cea89249559701b38167a7e48c350cfb28"
+    },
+    "dataList[id=502202].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Jeśli cel ma efekt [BurstPoison], nakłada: [Burst] 2",
+      "kr_sha256": "511366ec56ce5caf60adbf69daa866312136f162decc9690473656368723e8b7",
+      "en_sha256": "93a40d0ff0424aee4e6e9e8f6137a4828af2e52197320e307e49dc54d63a3361"
+    },
+    "dataList[id=502202].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc końcowa +1 za każde 6 punktów sumy mocy [Breath] na sobie i mocy [Burst] celu (maks. 3)\n[WhenUse] Zyskuje: [Breath] (moc 4)",
+      "kr_sha256": "91aaf7559984a77c0ad1cf1249721918351f257e28f3c430d0c4a1d339825637",
+      "en_sha256": "8fecb4283840a2f56f19ed9c31e118b3ec95cfe4e6e5551859bffa8cd1986bf2"
+    },
+    "dataList[id=502202].levelList[level=1].name": {
+      "pl": "Ramię kąsającego węża",
+      "kr_sha256": "828196614d4ab9aa197a6f64094e7f3f3f140fe4d88a7de5c7151a26819b952a",
+      "en_sha256": "b87ba6c464f95f31c0f957fe6d6a7047ceee7e317d073b5e9d53809b71ed9849"
+    },
+    "dataList[id=502203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "Obrażenia +25% za każdy punkt efektu [SnakeStance] na sobie (maks. 50%)",
+      "kr_sha256": "a4e0c819f81f0f4b13e0c416eb71f490d0de2fdf1c9bdcefa12fb9b1e217b016",
+      "en_sha256": "b50df916fec71408d4f771abb1e474f062df263eb1ad68506bee84f094544db8"
+    },
+    "dataList[id=502203].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] 8",
+      "kr_sha256": "60fba7f6ebac946df0a2d2b14979b483a487d22d083cf19b83b0fa669603b0f5",
+      "en_sha256": "272484e35708615e70d8f6f54fa38b672e11f12fc812ba0454bd08572036b805"
+    },
+    "dataList[id=502203].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Za każdy punkt efektu [SnakeStance] na sobie zużywa: [BurstPoison] 3",
+      "kr_sha256": "6be32527226c7607257371dc332eb6faacce149b5e417b928e22d7b153a39b16",
+      "en_sha256": "de8941be32a0bae30d6548d6811dc962ebca79c734d15e1cb65d771173f93055"
+    },
+    "dataList[id=502203].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [BurstPoison]",
+      "kr_sha256": "81570a429a9f0a5b932cd6a94cb705523ce3c4f6f7853b2ed48b1fd8e5b8b4de",
+      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c"
+    },
+    "dataList[id=502203].levelList[level=1].desc": {
+      "pl": "<color=#ff6000><mark color=#ff000040><b><u>Jeśli ma efekt [SnakeStance], a cel efekt [BurstPoison], staje się umiejętnością, z którą nie można podjąć starcia</color></mark></b></u>\n[WhenUse] Moc końcowa +2 za każde 6 punktów sumy mocy [Breath] na sobie i mocy [Burst] celu (maks. 10)\n[WinDuel] Nakłada: [Burst] (licznik +2). Zyskuje: [Breath] (licznik +2)",
+      "kr_sha256": "7f93dff71b098f77270b86e4d8826707143a1cbad72de42e3ef80c1fb8326e02",
+      "en_sha256": "9c3b3b742e70c3487e0cd14062dd7f5ceac1265ddeda4f6feec6773f8b3c7f30"
+    },
+    "dataList[id=502203].levelList[level=1].name": {
+      "pl": "Cieniste pchnięcie węża",
+      "kr_sha256": "68d5d1348105a8961c29191a30e0f74a25fb5f12407d5cc314644ebaa376a3dc",
+      "en_sha256": "1d65037ea51dc0bf44a75fff0c632204402f745975761a9bed552b5a8080fda1"
+    },
+    "dataList[id=502204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502204].levelList[level=1].desc": {
+      "pl": "[CanDuelGuard]\n[StartBattle] Zyskuje: [SnakeStance] 3 (1 raz na umiejętność)\n[WhenUse] Moc końcowa +1 za każde 4 punkty efektu [Burst] celu (maks. 2)",
+      "kr_sha256": "6fc960fa8cd36e49e01b855b891a7a88b2e01c3fc3b16ce1a0d563f4fe9c8749",
+      "en_sha256": "66d5a666459e59b4f26cf9e9a5d7a6d0527026f5bd18fc153dd089abe0473f34"
+    },
+    "dataList[id=502204].levelList[level=1].name": {
+      "pl": "Szukanie okazji",
+      "kr_sha256": "e9762db711e60aa920b4493b9d909ff166bbcc22c54adb52d103301542da42a9",
+      "en_sha256": "8396e411369febb9d7c69342115263605c28fd223028c204b8943ae2c7512da2"
+    },
+    "dataList[id=502205].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502205].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Burst] (licznik +2)",
+      "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc"
+    },
+    "dataList[id=502205].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Burst] 15",
+      "kr_sha256": "76d35d0284b1695885f959c04451d7a315b6f898e554a64eaba4a270071c1420",
+      "en_sha256": "1d0b379153cf3c67f5c9388eddfe39e803a926f460c5d1f202f6ef3753ddb1e0"
+    },
+    "dataList[id=502205].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502205].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [BurstPoison]",
+      "kr_sha256": "81570a429a9f0a5b932cd6a94cb705523ce3c4f6f7853b2ed48b1fd8e5b8b4de",
+      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c"
+    },
+    "dataList[id=502205].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Zużywa cały efekt [BurstPoison]",
+      "kr_sha256": "a461d24cd11187d47a60a931333337666b21c560ff863e135865d6baaeed7e9b",
+      "en_sha256": "96639f466a5f5b4ae86026563464cc1fb66b0b9a8bd344eae200ca5f7522c837"
+    },
+    "dataList[id=502205].levelList[level=1].desc": {
+      "pl": "[WhenUse] Za każde 4 punkty sumy mocy [Burst] wszystkich celów: moc końcowa +1, obrażenia +15% (maks. 5/75%)\n[DefeatDuel] Obrażenia -75%, a obrażenia tej umiejętności nie przełamują celu",
+      "kr_sha256": "9901db6fa0d1d4191192ee7ec7b8db80b101ab38fd81c6b216d4cff88ab8e6a4",
+      "en_sha256": "1ce7f728cff215fab3c069c3d9c45338609d4291d7c4048d52c6230bc677ea9e"
+    },
+    "dataList[id=502205].levelList[level=1].name": {
+      "pl": "Wymiatanie węży",
+      "kr_sha256": "b233ec9eff1550842faa12c25f6014a7dbf9f62ecd1d0c82308491d9b1011135",
+      "en_sha256": "4a0c0a1139b77fd6895d37e69ff78c4cba75c8571d5b6998169538227b750f3f"
+    },
+    "dataList[id=502301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
+      "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
+    },
+    "dataList[id=502301].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=502301].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc końcowa +1 za każde 3 punkty sumy mocy [Laceration] celu i mocy [Breath] na sobie (maks. 4)\n[WhenUse] Zyskuje: [SipOfAlcoholJin] 1",
+      "kr_sha256": "4ad223a5d4c37f6d30c517f27b1c234a202461720b95e4b2c1b62e1a71a09aa4",
+      "en_sha256": "a05c48ba2d506e47009f734ff7829b778003ca5726ea1bf3df793ad9fc8633b3"
+    },
+    "dataList[id=502301].levelList[level=1].name": {
+      "pl": "Cięcie z obrotu",
+      "kr_sha256": "609db63246a60dabc6795c4ec0bab4ceebf404b3df299e03b983b4a4b378c556",
+      "en_sha256": "d1e4309f8457a33d2ce2c2018147d982e2961a985e3ff9a71b7f3eeaede0f59d"
+    },
+    "dataList[id=502302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502302].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=502302].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502302].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=502302].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502302].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=502302].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Laceration] (licznik +3)",
+      "kr_sha256": "bf4d250968ea760396b427742fcb6408e72f719c64e0498da3e0cb5e8a7d8a81",
+      "en_sha256": "461bdcff5a9ab17e2e57e3f17749421e90b7d86a78548ddb8480f3d3333df093"
+    },
+    "dataList[id=502302].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc końcowa +1 za każde 3 punkty sumy mocy [Laceration] celu i mocy [Breath] na sobie (maks. 4)\n[WhenUse] Zyskuje: [SipOfAlcoholJin] 1\n[DefeatDuel] Obrażenia -80%, a obrażenia tej umiejętności nie przełamują celu",
+      "kr_sha256": "9335106c88020b42d9ff967741f5f8c3cc1bc9eb69aaf6cf2235d7ade1ed2df3",
+      "en_sha256": "ff74f59c3dc898390d2564ac5fe601e67ab6fb1ef4a96bfc7d87fc5cdadc881e"
+    },
+    "dataList[id=502302].levelList[level=1].name": {
+      "pl": "Wodospad trunku",
+      "kr_sha256": "b3ffd2419886c0f106f59ad4b69ce94fdaf85c2d86e1724f3b6d2b32267357ad",
+      "en_sha256": "958847bbb98865540a31203009a18ae7939b002dd28f018a71bd412586fcce16"
+    },
+    "dataList[id=502303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502303].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
+      "kr_sha256": "2ab51e9513a490afe9e5eb526f07dfe0668c107d7b49337d7c67bc28a9d14dbc",
+      "en_sha256": "7fd68e5d1d9574d86b985649601e37721ecd966124bc0584c11102ceceac4e72"
+    },
+    "dataList[id=502303].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502303].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
+      "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
+      "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=502303].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502303].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
+      "pl": "Obrażenia +1% za każdy punkt sumy mocy i licznika [Laceration] celu (maks. 40%)",
+      "kr_sha256": "40839435bcb28b91ef1c548852c1186cf55b147ebc7f41524d127f6d9d68f2c5",
+      "en_sha256": "22d45a265446e8273872d428adf1edff84008a830ea167a786e1c9b8cc1d9ef0"
+    },
+    "dataList[id=502303].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Ta moneta zostaje użyta ponownie 1 raz</color></mark></b></u> (1 raz na umiejętność)",
+      "kr_sha256": "d54a506af333d73c792f04542a29c9403618b0aeb8f04b18356fc42867d86862",
+      "en_sha256": "9701c6f2ff71cf0a9ade8c1702404caba23ee6e06030f1b789c896d657ffdc2a"
+    },
+    "dataList[id=502303].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc końcowa +1 za każde 3 punkty sumy mocy [Laceration] celu i mocy [Breath] na sobie (maks. 4)\n[WhenUse] Zyskuje: [SipOfAlcoholJin] 1\n[DefeatDuel] Obrażenia -80%, a obrażenia tej umiejętności nie przełamują celu",
+      "kr_sha256": "9335106c88020b42d9ff967741f5f8c3cc1bc9eb69aaf6cf2235d7ade1ed2df3",
+      "en_sha256": "ff74f59c3dc898390d2564ac5fe601e67ab6fb1ef4a96bfc7d87fc5cdadc881e"
+    },
+    "dataList[id=502303].levelList[level=1].name": {
+      "pl": "Pochwycenie",
+      "kr_sha256": "e277dc2d35904494dc650dcdf0827160d09054670ae98d53fbef398dc4a50187",
+      "en_sha256": "e057a19a6efbb233172e4ab85ad9332b7e56e73be1f4854b010f3cb704e70b49"
+    },
+    "dataList[id=502304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "Obrażenia +1% za każdy punkt sumy mocy i licznika [Laceration] głównego celu (maks. 100%)",
+      "kr_sha256": "aa5ddf356370a777b6877270cc6b2fa3305babf27c8104f83a05966bbc74ac0b",
+      "en_sha256": "754aae7223f7903ed24c45de93d22eca597ab93243bed6d7a69aa105da8a7d94"
+    },
+    "dataList[id=502304].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "Obrażenia +10% za każdy punkt efektu [DrunkBlood] celu (maks. 50%)",
+      "kr_sha256": "aec31e7d16d1090d965c2b618bdc6fa0264338d5efcb0199494770fdf8946651",
+      "en_sha256": "812ee1072e13ee7586cba225ccb16bc82727f22957c8cef212fd92930e237f2a"
+    },
+    "dataList[id=502304].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Obrażenia od Żądzy równe ([DrunkBlood] celu x 5)% końcowych obrażeń tej monety",
+      "kr_sha256": "d578b534b96283576cefc92afcb65be99a85a0ec8938af577f273e98a115a360",
+      "en_sha256": "a6a0100cc1a2f78bac16db037e483a1f72ad3f8a7bdf92e6616c09295c16f88d"
+    },
+    "dataList[id=502304].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc końcowa +1 za każde 3 punkty sumy mocy [Laceration] celu i mocy [Breath] na sobie (maks. 6)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Jeśli główny cel ma efekt [DrunkBlood]</color></mark></b></u>, wszystkie monety tej umiejętności zmieniają się w: [SuperCoin]\n[DefeatDuel] Obrażenia -80%, a obrażenia tej umiejętności nie przełamują celu",
+      "kr_sha256": "c38fbea97d0e24622d54945b93519b28c46b8049b7a384b8693dfa90ba4c6ffa",
+      "en_sha256": "0c4dcf3a04032adf7205d54016e48721675b1caf44966e15c3cdd800ad61a5cb"
+    },
+    "dataList[id=502304].levelList[level=1].name": {
+      "pl": "Ostateczne ścięcie",
+      "kr_sha256": "c82988c3568ac87e06281e1474e2d7656ffa0a4351a5dc33a91a9d748f1944a1",
+      "en_sha256": "0dddf664507f597478419242451df711ac6eaee67a2e82a0eaeb9e40385e55a8"
+    },
+    "dataList[id=502305].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=502305].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "Obrażenia +1% za każdy punkt sumy mocy i licznika [Laceration] głównego celu (maks. 100%)",
+      "kr_sha256": "aa5ddf356370a777b6877270cc6b2fa3305babf27c8104f83a05966bbc74ac0b",
+      "en_sha256": "754aae7223f7903ed24c45de93d22eca597ab93243bed6d7a69aa105da8a7d94"
+    },
+    "dataList[id=502305].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
+      "pl": "Obrażenia +10% za każdy punkt efektu [DrunkBlood] celu (maks. 50%)",
+      "kr_sha256": "1cb57c89857b4c8385cf5d6830f7f02dfb73ecd579ee3afd3e7032a315eff535",
+      "en_sha256": "812ee1072e13ee7586cba225ccb16bc82727f22957c8cef212fd92930e237f2a"
+    },
+    "dataList[id=502305].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [Laceration] 10",
+      "kr_sha256": "0b1883ddac7f4bbe02b7ede3915b8cbf70264f9df5fbc2e2d194bd91dd7ec0d2",
+      "en_sha256": "745d7918b5384f49799a942f4d1f5610679d97bfccc1b312137acbdf5c51fa7e"
+    },
+    "dataList[id=502305].levelList[level=1].coinlist[#0].coindescs[#4].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] Obrażenia od Żądzy równe ([DrunkBlood] celu x 10)% końcowych obrażeń tej monety",
+      "kr_sha256": "df6b3110e8363c6221db3ee86f83e477bb16f3f9edbe693aaeaf775d8b7c8883",
+      "en_sha256": "f2ef4e14a20adc52b0580d8af6660d489893f640c97d0c2d5f3f14992f5089cc"
+    },
+    "dataList[id=502305].levelList[level=1].desc": {
+      "pl": "<color=#ff6000><mark color=#ff000040><b><u>Ta umiejętność najpierw celuje w Jia Xichun</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>W turze z tą umiejętnością, po przyjęciu ciosu umiejętnością ataku zyskuje: [ResultReduction] 1 (maks. 7)</color></mark></b></u>\n[WhenUse] Jeśli ma efekt [DrunkIntoxication]: moc końcowa +1, obrażenia +30%\n[DefeatDuel] Obrażenia -80%, a obrażenia tej umiejętności nie przełamują celu\n[EndSkill] Usuwa własny efekt [DrunkIntoxication] i kończy tę turę",
+      "kr_sha256": "8e3653788ae028b19ba576aa1cdaeedbc734aa6d867a3f12487bea651c0fbc9c",
+      "en_sha256": "47418f92701180b25e701321ce2214a6fe48468df1fcb2989f234c23fcc10040"
+    },
+    "dataList[id=502305].levelList[level=1].name": {
+      "pl": "Prawda - Ostateczne ścięcie",
+      "kr_sha256": "39596bd326c9550fd89f53e3b2ca430d43578da8a70e5fa58c12986fdffdc41b",
+      "en_sha256": "da751bbaa4bdbecb8fbc8089bd6c33a46415aa5e92f33b2804e859c834835702"
+    },
+    "dataList[id=502306].levelList[level=1].desc": {
+      "pl": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>Zyskuje 1300 pkt Tarczy</color></mark></b></u> i usuwa efekt [DrunkShieldTurn]\n(Tarcza z tego efektu nie znika na koniec tury)\n[WhenUse] Zyskuje: [Breath] 6, [Breath] (licznik +6)",
+      "kr_sha256": "82038590789749a52065a462cc02585326e41979aaac46c3e31d33706f0e170c",
+      "en_sha256": "3b1e9dba3b2c27253852abec14d242133be3c5676c6dd8ff5b6d38ab4d4c6873"
+    },
+    "dataList[id=502306].levelList[level=1].name": {
+      "pl": "Pijackie oparcie",
+      "kr_sha256": "bc1f423c78dc45720e50b0d5d146925d081694e1c1fd89488197ceec346650a2",
+      "en_sha256": "c56918d0201cde15fabe18c5e65acbafd5031a3c611625dc63467282738805f9"
+    },
+    "dataList[id=502307].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada na następną turę: [SlashResistDown] 2",
+      "kr_sha256": "93d949bf239fff28af85a69e201c5e528ecdd0abeb94beb720f99794ea6aff46",
+      "en_sha256": "b5e033aab4185e216c52f33ca9b59a70a9959fb8439e5d546f7c8b4de46ea1c6"
+    },
+    "dataList[id=502307].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Obrażenia od Żądzy równe ([DrunkBlood] celu x 5)% końcowych obrażeń tej monety",
+      "kr_sha256": "d578b534b96283576cefc92afcb65be99a85a0ec8938af577f273e98a115a360",
+      "en_sha256": "a6a0100cc1a2f78bac16db037e483a1f72ad3f8a7bdf92e6616c09295c16f88d"
+    },
+    "dataList[id=502307].levelList[level=1].desc": {
+      "pl": "[DuelCounter]\n[WhenUse] Jeśli cel ma efekt [DrunkBlood]: obrażenia +50%",
+      "kr_sha256": "9af0bb47598ffe21d794c29931042eb37a6a87e7fb562cf2c27ae961ae0f5348",
+      "en_sha256": "4ab6cb74b5f5b87570adcc23dff8228000ad55dedf26b6085a682db2847a9e29"
+    },
+    "dataList[id=502307].levelList[level=1].name": {
+      "pl": "Pijacki kontratak z obrotu",
+      "kr_sha256": "e6eaa73c0b62b990b26b6184375b281fb0ebdb3aa2f19bac862395c192d794a9",
+      "en_sha256": "0635f8713d34f314ac24adf0323766631b10ad138dc58ca93cb3b5e83d273cbc"
     }
   }
 }

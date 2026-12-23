@@ -961,28 +961,24 @@
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7"
     },
     "dataList[id=98].desc": {
-      "pl": "Zdobyto z nagrody przepustki Konstrukcji Schematów Beta",
+      "pl": "Nagroda z Przepustki Budowy schematu Beta",
       "kr_sha256": "87e0ef82a477905620c6b8e1aca5e18354057844802b65f46a0b5b481e661dd0",
-      "en_sha256": "b4a120af923265a854c7dc198360479cf1600bc0f3348cf865b0a9d6c01d4ee7",
-      "origin": "ai"
+      "en_sha256": "b4a120af923265a854c7dc198360479cf1600bc0f3348cf865b0a9d6c01d4ee7"
     },
     "dataList[id=98].name": {
-      "pl": "Banner Świętowania Konstrukcji Schematów Beta",
+      "pl": "Baner Budowy schematu Beta",
       "kr_sha256": "e1b67db12274315d09cf9029b92245baa704697c90c9199bf5bec74e5619ab31",
-      "en_sha256": "52bb4649abdef5082c6675c01f3d9b8fcfc52bc9cae1cf74a4ba171d4c9ff71c",
-      "origin": "ai"
+      "en_sha256": "52bb4649abdef5082c6675c01f3d9b8fcfc52bc9cae1cf74a4ba171d4c9ff71c"
     },
     "dataList[id=99].desc": {
-      "pl": "Zdobyto z nagrody przepustki Konstrukcji Schematów Beta",
+      "pl": "Nagroda z Przepustki Budowy schematu Beta",
       "kr_sha256": "87e0ef82a477905620c6b8e1aca5e18354057844802b65f46a0b5b481e661dd0",
-      "en_sha256": "b4a120af923265a854c7dc198360479cf1600bc0f3348cf865b0a9d6c01d4ee7",
-      "origin": "ai"
+      "en_sha256": "b4a120af923265a854c7dc198360479cf1600bc0f3348cf865b0a9d6c01d4ee7"
     },
     "dataList[id=99].name": {
-      "pl": "Specjalny Banner Świętowania Konstrukcji Schematów Beta",
+      "pl": "Specjalny baner Budowy schematu Beta",
       "kr_sha256": "46933cc1e5c2fbac978ed0d1e2635a65da2c73e3906d82ba3f6a60654434d9c7",
-      "en_sha256": "157d1e4edd7f04df4e278fc455eb1c0617eb13336a1a2dbd49c7ddc4af96386d",
-      "origin": "ai"
+      "en_sha256": "157d1e4edd7f04df4e278fc455eb1c0617eb13336a1a2dbd49c7ddc4af96386d"
     },
     "dataList[id=9].desc": {
       "pl": "Do zdobycia w wydarzeniu “Hell’s Chicken”",

@@ -16,19 +16,19 @@
 
 ## Katalog E.G.O
 
-| Karta                      | Podtytuł                      |
-| -------------------------- | ----------------------------- |
-| Wbity Harpun               | Bazowe E.G.O: Ishmael         |
-| Różowe Pożądanie           | E.G.O: Ishmael                |
-| Gwiazda Płomiennego Kwiatu | E.G.O: Ishmael                |
-| Capote                     | E.G.O: Ishmael                |
-| Ślepa Obsesja              | E.G.O: Ishmael                |
-| Trzepot Skrzydeł           | E.G.O: Ishmael                |
-| Minione Dni                | E.G.O: Ishmael                |
-| Świąteczny Koszmar         | E.G.O: Ishmael                |
-| Śmiertelna Stonoga         | E.G.O: Ishmael                |
-| Elegia Fal                 | E.G.O: Ishmael                |
-| Łzy Skażonej Krwi          | Wyłączny Sprzęt E.G.O Ishmael |
+| Karta                      | Podtytuł              |
+| -------------------------- | --------------------- |
+| Wbity Harpun               | Bazowe E.G.O: Ishmael |
+| Różowe Pożądanie           | E.G.O: Ishmael        |
+| Gwiazda Płomiennego Kwiatu | E.G.O: Ishmael        |
+| Capote                     | E.G.O: Ishmael        |
+| Ślepa Obsesja              | E.G.O: Ishmael        |
+| Trzepot Skrzydeł           | E.G.O: Ishmael        |
+| Minione Dni                | E.G.O: Ishmael        |
+| Świąteczny Koszmar         | E.G.O: Ishmael        |
+| Śmiertelna Stonoga         | E.G.O: Ishmael        |
+| Elegia Fal                 | E.G.O: Ishmael        |
+| Łzy Skażonej Krwi          | E.G.O: Ishmael        |
 
 ## Karty
 
@@ -726,13 +726,13 @@ Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: liczni
 ### Łzy Skażonej Krwi
 — · Yinglong · —
 
-*Wyłączny Sprzęt E.G.O Ishmael*
+*E.G.O: Ishmael*
 
 *Kwestie bojowe tej karty:*
 
-- **Aktywacja E.G.O:** Skoro nie ma ani jednej chmury, która przyjęłaby tę skażoną krew… Grzechy, które przenikają do szpiku, czule zbiorę tymi dłońmi i wyleję tam, dokąd powinny trafić.
-- **Aktywacja E.G.O:** Skoro nie ma ani jednej chmury, która przyjęłaby tę skażoną krew…
-- **Aktywacja E.G.O:** Grzechy, które przenikają do szpiku, czule zbiorę tymi dłońmi i wyleję tam, dokąd powinny trafić.
-- **Erozja E.G.O:** Choć chętnie splamiłam to ciało,
-- **Erozja E.G.O:** tak bezkresne niebo nie daje mi choćby miejsca, by spocząć.
-- **Erozja E.G.O:** Nie pozostaje mi nic innego, jak zgarnąć wszystkie grzechy, które nie zdołają się wznieść, i spaść razem z nimi…
+- **Aktywacja E.G.O:** Nie ma ani jednej chmurki, co wchłonęłaby skażoną krew. Winę, co wrosła w serce, tą ręką ostrożnie zbiorę i wyleję tam, gdzie jej miejsce.
+- **Aktywacja E.G.O:** Nie ma ani jednej chmurki, co wchłonęłaby skażoną krew.
+- **Aktywacja E.G.O:** Winę, co wrosła w serce, tą ręką ostrożnie zbiorę i wyleję tam, gdzie jej miejsce.
+- **Erozja E.G.O:** Chętnie zbrukałam to jedno ciało,
+- **Erozja E.G.O:** lecz to tak bezkresne niebo nie da mi ani skrawka, na którym mogłabym spocząć.
+- **Erozja E.G.O:** Zgarnę więc wszystkie winy, które nie zdołają wzlecieć, i spadnę razem z nimi…
