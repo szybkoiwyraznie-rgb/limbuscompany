@@ -1,9 +1,14 @@
 # Status
 
-Stan na **2026-12-17** (E-133…E-146).
+Stan na **2026-12-23** (E-133…E-147).
 
 ## Gdzie jesteśmy
 
+- **E-147 (2026-12-23): audyt PR #6** — paczka v59 i Czytanki PL v64 odtworzone
+  z repozytorium, wydanie `pl-build-33-3958edc7` opublikowane. **Do decyzji
+  właściciela:** (1) etykiety menu z E-140 znów są długie (przekład Tłumacza
+  z `LC_PL12` nadpisał krótkie wpisy AI); (2) zatwierdzone Czytanki EN/KR
+  (25 plików) są starsze niż obecne buildery.
 - **E-146 (2026-12-17): automatyczna „reszta” w paczce przyrostowej** —
   `audit_update.py` dokłada do ZIP-a `reszta-bez-tlumacza.md`: liście fabuły
   bez przekładu Tłumacza (dziś 24 elementy / 27 adresów pokrytych tymczasowym

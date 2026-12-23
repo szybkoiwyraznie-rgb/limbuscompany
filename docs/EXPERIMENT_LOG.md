@@ -4085,8 +4085,34 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   (24 elementy, 4 911 B) na Dysku w folderze kanału — ten sam plik, wygenerowany
   z bieżącego magazynu; jutro powstanie jego odpowiednik dla nowego builda.
 
-## E-147 · 2026-12-23 · Audyt PR #6 (scalony jako `3958edc`) — w toku
+## E-147 · 2026-12-23 · Audyt PR #6 (scalony jako `3958edc`)
 
 - **Zakres:** domyślne zadanie startu sesji (`AGENTS.md`, punkt 1): kontrole na
   czystym klonie, odtworzenie paczki i Czytanek, przegląd zmian E-135…E-146.
   Bez plików z Dysku.
+- **Kontrole:** `check_repository.py` OK (11 512), `run_tests.py` 157/157,
+  `rebuild_store.py --check` bajt w bajt.
+- **Odtworzenie:** paczka v59 — `7 418 368` B, SHA-256 `5f07659e…48c1c1`,
+  `195 581 / 195 581`; Czytanki PL — `3 025 161` B, `4e4a085c…19fb0b` (v64),
+  0 różnic wobec Gita. Wydanie `pl-build-33-3958edc7` opublikowane; rozmiary
+  obu ZIP-ów zgodne z lokalnymi (bajtów nie porównano — host pobierania
+  niedostępny z piaskownicy).
+- **Plik `reszta-bez-tlumacza.md` (E-146):** próbny import z bieżącego magazynu
+  (kopia w `build/`): 24 elementy / 27 adresów, 0 ostrzeżeń.
+- **Skan paczki:** 0 niedomkniętych „ w dymkach i komentatorach (E-038/E-094),
+  0 przeciekających etykiet struktury (E-090); hangul w polach tekstowych tylko
+  w 5 polach `content` (komentarze reżyserskie z gry i `ruby`).
+- **Ustalenie 1 — regresja E-140 (otwarte):** w v59 są „Ogłoszenia wydarzeń”
+  (19 znaków) i „Komunikaty systemowe” (20), a nie „Wydarzenia” / „Systemowe”.
+  Zwrotka `LC_PL12` (pakiet z limitem 120) zgodnie z pierwszeństwem Tłumacza
+  nadpisała wpisy AI z `K26`; regresja jest od v56 (E-142) i nie została
+  zauważona. Układu w grze na tych napisach nie sprawdzono — ryzyko wynika
+  z długości (zrzut E-140). Przekładu Tłumacza nie zmieniono; poprawiono tylko
+  `wiedza/uwagi_tlumacza.json` (pole „obecnie” było nieprawdziwe).
+- **Ustalenie 2 — nieaktualne Czytanki EN/KR (otwarte):** pełny
+  `build_czytanki.py` zmienia 25 zatwierdzonych plików (`fabula_EN` 1,
+  `plik_ID_EN` 12, `plik_ID_KR` 12; +1 318 / −1 772 wierszy). Ostatni commit
+  tych katalogów to #4, więc brakuje im m.in. układu tagów z E-131.
+  `release.yml` sprawdza tylko PL, a wydanie zawiera tylko PL.
+- **Drobne:** E-143 twierdzi, że paczka pomija `id=-1` — nie pomija (E-145
+  wypełnił te wiersze i weszły do paczki).
