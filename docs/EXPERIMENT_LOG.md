@@ -4084,3 +4084,9 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie dla Tłumacza już teraz:** `reszta-bez-tlumacza_2026-12-17.md`
   (24 elementy, 4 911 B) na Dysku w folderze kanału — ten sam plik, wygenerowany
   z bieżącego magazynu; jutro powstanie jego odpowiednik dla nowego builda.
+
+## E-147 · 2026-12-23 · Audyt PR #6 (scalony jako `3958edc`) — w toku
+
+- **Zakres:** domyślne zadanie startu sesji (`AGENTS.md`, punkt 1): kontrole na
+  czystym klonie, odtworzenie paczki i Czytanek, przegląd zmian E-135…E-146.
+  Bez plików z Dysku.
