@@ -2999,39 +2999,22 @@ TETH
 **Wpis 1**
 
 Ta bryła mięsa… zrobiła się o wiele bardziej otyła niż kiedyś.
-
 Mimo to unosiła górną część ciała… jakby miała zaraz coś zmiażdżyć z góry…
-
 Paszcza, sterczącą niczym głowa, jeszcze się powiększyła… Wyglądało, jakby całe ciało rozdarło się wzdłuż i stało się ustami…
-
 Z zewnątrz wciąż składała się z odrażającego mięsa jak zgniły owoc…
-
 Ach… w tej paszczy tak samo jest ręka, tylko…
-
 Nerwy i mięśnie poskręcały się w jedną rękę. Inaczej niż kiedyś, gdy dwie ręce były splecione.
-
 Dłoń na końcu tej ręki próbowała chwycić… wszystko, co widziała…
-
 Błyszczącymi oczami nieustannie szukając… czegoś, czym mogłaby się wypełnić…
-
 Ciągle… tą toporną dłonią, która nawet nie umie porządnie chwytać.
-
 A kiedy wyglądało na to, że nie da rady porządnie chwycić… zmieniała dłoń w szpikulec… i nas przebijała…
-
 Znaczy… no…
-
 Ach…  Przepraszam… niedobrze mi się zrobiło, dopiszę później…
-
 → Hę? Co jest. Czemu poszedł w połowie pisania?
-
 → Chyba przypomniał sobie koleżankę ze szkoły~
-
 → Takie coś nazywać koleżanką…
-
 → Chyba prawie wszystko już napisałeś? Myślę, że możesz skończyć, Sinclair.
-
 → Tak, myślę, że taki zapis wystarczy.
-
 → …Dziękuję.
 
 **Części (anatomia):**
@@ -3095,27 +3078,16 @@ TETH
 **Wpis 1**
 
 Ludzkie dłonie i ręce to coś więcej niż zwykłe części ciała: to niezbędne narzędzia tworzenia.
-
 Drobne wyroby rękodzielnicze, proste mechanizmy, a nawet skomplikowana broń z Warsztatów.
-
 Dzięki najlepszemu narzędziu, w jakie byli wyposażeni od urodzenia, ludzie rozwijali się bez końca.
-
 Dlatego Pycha w drugiej postaci ma dłonie i ręce, którymi może swobodnie poruszać.
-
 To, że nadal porusza się, tocząc koła, jest zapewne okruchem wygody, do której dążono dzięki dwóm wolnym rękom.
-
 Ale Pycha, tak jak ludzie, nie będzie używać najlepszego narzędzia wyłącznie do tworzenia.
-
 Wymachując rękami i drapiąc dłońmi… przyczyni się do zniszczenia czegoś.
-
 Powód jest prosty.
-
 Po prostu dlatego, że może.
-
 → Smutna to rzecz, gdy dzieło oddala się od pierwotnego zamysłu twórcy. A jeszcze smutniejsze… że tak stało się z większością dzieł. Z moją osobą włącznie…
-
 → A czemu ma być smutno? Zniszczenie to również część pięknego tworzenia.
-
 → …Wszakże i w tym jest ziarno prawdy.
 
 **Części (anatomia):**
@@ -3476,93 +3448,53 @@ TETH · T-04-16-02
 **Wpis 1**
 
 Tym razem nie jest obrzydliwy, i to dobrze~
-
 Hmm… Tylko nie wygląda trochę strasznie?
-
 Miś powinien być milutki, mięciutki i uroczy.
-
 A ten ma wszystkie szwy popękane i jest wszędzie naszpikowany gwoździami.
-
 I jeszcze ciągle podchodzi, żeby go przytulić… Kto by chciał go tulić?
-
 Co gorsza, jak raz się z nim pobawisz, rzuca się na ciebie coraz brutalniej…
-
 O? Jak tak pomyśleć, to może wystarczy nie zwracać na niego ani trochę uwagi?
-
 Olewamy to, że chce się bawić, i tylko atakujemy!
-
 No wiesz~ ta walka w stylu ‘razem do piachu’, którą Dante czasem zarządza.
-
 Niby coś mi tu nie pasuje… ale to całkiem sensowny domysł, nie?
-
 Dante, tym razem zróbmy, jak mówię. Dobra?
-
 → To nie do końca ‘razem do piachu’, ale… strategia wygląda sensownie. Spróbujmy.
-
 → Hm… Drapanie pazurami boli bardziej, niż można się było spodziewać. Lepiej będzie zmienić metodę.
-
 → Ustalono, że traktowanie go z obojętnością wręcz wywołuje gniew.
-
 → Ech… To może następnym razem wszyscy się z nim pobawimy?
 
 **Wpis 2**
 
 Zabawa ze wszystkimi naraz to chyba też nie jest rozwiązanie…
-
 Coraz brutalniej domagał się zabawy, aż w końcu przytulił nas wszystkich! I to z całej siły!
-
 Gwoździe wbite w misia wrzynały się w całe ciało…
-
 Brr! Okropne przeżycie. Najbardziej nie znoszę, jak coś mnie kłuje~
-
 Nie bawić się nie można, bawić się wszyscy też nie można… Co teraz?
-
 Przychodzi mi do głowy tylko… ta atmosfera wokół misia.
-
 Wszyscy to czuliście? No wiecie. Takie strasznie tęskne uczucie.
-
 Za każdym razem, jak się z nim bawiliśmy, ta atmosfera powoli znikała.
-
 Nie bawmy się z nim wszyscy. Ale też nie olewajmy go wszyscy!
-
 Jak się z nim pobawimy z umiarem, to może wygramy?
-
 → Choć wiedziałem dobrze, iż to Anomalia, owa tęsknota nie dawała mi spokoju.
-
 → Czyli mniej więcej… no, w każdym razie trzeba się bić, tak?
-
 → Zabawa z umiarem to strategia, ale bicia się byle jak nie toleruję!
-
 → Tylko ile dokładnie oznacza ‘z umiarem’…
 
 **Wpis 3**
 
 Kiedy nagle rzucił się, żeby mnie przytulić, pomyślałam, że znowu po mnie.
-
 Ale… nie.
-
 Przytulił mnie z całej siły, a było bardzo przyjemnie i ciepło.
-
 Nic nie bolało. No bo ostre gwoździe zrobiły się jak gąbka.
-
 Może chciał się odwdzięczyć za to, że się z nim bawiliśmy?
-
 A potem już nic nie robił, jakby był zadowolony.
-
 Jakby się wybawił do syta.
-
 To Anomalia, a poza tym musimy szybko iść dalej, więc go wykończyliśmy, ale…
-
 Nie jest mi z tym tak całkiem dobrze.
-
 …Jak teraz na to patrzę, chyba był trochę słodki.
-
 → Jak tak pani napisze, pani Faust przyjdzie zrobić pani burę…
-
 → Nie robię bury. Jedynie przestrzegam przed ryzykiem, jakie niesie postawa emocjonalna, nieuwzględniająca definicji i cech Anomalii.
-
 → Tylko ten jeden raz, Fau~ To dlatego, że ciągle mamy do czynienia z samymi obrzydlistwami~
-
 → …Przy następnym przydziale prac obserwacyjnych postaram się, by mogła pani zająć się osobnikiem budzącym mniejszy wstręt wyglądem.
 
 ##### Punkty wyboru (wydarzenia wyboru)
@@ -3922,85 +3854,49 @@ HE · F-01-16-10
 **Wpis 1**
 
 Och~ Tym razem Anomalia to chyba łowczyni z różą zamiast głowy~
-
 Jeździ na wspaniałym koniu, któremu w oczach zakwitły róże, i była niesamowicie szybka.
-
 Przy pierwszym spotkaniu nagle zarzuciła pętlę, aż się przestraszyłem, wyobraża pan sobie?
-
 Pani Łowczyni ciągle przyciągała mnie, związanego pętlą, i coraz bardziej oddalałem się od towarzyszy, co było kłopotliwe.
-
 Gdyby Ryōshū nie przecięła pętli, mogło się to źle skończyć.
-
 Prawdę mówiąc, wśród powrozów u nas w domu są i takie, których nie przetnie żaden miecz.
-
 Martwiłem się więc, co zrobić, jeśli się nie da jej przeciąć, ale pętla pani Łowczyni chyba łatwo się przecina, i całe szczęście~
-
 → …Wiązała chyba wszystkich po kolei… Czemu tylko na mnie ciągle smagała pętlą jak batem?
-
 → Wygląda na to, że w pierwszej kolejności oplata osoby wrażliwe psychicznie. Pewnie właśnie dlatego pan Sinclair ciągle obrywał pętlą jak batem.
-
 → Ach~ No tak, Sinclair ma przecież wrażliwość delikatną jak cukrowa rzeźba.
-
 → Dziękuję… za komplement…
-
 → W. Z. C.
 
 **Wpis 2**
 
 Mam wrażenie, że pani Łowczyni jest tym szybsza, im więcej osób zwiąże pętlą.
-
 A przecież zwykle, kiedy przybywa tego, co trzeba ciągnąć, człowiek zwalnia.
-
 Może koń się cieszy, kiedy jest więcej związanych?
-
 A może musi gdzieś w pośpiechu odjechać, zabierając ze sobą tych, których złapała w pętlę.
-
 Hmm, tylko dlaczego tak się spieszy?
-
 Skoro wyrusza w drogę powrotną, lepiej wracać bez pośpiechu, doświadczywszy wielu rzeczy.
-
 Bo kto pędzi na oślep, ten wiele traci.
-
 → No. W drodze powrotnej zawsze się człowiek spieszy, nie?
-
 → Pierwszy raz od dawna mówisz z sensem. Im szybciej się wraca, tym lepiej.
-
 → Skoro już o tym mowa, czemu pan Heathcliff tak bardzo spieszył się z powrotem?
-
 → Eee… No właśnie. Nie było chyba nic pilnego, prawda? W końcu nadawcy listu i tak w rezydencji nie znaleźliśmy.
-
 → Ej… (Został ślad po czymś napisanym ostro i zajadle, a potem wymazanym)
-
 → Lepiej chyba zostawić ten temat.
 
 **Wpis 3**
 
 Wygląda na to, że pani Łowczyni jest strasznie zawzięta.
-
 Próbowaliśmy kilka razy, ale uniknąć pętli się nie dało.
-
 Pętla leciała raz za razem, a za każdym razem trafiała celniej.
-
 Pod koniec nawet rzucała po dwie pętle naraz i trafiała nas wszystkich, wyobraża pan sobie?
-
 Ach, ale może przez to, że tak bardzo skupiała się na rzucaniu pętli, kiepsko unikała naszych ataków.
-
 Skoro już o tym mowa, kiedy złapała nas pętlą, wcale z nami nie uciekała.
-
 Może to nie nas miała schwytać?
-
 W takim razie pani Łowczyni chciała może szybko nas zmęczyć, a potem stąd uciec.
-
 Jeśli tak, to co właściwie chciała złapać tą pętlą najeżoną kolcami?
-
 Gdybyśmy kiedyś znów się spotkali, chętnie bym ją zapytał.
-
 → Biorąc pod uwagę spotkanie w Lochach Lustra, najprawdopodobniej goni jabłko.
-
 → Czyli było coś, czego rozpaczliwie szukała. U nas w domu też jest wielu takich, więc chyba trochę to rozumiem~
-
 → Ach… Skoro już o tym mowa, pańska siostra mówiła… że w rodzinie też są tacy, którzy pana szukają, prawda?
-
 → Pewnie są w rodzinie i tacy, którzy bardzo za mną tęsknią. Hi, hi. Miło mi.
 
 ##### Punkty wyboru (wydarzenia wyboru)
@@ -4458,57 +4354,35 @@ WAW · F-04-16-04-TE
 **Wpis 1**
 
 - Porównując obiekt z podrzędnymi osobnikami wcześniej obserwowanej Anomalii, nie stwierdzono istotnych różnic.
-
 - Wygląd tych osobników różni się w zależności od tego, kto stał się ich nosicielem, lecz łączy je to, że całe ciało oplatają im ciernie, a na głowie kwitnie kwiat.
-
 - Ustalono, że skażone osobniki tracą jasność rozumu i nieustannie łakną krwi.
-
 - Nie tracą jednak rozumu całkowicie; ocenia się, że prosta komunikacja jest możliwa.
-
 - U ludzi zaobserwowano stan zbliżony do wygłodniałego Krwiopijcy; przypuszcza się, że w porównaniu z Krwiopijcami są relatywnie mniej zdolni do zachowania rozumu (z uwagi na brak próby porównawczej może to nie odpowiadać prawdzie).
-
 - W przypadku Krwiopijców również osobniki nieskażone przejawiają łaknienie krwi; przypuszcza się, że długotrwały głód zaburza racjonalny osąd.
-
 - W związku z tym różnica między wygłodniałym Krwiopijcą a Krwiopijcą skażonym przez róże wymaga pogłębionej obserwacji i badań.
-
 - Po dalszych obserwacjach uzupełnię opis.
 
 **Wpis 2**
 
 - Pozostali Grzesznicy spodziewali się, że osobnik będzie atakował różami lub pnączami.
-
 - W rzeczywistości jednak potwierdzono, że każdy nosiciel zachowuje sposób walki sprzed skażenia.
-
 - Osobnik walczący wielkim mieczem używał wielkiego miecza, osobnik, którego bronią był parasol, używał parasola.
-
 - Siła bojowa nie wydaje się znacząco różnić od tej sprzed skażenia.
-
 - Co osobliwe, wszystkie skażone osobniki spowija podejrzana świetlista aura; zaobserwowano też zjawisko pochłaniania części krwi traconej przez Grzeszników w walce.
-
 - Przypuszcza się, że pochłonięta krew nie tylko służy osobnikowi do regeneracji, lecz częściowo jest też komuś przekazywana.
-
 - Po dalszych obserwacjach uzupełnię opis.
-
 → Wygląda na to, że znikająca krew najpewniej trafia do Anomalii.
 
 **Wpis 3**
 
 - Zestawiając zaobserwowane dotąd cechy, przypuszcza się, że osobnik wykazuje największe podobieństwo do Bukłaka Krwi.
-
 - Jest wysoce prawdopodobne, że pochłonięta krew wraca do Anomalii, która jest przyczyną skażenia.
-
 - Grzesznik nr 11 zapytał, co by się stało, gdyby skażony Krwiopijca stworzył krewniaka albo Bukłak Krwi.
-
 - Ponieważ jednak po skażeniu osobniki nie podejmowały prób tworzenia takich podrzędnych osobników, ocenia się, że nie da się wyciągnąć żadnych wniosków.
-
 - Badanie osobników, które ustały w działaniu, pozwoliło zaobserwować, że wciąż kwitną na nich małe róże.
-
 - Róże te zdają się utrzymywać przy życiu dzięki krwi pozostałej w zwłokach; jest wysoce prawdopodobne, że uschną, gdy ta się wyczerpie.
-
 - Nie wydaje się, by dało się ustalić coś więcej, więc na tym kończę dziennik obserwacji.
-
 → Róże to także rodzaj Anomalii, więc niekoniecznie podlegają prawom natury.
-
 → Jeśli uda się uzyskać próbkę w tej kwestii, wprowadzę poprawkę.
 
 **Części (anatomia):**
@@ -5831,23 +5705,14 @@ TETH
 **Wpis 1**
 
 …Ha, już myślałem, że po wszystkim, a tu wyskakuje jeszcze silniejszy.
-
 Ten gnój… urósł, jakby przeszedł augmentacje.
-
 Teraz zamiast wbijać dziób, wpycha łapy, które zmieniły mu się w rogi.
-
 Jak oberwiesz, wkurza tak samo jak wcześniej, ale czerwona ciecz zrobiła się jak lawa, więc jest o wiele trudniej.
-
 Coś chyba wstrzykuje też w ziemię, bo buchały płomienie; już rozumiem, czemu w Zaułkach mówili, że jak już masz zdechnąć, to byle nie w ogniu.
-
 Ciągle zastawia drogę wielkimi łapskami i ogniem, gapi się przekrwionymi ślepiami, a potem zieje ogniem z łba…
-
 Nie wiem, czemu to on się tak gorączkuje.
-
 To ja tu jestem tym, kto się niecierpliwi… kto nie wie, co robić… kogo zaraz rozsadzi.
-
 Nie mam nawet czasu na takie notatki…
-
 Mam coś do zrobienia, natychmiast. Teraz, tuż przede mną…(Dalej chyba coś było napisane, ale spłonęło i nie da się tego odczytać.)
 
 **Części (anatomia):**

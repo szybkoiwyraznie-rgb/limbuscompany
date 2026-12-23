@@ -2687,39 +2687,33 @@ ZAYIN
 **Wpis 1**
 
 Zdaje się, że wszyscy zapomnieli o dzienniku obserwacji owej istoty… przeto ja rozpocznę nagranie.
-
-Mimo dziwacznie powykręcanej postaci panna Mayors mówiła, zachowawszy rozum.  
-Podąża za tym, czym pragnie się stać, więc rzec można, że to rzecz naturalna… wszakże panna Mayors nie postradała rozumu.  
-Dlatego bez końca próbuje nas przekonać.  
+Mimo dziwacznie powykręcanej postaci panna Mayors mówiła, zachowawszy rozum.
+Podąża za tym, czym pragnie się stać, więc rzec można, że to rzecz naturalna… wszakże panna Mayors nie postradała rozumu.
+Dlatego bez końca próbuje nas przekonać.
 Używając słów panny Amiyi, panna Mayors zdaje się uważać tę walkę za taką, której można uniknąć.
-
-Seaborny można uznać za życie, które z natury żyje dla innych i poświęca się trwaniu i rozwojowi wspólnoty.  
-W pewnym sensie… można by rzec, że to piękno doprawdy bez skazy.  
-Atoli takie zrozumienie możliwe jest zapewne tylko dlatego, że panna Mayors wiele nam wyjaśniła.  
-Gdybyśmy jedynie się na nie natknęli… z pewnością lękałbym się nieznanego życia, napływającego niczym fale.  
-Rzecz jasna, to mój punkt widzenia.  
-Ktoś inny mógłby żywić ciekawość, a jeszcze ktoś inny nabożny podziw, czyż nie?  
-Patrząc na to nieprzebrane życie, przypominam sobie nagle słowa przyjaciela, że technika jest tym, czym się ją uczyni.  
+Seaborny można uznać za życie, które z natury żyje dla innych i poświęca się trwaniu i rozwojowi wspólnoty.
+W pewnym sensie… można by rzec, że to piękno doprawdy bez skazy.
+Atoli takie zrozumienie możliwe jest zapewne tylko dlatego, że panna Mayors wiele nam wyjaśniła.
+Gdybyśmy jedynie się na nie natknęli… z pewnością lękałbym się nieznanego życia, napływającego niczym fale.
+Rzecz jasna, to mój punkt widzenia.
+Ktoś inny mógłby żywić ciekawość, a jeszcze ktoś inny nabożny podziw, czyż nie?
+Patrząc na to nieprzebrane życie, przypominam sobie nagle słowa przyjaciela, że technika jest tym, czym się ją uczyni.
 Kto mieszka w Mieście, ten wie, że i życie, i ekosystemy stały się częścią techniki.
-
-(Szum rozbijających się fal)  
-Mówią, że wolno zgłębić człowieka i orzec, iż natura jego jest dobra.  
-Mówią, że wolno zgłębić człowieka i orzec, iż natura jego jest zła.  
-Mówią, że wolno orzec, iż natura tego, co nie jest człowiekiem, jest dobra.  
-Lecz czy wolno także, uznawszy naturę tego, co nie jest człowiekiem, za dobrą, doszczepić ją człowiekowi?  
+(Szum rozbijających się fal)
+Mówią, że wolno zgłębić człowieka i orzec, iż natura jego jest dobra.
+Mówią, że wolno zgłębić człowieka i orzec, iż natura jego jest zła.
+Mówią, że wolno orzec, iż natura tego, co nie jest człowiekiem, jest dobra.
+Lecz czy wolno także, uznawszy naturę tego, co nie jest człowiekiem, za dobrą, doszczepić ją człowiekowi?
 …Zdaje się, że to pytanie, na które trudno odpowiedzieć.
-
-Gdzie jesteśmy, wciąż nie wiem.  
-Czy na dalekich Peryferiach, czy po drugiej stronie lustra, czy może w labiryncie snu.  
+Gdzie jesteśmy, wciąż nie wiem.
+Czy na dalekich Peryferiach, czy po drugiej stronie lustra, czy może w labiryncie snu.
 Zbyt mało jest okruchów wskazówek, by zgadywać.
-
-Pewne jest tylko… że to miejsce, Terra, różni się od Miasta.  
-Pojąć odmienność rzecz trudna i żmudna…  
-przeto trzeba uznać, że Terry jeszcze nie pojęliśmy.  
-Z panną Mayors zapewne rzecz ma się tak samo.  
+Pewne jest tylko… że to miejsce, Terra, różni się od Miasta.
+Pojąć odmienność rzecz trudna i żmudna…
+przeto trzeba uznać, że Terry jeszcze nie pojęliśmy.
+Z panną Mayors zapewne rzecz ma się tak samo.
 I jej brakuje zapewne okruchów, by pojąć Miasto.
-
-Nie trzeba zatem od razu szukać odpowiedzi na zawiłe pytanie.  
+Nie trzeba zatem od razu szukać odpowiedzi na zawiłe pytanie.
 Do Miasta wystarczy, że powrócimy my, którzy je rozumiemy.
 
 ##### Punkty wyboru (wydarzenia wyboru)

@@ -437,7 +437,9 @@ własną kartę „Nazwa (wariant N)”, tak też w liniach fal:
   obserwacji** (`AbnormalityGuides*`): wiersz `codeName · nazwa` (np.
   `F-04-03-04 · Jabłko Hebanowej Królowej`) i wpisy `storyList` po kolei
   („Wpis 1”, „Wpis 2”, … w kolejności poziomów — w grze odblokowywane po
-  kolejnych walkach), na końcu poszlaka `clue`; pole `clue` ma w danych gry
+  kolejnych walkach), na końcu poszlaka `clue`; **każdy wiersz wpisu w nowej
+  linii przez jedno `\n`** — bez wolnych wierszy i bez twardych złamań, nawet
+  gdy tekst gry dzieli zdania pustą linią (E-141, tak jak w fabule); pole `clue` ma w danych gry
   zwykle samą etykietę „Poszlaka” (realnych poszlak są 3) — taka etykieta się
   nie renderuje; klasa nieznana w grze (`??-??-??-??`, bez cyfr) i nazwa-zaślepka
   (`???`) są pomijane w tym wierszu (karta nad dziennikiem niesie nazwę

@@ -3854,3 +3854,34 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Ograniczenia:** szerokość zmierzona ze zrzutu (12 znaków to oszacowanie
   z koreańskiego oryginału 6 znaków); innych wąskich slotów nie zgłoszono,
   więc nie zmieniamy ich limitów.
+
+## E-141 · 2026-12-17 · Dziennik obserwacji bez wolnych wierszy w Czytankach — v62
+
+- **Rodzaj dowodu:** zrzut wpisu z Czytanki (właściciel: „Opisy z Dzienników
+  Anomalii dodawane do pliku deployment mają niepotrzebnie po dwa entery
+  (\n\n) po każdej linijce”) + dane `AbnormalityGuides*` (te same przewodniki
+  używają **wymiennie** pojedynczego `\n` i pustej linii `\n\n` między
+  zdaniami, np. `F-01-11-12 · Wróżkowy Dżentelmen`) + testy syntetyczne
+  (155/155).
+- **Przyczyna:** dziennik szedł przez `_narration` (renderer wydarzeń:
+  akapity + twarde złamanie `"  \n"`). Gdy tekst gry ma `\n\n` między
+  zdaniami, wychodził wolny wiersz po każdej linijce opisu — inaczej niż
+  w fabule, gdzie wiersze łączy zwykłe `\n` (E-099).
+- **Reguła:** nowa funkcja `_diary` (tylko dzienniki obserwacji): każdy wiersz
+  w nowej linii przez **jedno `\n`**, bez wolnych wierszy i bez twardych
+  złamań; puste linie z danych gry są pomijane, tekst wiersza przycinany.
+  Wydarzenia (`_narration`) bez zmian.
+- **Wynik:** seria `deployment` — **178 wpisów w 32 plikach**: 0 wolnych
+  wierszy w opisach (było 135 wpisów z pustą linią w środku), 0 twardych
+  złamań; `deployment_PL` `4 564 161` → `4 557 241` B (−6 920 B). Pozostałe
+  5 serii (poza spisem META) bajt w bajt bez zmian.
+- **Wydanie:** `dist/LCB_Czytanki_PL_2026-12-17_v62.zip` — 112 plików MD,
+  `3 140 047` B, SHA-256 `b93f87dd…8740` (v61: `3 140 179` B, `b88663ec…30f3`);
+  wgrany na Dysk właściciela obok v61.
+- **Testy:** `tests/test_build_deployments_cards.py` — wpis syntetyczny ma
+  teraz `\n\n` w danych gry, a test wymaga `\n` w Czytance i braku `"  \n"`
+  → `run_tests.py` **155/155**.
+- **Dokumentacja:** `docs/CZYTANKI.md` (rozdział deploymentów: wiersze bez
+  wolnych wierszy), `docs/STATUS.md` (v62), `README.md` (v62).
+- **Ograniczenia:** patch do gry bez zmian (v55) — to wyłącznie rending
+  Czytanek; jednorazowe listy poza zakresem tej poprawki.

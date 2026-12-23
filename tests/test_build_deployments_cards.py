@@ -39,7 +39,7 @@ class DeploymentCardTests(unittest.TestCase):
             # dzienniki obserwacji Anomalii
             "AbnormalityGuides.json": _doc([
                 {"id": 8001, "codeName": "F-04-03-04", "name": "Synthetic Apple", "clue": "Clue",
-                 "storyList": [{"level": 0, "story": "Synthetic first entry\nsecond line"}]},
+                 "storyList": [{"level": 0, "story": "Synthetic first entry\n\nsecond line"}]},
                 {"id": 8002, "codeName": "T-01-02", "name": "Synthetic Calendar", "clue": "Synthetic hint",
                  "storyList": [{"level": 1, "story": "Synthetic later entry"},
                                {"level": 0, "story": "Synthetic earlier entry"}]},
@@ -106,7 +106,11 @@ class DeploymentCardTests(unittest.TestCase):
         text = "\n".join(out)
         self.assertIn("##### Observation diary", text)
         self.assertIn("**Entry 1**", text)
-        self.assertIn("Synthetic first entry  \nsecond line", text)  # akapit zachowany
+        # wiersze opisu: jedno \n na wiersz, bez wolnego wiersza i bez twardego
+        # złamania — pusta linia z danych gry nie tworzy akapitu (E-141)
+        self.assertIn("Synthetic first entry\nsecond line", text)
+        self.assertNotIn("Synthetic first entry\n\nsecond line", text)
+        self.assertNotIn("  \n", text)
         self.assertNotIn("Clue", text)  # etykieta-pułapka z danych gry nie renderuje się
 
         out = []

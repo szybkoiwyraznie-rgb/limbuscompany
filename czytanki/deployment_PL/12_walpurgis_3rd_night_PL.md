@@ -30,85 +30,49 @@ ZAYIN · F-04-83
 **Wpis 1**
 
 Odnotowuję informacje uzyskane podczas spotkania z obiektem.
-
 Z uwagi na szczególny charakter Nocy Walpurgii oraz wyniki przeglądu dokumentacji z tamtego okresu niniejszy zapis w możliwie największym stopniu odzwierciedli ówczesne informacje o Anomalii.
-
 Według informacji zaczerpniętych z dokumentów z czasów dawnej L Corp. można przypuszczać, że są to Anomalie zwane wróżkami.
-
 Ustalono, że mają korpus w odcieniach zieleni i dwie pary skrzydeł, a także potrafią latać.
-
 Uznaję, że ich wygląd częściowo pokrywa się z wyglądem wróżek z przekazów ustnych w wielu opowieściach.
-
 Śledząc ciąg zapisów, można przypuszczać, że obiekt przetrzymywano w centrali dawnej L Corp., a następnie wskutek pewnego zdarzenia został umieszczony wraz z innymi w powstałej Bibliotece.
-
 Z ustaleń wynika, że natrafiliśmy na sam środek walki toczonej w ramach procedury całkowitego otwarcia pewnej części tej Biblioteki…
-
 proces ten, jak sądzę, wymaga obezwładnienia wielu ‘wróżek’ mniejszych rozmiarów oraz jednej ‘wróżki’ olbrzymiej.
-
 Z zapisów wynika, że olbrzymią wróżkę nazywano ‘Królową Wróżek’.
-
 Wygląda na to, że wymieniłam wszystkie informacje, jakie można było od razu uzyskać.
-
 Na tym kończę raport.
-
 → Więc tak wyglądają wróżki… Te, o których słyszałem, były przynajmniej piękne, dobre…
-
 → Proszę sobie przypomnieć, jak wyglądały istoty z ‘wróżką’ w nazwie, które spotkaliśmy w lochach i na kolei.
-
 → Uuu…
-
 → No właśnie. Jak się zastanowić, wszystkie miały kolor rozgniecionej trawy, nie?
-
 → I skrzydła… też miały.
 
 **Wpis 2**
 
 Odnotowuję informacje uzyskane w walce z obiektem.
-
 Opiszę cechy obiektu w walce.
-
 Obiekt nieustannie domagał się dostaw białka. Często powtarzał, by dać mu niezepsutego, świeżego mięsa.
-
 Rzecz jasna… nie przygotowaliśmy żadnego mięsa, więc nie mogliśmy go dostarczyć.
-
 Przez chwilę padła półżartem propozycja, by odciąć część ciała któregoś z Grzeszników i ją dostarczyć, lecz z powodu sprzeciwu wielu osób, z Kierownikiem włącznie, nie wcielono jej w życie.
-
 W trakcie zwykłej walki udało się ustalić, że obiekt pożera małą wróżkę, gdy ta znajdzie się w stanie agonalnym.
-
 Po pożarciu zdawał się odzyskiwać pewną ilość sił, nadal jednak domagał się świeżego mięsa.
-
 …Gdy walka nieco się przeciągnęła i obiekt pożarł wszystkie małe wróżki, pojawił się poważny problem.
-
 Nie znajdując sposobu na zaspokojenie głodu, obiekt zaczął szaleć; zaobserwowano, że te same ataki miały siłę niszczącą zupełnie innego rzędu.
-
 Ponieważ nie zdołaliśmy podnieść się po tych stratach i musieliśmy się wycofać, w kolejnych walkach należy chyba rozważyć sposoby skrócenia czasu walki.
-
 Na tym kończę raport.
-
 → Nie, przecież ten gnój… jak już ledwo zipał, to siekał i żarł wszystko, co koło niego latało, nie? Da się w ogóle powstrzymać takie szaleństwo?
-
 → …Ale przecież nie można ich nie wykańczać, prawda?
-
 → Hm! Moim zdaniem owa wróżka po gwałtownym posiłku wydawała się nader osłabiona!
-
 → To… coś jak senność po jedzeniu?
 
 **Wpis 3**
 
 Odnotowuję dodatkowo uzyskane informacje.
-
 Stosując metodę ustaloną przez Grzeszników, mogliśmy prowadzić walkę nieco skuteczniej, stwierdziliśmy jednak, że istnieją dodatkowe sposoby ataku i wzorce zachowania.
-
 Na podstawie wcześniejszych ustaleń wykorzystaliśmy w strategii fakt, że jeśli nie atakuje się małych wróżek, nie dochodzi do pożerania pobratymców…
-
 lecz gdy stosowaliśmy tę strategię uporczywie, można było zaobserwować jeszcze gwałtowniejszy szał, jakby obiekt nie mógł już dłużej znieść głodu.
-
 Ponadto, być może istniało osobne skupisko wróżek…
-
 stwierdziliśmy też, że mogą pojawić się kolejne, wcześniej niezauważone osobniki małych wróżek.
-
 Nie udało się ustalić, czy przybywa ich na stałe, ponieważ jednak w poprzedniej walce ustaliliśmy, że im dłużej trwa walka, tym większe ponosimy straty, sądzę, że należy atakować w sposób bardziej wyrachowany.
-
 Na tym kończę raport.
 
 **Części (anatomia):**

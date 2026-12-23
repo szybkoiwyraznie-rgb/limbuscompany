@@ -36,23 +36,14 @@ LU-14-37
 **Wpis 1**
 
 - Sytuacja jest stosunkowo spokojna, a w otoczeniu panuje hałas, dlatego dziennik obserwacji sporządzę odręcznie.
-
 - Potwierdzono, że tuż po wystąpieniu błysku zachodzą zmiany w określonych osobnikach lub przestrzeni.
-
 - Błyskowi zawsze towarzyszy głośny hałas. Składa się on z dźwięków, które można usłyszeć przy urządzeniach fotograficznych, takich jak odgłos przewijania kliszy czy ładowania lampy błyskowej.
-
 - Obiekty, w których zaszła zmiana, mają wspólną cechę: fragment, w którym pocięte druki, takie jak gazety czy czasopisma, zostały krzywo ze sobą sklejone. U ludzi fragment ten obejmuje zazwyczaj ‘twarz’.
-
 - U większości zmienionych osobników napotkanych po pewnym momencie stwierdzono związek z Dystryktem 19, a po ustaniu zmian wywołanych Zniekształceniem powrócili oni do postaci pracowników zespołu mocującego Działu Gwoździ N Corp.
-
 - Zjawisko nie przyzywa odrębnych osobników ani nie tworzy złudzeń, lecz zdaje się nakładać określony wygląd na już istniejących osobników.
-
 - Po nałożeniu wyglądu zdolności bojowe zdają się rosnąć, lecz wyraźna przyczyna nie jest znana.
-
 - Według wyjaśnień Zespołu Dedukcji Terenowej LCD jest wysoce prawdopodobne, że jest to Zniekształcenie miejsca.
-
 - Dlatego samo obezwładnienie zmienionych osobników nie rozwiąże sprawy.
-
 - Na obecnym etapie nie można uzyskać dalszych informacji, więc na tym kończę dziennik obserwacji.
 
 **Części (anatomia):**
@@ -131,23 +122,14 @@ LU-14-37
 **Wpis 1**
 
 - Sytuacja jest stosunkowo spokojna, a w otoczeniu panuje hałas, dlatego dziennik obserwacji sporządzę odręcznie.
-
 - Potwierdzono, że tuż po wystąpieniu błysku zachodzą zmiany w określonych osobnikach lub przestrzeni.
-
 - Błyskowi zawsze towarzyszy głośny hałas. Składa się on z dźwięków, które można usłyszeć przy urządzeniach fotograficznych, takich jak odgłos przewijania kliszy czy ładowania lampy błyskowej.
-
 - Obiekty, w których zaszła zmiana, mają wspólną cechę: fragment, w którym pocięte druki, takie jak gazety czy czasopisma, zostały krzywo ze sobą sklejone. U ludzi fragment ten obejmuje zazwyczaj ‘twarz’.
-
 - U większości zmienionych osobników napotkanych po pewnym momencie stwierdzono związek z Dystryktem 19, a po ustaniu zmian wywołanych Zniekształceniem powrócili oni do postaci pracowników zespołu mocującego Działu Gwoździ N Corp.
-
 - Zjawisko nie przyzywa odrębnych osobników ani nie tworzy złudzeń, lecz zdaje się nakładać określony wygląd na już istniejących osobników.
-
 - Po nałożeniu wyglądu zdolności bojowe zdają się rosnąć, lecz wyraźna przyczyna nie jest znana.
-
 - Według wyjaśnień Zespołu Dedukcji Terenowej LCD jest wysoce prawdopodobne, że jest to Zniekształcenie miejsca.
-
 - Dlatego samo obezwładnienie zmienionych osobników nie rozwiąże sprawy.
-
 - Na obecnym etapie nie można uzyskać dalszych informacji, więc na tym kończę dziennik obserwacji.
 
 **Części (anatomia):**
@@ -384,23 +366,14 @@ ZAYIN · LU-14-37
 **Wpis 1**
 
 - Sytuacja jest stosunkowo spokojna, a w otoczeniu panuje hałas, dlatego dziennik obserwacji sporządzę odręcznie.
-
 - Potwierdzono, że tuż po wystąpieniu błysku zachodzą zmiany w określonych osobnikach lub przestrzeni.
-
 - Błyskowi zawsze towarzyszy głośny hałas. Składa się on z dźwięków, które można usłyszeć przy urządzeniach fotograficznych, takich jak odgłos przewijania kliszy czy ładowania lampy błyskowej.
-
 - Obiekty, w których zaszła zmiana, mają wspólną cechę: fragment, w którym pocięte druki, takie jak gazety czy czasopisma, zostały krzywo ze sobą sklejone. U ludzi fragment ten obejmuje zazwyczaj ‘twarz’.
-
 - U większości zmienionych osobników napotkanych po pewnym momencie stwierdzono związek z Dystryktem 19, a po ustaniu zmian wywołanych Zniekształceniem powrócili oni do postaci pracowników zespołu mocującego Działu Gwoździ N Corp.
-
 - Zjawisko nie przyzywa odrębnych osobników ani nie tworzy złudzeń, lecz zdaje się nakładać określony wygląd na już istniejących osobników.
-
 - Po nałożeniu wyglądu zdolności bojowe zdają się rosnąć, lecz wyraźna przyczyna nie jest znana.
-
 - Według wyjaśnień Zespołu Dedukcji Terenowej LCD jest wysoce prawdopodobne, że jest to Zniekształcenie miejsca.
-
 - Dlatego samo obezwładnienie zmienionych osobników nie rozwiąże sprawy.
-
 - Na obecnym etapie nie można uzyskać dalszych informacji, więc na tym kończę dziennik obserwacji.
 
 **Części (anatomia):**
@@ -673,23 +646,14 @@ ZAYIN · LU-14-37
 **Wpis 1**
 
 - Sytuacja jest stosunkowo spokojna, a w otoczeniu panuje hałas, dlatego dziennik obserwacji sporządzę odręcznie.
-
 - Potwierdzono, że tuż po wystąpieniu błysku zachodzą zmiany w określonych osobnikach lub przestrzeni.
-
 - Błyskowi zawsze towarzyszy głośny hałas. Składa się on z dźwięków, które można usłyszeć przy urządzeniach fotograficznych, takich jak odgłos przewijania kliszy czy ładowania lampy błyskowej.
-
 - Obiekty, w których zaszła zmiana, mają wspólną cechę: fragment, w którym pocięte druki, takie jak gazety czy czasopisma, zostały krzywo ze sobą sklejone. U ludzi fragment ten obejmuje zazwyczaj ‘twarz’.
-
 - U większości zmienionych osobników napotkanych po pewnym momencie stwierdzono związek z Dystryktem 19, a po ustaniu zmian wywołanych Zniekształceniem powrócili oni do postaci pracowników zespołu mocującego Działu Gwoździ N Corp.
-
 - Zjawisko nie przyzywa odrębnych osobników ani nie tworzy złudzeń, lecz zdaje się nakładać określony wygląd na już istniejących osobników.
-
 - Po nałożeniu wyglądu zdolności bojowe zdają się rosnąć, lecz wyraźna przyczyna nie jest znana.
-
 - Według wyjaśnień Zespołu Dedukcji Terenowej LCD jest wysoce prawdopodobne, że jest to Zniekształcenie miejsca.
-
 - Dlatego samo obezwładnienie zmienionych osobników nie rozwiąże sprawy.
-
 - Na obecnym etapie nie można uzyskać dalszych informacji, więc na tym kończę dziennik obserwacji.
 
 **Części (anatomia):**
@@ -1511,23 +1475,14 @@ ZAYIN · LU-14-37
 **Wpis 1**
 
 - Sytuacja jest stosunkowo spokojna, a w otoczeniu panuje hałas, dlatego dziennik obserwacji sporządzę odręcznie.
-
 - Potwierdzono, że tuż po wystąpieniu błysku zachodzą zmiany w określonych osobnikach lub przestrzeni.
-
 - Błyskowi zawsze towarzyszy głośny hałas. Składa się on z dźwięków, które można usłyszeć przy urządzeniach fotograficznych, takich jak odgłos przewijania kliszy czy ładowania lampy błyskowej.
-
 - Obiekty, w których zaszła zmiana, mają wspólną cechę: fragment, w którym pocięte druki, takie jak gazety czy czasopisma, zostały krzywo ze sobą sklejone. U ludzi fragment ten obejmuje zazwyczaj ‘twarz’.
-
 - U większości zmienionych osobników napotkanych po pewnym momencie stwierdzono związek z Dystryktem 19, a po ustaniu zmian wywołanych Zniekształceniem powrócili oni do postaci pracowników zespołu mocującego Działu Gwoździ N Corp.
-
 - Zjawisko nie przyzywa odrębnych osobników ani nie tworzy złudzeń, lecz zdaje się nakładać określony wygląd na już istniejących osobników.
-
 - Po nałożeniu wyglądu zdolności bojowe zdają się rosnąć, lecz wyraźna przyczyna nie jest znana.
-
 - Według wyjaśnień Zespołu Dedukcji Terenowej LCD jest wysoce prawdopodobne, że jest to Zniekształcenie miejsca.
-
 - Dlatego samo obezwładnienie zmienionych osobników nie rozwiąże sprawy.
-
 - Na obecnym etapie nie można uzyskać dalszych informacji, więc na tym kończę dziennik obserwacji.
 
 **Części (anatomia):**

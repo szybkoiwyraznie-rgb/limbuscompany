@@ -1,6 +1,6 @@
 # Status
 
-Stan na **2026-12-17** (E-133, E-135, E-136, E-137, E-138, E-139, E-140).
+Stan na **2026-12-17** (E-133…E-141).
 
 ## Gdzie jesteśmy
 
@@ -88,6 +88,11 @@ Stan na **2026-12-17** (E-133, E-135, E-136, E-137, E-138, E-139, E-140).
   MD; wobec v58 tylko seria deploymentów: każda karta Anomalii ma pod Cechami
   wiersz **Klasa zagrożenia** (`ZAYIN`/`TETH`/`HE`/`WAW`/`ALEPH` z pola
   `classType`, 569 kart w 28 plikach) — E-137.
+- **Czytanki PL v62:** `LCB_Czytanki_PL_2026-12-17_v62.zip` — 112 plików MD,
+  `3 140 047` B, SHA-256 `b93f87dd…8740`, na Dysku obok v61; wobec v61 tylko
+  seria deploymentów: w wpisach Dziennika obserwacji **jedno `\n` na wiersz**,
+  bez wolnych wierszy (178 wpisów w 32 plikach, 0 pustych linii w opisach) —
+  E-141. Patch do gry bez zmian (v55).
 - **Czytanki PL v61:** `LCB_Czytanki_PL_2026-12-17_v61.zip` — 112 plików MD,
   `3 140 179` B, SHA-256 `b88663ec…30f3`, na Dysku obok v60; wobec v60 tylko
   seria deploymentów: **klasa zagrożenia poza tabelą**, w wierszu pod nazwą
@@ -400,7 +405,8 @@ Stan na **2026-12-17** (E-133, E-135, E-136, E-137, E-138, E-139, E-140).
      wobec v32 kwestie komentatorów bez nadmiarowego „ — E-094; wobec v31 także 1 199
      nazw i opisów przeciwników i umiejętności po polsku — E-092, 1 937
      tekstów AI z formami Tłumacza i bez przecieków etykiet — E-093) i
-     przeczytać Czytanki v61 (nowości: klasa zagrożenia w wierszu pod nazwą
+     przeczytać Czytanki v62 (nowości: dzienniki bez wolnych wierszy — E-141;
+     klasa zagrożenia w wierszu pod nazwą
      Anomalii — E-139; dzienniki obserwacji Anomalii w przekładzie
      Tłumacza z LC_PL11 — E-138; „Cechy” przeciwników i Dziennik obserwacji Anomalii w deploymentach — E-136, klasa zagrożenia Anomalii — E-137; fabuła od Intervallo V i historie wszystkich Grzeszników w przekładzie Tłumacza z LC_PL10 — E-133; deploymenty bez zaślepek „Zapowiedź: Czym jest subDesc?” / „Tekst nieużywany” — E-123; przydział w grze pod tytułem każdej Tożsamości i E.G.O — `Standard` / `Season N: …` / `Walpurgisnacht - N` — E-121, z nazwą wydarzenia zamiast „[Event]” — E-122; historie nowych Tożsamości Meursaulta i Sinclaira — mówcy po polsku, kwestie po angielsku do czasu przekładu Tłumacza; Notatki Dantego z Canto IX — E-120; Krwiopijcy i Bukłaki Krwi w deploymentach Canto VII i Warp Express — E-119; fabuła Intervallo II–Canto VII a i 47 historii Tożsamości w przekładzie Tłumacza — E-118; tagi Tożsamości w plikach ID — E-117; 8 historii Tożsamości i karty z LC_PL8 — E-116; pliki ID bez licznika „N-ta Tożsamość X” — E-115; imiona mówców i tytuły w historiach Tożsamości po polsku — E-114; historie Tożsamości z korektą LC_PL7.1 i tytuły Tożsamości Tłumacza w tekstach AI — E-113; 14 historii Tożsamości i karty kwestii w przekładzie Tłumacza — E-112; poprawki EN aktualizacji `27030324` w historiach Tożsamości i pasywki Konstrukcji Schematów — E-111; Sea Terror i Różowe Trzewiki także w tekstach AI — E-109; Canto IV w przekładzie Tłumacza, wydarzenia i dymki w deploymentach — E-108; nazwy i terminy Tłumacza także w tekstach AI — E-107; przekład Tłumacza z LC_PL5 w kartach Tożsamości, E.G.O i przeciwników — E-106; deploymenty chronologicznie — pod każdym spotkaniem karty przeciwników przy ich pierwszym wystąpieniu w Canto — E-105; polskie nazwy jednostek w opisach walk — E-104; Lalka z Gliny Zagłady w pasywce Kalendarza — E-103; wszystkie wydarzenia Anomalii w walkach, także zwykłe wybory z `ActionEvents` z ciągami dalszymi, np. Kalendarz Zagłady — E-102; Jurodiwi, bez koreańskich notatek z danych gry, przynależność Tożsamości po polsku — E-101; wydarzenia fabularne lochów w miejscu
      na mapie — E-100; wszystkie walki lochów ze zwykłymi

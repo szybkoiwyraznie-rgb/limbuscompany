@@ -259,15 +259,15 @@ ZAYIN · S-08-04-02
 
 **Wpis 1**
 
-Mam gadać o tym długim czymś, tak?  
-Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.  
-Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.  
-Ale jest gorszy problem… ten gnój dziwnie atakuje.  
-Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!  
-Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…  
-No, w każdym razie robi się dziwnie. Wściekasz się o byle co.  
-Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.  
-→ A nie wściekałeś się o byle co już wcześniej?  
+Mam gadać o tym długim czymś, tak?
+Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.
+Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.
+Ale jest gorszy problem… ten gnój dziwnie atakuje.
+Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!
+Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…
+No, w każdym razie robi się dziwnie. Wściekasz się o byle co.
+Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
+→ A nie wściekałeś się o byle co już wcześniej?
 → Nie dogryzaj mi.
 
 **Części (anatomia):**
@@ -318,15 +318,15 @@ ZAYIN · S-08-10-01
 
 **Wpis 1**
 
--Coś w kształcie owada o przezroczystym ciele.  
--Trudno nazwać to życiem: nie widać wielu fizycznych warunków, które pozwalałyby uznać je za organizm.  
--Jego ciało wypełnia woda.  
--Wewnątrz znajduje się coś, co wygląda na narządy. Nie wydaje się jednak, by działały one jak narządy.  
--Woda wewnątrz również nie wydaje się służyć procesom życiowym.  
--Wydaje się po prostu stać w bezruchu.  
--Ma minę, jakby nad czymś usilnie rozmyślało. A może po prostu przypomina zooplankton.  
--Kiedy dłużej na nie patrzę, coś we mnie dosłownie opada na dno.  
--Opada… i wracają dawne wspomnienia.  
+-Coś w kształcie owada o przezroczystym ciele.
+-Trudno nazwać to życiem: nie widać wielu fizycznych warunków, które pozwalałyby uznać je za organizm.
+-Jego ciało wypełnia woda.
+-Wewnątrz znajduje się coś, co wygląda na narządy. Nie wydaje się jednak, by działały one jak narządy.
+-Woda wewnątrz również nie wydaje się służyć procesom życiowym.
+-Wydaje się po prostu stać w bezruchu.
+-Ma minę, jakby nad czymś usilnie rozmyślało. A może po prostu przypomina zooplankton.
+-Kiedy dłużej na nie patrzę, coś we mnie dosłownie opada na dno.
+-Opada… i wracają dawne wspomnienia.
 -…Nie jest to zbyt przyjemne uczucie.
 
 **Części (anatomia):**
@@ -377,16 +377,16 @@ TETH
 
 **Wpis 1**
 
-Urósł, co?  
-Ślepia jeszcze bardziej przekrwione i wytrzeszczone… i chyba wyrosło mu coś jak ogon.  
-Najprościej chyba powiedzieć, że zrobił się jeszcze paskudniejszy?  
-Jakby z wysuszonej macki kałamarnicy zrobiła się trochę pulchniejsza, podsuszona kałamarnica. Dalej cieknie z niego ta czerwona ciecz, od której pali w żołądku.  
-Dalej atakuje tak, jakby wbijał coś na wylot… ale chyba bardziej różnorodnie.  
-Najbardziej zapamiętałem, jak nagle smagnął ogonem i rzucił się na nas. No przecież wcześniej tego nie było, nie?  
-Albo był, tylko ręce miał za słabe, żeby się porządnie podeprzeć.  
-No… co mnie to obchodzi.  
-A, i przy każdym ataku sypią się iskry. Lepiej uważać na oparzenia.  
-Pewnie… jak znowu ten gnój mnie zaatakuje, znowu zacznie we mnie wzbierać paskudna złość, co?  
+Urósł, co?
+Ślepia jeszcze bardziej przekrwione i wytrzeszczone… i chyba wyrosło mu coś jak ogon.
+Najprościej chyba powiedzieć, że zrobił się jeszcze paskudniejszy?
+Jakby z wysuszonej macki kałamarnicy zrobiła się trochę pulchniejsza, podsuszona kałamarnica. Dalej cieknie z niego ta czerwona ciecz, od której pali w żołądku.
+Dalej atakuje tak, jakby wbijał coś na wylot… ale chyba bardziej różnorodnie.
+Najbardziej zapamiętałem, jak nagle smagnął ogonem i rzucił się na nas. No przecież wcześniej tego nie było, nie?
+Albo był, tylko ręce miał za słabe, żeby się porządnie podeprzeć.
+No… co mnie to obchodzi.
+A, i przy każdym ataku sypią się iskry. Lepiej uważać na oparzenia.
+Pewnie… jak znowu ten gnój mnie zaatakuje, znowu zacznie we mnie wzbierać paskudna złość, co?
 Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 **Części (anatomia):**
@@ -449,14 +449,14 @@ TETH
 
 **Wpis 1**
 
-- Przypomina obserwowane wcześniej coś w kształcie robaka o przezroczystym ciele.  
-- W odróżnieniu od przeszłości stwierdzono, że wykształciło się i rozrosło więcej narządów niezbędnych do funkcji życiowych.  
-- Nadal jednak nie stwierdza się warunków fizycznych pozwalających zdefiniować je jako organizm żywy.  
-- Z zewnątrz da się dostrzec coś, co można by nazwać ręką. Trzyma w niej coś okrągłego.  
-- Na podstawie obserwacji zachowania i wyglądu podczas ataku ustalono, że to okrągłe coś jest czymś w rodzaju worka z wodą.  
-- Ciecz wewnątrz ciała wydaje się połączona z tym workiem: gdy worek wzbiera cieczą, ilość cieczy w ciele maleje.  
-- Stwierdza się liczne narządy, które można by nazwać odnóżami lub czułkami. Obecnie nie da się ustalić innego ich zastosowania poza atakiem.  
-- Nadal lepiej unikać długiego wpatrywania się w nie.  
+- Przypomina obserwowane wcześniej coś w kształcie robaka o przezroczystym ciele.
+- W odróżnieniu od przeszłości stwierdzono, że wykształciło się i rozrosło więcej narządów niezbędnych do funkcji życiowych.
+- Nadal jednak nie stwierdza się warunków fizycznych pozwalających zdefiniować je jako organizm żywy.
+- Z zewnątrz da się dostrzec coś, co można by nazwać ręką. Trzyma w niej coś okrągłego.
+- Na podstawie obserwacji zachowania i wyglądu podczas ataku ustalono, że to okrągłe coś jest czymś w rodzaju worka z wodą.
+- Ciecz wewnątrz ciała wydaje się połączona z tym workiem: gdy worek wzbiera cieczą, ilość cieczy w ciele maleje.
+- Stwierdza się liczne narządy, które można by nazwać odnóżami lub czułkami. Obecnie nie da się ustalić innego ich zastosowania poza atakiem.
+- Nadal lepiej unikać długiego wpatrywania się w nie.
 - Przywoływanie negatywnych wydarzeń z przeszłości nadal nie jest przyjemne.
 
 **Części (anatomia):**
@@ -1273,16 +1273,16 @@ ZAYIN · ??-??-??-01
 
 **Wpis 1**
 
-Przystępuję do sporządzenia raportu po akcji zgodnie z rozkazem Kierownika.  
-Zgodnie z przypuszczeniami ten cały Kim w Kapeluszu, jak oceniam, uległ jeszcze głębszemu Zniekształceniu w głębi wyobrażeń.  
-Jako oznaki można wskazać nieznany czarny opar wydobywający się z całego obrysu ciała, jeszcze intensywniejszy błękitny blask oczu oraz znikomą możliwość normalnego porozumienia się.  
-…Przy czym to ostatnie i wcześniej nie wychodziło jak należy.  
-Z obserwacji z zewnątrz oceniam jednak… że osoba ta nosi w sobie dość silny smutek.  
-Podobno nazywa się to ‘han’. Należy sądzić, że przygnębienie przeradza się w gniew i wpływa na siłę bojową.  
-Osobiście uważam, że skoro nosi tytuł Przywódcy, to zapewne pełni rolę dowódcy swojej grupy… a nieustanne trwanie w stanie emocjonalnym nie jest właściwym sposobem postępowania.  
-Jeśli w związku z tym utracił nawet rozum, jest tym bardziej bezwartościowy.  
-Bez względu na to, jak głośną sławę zdobył dzięki sile, z dowódcą o tak słabych uczuciach zdołamy, jak oceniam, w pełni sobie poradzić.  
-Na tym kończę raport.  
+Przystępuję do sporządzenia raportu po akcji zgodnie z rozkazem Kierownika.
+Zgodnie z przypuszczeniami ten cały Kim w Kapeluszu, jak oceniam, uległ jeszcze głębszemu Zniekształceniu w głębi wyobrażeń.
+Jako oznaki można wskazać nieznany czarny opar wydobywający się z całego obrysu ciała, jeszcze intensywniejszy błękitny blask oczu oraz znikomą możliwość normalnego porozumienia się.
+…Przy czym to ostatnie i wcześniej nie wychodziło jak należy.
+Z obserwacji z zewnątrz oceniam jednak… że osoba ta nosi w sobie dość silny smutek.
+Podobno nazywa się to ‘han’. Należy sądzić, że przygnębienie przeradza się w gniew i wpływa na siłę bojową.
+Osobiście uważam, że skoro nosi tytuł Przywódcy, to zapewne pełni rolę dowódcy swojej grupy… a nieustanne trwanie w stanie emocjonalnym nie jest właściwym sposobem postępowania.
+Jeśli w związku z tym utracił nawet rozum, jest tym bardziej bezwartościowy.
+Bez względu na to, jak głośną sławę zdobył dzięki sile, z dowódcą o tak słabych uczuciach zdołamy, jak oceniam, w pełni sobie poradzić.
+Na tym kończę raport.
 Dziękuję.
 
 **Części (anatomia):**

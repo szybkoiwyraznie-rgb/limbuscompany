@@ -452,43 +452,24 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 **Wpis 1**
 
 Nawet w takiej sytuacji mam to zapisywać?
-
 Ech, no… kiedyś się przyda.
-
 Na ciele wyrastają im jakieś czarniawe, czerwone narośla, jakby wychodziły kości. No, chyba to nie prawdziwe kości, ale…
-
 Kiedyś w pubie gość, co robił w kopalni, pokazał mi nieoszlifowany kamień szlachetny, który ponoć po cichu stamtąd wyniósł. Trochę to do tego podobne… w każdym razie.
-
 Oczy też mają czerwonawe.
-
 Nie tak, jakby były przekrwione. Raczej jakby z natury były czerwone… a, choć rzucają się jak opętani, zupełnie jak ktoś z przekrwionymi ślepiami.
-
 Można by powiedzieć, że są jakby wygłodniali?
-
 To tylko przeczucie, ale mają takie dziwnie paskudne… żebracze spojrzenie.
-
 Znaczy, no… te typy, jak tylko nas zobaczą, rzucają się na oślep, nie?
-
 Miałem wrażenie, że nie tyle są wrogo nastawieni do ludzi, co szaleją od zapachu krwi z naszych ciał.
-
 Z wyglądu niewiele różnią się od ludzi, ale zachowują się jak zwierzęta.
-
 Poza tym… trzeba ich porządnie dobić? Jak się ich zostawi, po cichu się regenerują.
-
 No, nasza mądralińska Faust mówiła, że tutaj takie dobijanie nic nie da…
-
 Ale jak się kawałki rozrzuci daleko od siebie, to przez dzień czy dwa nie zregenerują się i zostaną rozdzielone.
-
 Rzucają się na oślep, więc są uciążliwi, ale da się z nimi walczyć.
-
 A, i obie ręce mają pokryte tym czerwonym i nagle tym dźgają, więc uważajcie.
-
 → Ooo! Podobne do nieoszlifowanych kamieni szlachetnych? To jakby to oderwać i sprzedać, byłaby kasa?
-
 → N-no chyba nie, pani Rodion…
-
 → Ich kryształy niewiele różnią się od zakrzepłej krwi, nie przedstawiają więc większej wartości.
-
 → Eee, no weź. A już się ucieszyłam.
 
 **Części (anatomia):**
@@ -560,41 +541,23 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 **Wpis 1**
 
 Nawet w takiej sytuacji mam to zapisywać?
-
 Ech, no… kiedyś się przyda.
-
 Na ciele wyrastają im jakieś czarniawe, czerwone narośla, jakby wychodziły kości. No, chyba to nie prawdziwe kości, ale…
-
 Kiedyś w pubie gość, co robił w kopalni, pokazał mi nieoszlifowany kamień szlachetny, który ponoć po cichu stamtąd wyniósł. Trochę to do tego podobne… w każdym razie. Oczy też mają czerwonawe.
-
 Nie tak, jakby były przekrwione. Raczej jakby z natury były czerwone… a, choć rzucają się jak opętani, zupełnie jak ktoś z przekrwionymi ślepiami.
-
 Można by powiedzieć, że są jakby wygłodniali?
-
 To tylko przeczucie, ale mają takie dziwnie paskudne… żebracze spojrzenie.
-
 Znaczy, no… te typy, jak tylko nas zobaczą, rzucają się na oślep, nie?
-
 Miałem wrażenie, że nie tyle są wrogo nastawieni do ludzi, co szaleją od zapachu krwi z naszych ciał.
-
 Z wyglądu niewiele różnią się od ludzi, ale zachowują się jak zwierzęta.
-
 Poza tym… trzeba ich porządnie dobić? Jak się ich zostawi, po cichu się regenerują.
-
 No, nasza mądralińska Faust mówiła, że tutaj takie dobijanie nic nie da…
-
 Ale jak się kawałki rozrzuci daleko od siebie, to przez dzień czy dwa nie zregenerują się i zostaną rozdzielone.
-
 Używają broni W Corp., więc są uciążliwi, ale da się z nimi walczyć.
-
 Może zostały im wspomnienia sprzed tego, jak się w to zamienili, bo całkiem nieźle radzą sobie z bronią, więc uważajcie.
-
 → Te bronie W Corp., jakby je wziąć i sprzedać, to można by nieźle zarobić, nie? Albo sami byśmy ich używali~
-
 → Chyba nie powinniśmy ich sprzedawać…? Używanie ich też byłoby chyba trochę kłopotliwe…
-
 → …Usilnie proszę, byście przynajmniej nie kradli i nie sprzedawali broni Skrzydła.
-
 → Eee, no weź. A już się ucieszyłam.
 
 **Części (anatomia):**
@@ -669,45 +632,25 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 **Wpis 1**
 
 Nawet w takiej sytuacji mam to zapisywać?
-
 Ech, no… kiedyś się przyda.
-
 Na ciele wyrastają im jakieś czarniawe, czerwone narośla, jakby wychodziły kości. No, chyba to nie prawdziwe kości, ale…
-
 Kiedyś w pubie gość, co robił w kopalni, pokazał mi nieoszlifowany kamień szlachetny, który ponoć po cichu stamtąd wyniósł. Trochę to do tego podobne… w każdym razie.
-
 Oczy też mają czerwonawe.
-
 Nie tak, jakby były przekrwione. Raczej jakby z natury były czerwone… a, choć rzucają się jak opętani, zupełnie jak ktoś z przekrwionymi ślepiami.
-
 Można by powiedzieć, że są jakby wygłodniali?
-
 To tylko przeczucie, ale mają takie dziwnie paskudne… żebracze spojrzenie.
-
 Znaczy, no… te typy, jak tylko nas zobaczą, rzucają się na oślep, nie?
-
 Miałem wrażenie, że nie tyle są wrogo nastawieni do ludzi, co szaleją od zapachu krwi z naszych ciał.
-
 Z wyglądu niewiele różnią się od ludzi, ale zachowują się jak zwierzęta.
-
 Poza tym… trzeba ich porządnie dobić? Jak się ich zostawi, po cichu się regenerują.
-
 No, nasza mądralińska Faust mówiła, że tutaj takie dobijanie nic nie da…
-
 Ale jak się kawałki rozrzuci daleko od siebie, to przez dzień czy dwa nie zregenerują się i zostaną rozdzielone.
-
 Protezy wciąż im działają, więc są uciążliwi, ale da się z nimi walczyć.
-
 I poza tymi czerwonymi naroślami z wyglądu trudno poznać, że to Bukłak Krwi, więc uważajcie.
-
 → Słuchajcie. Może weźmiemy parę protez?
-
 → Należało o tym wspomnieć już przy poprzednich zapisach, ale choćby ze względu na przywrócenie stanu pierwotnego proszę powstrzymać się od zbierania przedmiotów w pociągu.
-
 → Może ktoś nas tu czymś obserwuje? Ważniacy zwykle lubią mieć wszystko na oku~
-
 → Tym razem to był żart, żart.
-
 → Chyba nie chcesz powiedzieć, że wcześniej mówiłaś serio…?
 
 **Części (anatomia):**
@@ -789,47 +732,26 @@ Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia
 **Wpis 1**
 
 Uważałem ją za opryskliwą i bezczelną, ale że okaże się Krwiopijcą, nie przyszło mi do głowy.
-
 Nie chce umierać… No, rozumiem. Jak najbardziej rozumiem.
-
 Na polu bitwy do znudzenia napatrzyłem się na takich, co z tego powodu poddawali się wrogowi.
-
 Ale nawet jak się poddali, nigdy nie byli dobrze traktowani… a jak nie mieli żadnego zabezpieczenia, często ginęli zaraz po kapitulacji.
-
 Może dlatego… nie potrafię jak Don Quixote potępić jej wyboru.
-
 …Oczywiście co innego to, a co innego tamto.
-
 Najpierw sam muszę przeżyć, nie? Tysiące lat w takim pociągu? Też mi żart.
-
 Już to, że obudziłem się w jadącym pociągu i nic nie wiedziałem, mi się nie podo… ech, to lepiej zostawić.
-
 W każdym razie, do rzeczy… czerwone kryształy tu i ówdzie przebiły jej protezy, ale część funkcji wciąż działała.
-
 Ten jej charakterystyczny styl walki też został: chwilowe podbijanie mocy i podstawianie protez, kiedy robi się niebezpiecznie.
-
 Różnica… no tak. Rany od jej cięć źle się goją.
-
 Jakby coś ostrego, jakiś kryształ, wyrywało mięso… poza tym chyba nie było w tym nic nadzwyczajnego.
-
 To, że bez końca się regeneruje, może przez wnętrze pociągu, było niebezpieczne, ale poza tym niewiele różniła się od tych Worków Krwi.
-
 Zapytałem o to Faust i podobno to dlatego, że krewniaczką została niedawno.
-
 → Los tych, którzy ruszają na pole bitwy z tak słabym sercem, jest przesądzony. To, że nie zaznają dobrego traktowania, to oczywista konsekwencja.
-
 → Zawsze w takich sprawach nie możemy się z tobą dogadać. Nigdy nie było ci ich żal?
-
 → Temu, kto przechodzi na stronę wroga, bo boi się śmierci, nie można ufać. Zasługuje jedynie na pogardę.
-
 → …Na polu bitwy może i tak. Ale przecież wszystko się skończyło.
-
 → Nie, nic się nie skończyło. To, że się skończyło, to tylko twoje pobożne życzenie.
-
 → Dziennik obserwacji to nie pole bitwy. Proszę powstrzymać się od sporów.
-
 → I nie Worki Krwi, tylko Bukłaki Krwi. Wyrażam ubolewanie z powodu uporczywego przekręcania zdefiniowanego terminu.
-
 → No… przepraszam…
 
 **Części (anatomia):**
@@ -924,47 +846,26 @@ ZAYIN
 **Wpis 1**
 
 Odnotowuję informacje uzyskane podczas spotkania z obiektem.
-
 Krwiopijca, o którym mowa, przedstawił się jako Szósty krewniak i przejawia skrajną niestabilność psychiczną.
-
 Wypowiedzi obiektu mają przeważnie fragmentaryczny i nielogiczny charakter; obecnie nie jest jasne, czy to objaw wywołany przez Rodzinę, od której, jak twierdzi, uciekł, czy skutek zamkniętego środowiska wewnątrz pociągu Warp.
-
 Zważywszy jednak na historię dostępu do [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.], przypuszczam, że bardziej prawdopodobna jest pierwsza możliwość.
-
 Główną cechą językową obiektu jest powtarzanie słów ‘pochód’, ‘maska’ i ‘książę’.
-
 Mógł faktycznie zajmować pozycję zwaną książęcą, jednak na podstawie różnych reakcji i rozmów można było przypuszczać, że przed przybyciem do pociągu Warp zajmował się czymś zbliżonym do teatru.
-
 Następnie, nie zdoławszy przeprowadzić rzeczowej rozmowy, przystąpiliśmy do walki.
-
 W trakcie walki obiekt krystalizował krew, przekształcając ją w potężną broń; zachowały się wyniki obserwacji z ***, według których jest to cecha niższych krewniaków [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.].
-
 Ustalono, że broń ta faktycznie cechuje się wysoką twardością i wytrzymałością, a przy tym jest ostra, przez co zadaje poważniejsze rany niż zwykła broń.
-
 Pokrywa się to z zapisami [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.], sporządzonymi na podstawie obserwacji ***.
-
 Przyparty do muru, wchłonął całą krew zgromadzoną w Bukłakach Krwi; potwierdzono, że podobnie jak u innych Krwiopijców jego siła rośnie wykładniczo wraz z ilością posiadanej krwi.
-
 W wyniku walki trwającej, subiektywnie, kilka godzin można było stwierdzić z pewnością, że dzięki znakomitej zdolności regeneracji Krwiopijców i zawieszeniu czasu wewnątrz pociągu Warp obiekt jest niemal nieśmiertelny.
-
 Ponieważ zwykłymi metodami nie da się go unicestwić, [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.]
-
 Na szczęście [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.]
-
 Ponieważ jednak może to stanowić problem dla [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.], [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.]
-
 W rezultacie udało się pomyślnie unicestwić obiekt.
-
 Na tym kończę raport.
-
 → Fau… nie wypadło ci tam w środku całkiem sporo?
-
 → To z powodu niskiego poziomu bezpieczeństwa.
-
 → Hm, a jak go podnieść? Uważam, że przynajmniej Kierownik powinien mieć wgląd.
-
 → Sposób podniesienia poziomu bezpieczeństwa: [Dostęp do danych wymaga uwierzytelnienia na wyższym poziomie bezpieczeństwa.]
-
 → No nie, po co ukrywać nawet to? Rany…
 
 **Części (anatomia):**

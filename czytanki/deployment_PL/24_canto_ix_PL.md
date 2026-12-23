@@ -728,14 +728,12 @@ TETH · F-04-21-03
 
 **Wpis 1**
 
-Pracownik, który przez ponad 40 sekund wykonywał pracę Wglądu przy Wróżkowej Latarni, wpadł w panikę.  
+Pracownik, który przez ponad 40 sekund wykonywał pracę Wglądu przy Wróżkowej Latarni, wpadł w panikę.
 Gdy dostrojenie sprzętu E.G.O pozyskanego z Wróżkowej Latarni przekroczyło na terenie placówki 75%, Wróżkowa Latarnia uciekła z izolatki.
-
-Chyba trzeba będzie na nowo opracować instrukcję objaśniającą dostrojenie. Gdybym wytłumaczył to choć odrobinę lepiej, do wypadku by nie doszło.  
+Chyba trzeba będzie na nowo opracować instrukcję objaśniającą dostrojenie. Gdybym wytłumaczył to choć odrobinę lepiej, do wypadku by nie doszło.
 -Marton
-
-Tym razem po raz pierwszy zaobserwowaliśmy obiekt, który ucieka z izolatki za pośrednictwem sprzętu E.G.O.  
-Jeśli więc ktoś ponosi odpowiedzialność za śmierć badacza Corby'ego, to zapewne ja, bo nie przeanalizowałem zmiennych dość skrupulatnie.  
+Tym razem po raz pierwszy zaobserwowaliśmy obiekt, który ucieka z izolatki za pośrednictwem sprzętu E.G.O.
+Jeśli więc ktoś ponosi odpowiedzialność za śmierć badacza Corby'ego, to zapewne ja, bo nie przeanalizowałem zmiennych dość skrupulatnie.
 -Hohenheim
 
 ##### Punkty wyboru (wydarzenia wyboru)
@@ -935,16 +933,14 @@ HE · T-02-21-07
 
 **Wpis 1**
 
-Co pewien czas obiekt otwiera wrota międzywymiarowe i wchodzi do środka. Potwierdzono jednak, że wraca, jeśli ktoś wejdzie do izolatki.  
+Co pewien czas obiekt otwiera wrota międzywymiarowe i wchodzi do środka. Potwierdzono jednak, że wraca, jeśli ktoś wejdzie do izolatki.
 Skuteczność pracy zmieniała się w zależności od koloru wrót, przez które przeszedł ostatnio.
-
-Kiedy pięć minut po umieszczeniu w izolatce zniknął, zostawiając same wrota… zakręciło mi się w głowie.  
-Może dlatego… podobno ostatnio często służy do robienia kawałów nowym badaczom.  
-Chyba trzeba będzie zwrócić im uwagę.  
+Kiedy pięć minut po umieszczeniu w izolatce zniknął, zostawiając same wrota… zakręciło mi się w głowie.
+Może dlatego… podobno ostatnio często służy do robienia kawałów nowym badaczom.
+Chyba trzeba będzie zwrócić im uwagę.
 -Marton
-
-Wynik testu bojowego i tym razem zgadza się z tym, co przekazał nam Dział LCB.  
-Choć, pewnie przez wpływ [Ocenzurowano zgodnie z klauzulą poufności LCE], nad którym ostatnio pracował szef, chyba przybyło sytuacji, w których nawet przy właściwej reakcji trzeba się liczyć ze stratami.  
+Wynik testu bojowego i tym razem zgadza się z tym, co przekazał nam Dział LCB.
+Choć, pewnie przez wpływ [Ocenzurowano zgodnie z klauzulą poufności LCE], nad którym ostatnio pracował szef, chyba przybyło sytuacji, w których nawet przy właściwej reakcji trzeba się liczyć ze stratami.
 -Alyssa
 
 ##### Punkty wyboru (wydarzenia wyboru)
@@ -1291,14 +1287,12 @@ WAW · F-04-03-04
 
 **Wpis 1**
 
-Gdy pracownica Alyssa raz po raz atakowała materię organiczną uznaną za głowę (dalej: jabłko), Jabłko Hebanowej Królowej przypuściło potężny kontratak.  
+Gdy pracownica Alyssa raz po raz atakowała materię organiczną uznaną za głowę (dalej: jabłko), Jabłko Hebanowej Królowej przypuściło potężny kontratak.
 Zniszczone jabłko po upływie pewnego czasu odrodziło się.
-
-Większość pracowników, którzy usłyszeli dźwięk wydawany przez odrodzone jabłko, uskarżała się na cierpienie psychiczne.  
+Większość pracowników, którzy usłyszeli dźwięk wydawany przez odrodzone jabłko, uskarżała się na cierpienie psychiczne.
 -Główny badacz, Hohenheim
-
-Kiedy zniszczyło się jedno ramię, rozrastało drugie i nim atakowało.  
-Wytrzymałość ma ogólnie niską, ale kto zacznie je niszczyć w pośpiechu, ten pożałuje.  
+Kiedy zniszczyło się jedno ramię, rozrastało drugie i nim atakowało.
+Wytrzymałość ma ogólnie niską, ale kto zacznie je niszczyć w pośpiechu, ten pożałuje.
 -Alyssa
 
 **Części (anatomia):**
@@ -1789,15 +1783,13 @@ ZAYIN · F-04-10-13-a
 
 **Wpis 1**
 
-Gdy pracownik w izolatce wpadł w panikę, owinęła go różowa tkanina i zaczął się przemieniać w obiekt F-04-10-13-a.  
+Gdy pracownik w izolatce wpadł w panikę, owinęła go różowa tkanina i zaczął się przemieniać w obiekt F-04-10-13-a.
 Obiekt F-04-10-13-a jest zdolny do większości działań, które mógł wykonywać nosiciel. Przy tłumieniu należy bezwzględnie ustalić, kim był nosiciel.
-
-To zmienna zrodzona z irracjonalności istot, które zwiemy Anomaliami.  
-Badaczka Amanda nie należała do ludzi, którym brak samokontroli.  
-Tego dnia również przestrzegała instrukcji co do joty.  
+To zmienna zrodzona z irracjonalności istot, które zwiemy Anomaliami.
+Badaczka Amanda nie należała do ludzi, którym brak samokontroli.
+Tego dnia również przestrzegała instrukcji co do joty.
 -Główny badacz, Hohenheim
-
-Postanowiono wstrzymać prace nad obiektem Różowe Trzewiki do czasu zakończenia dodatkowych badań i eksperymentów dotyczących mutacji.  
+Postanowiono wstrzymać prace nad obiektem Różowe Trzewiki do czasu zakończenia dodatkowych badań i eksperymentów dotyczących mutacji.
 -Marton
 
 **Części (anatomia):**
@@ -2254,18 +2246,15 @@ HE · T-02-11-04
 
 **Wpis 1**
 
-Gdy wynik pracy był ‘Zły’, produkcja Enkefaliny znacznie wzrastała.  
+Gdy wynik pracy był ‘Zły’, produkcja Enkefaliny znacznie wzrastała.
 Gdy wynik pracy był ‘Dobry’, ogólna szybkość reakcji pracownika, który ukończył pracę, wzrastała.
-
-Jeśli nie ma nic szczególnego do odnotowania, prowadź prace tak, by uzyskać więcej energii.  
+Jeśli nie ma nic szczególnego do odnotowania, prowadź prace tak, by uzyskać więcej energii.
 -Główny badacz, Hohenheim
-
-Jak dotąd nie stwierdzono niczego, na co należałoby uważać przy pracy.  
+Jak dotąd nie stwierdzono niczego, na co należałoby uważać przy pracy.
 -Marton
-
-Za to w wynikach eksperymentu bojowego jest coś szczególnego.  
-Im wyższy poziom wewnętrznego naładowania, tym gwałtowniej rosły ogólne parametry bojowe.  
-Wtedy lepiej zrobić unik, zablokować albo przynajmniej najpierw ocenić sytuację, a dopiero potem kontratakować.  
+Za to w wynikach eksperymentu bojowego jest coś szczególnego.
+Im wyższy poziom wewnętrznego naładowania, tym gwałtowniej rosły ogólne parametry bojowe.
+Wtedy lepiej zrobić unik, zablokować albo przynajmniej najpierw ocenić sytuację, a dopiero potem kontratakować.
 -Alyssa
 
 **Części (anatomia):**
@@ -2391,20 +2380,17 @@ HE · O-01-20-07
 
 **Wpis 1**
 
-Co pewien czas Ćma Szkarłatnego Płomienia rozsiewała iskry na korytarzu przed izolatką.  
+Co pewien czas Ćma Szkarłatnego Płomienia rozsiewała iskry na korytarzu przed izolatką.
 Gdy iskry przylgnęły do pięciu pracowników, Ćma Szkarłatnego Płomienia uciekła.
-
-Iskry, które przylgną, strasznie parzą i bolą, więc przed wejściem na korytarz zawsze trzeba sprawdzić.  
-Zwykłymi środkami gaśniczymi nie da się ich nawet ugasić.  
+Iskry, które przylgną, strasznie parzą i bolą, więc przed wejściem na korytarz zawsze trzeba sprawdzić.
+Zwykłymi środkami gaśniczymi nie da się ich nawet ugasić.
 -Marton
-
-Gdy wynik pracy był ‘Dobry’, z dużym prawdopodobieństwem znikały wszystkie iskry.  
+Gdy wynik pracy był ‘Dobry’, z dużym prawdopodobieństwem znikały wszystkie iskry.
 -Główny badacz, Hohenheim
-
-Po rozbiciu skrzydeł zbiegłej Ćmy Szkarłatnego Płomienia zaobserwowano uspokojenie psychiczne u pracowników w pobliżu.  
-Dostrojenie E.G.O również znacząco wzrosło.  
-I jeśli to nie test bojowy, tylko częściowe zdjęcie blokady wskutek ucieczki, proszę pod żadnym pozorem nie używać sprzętu E.G.O związanego z ogniem.  
-Błagam.  
+Po rozbiciu skrzydeł zbiegłej Ćmy Szkarłatnego Płomienia zaobserwowano uspokojenie psychiczne u pracowników w pobliżu.
+Dostrojenie E.G.O również znacząco wzrosło.
+I jeśli to nie test bojowy, tylko częściowe zdjęcie blokady wskutek ucieczki, proszę pod żadnym pozorem nie używać sprzętu E.G.O związanego z ogniem.
+Błagam.
 -Alyssa
 
 ##### Punkty wyboru (wydarzenia wyboru)

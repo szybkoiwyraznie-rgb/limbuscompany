@@ -31,37 +31,21 @@ ZAYIN
 **Wpis 1**
 
 Ugh, znowu robactwo… znowu…
-
 Czemu tu za każdym razem są tylko robale?!
-
 Przecież ostatnio wyraźnie stało tu, że nie znoszę owadów, nie?
-
 Mam wrażenie, że jak tylko pojawiają się robale, to zawsze trafia na mnie… Że też akurat przy mojej kolejce, a nie komuś innemu, trzeba dokładnie oglądać takie obrzydlistwo… Czemu ciągle każą mi robić rzeczy, których nie da się zrozumieć…
-
 Ugh… no dobra, praca to praca… zapisuję…
-
 Guzowate, miękkie, galaretowate coś pełza strasznie powoli…
-
 W środku widać jak na dłoni jakąś fioletową ciecz…
-
 Na głowie? z przodu? w każdym razie tam jest przyczepione coś jak wielka żyła, bleee… chyba nie będzie tryskać jakimś świństwem?
-
 A…! Przecież Faust mówiła, że jak się tego szybko nie złapie, będzie źle, nie?
-
 No to nie ma wyjścia. Dalej obserwować nie dam rady!
-
 Takie coś po prostu się łapie i zabija!
-
 → Poza tym, że robactwo jest obrzydliwe, nie ma tu żadnej wartości informacyjnej. Złożyć coś takiego jako raport, doprawdy niebywałe.
-
 → Ponieważ osobno odnaleziono zapis, że obiekt po pewnym czasie odbiera sobie życie, oddziałując w ten sposób na sąsiednie izolatki, reakcja nie była zła.
-
 → T-tak przy okazji, panie Gregorze, bardzo często pan sprawdza ten wpis.
-
 → …Jeśli obawia się pan, że ktoś będzie zaczepiał żartami o robactwie, nie trzeba się martwić.
-
 → Gdyby ktoś znów z waćpana drwił, mów śmiało! Ja, Don Quixote, dam mu nauczkę!
-
 → Nie, wcale nie o to chodziło. No żesz… niesprawiedliwie człowieka posądzają...
 
 **Części (anatomia):**
@@ -239,37 +223,21 @@ ZAYIN
 **Wpis 1**
 
 To przyszło naprawdę nagle.
-
 Czasem z nieba bez zapowiedzi spada deszcz albo uderza piorun, prawda?
-
 Jak dar zesłany przez naturę… albo przez boga… ta stela tak właśnie spadła nam na głowy.
-
 Gdyby nie Osłona przed Ingerencją Fizyczną, którą wystrzeliła w nas pani Hod, znowu zrobiłaby się z nas miazga, uuu…
-
 Na szczęście po upadku się nie ruszała. …A. Poza mackami.
-
 Była większa, niż myślałem, i tylko groźnie wymachiwała mackami… wyglądało na to, że jeśli się nie zbliżać, pozostaje w bezruchu.
-
 E… ale jak ta stela się tu dostała…
-
 Chyba nie przyszła tu sama z siebie, więc może jednak ktoś ją zrzucił?
-
 To przyszło mi do głowy tak nagle… Kiedy byłem mały, rodzice opowiadali mi historię o tym, jak żarliwie wypowiedziane życzenie spełnia się w nieszczęsny sposób.
-
 Może tak jak w tej historii… skutkiem czyjegoś życzenia była właśnie taka stela.
-
 Gdyby dało się chociaż odczytać wyryte znaki, może udałoby się poznać zamiar…
-
 Hmmm. Nie wiem. Takiego pisma w szkole nigdy nie widziałem ani o nim nie słyszałem.
-
 Według instrukcji szkoleniowej na ścianie, jeśli zacznie świecić, będzie źle, więc chyba pora ją rozbić?!
-
 →Zamiaru pojąć nie zdołamy. Podobnie i ten głaz nie pojmie tych, którzy są pod nim.
-
 → A~ Chyba rozumiem. Choćby ktoś wyrył znaki, żeby coś przekazać, pracownicy tej firmy podobno nie czytali, tylko rozbijali. Istota, która zesłała stelę, też musiała się dziwić, nie?
-
 → Czyli to może być coś jak list? Jak każdy list zostaje olany, to, tsk, faktycznie nieprzyjemnie...
-
 → No, jak niby mamy zrozumieć istotę, która zsyła takie rzeczy. Najlepiej po prostu rozwalić wszystko, co się widzi.
 
 ##### Punkty wyboru (wydarzenia wyboru)

@@ -670,21 +670,13 @@ TETH
 **Wpis 1**
 
 - To nowa postać obserwowanego wcześniej przezroczystego robaka, u której wykształcił się ogromny worek z wodą.
-
 - Ilość cieczy w jego ciele wzrosła, przez co, inaczej niż u obserwowanego wcześniej osobnika, kontury narządów nie prześwitują.
-
 - Z tego samego powodu zaobserwowano, że nawet po ataku z użyciem wody wydobytej z wnętrza ilość cieczy w ciele nie zmniejsza się znacząco.
-
 - Odkryto nowy narząd biegnący od głowy wzdłuż grzbietu. Przywodzi na myśl łuski, fale albo cienki welon.
-
 - Zaobserwowano nowy wzorzec zachowania: obiekt łączy narząd uznawany za usta z ludzkim mózgiem i coś z niego wchłania.
-
 - Przypuszczano, że żywi się częścią narządów lub krwią, ale w rzeczywistości tak nie było. Bezpośrednio po wchłonięciu następował jednak wzrost ilości cieczy w ciele.
-
 - Wodę wypełniającą jego ciało trudno określić w kategoriach chemicznych. Już samo jej oglądanie lub fizyczny kontakt z nią silnie pobudza negatywne wspomnienia.
-
 - …Także po kontakcie stan psychiczny, który można ocenić jako negatywny, utrzymuje się przez długi czas.
-
 - Nadal nie czuję się zbyt dobrze.
 
 **Części (anatomia):**
@@ -1344,35 +1336,20 @@ TETH
 **Wpis 1**
 
 Ostatecznie głazy zebrały się i utworzyły górę.
-
 Wszakże brak na niej zieleni, jaka winna porastać górę, przeto chłód wsącza się w zakątek serca.
-
 Czerwień wciąż dzierży głazy.
-
 I to, że wymachuje nimi bez ładu albo ciska je hen daleko, nader przypomina dawne zachowanie.
-
 Jednakże głowy, co chwiała się bezwładnie, już nie ma.
-
 Nie, głaz tkwi mocno w ziemi, a okrągła kula zmieniła się w trójkąt o trzech kątach.
-
 Właściwiej przeto będzie rzec, że głowa jest, lecz bezwładne chwianie ustało.
-
 Zaiste stateczna to postawa, a zarazem czyż nie solidna równowaga?
-
 Tak, można rzec, iż ów, dotarłszy do kresu przemiany, rozwinął się.
-
 Wszakże nawet rozwój nie wyzwoli go z lenistwa.
-
 Bo cisza tego, co bez drgnienia obrało spoczynek, nigdy nie stanie się pracowitością.
-
 Nie wiem, jaki ruch ów uczyni na samym końcu końców.
-
 Jeśli ruch się urwie i ustanie, wnet ustanie i myślenie.
-
 A gdy wszystko tak zastygnie, nie będzie można już rzec, że żyje.
-
 Zaiste nieidealna to, osobliwa ewolucja.
-
 Tyle mam do zameldowania. Yi Sang.
 
 **Części (anatomia):**
@@ -1601,47 +1578,26 @@ ZAYIN
 **Wpis 1**
 
 Cholera, musicie akurat mnie kazać spisywać tego typa?
-
 Jakoś mi się nie chciało, więc chciałem to zwalić na kogoś innego… Gdybym wiedział, że tak będzie, nie bawiłbym się w żadnego tam pomocnika.
-
 …No. Dalej ma wredną gębę.
-
 Ciuchy ma chyba mniej więcej takie same, za to szyja wyciągnęła mu się jak jakiś zeschły badyl, a łeb zrobił się pełen gał.
-
 Ciuchy też trochę inne? Całe ciało oblepiały mu takie jakby czarne łapy.
-
 Walka… jest dość upierdliwa. A to wali z łba jakimiś laserami.
-
 A to nagle coś wchłania i wysysa z człowieka całą energię.
-
 Do tego chyba nawet po Zniekształceniu nie wyzbył się nawyku, bo przez cały czas był zajęty obserwowaniem nas.
-
 Jak się jest pod jego spojrzeniem, ciosy jakby bardziej bolą. Czułem się, jakby mnie analizował.
-
 Tyle się zmieniło. Ten gnój dalej wrednie dobrze gada.
-
 Ale wiecie co. Wredny jest, ale nie mogę się pozbyć myśli, że może to nie jest aż taki zły gość.
-
 Jak byłem pomocnikiem, poczułem, że atmosfera wśród tutejszych badaczy jest całkiem swojska.
-
 Nie wiem, jak to powiedzieć… zżyta… Dziwnie przypomina tę rodzinną atmosferę, jaką czuło się w Syndykatach z Zaułków.
-
 A przede wszystkim… szczerze, wy też puszczacie moje pomysły mimo uszu, nie?
-
 A ten gość nie. Cokolwiek zaproponuję, najwyżej rzuci mi prosto w twarz kontrargument, ale nie zbywa mnie.
-
 To nie jest gość, który ma zdechnąć, bo zniekształcił się przez jakiś durny eksperyment.
-
 Więc… odkręćmy to migiem.
-
 To przecież nasza specjalność. Takie rzeczy.
-
 → No proszę? Wyglądało, że kompletnie się nie dogadacie, a tu Hohenheim chyba całkiem przypadł ci do gustu?
-
 → To dlatego, że za mało cię przytulamy… No! Heath, od teraz chociaż ja będę cię uważnie słuchać. Dobra?
-
 → Czy to nie pani Rodion najczęściej ignorowała zdanie pana Heathcliffa…
-
 → T-to Dante mi kazał~
 
 ##### Punkty wyboru (wydarzenia wyboru)

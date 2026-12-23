@@ -3594,83 +3594,48 @@ WAW · O-02-21-11
 **Wpis 1**
 
 Hm… Chodzi o tego zielonego małża, tak?
-
 Chyba nie było dużej różnicy w porównaniu z walką ze śmieciokrabami. Ta lepka, ciągnąca się zielona maź… i ten rybi zapach morza też są podobne.
-
 Myślę, że przypomina… małża. Twarda, szczelnie zamknięta skorupa i takie tam wydają mi się podobne.
-
 Chociaż… małże, które znam, nie mają takich rąk i nóg.
-
 I… nie są takie wielkie.
-
 Kiedy się czekało, nie wdając się w walkę… czasem rozchylał skorupę.
-
 W środku… z bulgotem wylewała się zielona ciecz, jakby wrzała… Ach.
-
 No tak… było tam też mnóstwo jakichś… niby larw…
-
 (Został ślad po kapnięciu cieczy, która potem zaschła.)
-
 → Ej? Co to ma być. Gdzie on polazł w połowie pisania?
-
 → Pan Sinclair przed chwilą wyszedł na pokład. Bladość lica zdradzała, iż cierpi na morską chorobę.
-
 → Ech, kurde. Obrzydlistwo!
-
 → Sądząc po śladzie, to nie wymiociny, lecz pot. Nie powinno być szczególnego problemu z higieną.
-
 → Nie każ mi sobie tego wyobrażać… Fau…
 
 **Wpis 2**
 
 Ta skorupa… była strasznie twarda.
-
 Jakbyśmy się do niej nie dobierali i nie próbowali jej rozbić, ataki się jej nie imały, można powiedzieć…
-
 Eee… Spróbowałem pewnej rzeczy.
-
 Moja halabarda jest przecież długa. Pomyślałem więc, że jeśli wbiję ją w szczelinę i mocno nacisnę w dół, to może się otworzy…
-
 No, wie pan… tego uczą w szkole, prawda? Zasada dźwigni czy jakoś tak…
-
 No… w końcu ani drgnęła, a moja halabarda się złamała.
-
 Ale chyba dowiedziałem się czegoś przydatnego.
-
 Kiedy to coś szczelnie zamyka skorupę, dookoła lepko przywiera ta zielona ciecz i trzyma ją zamkniętą.
-
 Ostatecznie nie udało mi się jej otworzyć… ale widziałem, jak ten śluz się rozrywa i odpada.
-
 Gdyby udało się go całkiem usunąć… może zobaczylibyśmy wnętrze, w które da się skutecznie uderzyć?
-
 → A czemu nie napisałeś, jak wymachiwałeś przepołowioną halabardą, trzymając po kawałku w każdej ręce?
-
 → T-to są niepotrzebne informacje!
-
 → Nie. Choć tak ściągałeś na siebie uwagę, robaki, które z niego wyskoczyły, zupełnie cię zignorowały. Wyglądało raczej na to, że szukają tego, kto jest w najlepszym stanie.
-
 → To była cenna informacja. Oczywiście uważam, że dało się ją odnotować i bez opisywania, jak stawiał pan opór bronią, którą nie sposób było zadać skutecznego ciosu.
-
 → …Okrutni państwo są, oboje…
 
 **Wpis 3**
 
 W środku małża była perła.
-
 To znaczy… czy to w ogóle można nazwać perłą? Ten blask, migający tu i ówdzie w jakby wrzącej truciźnie…
-
 Ale jedno jest pewne: ta perła to kluczowa część Anomalii.
-
 Trochę mi nie w smak, że żeby dostać szansę na jej zaatakowanie, trzeba mnóstwa ofiar…
-
 Ja… ja też chyba już to rozumiem, czy może raczej się przyzwyczaiłem…
-
 Przecież jeszcze nigdy niczego nie załatwiliśmy bez ofiar.
-
 → Młody, takie nastawienie jest niby fajne, ale wiesz co… może dorzucisz coś nowego? No, na przykład szybkie działanie!
-
 → Co tak owijasz w bawełnę. Ej, przecież jak ten małż rozdziawił gębę, zacząłeś gadać ‘u-udało się!’, przegapiłeś okazję i oberwaliśmy atakiem, po którym wszyscy wykitowali.
-
 → …Przepraszam.
 
 ##### Punkty wyboru (wydarzenia wyboru)
@@ -3920,17 +3885,17 @@ ZAYIN · S-08-04-01
 
 **Wpis 1**
 
-Kiedy to było… Zdarzyło mi się kiedyś przypadkiem przechodzić skrajem dżungli.  
-Rosły tam ogromne kwiaty i drzewa, latały pszczoły i motyle o najdziwaczniejszych kształtach.  
-W takich miejscach żyje mnóstwo stworzeń, jakich nie potrafimy sobie nawet wyobrazić.  
-Na przykład… takich jak ten kwiat.  
-Mówi się, że rośliny zwykle nie potrafią same się poruszać. Że gdy raz zapuszczą korzenie, już nigdy nie ruszą się z miejsca.  
-I że właśnie tym różnią się od zwierząt.  
-Te tutaj są jednak roślinami, a zachowują się jak dzikie bestie polujące stadem.  
-Wysuwały przed siebie niczym głowy kwiaty najeżone ostrymi zębami i rzucały się na nas gromadą.  
-Korzenie, które zmieniły się już w ręce i nogi, nie mogą wchłaniać pokarmu, a w ich ciałach nie widać miejsca, w którym mogłyby go gromadzić.  
-A mimo to te wyschnięte na wiór łodygi zdawały się szukać, skąd wziąć utracone pożywienie.  
-Wciąż wpychają coś do pyska, a nigdy nie potrafią się nasycić…  
+Kiedy to było… Zdarzyło mi się kiedyś przypadkiem przechodzić skrajem dżungli.
+Rosły tam ogromne kwiaty i drzewa, latały pszczoły i motyle o najdziwaczniejszych kształtach.
+W takich miejscach żyje mnóstwo stworzeń, jakich nie potrafimy sobie nawet wyobrazić.
+Na przykład… takich jak ten kwiat.
+Mówi się, że rośliny zwykle nie potrafią same się poruszać. Że gdy raz zapuszczą korzenie, już nigdy nie ruszą się z miejsca.
+I że właśnie tym różnią się od zwierząt.
+Te tutaj są jednak roślinami, a zachowują się jak dzikie bestie polujące stadem.
+Wysuwały przed siebie niczym głowy kwiaty najeżone ostrymi zębami i rzucały się na nas gromadą.
+Korzenie, które zmieniły się już w ręce i nogi, nie mogą wchłaniać pokarmu, a w ich ciałach nie widać miejsca, w którym mogłyby go gromadzić.
+A mimo to te wyschnięte na wiór łodygi zdawały się szukać, skąd wziąć utracone pożywienie.
+Wciąż wpychają coś do pyska, a nigdy nie potrafią się nasycić…
 To chyba naprawdę upiorne stworzenia.
 
 **Części (anatomia):**
@@ -3981,15 +3946,15 @@ ZAYIN · S-08-10-01
 
 **Wpis 1**
 
--Coś w kształcie owada o przezroczystym ciele.  
--Trudno nazwać to życiem: nie widać wielu fizycznych warunków, które pozwalałyby uznać je za organizm.  
--Jego ciało wypełnia woda.  
--Wewnątrz znajduje się coś, co wygląda na narządy. Nie wydaje się jednak, by działały one jak narządy.  
--Woda wewnątrz również nie wydaje się służyć procesom życiowym.  
--Wydaje się po prostu stać w bezruchu.  
--Ma minę, jakby nad czymś usilnie rozmyślało. A może po prostu przypomina zooplankton.  
--Kiedy dłużej na nie patrzę, coś we mnie dosłownie opada na dno.  
--Opada… i wracają dawne wspomnienia.  
+-Coś w kształcie owada o przezroczystym ciele.
+-Trudno nazwać to życiem: nie widać wielu fizycznych warunków, które pozwalałyby uznać je za organizm.
+-Jego ciało wypełnia woda.
+-Wewnątrz znajduje się coś, co wygląda na narządy. Nie wydaje się jednak, by działały one jak narządy.
+-Woda wewnątrz również nie wydaje się służyć procesom życiowym.
+-Wydaje się po prostu stać w bezruchu.
+-Ma minę, jakby nad czymś usilnie rozmyślało. A może po prostu przypomina zooplankton.
+-Kiedy dłużej na nie patrzę, coś we mnie dosłownie opada na dno.
+-Opada… i wracają dawne wspomnienia.
 -…Nie jest to zbyt przyjemne uczucie.
 
 **Części (anatomia):**
@@ -4040,15 +4005,15 @@ ZAYIN · S-08-04-02
 
 **Wpis 1**
 
-Mam gadać o tym długim czymś, tak?  
-Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.  
-Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.  
-Ale jest gorszy problem… ten gnój dziwnie atakuje.  
-Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!  
-Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…  
-No, w każdym razie robi się dziwnie. Wściekasz się o byle co.  
-Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.  
-→ A nie wściekałeś się o byle co już wcześniej?  
+Mam gadać o tym długim czymś, tak?
+Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.
+Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.
+Ale jest gorszy problem… ten gnój dziwnie atakuje.
+Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!
+Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…
+No, w każdym razie robi się dziwnie. Wściekasz się o byle co.
+Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
+→ A nie wściekałeś się o byle co już wcześniej?
 → Nie dogryzaj mi.
 
 **Części (anatomia):**
@@ -4109,69 +4074,41 @@ TETH · T-03-21-09
 **Wpis 1**
 
 Przystępuję do sporządzenia raportu po akcji zgodnie z rozkazem Kierownika.
-
 Pierwsze zetknięcie z obiektem nastąpiło dziś około godziny 16:00… jednak uświadomienie sobie, że do niego doszło, zajęło nieco czasu. Wszystkie światła wokół były zgaszone, przez co trudno było rozróżnić kształty.
-
 Można zatem przyjąć, że obiekt został jednoznacznie rozpoznany około godziny 16:10.
-
 Obiekt, ze świecami ustawionymi u boku, bez końca zapisywał coś w ogromnej księdze piórem o lotce w kształcie buchającego płomienia.
-
 Świece nie paliły się należycie, toteż samo ustalenie jego wyglądu zajęło, jak sądzę, sporo czasu.
-
 Nie wiem, jak w tej ciemności odczytuje tekst i pisze dalej… być może radzi sobie dzięki trzem gałkom ocznym przypominającym lampki do czytania i nikłemu światłu, które daje rozedrgane pióro.
-
 Oceniam, że obiekt może przejawiać jakąś formę ataku z użyciem światła, dlatego do czasu stwierdzenia istotnej zmiany wskazane byłoby powstrzymanie się od ataku wyprzedzającego.
-
 Liczę, że Kierownik raczy wykorzystać te informacje przy przyszłych rozkazach.
-
 Dziękuję.
-
 → …Od tego czekania można było zapuścić korzenie.
-
 → Dopóki nie zapaliło się świec obok, nie dało się go nawet zaatakować. Długie oczekiwanie było więc, jak się zdaje, bezcelowe.
-
 → Każdy może źle ocenić sytuację, czyż nie? Zresztą to we mnie zamiast w nią trafił atak tej świecy, więc odpowiedzialność została poniesiona. (Litery tu i ówdzie błyszczą, jakby kapnął na nie wosk.)
 
 **Wpis 2**
 
 Wprawdzie wyniki nieco odbiegły od przewidywań, będę jednak kontynuować sporządzanie raportu.
-
 Dziś około godziny 22:15 stoczyliśmy z obiektem znaczącą walkę.
-
 Sposób walki obiektu jest w pewnym sensie prosty. Zapowiada, kiedy zaatakuje, i dopiero wtedy atakuje, można więc uznać tę metodę za skrajnie zacofaną w porównaniu ze współczesną taktyką wojenną.
-
 Dopiero z upływem czasu albo gdy Grzesznicy, drażniąc świece, zapalą wszystkie płomienie, obiekt, jakby wreszcie nas namierzył, sam przystępuje do walki.
-
 Innymi słowy, do tego momentu jest dość czasu na obmyślenie strategii i rozważenie możliwości.
-
 Sposobów na obiekt jest zapewne wiele, ale nie jest to walka z wieloma przeciwnikami… a świece, które dotąd atakowały, stoją bez ruchu, więc wystarczy po prostu spokojnie podjąć walkę.
-
 Oczywiście… jeśli przegra się z nim starcie sił, natychmiast rani wszystkich, należy to jednak oceniać jako niekompetencję Grzesznika, który podjął się przeciwdziałania.
-
 Płomienie raz po raz gasną i zapalają się na nowo, dlatego i w tym zakresie potrzebna będzie, jak sądzę, stała obserwacja.
-
 Na tym kończę raport.
-
 Dziękuję.
 
 **Wpis 3**
 
 Ustaliłam nowe fakty, w związku z czym sporządzam raport uzupełniający.
-
 Ustaliłam sposób walki z obiektem, który pozwala nieco ograniczyć straty.
-
 Punktem wyjścia był fakt, że obiekt rozpoznaje ruchy Grzeszników wyłącznie przy zapalonym świetle; potwierdziłam, że skuteczną metodą jest zgaszenie wszystkich świec naraz w chwili, gdy obiekt przygotowuje atak.
-
 Nie wiedząc, gdzie skierować uderzenie… zniszczył sam siebie. Czyżby był głupi.
-
 Ach, jest jeszcze jedna rzecz, którą powinnam odnotować.
-
- Treść księgi, którą trzymał obiekt, nie jest chyba zwykłym tekstem. Różnie to wyglądało w zależności od sytuacji, ale większość Grzeszników uskarżała się na silny ból głowy i dezorientację po samym przelotnym zerknięciu w księgę, którą upuścił obiekt.
-
+Treść księgi, którą trzymał obiekt, nie jest chyba zwykłym tekstem. Różnie to wyglądało w zależności od sytuacji, ale większość Grzeszników uskarżała się na silny ból głowy i dezorientację po samym przelotnym zerknięciu w księgę, którą upuścił obiekt.
 Byłoby dobrze, gdyby Kierownik raczył wykorzystać te informacje przy dalszych rozkazach.
-
 Na tym kończę raport.
-
 Dziękuję.
 
 ##### Punkty wyboru (wydarzenia wyboru)
@@ -4403,16 +4340,16 @@ ZAYIN · S-08-04-03
 
 **Wpis 1**
 
-To coś było niczym głaz.  
-Nie wiem, w jaki sposób przedmiot o takiej masie może się poruszać. Jego wygląd nie miał nic wspólnego z nauką, a przecież być może był to przedmiot bardziej naukowy niż cokolwiek innego.  
-Zawsze unosiło się w powietrzu i trwało w bezruchu.  
-Toczyło ponuro okiem osadzonym pośrodku. A gdy przyszła mu ochota, potrafiło polecieć ku komuś i z nim się zderzyć.  
-Co budzi w nim ową ochotę, jeszcze nie wiem. Lecz nachodzi mnie i myśl, czy w ogóle trzeba to wiedzieć.  
-Być może kamień żyje.  
-Nikt nie nazywa go życiem, lecz i ja, jeśli nikt nie nazwie mnie życiem, być może wcale nie żyję.  
-Zdaje mi się, że po prostu nam się nie chciało.  
-Nie chciało nam się pomyśleć, że to, co uznaliśmy za takie, może wcale takie nie być.  
-Ów kamień to zapewne leniwe życie.  
+To coś było niczym głaz.
+Nie wiem, w jaki sposób przedmiot o takiej masie może się poruszać. Jego wygląd nie miał nic wspólnego z nauką, a przecież być może był to przedmiot bardziej naukowy niż cokolwiek innego.
+Zawsze unosiło się w powietrzu i trwało w bezruchu.
+Toczyło ponuro okiem osadzonym pośrodku. A gdy przyszła mu ochota, potrafiło polecieć ku komuś i z nim się zderzyć.
+Co budzi w nim ową ochotę, jeszcze nie wiem. Lecz nachodzi mnie i myśl, czy w ogóle trzeba to wiedzieć.
+Być może kamień żyje.
+Nikt nie nazywa go życiem, lecz i ja, jeśli nikt nie nazwie mnie życiem, być może wcale nie żyję.
+Zdaje mi się, że po prostu nam się nie chciało.
+Nie chciało nam się pomyśleć, że to, co uznaliśmy za takie, może wcale takie nie być.
+Ów kamień to zapewne leniwe życie.
 I ja zapewne również.
 
 **Części (anatomia):**
@@ -4463,13 +4400,13 @@ ZAYIN · S-08-11-01
 
 **Wpis 1**
 
-Od dawna kołem symbolizowano technikę.  
-To za jego sprawą człowiek uświadomił sobie, że potrafi nie tylko wyobrazić sobie coś, czego nie ma w przyrodzie, ale też uczynić to rzeczywistością.  
-Zarazem właśnie wtedy stał się istotą pyszną.  
-Dlatego pycha przybiera chyba kształt koła.  
-Żelastwo zdaje się nigdy nie przestawać toczyć.  
-Jakby było mu wszystko jedno, czy wyrywa przy tym strzępy ciała, czy miażdży trawę.  
-Bo przecież samo potrafi się toczyć…  
+Od dawna kołem symbolizowano technikę.
+To za jego sprawą człowiek uświadomił sobie, że potrafi nie tylko wyobrazić sobie coś, czego nie ma w przyrodzie, ale też uczynić to rzeczywistością.
+Zarazem właśnie wtedy stał się istotą pyszną.
+Dlatego pycha przybiera chyba kształt koła.
+Żelastwo zdaje się nigdy nie przestawać toczyć.
+Jakby było mu wszystko jedno, czy wyrywa przy tym strzępy ciała, czy miażdży trawę.
+Bo przecież samo potrafi się toczyć…
 A reszta toczyć się nie potrafi.
 
 **Części (anatomia):**
@@ -4634,73 +4571,43 @@ WAW · T-02-21-06
 **Wpis 1**
 
 Opiszę ci ową ogromną i majestatyczną istotę!
-
 Z pewnością miała postać zwierzęcia morskiego, a jednak unosiła się w pustym powietrzu!
-
 Nie wiem, czy można to nazwać grzbietem. Tak czy owak, w tym niby-grzbiecie tkwiło kilka długich prętów lśniących fluorescencyjnym blaskiem.
-
 Nie wiem, do czego służą… lecz czyż to powolne rozjarzanie się i przygasanie nie przypomina pięknej ozdoby?
-
 Chciałam podejść bliżej i ich dotknąć, ale wszyscy towarzysze mnie powstrzymywali, więc nie mogłam… A szkoda!
-
 Ach, czyżby to była ta chwila?! (Dalej chyba coś było napisane, lecz atrament rozmył się od wody i trudno cokolwiek odczytać.)
-
 → Liczyłam, że jak poprzednio przydzielenie jej wielkiego osobnika powstrzyma lekkomyślne zachowanie, ale wygląda na to, że nieobliczalne wybryki zdarzają się niezależnie od rozmiaru.
-
 → …Przeto następnym razem zda się lepiej wskazywać Grzesznika odpowiedzialnego za zapis dopiero po zakończeniu pierwszego starcia.
-
 → Pierwszy raz zaliczam ból topienia się kilku osób naraz… Oby nie zdarzało się to zbyt często… proszę…
 
 **Wpis 2**
 
 Doszło do potyczki!
-
 Gdy tylko zaczęła się walka, istota zatopiła w wodzie wszystkich, łącznie z sobą, i zmusiła nas do walki pod wodą!
-
 …Ach, gorzko sobie wyrzucam, żem w pośpiechu wyrwała się przed szereg, nic porządnie nie zdziałała i pozbawiła towarzyszy tchu, przeto okaż choć odrobinę wyrozumiałości…
-
 Za to! Ja, szybciej niż ktokolwiek!
-
 Czyż nie odkryłam, do czego służą owe fluorescencyjne pręty?!
-
 Te pręty… to nic innego jak narzędzie do oddychania! Dzięki nim istota mogła oddychać nawet pod wodą!
-
 Nie wiem czemu, ale pręty zdawały się dość wrażliwe na siłę z zewnątrz! Skoro służą do oddychania, to czyż nie powinny być raczej najtwardsze…
-
 Cóż, z wyglądu rzeczywiście zdawały się kruche.
-
 Może dlatego odłamki prętów unosiły się w wodzie coraz liczniej, aż w końcu wbijały się w ziemię!
-
 Pomyślałam sobie tak: skoro towarzysze nie mogą już wstrzymywać oddechu… czemuż i my nie mielibyśmy oddychać z ich pomocą?!
-
 Tak jak przewidziałam! Gdyśmy rozbili odłamki prętów i podzielili się nimi, problem duszenia się został rozwiązany!
-
 Teraz będzie można bardziej się skupić na walce z tym olbrzymem…!
 
 **Wpis 3**
 
 Nic szczególnego, lecz skreślę jeszcze kilka słów!
-
 Sposób walki istoty nie ma w sobie nic osobliwego, toteż od chwili, gdy uwolniliśmy się od duszenia, zwycięstwo moje i towarzyszy wydaje się oczywiste!
-
 Mimo to piszę w nadziei, że uda się choć trochę zmniejszyć straty towarzyszy!
-
 Pręty, które odpadają od istoty, są dość ostre.
-
 Jak już pisałam, jej ataki to głównie szarże, w których próbuje staranować nas całym cielskiem.
-
 Jak sądzisz, co wyniknie z połączenia tych dwóch faktów?!
-
 Ja, Don Quixote, wpadłam na wspaniały pomysł!
-
 Jeśli połupać te pręty na ostre kawałki, a potem zza nich ściągnąć na siebie uwagę istoty…
-
 Nabije się na pręty, zanim do nas dotrze, a my i ataku unikniemy, i rany zadamy, upieczemy dwie pieczenie przy jednym ogniu!
-
 Waćpanna Outis, widząc to… jak ona to nazwała, bary? Barykadą chyba, rzekła!
-
 Powiada, że to strategia dość często stosowana na wojnie.
-
 Oby się to przydało tobie, Mości Kierowniku!
 
 ##### Punkty wyboru (wydarzenia wyboru)
@@ -5176,31 +5083,18 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 **Wpis 1**
 
 Kiedyś ją podziwiałam.
-
 Kiedyś… nawet myślałam, że chcę być taka jak ona.
-
 Może wieloryb wcale nie był dla mnie taki ważny.
-
 Chyba zazdrościłam życia tak pochłoniętego i opętanego swoim powodem do życia… że ludzie pukali się w czoło i nazywali to szaleństwem.
-
 Ahab właśnie tak… zarzucała ludziom w serca haczyk z przynętą.
-
 Olśnieni jej blaskiem, dopóki sami nie połknęli haczyka i nie zostali wyciągnięci, nawet przez myśl im nie przeszło, że to oni są zwierzyną…
-
 Miałam szczęście, ja.
-
 Kiedy z pomocą Stubba zarzuciła na pokład ogromną sieć zwaną podżeganiem, w ostatniej chwili zdołałam się jej wymknąć.
-
 Gdyby nie to, byłabym teraz jednym z marynarzy okrytych tą bladą błoną i wychwalających Ahab.
-
 Ale… nic nie zmieni faktu, że jedynie się wymknęłam.
-
 Nie mogłam nic zrobić. Myślałam, że nic nie zdołam zrobić.
-
 Po prostu zostałam przy życiu.
-
 Została mi tylko żądza zemsty, tylko śmiertelne opętanie drugim człowiekiem…
-
 Bo nawet w tej chwili do szaleństwa wypełnia mnie wyłącznie myśl o tym, żeby ją zabić.
 
 ##### Punkty wyboru (wydarzenia wyboru)
@@ -5576,31 +5470,18 @@ Koniec tury: jeżeli jest w Panice, dochodzi do siebie i SP wraca do 0.
 **Wpis 1**
 
 Kiedyś ją podziwiałam.
-
 Kiedyś… nawet myślałam, że chcę być taka jak ona.
-
 Może wieloryb wcale nie był dla mnie taki ważny.
-
 Chyba zazdrościłam życia tak pochłoniętego i opętanego swoim powodem do życia… że ludzie pukali się w czoło i nazywali to szaleństwem.
-
 Ahab właśnie tak… zarzucała ludziom w serca haczyk z przynętą.
-
 Olśnieni jej blaskiem, dopóki sami nie połknęli haczyka i nie zostali wyciągnięci, nawet przez myśl im nie przeszło, że to oni są zwierzyną…
-
 Miałam szczęście, ja.
-
 Kiedy z pomocą Stubba zarzuciła na pokład ogromną sieć zwaną podżeganiem, w ostatniej chwili zdołałam się jej wymknąć.
-
 Gdyby nie to, byłabym teraz jednym z marynarzy okrytych tą bladą błoną i wychwalających Ahab.
-
 Ale… nic nie zmieni faktu, że jedynie się wymknęłam.
-
 Nie mogłam nic zrobić. Myślałam, że nic nie zdołam zrobić.
-
 Po prostu zostałam przy życiu.
-
 Została mi tylko żądza zemsty, tylko śmiertelne opętanie drugim człowiekiem…
-
 Bo nawet w tej chwili do szaleństwa wypełnia mnie wyłącznie myśl o tym, żeby ją zabić.
 
 **Części (anatomia):**
@@ -5686,31 +5567,18 @@ Koniec tury: jeżeli [Ego Starbucka] wynosi 0, przechodzi w Przełamanie w nast�
 **Wpis 1**
 
 Kiedyś ją podziwiałam.
-
 Kiedyś… nawet myślałam, że chcę być taka jak ona.
-
 Może wieloryb wcale nie był dla mnie taki ważny.
-
 Chyba zazdrościłam życia tak pochłoniętego i opętanego swoim powodem do życia… że ludzie pukali się w czoło i nazywali to szaleństwem.
-
 Ahab właśnie tak… zarzucała ludziom w serca haczyk z przynętą.
-
 Olśnieni jej blaskiem, dopóki sami nie połknęli haczyka i nie zostali wyciągnięci, nawet przez myśl im nie przeszło, że to oni są zwierzyną…
-
 Miałam szczęście, ja.
-
 Kiedy z pomocą Stubba zarzuciła na pokład ogromną sieć zwaną podżeganiem, w ostatniej chwili zdołałam się jej wymknąć.
-
 Gdyby nie to, byłabym teraz jednym z marynarzy okrytych tą bladą błoną i wychwalających Ahab.
-
 Ale… nic nie zmieni faktu, że jedynie się wymknęłam.
-
 Nie mogłam nic zrobić. Myślałam, że nic nie zdołam zrobić.
-
 Po prostu zostałam przy życiu.
-
 Została mi tylko żądza zemsty, tylko śmiertelne opętanie drugim człowiekiem…
-
 Bo nawet w tej chwili do szaleństwa wypełnia mnie wyłącznie myśl o tym, żeby ją zabić.
 
 **Części (anatomia):**

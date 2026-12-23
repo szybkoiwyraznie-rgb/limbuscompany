@@ -824,15 +824,15 @@ ZAYIN · S-08-10-01
 
 **Wpis 1**
 
--Coś w kształcie owada o przezroczystym ciele.  
--Trudno nazwać to życiem: nie widać wielu fizycznych warunków, które pozwalałyby uznać je za organizm.  
--Jego ciało wypełnia woda.  
--Wewnątrz znajduje się coś, co wygląda na narządy. Nie wydaje się jednak, by działały one jak narządy.  
--Woda wewnątrz również nie wydaje się służyć procesom życiowym.  
--Wydaje się po prostu stać w bezruchu.  
--Ma minę, jakby nad czymś usilnie rozmyślało. A może po prostu przypomina zooplankton.  
--Kiedy dłużej na nie patrzę, coś we mnie dosłownie opada na dno.  
--Opada… i wracają dawne wspomnienia.  
+-Coś w kształcie owada o przezroczystym ciele.
+-Trudno nazwać to życiem: nie widać wielu fizycznych warunków, które pozwalałyby uznać je za organizm.
+-Jego ciało wypełnia woda.
+-Wewnątrz znajduje się coś, co wygląda na narządy. Nie wydaje się jednak, by działały one jak narządy.
+-Woda wewnątrz również nie wydaje się służyć procesom życiowym.
+-Wydaje się po prostu stać w bezruchu.
+-Ma minę, jakby nad czymś usilnie rozmyślało. A może po prostu przypomina zooplankton.
+-Kiedy dłużej na nie patrzę, coś we mnie dosłownie opada na dno.
+-Opada… i wracają dawne wspomnienia.
 -…Nie jest to zbyt przyjemne uczucie.
 
 **Części (anatomia):**
@@ -883,15 +883,15 @@ ZAYIN · S-08-04-02
 
 **Wpis 1**
 
-Mam gadać o tym długim czymś, tak?  
-Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.  
-Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.  
-Ale jest gorszy problem… ten gnój dziwnie atakuje.  
-Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!  
-Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…  
-No, w każdym razie robi się dziwnie. Wściekasz się o byle co.  
-Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.  
-→ A nie wściekałeś się o byle co już wcześniej?  
+Mam gadać o tym długim czymś, tak?
+Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.
+Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.
+Ale jest gorszy problem… ten gnój dziwnie atakuje.
+Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!
+Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…
+No, w każdym razie robi się dziwnie. Wściekasz się o byle co.
+Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
+→ A nie wściekałeś się o byle co już wcześniej?
 → Nie dogryzaj mi.
 
 **Części (anatomia):**
@@ -942,11 +942,11 @@ ZAYIN · S-08-11-02
 
 **Wpis 1**
 
-Wyglądają jak potworne bryły mięsa…  
-Z przodu mają ohydny pysk… Wydawało mi się, że to język, ale w tym pysku była dłoń.  
-Dłoń… z dwóch splecionych w spiralę ramion. A w niej oko, które świdrowało mnie wzrokiem.  
-Jakby tego było mało, zdawały się wprost opętane chęcią, by mnie pożreć i napchać sobie mięsa.  
-Nawet bez słów dało się to zrozumieć.  
+Wyglądają jak potworne bryły mięsa…
+Z przodu mają ohydny pysk… Wydawało mi się, że to język, ale w tym pysku była dłoń.
+Dłoń… z dwóch splecionych w spiralę ramion. A w niej oko, które świdrowało mnie wzrokiem.
+Jakby tego było mało, zdawały się wprost opętane chęcią, by mnie pożreć i napchać sobie mięsa.
+Nawet bez słów dało się to zrozumieć.
 …Bo nie pierwszy raz widzę takie spojrzenie.
 
 **Części (anatomia):**
@@ -1057,17 +1057,17 @@ ZAYIN · S-08-04-01
 
 **Wpis 1**
 
-Kiedy to było… Zdarzyło mi się kiedyś przypadkiem przechodzić skrajem dżungli.  
-Rosły tam ogromne kwiaty i drzewa, latały pszczoły i motyle o najdziwaczniejszych kształtach.  
-W takich miejscach żyje mnóstwo stworzeń, jakich nie potrafimy sobie nawet wyobrazić.  
-Na przykład… takich jak ten kwiat.  
-Mówi się, że rośliny zwykle nie potrafią same się poruszać. Że gdy raz zapuszczą korzenie, już nigdy nie ruszą się z miejsca.  
-I że właśnie tym różnią się od zwierząt.  
-Te tutaj są jednak roślinami, a zachowują się jak dzikie bestie polujące stadem.  
-Wysuwały przed siebie niczym głowy kwiaty najeżone ostrymi zębami i rzucały się na nas gromadą.  
-Korzenie, które zmieniły się już w ręce i nogi, nie mogą wchłaniać pokarmu, a w ich ciałach nie widać miejsca, w którym mogłyby go gromadzić.  
-A mimo to te wyschnięte na wiór łodygi zdawały się szukać, skąd wziąć utracone pożywienie.  
-Wciąż wpychają coś do pyska, a nigdy nie potrafią się nasycić…  
+Kiedy to było… Zdarzyło mi się kiedyś przypadkiem przechodzić skrajem dżungli.
+Rosły tam ogromne kwiaty i drzewa, latały pszczoły i motyle o najdziwaczniejszych kształtach.
+W takich miejscach żyje mnóstwo stworzeń, jakich nie potrafimy sobie nawet wyobrazić.
+Na przykład… takich jak ten kwiat.
+Mówi się, że rośliny zwykle nie potrafią same się poruszać. Że gdy raz zapuszczą korzenie, już nigdy nie ruszą się z miejsca.
+I że właśnie tym różnią się od zwierząt.
+Te tutaj są jednak roślinami, a zachowują się jak dzikie bestie polujące stadem.
+Wysuwały przed siebie niczym głowy kwiaty najeżone ostrymi zębami i rzucały się na nas gromadą.
+Korzenie, które zmieniły się już w ręce i nogi, nie mogą wchłaniać pokarmu, a w ich ciałach nie widać miejsca, w którym mogłyby go gromadzić.
+A mimo to te wyschnięte na wiór łodygi zdawały się szukać, skąd wziąć utracone pożywienie.
+Wciąż wpychają coś do pyska, a nigdy nie potrafią się nasycić…
 To chyba naprawdę upiorne stworzenia.
 
 **Części (anatomia):**
@@ -1118,13 +1118,13 @@ ZAYIN · S-08-11-01
 
 **Wpis 1**
 
-Od dawna kołem symbolizowano technikę.  
-To za jego sprawą człowiek uświadomił sobie, że potrafi nie tylko wyobrazić sobie coś, czego nie ma w przyrodzie, ale też uczynić to rzeczywistością.  
-Zarazem właśnie wtedy stał się istotą pyszną.  
-Dlatego pycha przybiera chyba kształt koła.  
-Żelastwo zdaje się nigdy nie przestawać toczyć.  
-Jakby było mu wszystko jedno, czy wyrywa przy tym strzępy ciała, czy miażdży trawę.  
-Bo przecież samo potrafi się toczyć…  
+Od dawna kołem symbolizowano technikę.
+To za jego sprawą człowiek uświadomił sobie, że potrafi nie tylko wyobrazić sobie coś, czego nie ma w przyrodzie, ale też uczynić to rzeczywistością.
+Zarazem właśnie wtedy stał się istotą pyszną.
+Dlatego pycha przybiera chyba kształt koła.
+Żelastwo zdaje się nigdy nie przestawać toczyć.
+Jakby było mu wszystko jedno, czy wyrywa przy tym strzępy ciała, czy miażdży trawę.
+Bo przecież samo potrafi się toczyć…
 A reszta toczyć się nie potrafi.
 
 **Części (anatomia):**
@@ -1174,34 +1174,20 @@ TETH
 **Wpis 1**
 
 Nie wydaje się bardziej zielone i jędrne niż Peccatulum, które widzieliśmy wtedy?
-
 Wtedy było wychudzone, jakby miało zaraz umrzeć… Co nie znaczy, że teraz lepiej wygląda.
-
 Kwietnych głów przybyło do trzech, a łodygi rozrastają się jak ręce i nogi. Widać też coś jak ogon… Można powiedzieć, że zmieniło się na jeszcze bardziej odrażające.
-
 Cóż… sądząc po tym, że ostre, złowrogie zęby, jakie zobaczyć można chyba tylko u suma, były całe we krwi, pewnie zjadło jakiegoś człowieka.
-
 …Nie, poprawię się. Kiedy się zastanowić, to dziwne.
-
 Ten potwór chwyta Grzeszników korzeniami czy łodygami, używając ich jak rąk.
-
 I bez wahania wkłada ich do pyska. Jak wygłodniała bestia.
-
 Ach… ale choć połykał nas jak zdobycz, zaraz wypluwał, jakby zjadł coś niejadalnego. Pewnie nie potrzebował pożywienia. Zresztą nie wyglądało na to, żeby miał narządy, którymi mógłby strawić to, co połknie.
-
 A mimo to bez przerwy… próbował coś wkładać do pyska.
-
 Chyba nie z głodu ani nie po to, żeby przeżyć…
-
 Ciągle, choć wiedział, że się nie nasyci.
-
 Może dla tego potwora jedzenie wcale nie jest ważne?
-
 Może cały jest tylko żądzą jedzenia.
-
 Tak jak ja niedawno.
-
-→ Pamiętasz jeszcze, co ona powiedziała?  
+→ Pamiętasz jeszcze, co ona powiedziała?
 → Cóż… raczej do końca życia nie zapomnę słów tej jędzy, ale to wszystko. Czasem obejrzę się na przebyty kurs, ale nie zamierzam na niego wracać.
 
 **Części (anatomia):**
@@ -1324,16 +1310,16 @@ ZAYIN · S-08-04-03
 
 **Wpis 1**
 
-To coś było niczym głaz.  
-Nie wiem, w jaki sposób przedmiot o takiej masie może się poruszać. Jego wygląd nie miał nic wspólnego z nauką, a przecież być może był to przedmiot bardziej naukowy niż cokolwiek innego.  
-Zawsze unosiło się w powietrzu i trwało w bezruchu.  
-Toczyło ponuro okiem osadzonym pośrodku. A gdy przyszła mu ochota, potrafiło polecieć ku komuś i z nim się zderzyć.  
-Co budzi w nim ową ochotę, jeszcze nie wiem. Lecz nachodzi mnie i myśl, czy w ogóle trzeba to wiedzieć.  
-Być może kamień żyje.  
-Nikt nie nazywa go życiem, lecz i ja, jeśli nikt nie nazwie mnie życiem, być może wcale nie żyję.  
-Zdaje mi się, że po prostu nam się nie chciało.  
-Nie chciało nam się pomyśleć, że to, co uznaliśmy za takie, może wcale takie nie być.  
-Ów kamień to zapewne leniwe życie.  
+To coś było niczym głaz.
+Nie wiem, w jaki sposób przedmiot o takiej masie może się poruszać. Jego wygląd nie miał nic wspólnego z nauką, a przecież być może był to przedmiot bardziej naukowy niż cokolwiek innego.
+Zawsze unosiło się w powietrzu i trwało w bezruchu.
+Toczyło ponuro okiem osadzonym pośrodku. A gdy przyszła mu ochota, potrafiło polecieć ku komuś i z nim się zderzyć.
+Co budzi w nim ową ochotę, jeszcze nie wiem. Lecz nachodzi mnie i myśl, czy w ogóle trzeba to wiedzieć.
+Być może kamień żyje.
+Nikt nie nazywa go życiem, lecz i ja, jeśli nikt nie nazwie mnie życiem, być może wcale nie żyję.
+Zdaje mi się, że po prostu nam się nie chciało.
+Nie chciało nam się pomyśleć, że to, co uznaliśmy za takie, może wcale takie nie być.
+Ów kamień to zapewne leniwe życie.
 I ja zapewne również.
 
 **Części (anatomia):**
@@ -1383,43 +1369,26 @@ TETH
 **Wpis 1**
 
 Z owego, co było jak głaz, wypłynęło coś czerwonego.
-
 Czy były to naczynia krwionośne, wiązki mięśni, czy też coś innego, nasiąkniętego krwią, nie sposób było orzec. Przeto najwłaściwiej będzie zwać to czerwienią.
-
 Za każdym poruszeniem cztery bryły skalne, ujęte w czerwień, kołysały się niebezpiecznie.
-
 Wciąż toczy gałkami ocznymi, lecz widać nic go już nie porusza, bo nawet nie naciera.
-
 Zamiast tego jedynie wymachuje tym, co dzierży.
-
 Bywa, że wymachuje dwoma czy trzema, bywa jednak, że wszystkimi czterema kamieniami naraz.
-
 Ich liczbę rozważył wszakże sam, toteż nadal mniemam, iż żyje.
-
 Innymi słowy, i ja także żyję.
-
 Żal jedynie, że kamień ów już nie unosi się w powietrzu.
-
 Rzecz to wielce zadziwiająca, że coś tak cienkiego dźwiga ciężkie głazy, lecz skoro czerwień i głaz wspierają się o ziemię, rzecz oczywista, nie można już rzec, że się unosi.
-
 To, co unosiło się bez skrzydeł, spadło na ziemię.
-
 A głaz chwieje się bezwładnie, jak go czerwień kołysze.
-
 Postać się zmieniła, lecz kamień ów jest wciąż życiem leniwym.
-
 Skoro tak, czyż postanowienie, by się nie zmieniać, nie mogłoby być pracowitością?
-
 Że to, co się zmienia, jest leniwe, a to, co się nie zmienia, może leniwym nie być.
-
 Osobliwy to sofizmat.
-
-Tyle mam do zameldowania. Yi Sang.  
-→ P. P. L.  
-→ Widzisz, nawet ona nie łapie. Pisz tak, żeby dało się zrozumieć.  
-→ Sądzę, iż to zapis utkany z przejrzystą klarownością…  
+Tyle mam do zameldowania. Yi Sang.
+→ P. P. L.
+→ Widzisz, nawet ona nie łapie. Pisz tak, żeby dało się zrozumieć.
+→ Sądzę, iż to zapis utkany z przejrzystą klarownością…
 → Przejrzys… utka… Ha, powiedz szczerze, Yi Sang. Robisz to specjalnie, co? Hm?
-
 → …Wstrzymam się od komentarza.
 
 **Części (anatomia):**
@@ -1878,41 +1847,23 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 **Wpis 1**
 
 W tej rezydencji ani przez jedną chwilę nie żyło mi się dostatnio, ale dopóki żył pan Earnshaw… mogłem przynajmniej żyć jak człowiek.
-
 Już wtedy Hindley aż się palił, żeby mnie dręczyć… ale za każdym razem pan Earnshaw unosił laskę i zaciągał Hindleya do pokoju.
-
 Tak, byłem ulubieńcem pana Earnshawa.
-
 To jego łaska, która normalnie przypadłaby Hindleyowi, a nie mnie.
-
 Poza tym dalej byłem obdartusem bez niczego, ale dla tego gnoja to było najważniejsze.
-
 Bardziej niż drogich augmentacji, majątku do odziedziczenia czy Butlerów, którzy mieli mu służyć… chciał miłości ojca.
-
 Wiedziałem o tym. Od dziecka miałem nosa.
-
 Dlatego za każdym razem, kiedy Hindley prowokował mnie tym, co mnie łączyło z Catherine, ja też wbijałem szpilę w słaby punkt gościa, który żebrał o uczucie pana Earnshawa.
-
 Tylko tak… mogłem chyba zaprzeczyć temu, że w rezydencji stoję niżej od Hindleya.
-
 Pewnie właśnie wtedy ten sukinsyn zaczął zwalać na mnie każde nieszczęście, jakie go spotykało.
-
 To, że nie dostał w prezencie skrzypiec, to, że ojciec nie odpowiadał na jego ‘dzień dobry’.
-
 Może… nawet to, że przez hazard stracił rezydencję i że w testamencie Catherine nie było dla niego nic, też zwalił na mnie…
-
 Wtedy może tak było.
-
 Już kiedy wrzeszczał na mnie, nie widząc nawet, jak sam się stoczył i zaniedbał, pomyślałem, że coś jest nie tak…
-
 Teraz mam wrażenie, że ten gnój sam włazi do piekła.
-
 Nadyma się, ile może, i groźnie wymachuje pazurami… ale ja to widziałem.
-
 Żałosnego kundla, porzuconego przez pana Earnshawa i wyrzuconego z Wuthering Heights.
-
 Niby żałosne… niby go szkoda…
-
 Tss, a na co to komu. Najpierw trzeba go dorwać i zabić, potem się zobaczy.
 
 **Części (anatomia):**
@@ -2693,37 +2644,21 @@ TETH
 **Wpis 1**
 
 Opiszę mości Heathcliffa!
-
 (Były tu subiektywne wrażenia Don Quixote na temat Heathcliffa, ale chyba wymazała je Faust.)
-
 Opiszę mości Heathcliffa, który przemienił się w wilka…
-
 Może dlatego, że obaj to wilki, lecz wyglądał podobnie jak Zniekształcenie owego Hindleya, którego widzieliśmy wcześniej! I coś smutnego w nim było… Atmosfera była podobna!
-
 …Hmmm, ale mości Heathcliff był o wiele dzikszy i pełen gniewu. Sprawiał wrażenie bardziej upartego i zawziętego!
-
 Największa różnica polega na tym, że mości Heathcliffowi oczy świecą na fioletowo i że wlókł za sobą worek przykuty łańcuchem!
-
 Ach! Czyż mości Heathcliff nie wymachiwał nim w walce? Nawet po przemianie w wilka tak samo nim machał, aż świstało!
-
 I choć myślałam, że straciwszy rozum, naciera na oślep, było w nim coś zawziętego: niczym łowca czyhający na zdobycz, gdy obrał cel, uderzał tylko w niego! Zwykle zdawał się celować w tego, kto rozbił łańcuch.
-
 Liczyłam więc, że obrona będzie wątła, i pchnęłam… a tu całe ciało porastają mu mocne płyty stalowe, nie sposób przebić! Istna stalowa twierdza!
-
 Na grzbiecie też ma mnóstwo ostrych kolców, więc trudno było atakować… Ach! Oczywiście i bez nich atakowanie towarzysza było nader trudne, nie zrozum mnie źle!
-
 Tak czy owak, dobrze, że wspólnymi siłami przywróciliśmy mości Heathcliffa do dawnej postaci! Nie przemieniaj się więcej!
-
 Ach, ach, oczywiście! Jeśli znów się przemienisz, nic się nie frasuj! Uspokoimy cię, choćby i kijem!
-
 → G-gdyby był jakiś sposób oprócz bicia, byłoby dobrze. Wyglądało na to, że strasznie go to bolało…
-
 → Zatem będę bić mniej boleśnie!
-
 → Nie o to mi chodziło…
-
 → Informacji o Zniekształceniach jest zbyt mało, by rozważać inne rozwiązania, a nawet gdyby znalazła się inna metoda, nie ma pewności, że zadziała na osobnika, który nie jest identyczny, dlatego na razie należy, jak dotąd, przedkładać obezwładnienie siłą. W tym sensie, jeśli problemem jest to, że wygląda to boleśnie, ciosy o mniejszej sile mogą być niezłą metodą.
-
 → Już dobrze… Nic więcej nie powiem.
 
 ##### Punkty wyboru (wydarzenia wyboru)
@@ -3492,16 +3427,16 @@ TETH
 
 **Wpis 1**
 
-Urósł, co?  
-Ślepia jeszcze bardziej przekrwione i wytrzeszczone… i chyba wyrosło mu coś jak ogon.  
-Najprościej chyba powiedzieć, że zrobił się jeszcze paskudniejszy?  
-Jakby z wysuszonej macki kałamarnicy zrobiła się trochę pulchniejsza, podsuszona kałamarnica. Dalej cieknie z niego ta czerwona ciecz, od której pali w żołądku.  
-Dalej atakuje tak, jakby wbijał coś na wylot… ale chyba bardziej różnorodnie.  
-Najbardziej zapamiętałem, jak nagle smagnął ogonem i rzucił się na nas. No przecież wcześniej tego nie było, nie?  
-Albo był, tylko ręce miał za słabe, żeby się porządnie podeprzeć.  
-No… co mnie to obchodzi.  
-A, i przy każdym ataku sypią się iskry. Lepiej uważać na oparzenia.  
-Pewnie… jak znowu ten gnój mnie zaatakuje, znowu zacznie we mnie wzbierać paskudna złość, co?  
+Urósł, co?
+Ślepia jeszcze bardziej przekrwione i wytrzeszczone… i chyba wyrosło mu coś jak ogon.
+Najprościej chyba powiedzieć, że zrobił się jeszcze paskudniejszy?
+Jakby z wysuszonej macki kałamarnicy zrobiła się trochę pulchniejsza, podsuszona kałamarnica. Dalej cieknie z niego ta czerwona ciecz, od której pali w żołądku.
+Dalej atakuje tak, jakby wbijał coś na wylot… ale chyba bardziej różnorodnie.
+Najbardziej zapamiętałem, jak nagle smagnął ogonem i rzucił się na nas. No przecież wcześniej tego nie było, nie?
+Albo był, tylko ręce miał za słabe, żeby się porządnie podeprzeć.
+No… co mnie to obchodzi.
+A, i przy każdym ataku sypią się iskry. Lepiej uważać na oparzenia.
+Pewnie… jak znowu ten gnój mnie zaatakuje, znowu zacznie we mnie wzbierać paskudna złość, co?
 Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 
 **Części (anatomia):**

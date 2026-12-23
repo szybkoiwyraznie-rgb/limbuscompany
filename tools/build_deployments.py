@@ -720,6 +720,17 @@ def _narration(text: str) -> str:
     return "\n\n".join("  \n".join(ln.rstrip() for ln in p.split("\n")) for p in paragraphs if p.strip())
 
 
+def _diary(text: str) -> str:
+    """Wiersze dziennika obserwacji: jedno ``\n`` na wiersz, bez wolnych wierszy (E-141).
+
+    Teksty przewodników w grze używają wymiennie pojedynczego ``\n`` i pustej
+    linii między zdaniami; w Czytance każdy wiersz stoi w nowej linii bez
+    wolnego wiersza — tak jak w fabule (polecenie właściciela).
+    """
+    lines = (ln.strip() for ln in text.replace("\r\n", "\n").replace("\r", "\n").split("\n"))
+    return "\n".join(ln for ln in lines if ln)
+
+
 UNUSED_NOTE = re.compile(r"^\s*(unused text|nieużywany tekst|tekst nieużywany|nieużywany wybór)\s*$", re.IGNORECASE)
 
 
@@ -1078,7 +1089,7 @@ def _render_guide(out: list[str], renderer: "Renderer", lang: str, heading: str,
         out += [f"*{title}*", ""]
     entry = "Wpis" if lang == "pl" else "Entry"
     for index, level in enumerate(sorted(rec.get("stories") or {}), 1):
-        story = _narration(_clean(renderer.kw((rec["stories"] or {})[level])))
+        story = _diary(_clean(renderer.kw((rec["stories"] or {})[level])))
         if story:
             out += [f"**{entry} {index}**", "", story, ""]
     clue = one_line(renderer.kw(rec.get("clue")))

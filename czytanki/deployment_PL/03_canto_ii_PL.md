@@ -833,15 +833,15 @@ ZAYIN · S-08-04-02
 
 **Wpis 1**
 
-Mam gadać o tym długim czymś, tak?  
-Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.  
-Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.  
-Ale jest gorszy problem… ten gnój dziwnie atakuje.  
-Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!  
-Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…  
-No, w każdym razie robi się dziwnie. Wściekasz się o byle co.  
-Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.  
-→ A nie wściekałeś się o byle co już wcześniej?  
+Mam gadać o tym długim czymś, tak?
+Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.
+Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.
+Ale jest gorszy problem… ten gnój dziwnie atakuje.
+Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!
+Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…
+No, w każdym razie robi się dziwnie. Wściekasz się o byle co.
+Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
+→ A nie wściekałeś się o byle co już wcześniej?
 → Nie dogryzaj mi.
 
 **Części (anatomia):**
@@ -962,16 +962,16 @@ ZAYIN · S-08-04-03
 
 **Wpis 1**
 
-To coś było niczym głaz.  
-Nie wiem, w jaki sposób przedmiot o takiej masie może się poruszać. Jego wygląd nie miał nic wspólnego z nauką, a przecież być może był to przedmiot bardziej naukowy niż cokolwiek innego.  
-Zawsze unosiło się w powietrzu i trwało w bezruchu.  
-Toczyło ponuro okiem osadzonym pośrodku. A gdy przyszła mu ochota, potrafiło polecieć ku komuś i z nim się zderzyć.  
-Co budzi w nim ową ochotę, jeszcze nie wiem. Lecz nachodzi mnie i myśl, czy w ogóle trzeba to wiedzieć.  
-Być może kamień żyje.  
-Nikt nie nazywa go życiem, lecz i ja, jeśli nikt nie nazwie mnie życiem, być może wcale nie żyję.  
-Zdaje mi się, że po prostu nam się nie chciało.  
-Nie chciało nam się pomyśleć, że to, co uznaliśmy za takie, może wcale takie nie być.  
-Ów kamień to zapewne leniwe życie.  
+To coś było niczym głaz.
+Nie wiem, w jaki sposób przedmiot o takiej masie może się poruszać. Jego wygląd nie miał nic wspólnego z nauką, a przecież być może był to przedmiot bardziej naukowy niż cokolwiek innego.
+Zawsze unosiło się w powietrzu i trwało w bezruchu.
+Toczyło ponuro okiem osadzonym pośrodku. A gdy przyszła mu ochota, potrafiło polecieć ku komuś i z nim się zderzyć.
+Co budzi w nim ową ochotę, jeszcze nie wiem. Lecz nachodzi mnie i myśl, czy w ogóle trzeba to wiedzieć.
+Być może kamień żyje.
+Nikt nie nazywa go życiem, lecz i ja, jeśli nikt nie nazwie mnie życiem, być może wcale nie żyję.
+Zdaje mi się, że po prostu nam się nie chciało.
+Nie chciało nam się pomyśleć, że to, co uznaliśmy za takie, może wcale takie nie być.
+Ów kamień to zapewne leniwe życie.
 I ja zapewne również.
 
 **Części (anatomia):**
@@ -1028,40 +1028,40 @@ TETH · T-04-10-06-a
 
 **Wpis 1**
 
-Z tego kontenera wyszły jakieś dziwadła.  
-Na głowach miały coś jakby puszki, tułowie z czegoś w rodzaju plastiku…  
-Trudno to opisać. Wyglądały, jakby ktoś skądś poznosił kawałki zabawek i posklejał je jak popadnie.  
-Kolory bez ładu i składu, a niektóre nie miały nawet obudowy i widać było cały mechanizm.  
-Ale nie można też powiedzieć, że to po prostu maszyny.  
-W miejscach łączeń tu i ówdzie widać było wciśnięte strzępy ciała, zaschniętą krew…  
-Co właściwie dzieje się w tym kontenerze?  
-→ Eee… Może to automatyczne urządzenie do wszczepiania protez? Firma, którą mój ojciec rozważał kupić… A, nie. Proszę zapomnieć.  
+Z tego kontenera wyszły jakieś dziwadła.
+Na głowach miały coś jakby puszki, tułowie z czegoś w rodzaju plastiku…
+Trudno to opisać. Wyglądały, jakby ktoś skądś poznosił kawałki zabawek i posklejał je jak popadnie.
+Kolory bez ładu i składu, a niektóre nie miały nawet obudowy i widać było cały mechanizm.
+Ale nie można też powiedzieć, że to po prostu maszyny.
+W miejscach łączeń tu i ówdzie widać było wciśnięte strzępy ciała, zaschniętą krew…
+Co właściwie dzieje się w tym kontenerze?
+→ Eee… Może to automatyczne urządzenie do wszczepiania protez? Firma, którą mój ojciec rozważał kupić… A, nie. Proszę zapomnieć.
 → Anomalie nie są istniejącymi urządzeniami. Radzę nie wiązać ich z niczym, co istnieje naprawdę.
 
 **Wpis 2**
 
-Są silne. O wiele silniejsze, niż myślałam.  
-Wyglądają jak zabawki dla dzieci, więc myślałam, że to nic wielkiego, a tu jakie tam zabawki… Sądziłam, że przy tylu paskudnych robotach, jakich się w życiu imałam, widziałam już najdziwniejsze rzeczy, ale widać wciąż brakuje mi doświadczenia.  
-W środku na pewno jest człowiek… a mimo to poruszały się jak zepsute maszyny do zabijania. Kręcą tułowiem w kółko, ręce też dziwnie im chodzą.  
-A przede wszystkim… chyba nie czują bólu.  
-Słyszałam, że gdzieś w Zaułkach robią zabieg, który wypala nerwy czuciowe odpowiedzialne za ból. Może to coś w tym rodzaju?  
-→ Powtarzam: Anomalie to tylko Anomalie. Nie wolno mierzyć ich miarą Miasta, Ishmael.  
-→ A jednak i Anomalie istnieją realnie w przestrzeni. Jeśli tego, co istnieje w przestrzeni, nie mierzyć prawami przestrzeni, czy można to nazwać istnieniem?  
-→ Co to za bełkot?  
-→ Chyba nie musisz tego rozumieć, Heathcliff.  
-→ Co? To tu się wpisuje moje imię? Skąd wiedziałaś, że to ja?  
+Są silne. O wiele silniejsze, niż myślałam.
+Wyglądają jak zabawki dla dzieci, więc myślałam, że to nic wielkiego, a tu jakie tam zabawki… Sądziłam, że przy tylu paskudnych robotach, jakich się w życiu imałam, widziałam już najdziwniejsze rzeczy, ale widać wciąż brakuje mi doświadczenia.
+W środku na pewno jest człowiek… a mimo to poruszały się jak zepsute maszyny do zabijania. Kręcą tułowiem w kółko, ręce też dziwnie im chodzą.
+A przede wszystkim… chyba nie czują bólu.
+Słyszałam, że gdzieś w Zaułkach robią zabieg, który wypala nerwy czuciowe odpowiedzialne za ból. Może to coś w tym rodzaju?
+→ Powtarzam: Anomalie to tylko Anomalie. Nie wolno mierzyć ich miarą Miasta, Ishmael.
+→ A jednak i Anomalie istnieją realnie w przestrzeni. Jeśli tego, co istnieje w przestrzeni, nie mierzyć prawami przestrzeni, czy można to nazwać istnieniem?
+→ Co to za bełkot?
+→ Chyba nie musisz tego rozumieć, Heathcliff.
+→ Co? To tu się wpisuje moje imię? Skąd wiedziałaś, że to ja?
 → …Zabawne. [Został ślad po popiele z papierosa.]
 
 **Wpis 3**
 
-Chyba już wiem, jak z nimi walczyć.  
-Kiedy podeszłam do powalonych puszek, usłyszałam ze środka odgłosy maszyny, która coś tam naprawiała.  
-Pewnie… mają w środku urządzenie, które automatycznie naprawia ciało.  
-Tylko że to urządzenie ma chyba jakiś limit, bo więcej niż pięć razy już ich nie naprawiło.  
-Problem w tym, że za każdym razem, gdy wracają do życia, stają się coraz silniejsze…  
-Trzeba będzie chyba znaleźć sposób, żeby nie mogły się automatycznie naprawiać. Do tego czasu pozostaje wytrzymać te pięć razy…  
-A, ale właściwie.  
-Jak naprawia się ‘człowiek’ w środku?  
+Chyba już wiem, jak z nimi walczyć.
+Kiedy podeszłam do powalonych puszek, usłyszałam ze środka odgłosy maszyny, która coś tam naprawiała.
+Pewnie… mają w środku urządzenie, które automatycznie naprawia ciało.
+Tylko że to urządzenie ma chyba jakiś limit, bo więcej niż pięć razy już ich nie naprawiło.
+Problem w tym, że za każdym razem, gdy wracają do życia, stają się coraz silniejsze…
+Trzeba będzie chyba znaleźć sposób, żeby nie mogły się automatycznie naprawiać. Do tego czasu pozostaje wytrzymać te pięć razy…
+A, ale właściwie.
+Jak naprawia się ‘człowiek’ w środku?
 → Proszę nie podchodzić do Anomalii z pytaniami o fizykę.
 
 **Części (anatomia):**
@@ -1134,40 +1134,40 @@ TETH · T-04-10-06-a
 
 **Wpis 1**
 
-Z tego kontenera wyszły jakieś dziwadła.  
-Na głowach miały coś jakby puszki, tułowie z czegoś w rodzaju plastiku…  
-Trudno to opisać. Wyglądały, jakby ktoś skądś poznosił kawałki zabawek i posklejał je jak popadnie.  
-Kolory bez ładu i składu, a niektóre nie miały nawet obudowy i widać było cały mechanizm.  
-Ale nie można też powiedzieć, że to po prostu maszyny.  
-W miejscach łączeń tu i ówdzie widać było wciśnięte strzępy ciała, zaschniętą krew…  
-Co właściwie dzieje się w tym kontenerze?  
-→ Eee… Może to automatyczne urządzenie do wszczepiania protez? Firma, którą mój ojciec rozważał kupić… A, nie. Proszę zapomnieć.  
+Z tego kontenera wyszły jakieś dziwadła.
+Na głowach miały coś jakby puszki, tułowie z czegoś w rodzaju plastiku…
+Trudno to opisać. Wyglądały, jakby ktoś skądś poznosił kawałki zabawek i posklejał je jak popadnie.
+Kolory bez ładu i składu, a niektóre nie miały nawet obudowy i widać było cały mechanizm.
+Ale nie można też powiedzieć, że to po prostu maszyny.
+W miejscach łączeń tu i ówdzie widać było wciśnięte strzępy ciała, zaschniętą krew…
+Co właściwie dzieje się w tym kontenerze?
+→ Eee… Może to automatyczne urządzenie do wszczepiania protez? Firma, którą mój ojciec rozważał kupić… A, nie. Proszę zapomnieć.
 → Anomalie nie są istniejącymi urządzeniami. Radzę nie wiązać ich z niczym, co istnieje naprawdę.
 
 **Wpis 2**
 
-Są silne. O wiele silniejsze, niż myślałam.  
-Wyglądają jak zabawki dla dzieci, więc myślałam, że to nic wielkiego, a tu jakie tam zabawki… Sądziłam, że przy tylu paskudnych robotach, jakich się w życiu imałam, widziałam już najdziwniejsze rzeczy, ale widać wciąż brakuje mi doświadczenia.  
-W środku na pewno jest człowiek… a mimo to poruszały się jak zepsute maszyny do zabijania. Kręcą tułowiem w kółko, ręce też dziwnie im chodzą.  
-A przede wszystkim… chyba nie czują bólu.  
-Słyszałam, że gdzieś w Zaułkach robią zabieg, który wypala nerwy czuciowe odpowiedzialne za ból. Może to coś w tym rodzaju?  
-→ Powtarzam: Anomalie to tylko Anomalie. Nie wolno mierzyć ich miarą Miasta, Ishmael.  
-→ A jednak i Anomalie istnieją realnie w przestrzeni. Jeśli tego, co istnieje w przestrzeni, nie mierzyć prawami przestrzeni, czy można to nazwać istnieniem?  
-→ Co to za bełkot?  
-→ Chyba nie musisz tego rozumieć, Heathcliff.  
-→ Co? To tu się wpisuje moje imię? Skąd wiedziałaś, że to ja?  
+Są silne. O wiele silniejsze, niż myślałam.
+Wyglądają jak zabawki dla dzieci, więc myślałam, że to nic wielkiego, a tu jakie tam zabawki… Sądziłam, że przy tylu paskudnych robotach, jakich się w życiu imałam, widziałam już najdziwniejsze rzeczy, ale widać wciąż brakuje mi doświadczenia.
+W środku na pewno jest człowiek… a mimo to poruszały się jak zepsute maszyny do zabijania. Kręcą tułowiem w kółko, ręce też dziwnie im chodzą.
+A przede wszystkim… chyba nie czują bólu.
+Słyszałam, że gdzieś w Zaułkach robią zabieg, który wypala nerwy czuciowe odpowiedzialne za ból. Może to coś w tym rodzaju?
+→ Powtarzam: Anomalie to tylko Anomalie. Nie wolno mierzyć ich miarą Miasta, Ishmael.
+→ A jednak i Anomalie istnieją realnie w przestrzeni. Jeśli tego, co istnieje w przestrzeni, nie mierzyć prawami przestrzeni, czy można to nazwać istnieniem?
+→ Co to za bełkot?
+→ Chyba nie musisz tego rozumieć, Heathcliff.
+→ Co? To tu się wpisuje moje imię? Skąd wiedziałaś, że to ja?
 → …Zabawne. [Został ślad po popiele z papierosa.]
 
 **Wpis 3**
 
-Chyba już wiem, jak z nimi walczyć.  
-Kiedy podeszłam do powalonych puszek, usłyszałam ze środka odgłosy maszyny, która coś tam naprawiała.  
-Pewnie… mają w środku urządzenie, które automatycznie naprawia ciało.  
-Tylko że to urządzenie ma chyba jakiś limit, bo więcej niż pięć razy już ich nie naprawiło.  
-Problem w tym, że za każdym razem, gdy wracają do życia, stają się coraz silniejsze…  
-Trzeba będzie chyba znaleźć sposób, żeby nie mogły się automatycznie naprawiać. Do tego czasu pozostaje wytrzymać te pięć razy…  
-A, ale właściwie.  
-Jak naprawia się ‘człowiek’ w środku?  
+Chyba już wiem, jak z nimi walczyć.
+Kiedy podeszłam do powalonych puszek, usłyszałam ze środka odgłosy maszyny, która coś tam naprawiała.
+Pewnie… mają w środku urządzenie, które automatycznie naprawia ciało.
+Tylko że to urządzenie ma chyba jakiś limit, bo więcej niż pięć razy już ich nie naprawiło.
+Problem w tym, że za każdym razem, gdy wracają do życia, stają się coraz silniejsze…
+Trzeba będzie chyba znaleźć sposób, żeby nie mogły się automatycznie naprawiać. Do tego czasu pozostaje wytrzymać te pięć razy…
+A, ale właściwie.
+Jak naprawia się ‘człowiek’ w środku?
 → Proszę nie podchodzić do Anomalii z pytaniami o fizykę.
 
 **Części (anatomia):**
@@ -1304,40 +1304,40 @@ TETH · T-04-10-06-a
 
 **Wpis 1**
 
-Z tego kontenera wyszły jakieś dziwadła.  
-Na głowach miały coś jakby puszki, tułowie z czegoś w rodzaju plastiku…  
-Trudno to opisać. Wyglądały, jakby ktoś skądś poznosił kawałki zabawek i posklejał je jak popadnie.  
-Kolory bez ładu i składu, a niektóre nie miały nawet obudowy i widać było cały mechanizm.  
-Ale nie można też powiedzieć, że to po prostu maszyny.  
-W miejscach łączeń tu i ówdzie widać było wciśnięte strzępy ciała, zaschniętą krew…  
-Co właściwie dzieje się w tym kontenerze?  
-→ Eee… Może to automatyczne urządzenie do wszczepiania protez? Firma, którą mój ojciec rozważał kupić… A, nie. Proszę zapomnieć.  
+Z tego kontenera wyszły jakieś dziwadła.
+Na głowach miały coś jakby puszki, tułowie z czegoś w rodzaju plastiku…
+Trudno to opisać. Wyglądały, jakby ktoś skądś poznosił kawałki zabawek i posklejał je jak popadnie.
+Kolory bez ładu i składu, a niektóre nie miały nawet obudowy i widać było cały mechanizm.
+Ale nie można też powiedzieć, że to po prostu maszyny.
+W miejscach łączeń tu i ówdzie widać było wciśnięte strzępy ciała, zaschniętą krew…
+Co właściwie dzieje się w tym kontenerze?
+→ Eee… Może to automatyczne urządzenie do wszczepiania protez? Firma, którą mój ojciec rozważał kupić… A, nie. Proszę zapomnieć.
 → Anomalie nie są istniejącymi urządzeniami. Radzę nie wiązać ich z niczym, co istnieje naprawdę.
 
 **Wpis 2**
 
-Są silne. O wiele silniejsze, niż myślałam.  
-Wyglądają jak zabawki dla dzieci, więc myślałam, że to nic wielkiego, a tu jakie tam zabawki… Sądziłam, że przy tylu paskudnych robotach, jakich się w życiu imałam, widziałam już najdziwniejsze rzeczy, ale widać wciąż brakuje mi doświadczenia.  
-W środku na pewno jest człowiek… a mimo to poruszały się jak zepsute maszyny do zabijania. Kręcą tułowiem w kółko, ręce też dziwnie im chodzą.  
-A przede wszystkim… chyba nie czują bólu.  
-Słyszałam, że gdzieś w Zaułkach robią zabieg, który wypala nerwy czuciowe odpowiedzialne za ból. Może to coś w tym rodzaju?  
-→ Powtarzam: Anomalie to tylko Anomalie. Nie wolno mierzyć ich miarą Miasta, Ishmael.  
-→ A jednak i Anomalie istnieją realnie w przestrzeni. Jeśli tego, co istnieje w przestrzeni, nie mierzyć prawami przestrzeni, czy można to nazwać istnieniem?  
-→ Co to za bełkot?  
-→ Chyba nie musisz tego rozumieć, Heathcliff.  
-→ Co? To tu się wpisuje moje imię? Skąd wiedziałaś, że to ja?  
+Są silne. O wiele silniejsze, niż myślałam.
+Wyglądają jak zabawki dla dzieci, więc myślałam, że to nic wielkiego, a tu jakie tam zabawki… Sądziłam, że przy tylu paskudnych robotach, jakich się w życiu imałam, widziałam już najdziwniejsze rzeczy, ale widać wciąż brakuje mi doświadczenia.
+W środku na pewno jest człowiek… a mimo to poruszały się jak zepsute maszyny do zabijania. Kręcą tułowiem w kółko, ręce też dziwnie im chodzą.
+A przede wszystkim… chyba nie czują bólu.
+Słyszałam, że gdzieś w Zaułkach robią zabieg, który wypala nerwy czuciowe odpowiedzialne za ból. Może to coś w tym rodzaju?
+→ Powtarzam: Anomalie to tylko Anomalie. Nie wolno mierzyć ich miarą Miasta, Ishmael.
+→ A jednak i Anomalie istnieją realnie w przestrzeni. Jeśli tego, co istnieje w przestrzeni, nie mierzyć prawami przestrzeni, czy można to nazwać istnieniem?
+→ Co to za bełkot?
+→ Chyba nie musisz tego rozumieć, Heathcliff.
+→ Co? To tu się wpisuje moje imię? Skąd wiedziałaś, że to ja?
 → …Zabawne. [Został ślad po popiele z papierosa.]
 
 **Wpis 3**
 
-Chyba już wiem, jak z nimi walczyć.  
-Kiedy podeszłam do powalonych puszek, usłyszałam ze środka odgłosy maszyny, która coś tam naprawiała.  
-Pewnie… mają w środku urządzenie, które automatycznie naprawia ciało.  
-Tylko że to urządzenie ma chyba jakiś limit, bo więcej niż pięć razy już ich nie naprawiło.  
-Problem w tym, że za każdym razem, gdy wracają do życia, stają się coraz silniejsze…  
-Trzeba będzie chyba znaleźć sposób, żeby nie mogły się automatycznie naprawiać. Do tego czasu pozostaje wytrzymać te pięć razy…  
-A, ale właściwie.  
-Jak naprawia się ‘człowiek’ w środku?  
+Chyba już wiem, jak z nimi walczyć.
+Kiedy podeszłam do powalonych puszek, usłyszałam ze środka odgłosy maszyny, która coś tam naprawiała.
+Pewnie… mają w środku urządzenie, które automatycznie naprawia ciało.
+Tylko że to urządzenie ma chyba jakiś limit, bo więcej niż pięć razy już ich nie naprawiło.
+Problem w tym, że za każdym razem, gdy wracają do życia, stają się coraz silniejsze…
+Trzeba będzie chyba znaleźć sposób, żeby nie mogły się automatycznie naprawiać. Do tego czasu pozostaje wytrzymać te pięć razy…
+A, ale właściwie.
+Jak naprawia się ‘człowiek’ w środku?
 → Proszę nie podchodzić do Anomalii z pytaniami o fizykę.
 
 ##### Punkty wyboru (wydarzenia wyboru)
@@ -1751,24 +1751,24 @@ TETH · F-04-10-13-a
 
 **Wpis 1**
 
-Hmm… Pisanie to nudne zajęcie.  
-Ach, ale spisać gdzieś to, co się przeżyło, to chyba dobry pomysł. Kiedy dziadek suszył mi głowę, żebym prowadził pamiętnik, naprawdę tego nie znosiłem, ale teraz chyba już nie jest tak źle.  
-Czyli mam opisać, jak wygląda ta cała Anomalia, tak?  
-Najpierw… oczy miała nieprzytomne. Z ust chyba też ciekła jej ślina.  
-Kolor źrenic i śliny też jest dziwny. Wszystko różowe. Chyba taki sam jak ta wstążka owinięta wokół ciała.  
-A, skoro o wstążce mowa, nie wydaje się wam, że wygląda zupełnie jak jedwab?  
-Wśród jedwabi, które mieliśmy w domu, chyba był podobny kolor. Nie z tych najwytworniejszych… hm, ale takie, za które jednak coś by się dostało.  
+Hmm… Pisanie to nudne zajęcie.
+Ach, ale spisać gdzieś to, co się przeżyło, to chyba dobry pomysł. Kiedy dziadek suszył mi głowę, żebym prowadził pamiętnik, naprawdę tego nie znosiłem, ale teraz chyba już nie jest tak źle.
+Czyli mam opisać, jak wygląda ta cała Anomalia, tak?
+Najpierw… oczy miała nieprzytomne. Z ust chyba też ciekła jej ślina.
+Kolor źrenic i śliny też jest dziwny. Wszystko różowe. Chyba taki sam jak ta wstążka owinięta wokół ciała.
+A, skoro o wstążce mowa, nie wydaje się wam, że wygląda zupełnie jak jedwab?
+Wśród jedwabi, które mieliśmy w domu, chyba był podobny kolor. Nie z tych najwytworniejszych… hm, ale takie, za które jednak coś by się dostało.
 No właśnie! Chyba użyliśmy takiej wstążki do ozdoby na urodziny mojego młodszego rodzeństwa!
 
 **Wpis 2**
 
-Uch, wygląda na to, że te osoby pracowały kiedyś w tej firmie.  
-Tak mówiła Faust. Po ubraniach i identyfikatorach tych, którzy stali się zwłokami, uznała, że to dawni pracownicy L Corp.  
-Ojej, nie mam pojęcia, jak można wpaść na pomysł, żeby grzebać w zwłokach.  
-Ja nie chciałbym ich nawet dotknąć, więc kazałbym to zrobić służącemu. Patrzenie na to też byłoby trochę obrzydliwe, więc pewnie kazałbym mu samemu sprawdzić i tylko zdać mi relację.  
-Ach… zresztą ja w ogóle nie interesowałbym się zwłokami.  
-Czyli te osoby były zwłokami, a poruszają się przez te wstążki?  
-Te wstążki, które chwytają nas podczas walki…  
+Uch, wygląda na to, że te osoby pracowały kiedyś w tej firmie.
+Tak mówiła Faust. Po ubraniach i identyfikatorach tych, którzy stali się zwłokami, uznała, że to dawni pracownicy L Corp.
+Ojej, nie mam pojęcia, jak można wpaść na pomysł, żeby grzebać w zwłokach.
+Ja nie chciałbym ich nawet dotknąć, więc kazałbym to zrobić służącemu. Patrzenie na to też byłoby trochę obrzydliwe, więc pewnie kazałbym mu samemu sprawdzić i tylko zdać mi relację.
+Ach… zresztą ja w ogóle nie interesowałbym się zwłokami.
+Czyli te osoby były zwłokami, a poruszają się przez te wstążki?
+Te wstążki, które chwytają nas podczas walki…
 Jeśli umrzemy, mając je na sobie, to czy staniemy się tym samym?
 
 **Części (anatomia):**
@@ -1836,24 +1836,24 @@ TETH · F-04-10-13-a
 
 **Wpis 1**
 
-Hmm… Pisanie to nudne zajęcie.  
-Ach, ale spisać gdzieś to, co się przeżyło, to chyba dobry pomysł. Kiedy dziadek suszył mi głowę, żebym prowadził pamiętnik, naprawdę tego nie znosiłem, ale teraz chyba już nie jest tak źle.  
-Czyli mam opisać, jak wygląda ta cała Anomalia, tak?  
-Najpierw… oczy miała nieprzytomne. Z ust chyba też ciekła jej ślina.  
-Kolor źrenic i śliny też jest dziwny. Wszystko różowe. Chyba taki sam jak ta wstążka owinięta wokół ciała.  
-A, skoro o wstążce mowa, nie wydaje się wam, że wygląda zupełnie jak jedwab?  
-Wśród jedwabi, które mieliśmy w domu, chyba był podobny kolor. Nie z tych najwytworniejszych… hm, ale takie, za które jednak coś by się dostało.  
+Hmm… Pisanie to nudne zajęcie.
+Ach, ale spisać gdzieś to, co się przeżyło, to chyba dobry pomysł. Kiedy dziadek suszył mi głowę, żebym prowadził pamiętnik, naprawdę tego nie znosiłem, ale teraz chyba już nie jest tak źle.
+Czyli mam opisać, jak wygląda ta cała Anomalia, tak?
+Najpierw… oczy miała nieprzytomne. Z ust chyba też ciekła jej ślina.
+Kolor źrenic i śliny też jest dziwny. Wszystko różowe. Chyba taki sam jak ta wstążka owinięta wokół ciała.
+A, skoro o wstążce mowa, nie wydaje się wam, że wygląda zupełnie jak jedwab?
+Wśród jedwabi, które mieliśmy w domu, chyba był podobny kolor. Nie z tych najwytworniejszych… hm, ale takie, za które jednak coś by się dostało.
 No właśnie! Chyba użyliśmy takiej wstążki do ozdoby na urodziny mojego młodszego rodzeństwa!
 
 **Wpis 2**
 
-Uch, wygląda na to, że te osoby pracowały kiedyś w tej firmie.  
-Tak mówiła Faust. Po ubraniach i identyfikatorach tych, którzy stali się zwłokami, uznała, że to dawni pracownicy L Corp.  
-Ojej, nie mam pojęcia, jak można wpaść na pomysł, żeby grzebać w zwłokach.  
-Ja nie chciałbym ich nawet dotknąć, więc kazałbym to zrobić służącemu. Patrzenie na to też byłoby trochę obrzydliwe, więc pewnie kazałbym mu samemu sprawdzić i tylko zdać mi relację.  
-Ach… zresztą ja w ogóle nie interesowałbym się zwłokami.  
-Czyli te osoby były zwłokami, a poruszają się przez te wstążki?  
-Te wstążki, które chwytają nas podczas walki…  
+Uch, wygląda na to, że te osoby pracowały kiedyś w tej firmie.
+Tak mówiła Faust. Po ubraniach i identyfikatorach tych, którzy stali się zwłokami, uznała, że to dawni pracownicy L Corp.
+Ojej, nie mam pojęcia, jak można wpaść na pomysł, żeby grzebać w zwłokach.
+Ja nie chciałbym ich nawet dotknąć, więc kazałbym to zrobić służącemu. Patrzenie na to też byłoby trochę obrzydliwe, więc pewnie kazałbym mu samemu sprawdzić i tylko zdać mi relację.
+Ach… zresztą ja w ogóle nie interesowałbym się zwłokami.
+Czyli te osoby były zwłokami, a poruszają się przez te wstążki?
+Te wstążki, które chwytają nas podczas walki…
 Jeśli umrzemy, mając je na sobie, to czy staniemy się tym samym?
 
 **Części (anatomia):**
@@ -1921,15 +1921,15 @@ ZAYIN · S-08-10-01
 
 **Wpis 1**
 
--Coś w kształcie owada o przezroczystym ciele.  
--Trudno nazwać to życiem: nie widać wielu fizycznych warunków, które pozwalałyby uznać je za organizm.  
--Jego ciało wypełnia woda.  
--Wewnątrz znajduje się coś, co wygląda na narządy. Nie wydaje się jednak, by działały one jak narządy.  
--Woda wewnątrz również nie wydaje się służyć procesom życiowym.  
--Wydaje się po prostu stać w bezruchu.  
--Ma minę, jakby nad czymś usilnie rozmyślało. A może po prostu przypomina zooplankton.  
--Kiedy dłużej na nie patrzę, coś we mnie dosłownie opada na dno.  
--Opada… i wracają dawne wspomnienia.  
+-Coś w kształcie owada o przezroczystym ciele.
+-Trudno nazwać to życiem: nie widać wielu fizycznych warunków, które pozwalałyby uznać je za organizm.
+-Jego ciało wypełnia woda.
+-Wewnątrz znajduje się coś, co wygląda na narządy. Nie wydaje się jednak, by działały one jak narządy.
+-Woda wewnątrz również nie wydaje się służyć procesom życiowym.
+-Wydaje się po prostu stać w bezruchu.
+-Ma minę, jakby nad czymś usilnie rozmyślało. A może po prostu przypomina zooplankton.
+-Kiedy dłużej na nie patrzę, coś we mnie dosłownie opada na dno.
+-Opada… i wracają dawne wspomnienia.
 -…Nie jest to zbyt przyjemne uczucie.
 
 **Części (anatomia):**
@@ -1992,36 +1992,36 @@ TETH · T-04-10-06-b
 
 **Wpis 1**
 
--Składa się z maszynerii, puszek, plastiku, blachy i obwodów.  
--Na nich tu i ówdzie owinięta jest czerwona lub różowa wstążka.  
--W miejscu, które przypuszczalnie jest stopą, ma włożone różowe buty.  
--Sprawia wrażenie, jakby stopy na siłę dopasowano do różowych butów.  
--U wszystkich osobników obserwuje się nieprawidłowości koloru lub kierunku źrenic.  
--Po dalszych obserwacjach uzupełnię opis.  
+-Składa się z maszynerii, puszek, plastiku, blachy i obwodów.
+-Na nich tu i ówdzie owinięta jest czerwona lub różowa wstążka.
+-W miejscu, które przypuszczalnie jest stopą, ma włożone różowe buty.
+-Sprawia wrażenie, jakby stopy na siłę dopasowano do różowych butów.
+-U wszystkich osobników obserwuje się nieprawidłowości koloru lub kierunku źrenic.
+-Po dalszych obserwacjach uzupełnię opis.
 → Sztywne jak cholera.
 
 **Wpis 2**
 
--W miarę trwania walki poczułem, że różowe wstążki przechodzą na nas.  
--Grzesznik, którego wstążki mocno oplotły, zdawał się otrzymywać od nich potężne ataki.  
--Osobliwe jest to, że gdy ktoś zginie od tego ataku, osobniki owinięte różową wstążką wracają do życia.  
--Wydaje się to następować po osiągnięciu określonej liczby przypadków.  
--Proszę, by Kierownik przeanalizował tę liczbę i zdecydował o sposobie walki.  
+-W miarę trwania walki poczułem, że różowe wstążki przechodzą na nas.
+-Grzesznik, którego wstążki mocno oplotły, zdawał się otrzymywać od nich potężne ataki.
+-Osobliwe jest to, że gdy ktoś zginie od tego ataku, osobniki owinięte różową wstążką wracają do życia.
+-Wydaje się to następować po osiągnięciu określonej liczby przypadków.
+-Proszę, by Kierownik przeanalizował tę liczbę i zdecydował o sposobie walki.
 -Po dalszych obserwacjach uzupełnię opis.
 
 **Wpis 3**
 
--Bez wątpienia ten byt w kształcie puszki i osobniki owinięte wstążkami dzielą wspólny stan.  
--Padła propozycja, by zrywać wstążki i nie dopuszczać do stanu zagrożenia.  
--Próbując wprowadzić tę propozycję w życie, mogłem dotknąć wstążki bezpośrednio.  
--Wstążka nie sprawiała wrażenia tkaniny ani żadnego innego materiału.  
--Niektóre w dotyku przypominały kruszące się zeschłe liście, inne zaś twardą łodygę rośliny.  
--Pewne jest, że wstążka to żywy byt.  
--Sposób, w jaki ją zrywano, zdawał się decydować o jej ruchach.  
--Zrywane gwałtownie wstążki chyba łatwiej się kruszą.  
--Wydaje się, że niczego więcej nie da się ustalić, więc na tym kończę dziennik obserwacji.  
-→ Byłem w takim amoku, że zrywałem je jak leci, ale poszło łatwiej, niż myślałem.  
-→ A ja bałem się, że coś pójdzie nie tak, i dotykałem ich bardzo ostrożnie… a tu nagle wstążka się nadęła i oplotła pana Hong Lu. Przez to…  
+-Bez wątpienia ten byt w kształcie puszki i osobniki owinięte wstążkami dzielą wspólny stan.
+-Padła propozycja, by zrywać wstążki i nie dopuszczać do stanu zagrożenia.
+-Próbując wprowadzić tę propozycję w życie, mogłem dotknąć wstążki bezpośrednio.
+-Wstążka nie sprawiała wrażenia tkaniny ani żadnego innego materiału.
+-Niektóre w dotyku przypominały kruszące się zeschłe liście, inne zaś twardą łodygę rośliny.
+-Pewne jest, że wstążka to żywy byt.
+-Sposób, w jaki ją zrywano, zdawał się decydować o jej ruchach.
+-Zrywane gwałtownie wstążki chyba łatwiej się kruszą.
+-Wydaje się, że niczego więcej nie da się ustalić, więc na tym kończę dziennik obserwacji.
+→ Byłem w takim amoku, że zrywałem je jak leci, ale poszło łatwiej, niż myślałem.
+→ A ja bałem się, że coś pójdzie nie tak, i dotykałem ich bardzo ostrożnie… a tu nagle wstążka się nadęła i oplotła pana Hong Lu. Przez to…
 → Nic mi nie jest, Sinclair~ To było wyjątkowe doświadczenie, nawet mi się podobało!
 
 ##### Punkty wyboru (wydarzenia wyboru)
@@ -2170,23 +2170,23 @@ TETH · F-02-10-18-b
 
 **Wpis 1**
 
-Chyba teraz moja kolej.  
-Tak myślałam~ Skoro wszyscy co chwila coś tam skrobią, a Greg pisał coś z miną, jakby gówno przeżuwał…  
-Ech, ten pan Barwny Fikser na przedzie i Faust mogliby nam chociaż coś powiedzieć…  
-No, skoro każą, to zrobię.  
-Hmm… Nie wiem, jak to opisać. Przypomina tego gościa z kilofem, który był na zewnątrz… tylko jakby cały naszpikowany lodem.  
-No, to akurat całkiem możliwe. U mnie w rodzinnych stronach takie sople wyrastały nawet na ludziach, którzy w środku zimy przespali noc na dworze.  
-Dziwna jest… ta dolna połowa ciała, która wygląda jak kurze nogi.  
+Chyba teraz moja kolej.
+Tak myślałam~ Skoro wszyscy co chwila coś tam skrobią, a Greg pisał coś z miną, jakby gówno przeżuwał…
+Ech, ten pan Barwny Fikser na przedzie i Faust mogliby nam chociaż coś powiedzieć…
+No, skoro każą, to zrobię.
+Hmm… Nie wiem, jak to opisać. Przypomina tego gościa z kilofem, który był na zewnątrz… tylko jakby cały naszpikowany lodem.
+No, to akurat całkiem możliwe. U mnie w rodzinnych stronach takie sople wyrastały nawet na ludziach, którzy w środku zimy przespali noc na dworze.
+Dziwna jest… ta dolna połowa ciała, która wygląda jak kurze nogi.
 Co to… właściwie ma znaczyć?
 
 **Wpis 2**
 
-Wielki kilof zmienił się chyba w coś jak lodowa kosa.  
-Jak kosa Śmierci z bajek… ogromna i ostra jak brzytwa.  
-Ale używa się jej w sumie tak samo jak kilofa. Wbija się z całej siły z góry na dół.  
-Tyle że to, w co się uderza, to nie żyła kruszcu, tylko… nasze głowy, no.  
-Z żyły kruszcu wypływają bryłki złota albo srebra, a z nas wypływa czerwony płyn…  
-C-chwila. Młodemu znowu rozwaliło głowę!  
+Wielki kilof zmienił się chyba w coś jak lodowa kosa.
+Jak kosa Śmierci z bajek… ogromna i ostra jak brzytwa.
+Ale używa się jej w sumie tak samo jak kilofa. Wbija się z całej siły z góry na dół.
+Tyle że to, w co się uderza, to nie żyła kruszcu, tylko… nasze głowy, no.
+Z żyły kruszcu wypływają bryłki złota albo srebra, a z nas wypływa czerwony płyn…
+C-chwila. Młodemu znowu rozwaliło głowę!
 → Ponieważ zapis urwał się w niezręcznym miejscu, podsumuję: Sinclair został później należycie przywrócony przez Kierownika.
 
 **Części (anatomia):**
@@ -2274,23 +2274,23 @@ TETH · F-02-10-18-a
 
 **Wpis 1**
 
-Chyba teraz moja kolej.  
-Tak myślałam~ Skoro wszyscy co chwila coś tam skrobią, a Greg pisał coś z miną, jakby gówno przeżuwał…  
-Ech, ten pan Barwny Fikser na przedzie i Faust mogliby nam chociaż coś powiedzieć…  
-No, skoro każą, to zrobię.  
-Hmm… Nie wiem, jak to opisać. Przypomina tego gościa z kilofem, który był na zewnątrz… tylko jakby cały naszpikowany lodem.  
-No, to akurat całkiem możliwe. U mnie w rodzinnych stronach takie sople wyrastały nawet na ludziach, którzy w środku zimy przespali noc na dworze.  
-Dziwna jest… ta dolna połowa ciała, która wygląda jak kurze nogi.  
+Chyba teraz moja kolej.
+Tak myślałam~ Skoro wszyscy co chwila coś tam skrobią, a Greg pisał coś z miną, jakby gówno przeżuwał…
+Ech, ten pan Barwny Fikser na przedzie i Faust mogliby nam chociaż coś powiedzieć…
+No, skoro każą, to zrobię.
+Hmm… Nie wiem, jak to opisać. Przypomina tego gościa z kilofem, który był na zewnątrz… tylko jakby cały naszpikowany lodem.
+No, to akurat całkiem możliwe. U mnie w rodzinnych stronach takie sople wyrastały nawet na ludziach, którzy w środku zimy przespali noc na dworze.
+Dziwna jest… ta dolna połowa ciała, która wygląda jak kurze nogi.
 Co to… właściwie ma znaczyć?
 
 **Wpis 2**
 
-Wielki kilof zmienił się chyba w coś jak lodowa kosa.  
-Jak kosa Śmierci z bajek… ogromna i ostra jak brzytwa.  
-Ale używa się jej w sumie tak samo jak kilofa. Wbija się z całej siły z góry na dół.  
-Tyle że to, w co się uderza, to nie żyła kruszcu, tylko… nasze głowy, no.  
-Z żyły kruszcu wypływają bryłki złota albo srebra, a z nas wypływa czerwony płyn…  
-C-chwila. Młodemu znowu rozwaliło głowę!  
+Wielki kilof zmienił się chyba w coś jak lodowa kosa.
+Jak kosa Śmierci z bajek… ogromna i ostra jak brzytwa.
+Ale używa się jej w sumie tak samo jak kilofa. Wbija się z całej siły z góry na dół.
+Tyle że to, w co się uderza, to nie żyła kruszcu, tylko… nasze głowy, no.
+Z żyły kruszcu wypływają bryłki złota albo srebra, a z nas wypływa czerwony płyn…
+C-chwila. Młodemu znowu rozwaliło głowę!
 → Ponieważ zapis urwał się w niezręcznym miejscu, podsumuję: Sinclair został później należycie przywrócony przez Kierownika.
 
 **Części (anatomia):**

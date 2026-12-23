@@ -470,39 +470,22 @@ ZAYIN
 **Wpis 1**
 
 Widziałem wielu ludzi nieszczęśliwych z braku pieniędzy, ale przekonałem się, że gdy brakuje nawet czasu, dzieją się rzeczy jeszcze smutniejsze.
-
 Hm~ Ale to i tak nie umniejszy ciężaru zbrodni pana Rozpruwacza Czasu.
-
 Ze zrabowanym czasem robił różne rzeczy. Przyspieszał czas i poruszał się szybko jak pracownicy T Corp., a dzięki szybszej regeneracji nawet ranny zaraz był jak nowy.
-
 Najdziwniejsza była brzytwa czasu. To nią ciął mnie na wieży zegarowej… zdawało się, że wycina wyłącznie czas… Na jakiej zasadzie to działa?
-
 Przysłuchiwałem się, jak szanowni mordercy rozmawiają między sobą, ale chyba oni też nie wiedzieli. Jeśli czegoś się dowiedziałem, to chyba tylko tego, że im głębiej tnie, tym więcej czasu może zabrać?
-
 Na szczęście byłem przypisany do czasu Kierownika, więc nic mi się nie stało. Pozostałym Grzesznikom też~
-
 Nie do końca rozumiem, co znaczy być przypisanym do czasu~ Hm, ale w każdym razie, skoro tylko pan Dante jest bezpieczny, to nie ma się czym martwić, prawda?
-
 I jeszcze… nie wykorzystywał zrabowanego czasu tylko dla siebie.
-
 Później zapytałem ludzi z T Corp. i powiedzieli mi, że nosił przy sobie podwieszone mózgi ludzi, którzy dali mu się porwać, i sprawiedliwie dzielił między nich zrabowany czas, a zużywany czas też dzielił po równo.
-
 A~ Pewnie dlatego mogły się odłączać i działać osobno. Wyglądało to na jedno Zniekształcenie, ale każdy z nich miał własny rozum.
-
 To tylko moje przypuszczenie~ ale może to, że kiedyś działał wśród Jurodiwych, ujawniło się nawet po Zniekształceniu?
-
 Pomyślałem sobie też, że kiedy przekonanie, by sprawiedliwie dzielić się zdobyczą, się wypaczy i pogorszy, może zmienić się właśnie w coś takiego…
-
 No, chyba nie wyszło tak, jak chciał~ Gdyby do końca próbowali sprawiedliwie dzielić się czasem, byłoby z nimi o wiele trudniej, więc chyba można to nazwać szczęściem?
-
 Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im było współpracować do końca.
-
 → Ludzie są sprawiedliwi, kiedy biorą, ale nie kiedy dają. Większość pewnie tak ma.
-
 → Jak na kogoś z tak szumnym przezwiskiem jak Rozpruwacz Czasu, to w porównaniu ze zdolnościami całkiem zwyczajny był z niego człowiek, co?
-
 → Z.B.Z. (Ktoś dopisał objaśnienie, że znaczy to: ‘Zwykłym ludziom Bogactwo Zmienia serca’.)
-
 → No tak~ Rozpruwacz Czasu też był zwyczajny. W przeciwieństwie do mnie…(Widać ślad, jakby ktoś chciał napisać coś jeszcze, ale się rozmyślił.)
 
 **Części (anatomia):**
@@ -656,39 +639,22 @@ ZAYIN
 **Wpis 1**
 
 Widziałem wielu ludzi nieszczęśliwych z braku pieniędzy, ale przekonałem się, że gdy brakuje nawet czasu, dzieją się rzeczy jeszcze smutniejsze.
-
 Hm~ Ale to i tak nie umniejszy ciężaru zbrodni pana Rozpruwacza Czasu.
-
 Ze zrabowanym czasem robił różne rzeczy. Przyspieszał czas i poruszał się szybko jak pracownicy T Corp., a dzięki szybszej regeneracji nawet ranny zaraz był jak nowy.
-
 Najdziwniejsza była brzytwa czasu. To nią ciął mnie na wieży zegarowej… zdawało się, że wycina wyłącznie czas… Na jakiej zasadzie to działa?
-
 Przysłuchiwałem się, jak szanowni mordercy rozmawiają między sobą, ale chyba oni też nie wiedzieli. Jeśli czegoś się dowiedziałem, to chyba tylko tego, że im głębiej tnie, tym więcej czasu może zabrać?
-
 Na szczęście byłem przypisany do czasu Kierownika, więc nic mi się nie stało. Pozostałym Grzesznikom też~
-
 Nie do końca rozumiem, co znaczy być przypisanym do czasu~ Hm, ale w każdym razie, skoro tylko pan Dante jest bezpieczny, to nie ma się czym martwić, prawda?
-
 I jeszcze… nie wykorzystywał zrabowanego czasu tylko dla siebie.
-
 Później zapytałem ludzi z T Corp. i powiedzieli mi, że nosił przy sobie podwieszone mózgi ludzi, którzy dali mu się porwać, i sprawiedliwie dzielił między nich zrabowany czas, a zużywany czas też dzielił po równo.
-
 A~ Pewnie dlatego mogły się odłączać i działać osobno. Wyglądało to na jedno Zniekształcenie, ale każdy z nich miał własny rozum.
-
 To tylko moje przypuszczenie~ ale może to, że kiedyś działał wśród Jurodiwych, ujawniło się nawet po Zniekształceniu?
-
 Pomyślałem sobie też, że kiedy przekonanie, by sprawiedliwie dzielić się zdobyczą, się wypaczy i pogorszy, może zmienić się właśnie w coś takiego…
-
 No, chyba nie wyszło tak, jak chciał~ Gdyby do końca próbowali sprawiedliwie dzielić się czasem, byłoby z nimi o wiele trudniej, więc chyba można to nazwać szczęściem?
-
 Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im było współpracować do końca.
-
 → Ludzie są sprawiedliwi, kiedy biorą, ale nie kiedy dają. Większość pewnie tak ma.
-
 → Jak na kogoś z tak szumnym przezwiskiem jak Rozpruwacz Czasu, to w porównaniu ze zdolnościami całkiem zwyczajny był z niego człowiek, co?
-
 → Z.B.Z. (Ktoś dopisał objaśnienie, że znaczy to: ‘Zwykłym ludziom Bogactwo Zmienia serca’.)
-
 → No tak~ Rozpruwacz Czasu też był zwyczajny. W przeciwieństwie do mnie…(Widać ślad, jakby ktoś chciał napisać coś jeszcze, ale się rozmyślił.)
 
 **Części (anatomia):**

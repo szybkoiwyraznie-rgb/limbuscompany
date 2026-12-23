@@ -3313,35 +3313,20 @@ TETH
 **Wpis 1**
 
 Ostatecznie głazy zebrały się i utworzyły górę.
-
 Wszakże brak na niej zieleni, jaka winna porastać górę, przeto chłód wsącza się w zakątek serca.
-
 Czerwień wciąż dzierży głazy.
-
 I to, że wymachuje nimi bez ładu albo ciska je hen daleko, nader przypomina dawne zachowanie.
-
 Jednakże głowy, co chwiała się bezwładnie, już nie ma.
-
 Nie, głaz tkwi mocno w ziemi, a okrągła kula zmieniła się w trójkąt o trzech kątach.
-
 Właściwiej przeto będzie rzec, że głowa jest, lecz bezwładne chwianie ustało.
-
 Zaiste stateczna to postawa, a zarazem czyż nie solidna równowaga?
-
 Tak, można rzec, iż ów, dotarłszy do kresu przemiany, rozwinął się.
-
 Wszakże nawet rozwój nie wyzwoli go z lenistwa.
-
 Bo cisza tego, co bez drgnienia obrało spoczynek, nigdy nie stanie się pracowitością.
-
 Nie wiem, jaki ruch ów uczyni na samym końcu końców.
-
 Jeśli ruch się urwie i ustanie, wnet ustanie i myślenie.
-
 A gdy wszystko tak zastygnie, nie będzie można już rzec, że żyje.
-
 Zaiste nieidealna to, osobliwa ewolucja.
-
 Tyle mam do zameldowania. Yi Sang.
 
 **Części (anatomia):**
@@ -5446,51 +5431,28 @@ HE · GU-08-03
 **Wpis 1**
 
 Babcia była naprawdę zdolną osobą.
-
 W przeciwieństwie do mnie, który tylko patrzył… nigdy nie wahała się planować, osądzać i wcielać zamiarów w życie.
-
 Ani wtedy, gdy więźniów zamkniętych gdzieś w piwnicach Hongyuan składano w ofierze dla nieśmiertelności i wiecznej młodości.
-
 Ani wtedy, gdy z wypaczonej urazy okrutnie wytępiła ród Kong.
-
 Skoro w żadnej z tych chwil się nie wahała, to pewnie i niczego nie żałowała.
-
 Bo babcia uważała, że wszystko to jest drogą dla dobra Hongyuan i Daguanyuan.
-
 Litość to słabość, a uczucia to przeszkoda.
-
 Pewnie dlatego cały ból, którego zaznałem, nazywała koniecznością i powinnością.
-
 I właśnie dlatego ta postać… to zapewne to, co babcia uważała za ‘najbardziej potrzebne Hongyuan’.
-
 Panowanie, które nadejdzie, wsparte na znakomitych pigułkach i potężnych Heishou.
-
 Życie, w którym dziedziczy się pamięć praprzodka i posłusznie wypełnia wolę starszyzny.
-
 Hongyuan… naprawdę było potężnym Skrzydłem. Widziane z zewnątrz Hongyuan było wielkie i zdumiewające.
-
 Ale ja bez końca przyglądałem się temu, co działo się w środku, więc wiem.
-
 Wiem, jak żałosne jest Hongyuan: tak zimne, tak dusząco wyschnięte… splamione odgłosem czegoś, co spada.
-
 Oczywiście nie jest mi obce, jak daremne jest szukanie… ciepłego miejsca w tym Mieście.
-
 A jednak… ja zamierzam wyruszyć właśnie po tę daremną rzecz.
-
 Czy babcia to widzi? Hongyuan, które babcia tak hołubiła… wbrew obawom się nie rozpadnie.
-
 Po prostu… się zmieni.
-
 Bo Xichun nie zostawi w spokoju absurdalnych i okrutnych wyborów babci.
-
 Babcia pewnie już nie bardzo słyszy i widzi, ale…
-
 Mimo to na sam koniec końców chcę się pożegnać, wkładając w to uczucie.
-
 Żegnam, babciu.
-
 Żegnam, czcigodna.
-
 Niech wszyscy zaznają spokoju w piekle nieustającej męki.
 
 **Części (anatomia):**

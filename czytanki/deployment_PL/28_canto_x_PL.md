@@ -2654,35 +2654,27 @@ ZAYIN · L-04-14-53
 **Wpis 1**
 
 Anomalia, która zna narodziny wiosny i zmierzch jesieni.
-
 Powierzchnia jest gładka, jakby wykonano ją z porcelany. Miejsce, w którym powinny być oczy, jest puste. Pęknięcia wypełniają zamiast tego rosnące rośliny.
-
-Ze Zniekształcenia w Anomalię… Zdaje się, że ta osoba opiekowała się tu niegdyś zagubionymi dziećmi; co sprawiło, że przemieniła się w Anomalię?  
+Ze Zniekształcenia w Anomalię… Zdaje się, że ta osoba opiekowała się tu niegdyś zagubionymi dziećmi; co sprawiło, że przemieniła się w Anomalię?
 - Hong Lu
-
-Ponieważ bez przerwy się przemieszczała, pan Dante i pan Meursault mieli sporo trudu z pościgiem. Wyglądało to trochę na ucieczkę, a trochę na wabienie… hm, może po prostu chciała uniknąć walki.  
+Ponieważ bez przerwy się przemieszczała, pan Dante i pan Meursault mieli sporo trudu z pościgiem. Wyglądało to trochę na ucieczkę, a trochę na wabienie… hm, może po prostu chciała uniknąć walki.
 - Hong Lu
 
 **Wpis 2**
 
 Urocza Alriune, lalka, co człowiekiem być pragnęła, z oczami, w których mieszkała dusza, żyła otoczona ludzką czułością.
-
 Porzucona w ciemnym lesie Alriune, której oczy skradły kruki łase na błyskotki, i gasły jej umysł, życie i serce.
-
-Gdy ulegaliśmy Korozji albo psychicznie docieraliśmy do granic, odsyłała nas, jak panią Dorotheę, do domu… do ziemi.  
+Gdy ulegaliśmy Korozji albo psychicznie docieraliśmy do granic, odsyłała nas, jak panią Dorotheę, do domu… do ziemi.
 - Hong Lu
-
-Od czasu do czasu… rozkładała szeroko płatki i za każdym razem wkładała nam na głowy wieniec laurowy. Pan Meursault mówi, że kiedy go nosił, umysł mu się rozjaśniał… a płatki wydawały się odrobinę bardziej zielone.  
+Od czasu do czasu… rozkładała szeroko płatki i za każdym razem wkładała nam na głowy wieniec laurowy. Pan Meursault mówi, że kiedy go nosił, umysł mu się rozjaśniał… a płatki wydawały się odrobinę bardziej zielone.
 - Hong Lu
 
 **Wpis 3**
 
 Alriune, co oczu nie ma, a widzi wszystko, człowiek, co lalką być pragnął, z nadzieją powrotu do ziemi wróci do grobu wraz ze wszystkim, co pragnie żyć.
-
-Potem… zostało już tylko włożyć Pwie kwieciste trzewiczki, które po niej zostały.  
+Potem… zostało już tylko włożyć Pwie kwieciste trzewiczki, które po niej zostały.
 - Hong Lu
-
-Mimo to… [Obserwacja ocenzurowana]  
+Mimo to… [Obserwacja ocenzurowana]
 - Hong Lu
 
 **Części (anatomia):**
@@ -6253,46 +6245,44 @@ ZAYIN · IR-14-42
 
 **Wpis 1**
 
-- Ponieważ postrzega projekt domu towarowego jako akt kroju, wydaje się, że przybiera postać uosabiającą krój.  
-- Wydaje się, że za pomocą uprawnień administratora Systemu Sisyphe absurdalnie redefiniuje sytuację bojową… nie, redefiniuje ją.  
-- Rozpoznanie podstawowego metrum walca i podążanie za nim daje korzystne efekty.  
-- Można wnioskować, że walc wywodzi się z konkretnego doświadczenia i pragnienia Jeanne… nie, wywodzi się z nich.  
+- Ponieważ postrzega projekt domu towarowego jako akt kroju, wydaje się, że przybiera postać uosabiającą krój.
+- Wydaje się, że za pomocą uprawnień administratora Systemu Sisyphe absurdalnie redefiniuje sytuację bojową… nie, redefiniuje ją.
+- Rozpoznanie podstawowego metrum walca i podążanie za nim daje korzystne efekty.
+- Można wnioskować, że walc wywodzi się z konkretnego doświadczenia i pragnienia Jeanne… nie, wywodzi się z nich.
 - Tym źródłem jest…
-
-…pierwsza rocznica.  
-Czekając na godzinę zarezerwowanej kolacji, siedzieliśmy w Café de Flore i patrzyliśmy na widok, jak zawsze obcy. Pośród tego obcego widoku poczułem nagle, że mój wzrok spoczął na dłoni Jeanne. Palce wybijały rytm do cienkiego stukotu maszyny do pisania, który przesączał się przez gwar kawiarni, i przypadkiem przypominał on metrum ulubionego walca Jeanne.  
-W tamtej chwili Jeanne, choć mogła wyglądać na nieobecną, nie wyglądała, jakby kręciło jej się w głowie.  
-Gdy nadeszła godzina rezerwacji, przenieśliśmy się do Bar du Pont Royal i Jeanne na chwilę odeszła od stolika.  
-Poprosiłem barmana, by domieszał tego walca do wina z doświadczeniem. Jeanne wróciła i upiła łyk, a dopóki posmak trwał w ustach, jej twarz wyraźnie się rozpogodziła.  
-…Wyglądała na zadowoloną.  
-Często jadaliśmy konserwy z doświadczeniem walca, ale nigdy nie zatańczyliśmy razem.  
-Dzień, w którym mieliśmy pierwszy raz pójść tańczyć walca, przesunęła niespodziewana dodatkowa zmiana, którą mi przydzielono,  
-a w umówiony ponownie dzień Jeanne nie przyszła, bo z jakiegoś powodu przyspieszono likwidację zapasów Domu Towarowego Sisyphe.  
-W końcu odkładaliśmy to i odkładaliśmy na spokojny dzień, któremu nic nie przeszkodzi, aż nie zdołaliśmy się umówić,  
-i stanęliśmy naprzeciw siebie nie w klubie tanecznym, lecz w sądzie N Corp.  
-…Wyglądała na smutną.  
-Przed chwilą po raz pierwszy zgrałem z nią kroki.  
-Poznałem po spojrzeniu i głosie,  
-że pragnęła kogoś, kto ją zrozumie, mnie, który potrafi złapać z nią wspólny oddech.  
-Zarazem jednak zrozumiałem,  
-że to pragnienie nie wypełnia każdej jej chwili.  
-Gdy w splątanych krokach deptaliśmy sobie po stopach, gdy nie do taktu jednym szarpnięciem przyciągała mnie do siebie, gdy ledwie zdążałem podtrzymać Jeanne, która opierała się o mnie, jakby miała upaść.  
-I gdy krople potu na naszych czołach nie miały ani chwili, by obeschnąć.  
-Żaden moment nie był poprawnym tańcem, ale w ciągu tych niezdefiniowanych ruchów istnieliśmy tylko ja i Jeanne.  
-Złota Gałąź ani dom towarowy w ogóle dla nas nie istniały.  
-…Wyglądała na radosną.  
-Nasze spojrzenia na moment się otarły.  
-To spojrzenie było złożone. Rozczarowanie ukryte we mgle, albo tęsknota, albo miłość pomieszana z nienawiścią.  
-Wiedziałem, że nie potrafię nazwać tego uczucia.  
-Ponieważ jednak w szczelinie między warstwami nagromadzonych uczuć wyraźnie wyczuwałem przynajmniej oczekiwanie na tę chwilę, która kiedyś pozwoli jej zapomnieć o zawrotach głowy.  
-…Jeanne była radosna.  
-Jeanne zawsze będzie kręciło się w głowie.  
-W dniu, gdy do wina z doświadczeniem domieszano walca,  
-w deszczowe dni,  
-i w jakiś przyszły, oszałamiający, obcy dzień.  
-Jeanne wciąż kręciło się w głowie, kręci się i będzie się kręcić.  
+…pierwsza rocznica.
+Czekając na godzinę zarezerwowanej kolacji, siedzieliśmy w Café de Flore i patrzyliśmy na widok, jak zawsze obcy. Pośród tego obcego widoku poczułem nagle, że mój wzrok spoczął na dłoni Jeanne. Palce wybijały rytm do cienkiego stukotu maszyny do pisania, który przesączał się przez gwar kawiarni, i przypadkiem przypominał on metrum ulubionego walca Jeanne.
+W tamtej chwili Jeanne, choć mogła wyglądać na nieobecną, nie wyglądała, jakby kręciło jej się w głowie.
+Gdy nadeszła godzina rezerwacji, przenieśliśmy się do Bar du Pont Royal i Jeanne na chwilę odeszła od stolika.
+Poprosiłem barmana, by domieszał tego walca do wina z doświadczeniem. Jeanne wróciła i upiła łyk, a dopóki posmak trwał w ustach, jej twarz wyraźnie się rozpogodziła.
+…Wyglądała na zadowoloną.
+Często jadaliśmy konserwy z doświadczeniem walca, ale nigdy nie zatańczyliśmy razem.
+Dzień, w którym mieliśmy pierwszy raz pójść tańczyć walca, przesunęła niespodziewana dodatkowa zmiana, którą mi przydzielono,
+a w umówiony ponownie dzień Jeanne nie przyszła, bo z jakiegoś powodu przyspieszono likwidację zapasów Domu Towarowego Sisyphe.
+W końcu odkładaliśmy to i odkładaliśmy na spokojny dzień, któremu nic nie przeszkodzi, aż nie zdołaliśmy się umówić,
+i stanęliśmy naprzeciw siebie nie w klubie tanecznym, lecz w sądzie N Corp.
+…Wyglądała na smutną.
+Przed chwilą po raz pierwszy zgrałem z nią kroki.
+Poznałem po spojrzeniu i głosie,
+że pragnęła kogoś, kto ją zrozumie, mnie, który potrafi złapać z nią wspólny oddech.
+Zarazem jednak zrozumiałem,
+że to pragnienie nie wypełnia każdej jej chwili.
+Gdy w splątanych krokach deptaliśmy sobie po stopach, gdy nie do taktu jednym szarpnięciem przyciągała mnie do siebie, gdy ledwie zdążałem podtrzymać Jeanne, która opierała się o mnie, jakby miała upaść.
+I gdy krople potu na naszych czołach nie miały ani chwili, by obeschnąć.
+Żaden moment nie był poprawnym tańcem, ale w ciągu tych niezdefiniowanych ruchów istnieliśmy tylko ja i Jeanne.
+Złota Gałąź ani dom towarowy w ogóle dla nas nie istniały.
+…Wyglądała na radosną.
+Nasze spojrzenia na moment się otarły.
+To spojrzenie było złożone. Rozczarowanie ukryte we mgle, albo tęsknota, albo miłość pomieszana z nienawiścią.
+Wiedziałem, że nie potrafię nazwać tego uczucia.
+Ponieważ jednak w szczelinie między warstwami nagromadzonych uczuć wyraźnie wyczuwałem przynajmniej oczekiwanie na tę chwilę, która kiedyś pozwoli jej zapomnieć o zawrotach głowy.
+…Jeanne była radosna.
+Jeanne zawsze będzie kręciło się w głowie.
+W dniu, gdy do wina z doświadczeniem domieszano walca,
+w deszczowe dni,
+i w jakiś przyszły, oszałamiający, obcy dzień.
+Jeanne wciąż kręciło się w głowie, kręci się i będzie się kręcić.
 A mimo to czeka na chwilę, która na moment nadejdzie.
-
 …Oby to był radosny walc, ma lionne.
 
 ##### Umiejętność: Uprawnienia: Przebudowa
