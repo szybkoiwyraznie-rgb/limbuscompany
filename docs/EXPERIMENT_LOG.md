@@ -3988,3 +3988,41 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Ograniczenia:** 870 nazw mówców do wyrównania ze słownikiem Tłumacza
   (propozycja: słownik wygrywa z wpisem AI dla `speaker`/`teller`) — do decyzji
   właściciela; 21 znaczników `id=-1` świadomie po angielsku.
+
+## E-144 · 2026-12-17 · Słownik Tłumacza wygrywa z wpisami AI — patch v58
+
+- **Rodzaj dowodu:** polecenie właściciela — „Oczywiście Tłumacz ma zawsze
+  pierwszeństwo przed AI — wszystkie elementy AI powinny być zastąpione przez
+  Tłumacza, o ile Tłumacz je przetłumaczył”; analiza E-143: 6 156 liści AI
+  w patchu v57 to wyłącznie nazwy mówców (5 987 `speaker` + 169 `teller`),
+  z czego **870 miało starsze brzmienie AI** niż słownik Tłumacza
+  (`mowcy-rpg-i-anomalii.md`, np. „Klient Tylko Oglądający” zamiast
+  „Oglądający klient”, `AbDlg_*` — „Blade Lineage Outis”).
+- **Przyczyna:** renderer aplikował wpisy bezpośrednie ze sklepu (w tym AI),
+  a słowniki dopiero jako uzupełnienie pustych adresów — więc wpis AI blokował
+  słownik Tłumacza.
+- **Reguła:** kolejność pierwszeństwa w `build_lang.py` — wpis Tłumacza →
+  **słownik Tłumacza** → wpis AI → słownik AI → EN. Nowy helper
+  `_glossary_wins()`: słownik zastępuje wartość adresu, gdy nie ma wpisu
+  bezpośredniego albo gdy bieżący wpis pochodzi z AI, a trafienie słownikowe
+  jest przekładem Tłumacza (wpis bezpośredni Tłumacza nadal wygrywa ze
+  słownikiem; słownik AI nigdy nie nadpisuje wpisu AI). `_apply_entry()`
+  zdejmuje znacznik `origin: ai`, gdy w to miejsce wchodzi przekład Tłumacza.
+  Dotyczy czterech przebiegów: słownik fabuły (`teller`/`title`/`place`),
+  `ScenarioModelCodes-AutoCreated` (`name`/`nickName`), `rpg_speaker`
+  i `abdlg_teller`.
+- **Wynik:** patch v58 — `7 418 494` B, SHA-256 `e9bd25ff…52db3`, 2 451 plików
+  (2 425 zmienionych; **26 plików / 933 liście** inne niż w v57 — wyłącznie
+  nazwy mówców): `195 554 / 195 581` = `99,986%`, **Tłumacz `195 554`,
+  AI `0`**, fallback EN `27`, fabuła `88 107 / 88 134`, 0 znaczników
+  diagnostycznych.
+- **Magazyn bez zmian** (`rebuild_store --check` bajt w bajt): wpisy AI
+  pozostają w sklepie jako warstwa zapasowa (`MANIFEST.ai_addresses` = 6 156),
+  ale **żaden nie trafia do paczki** — o obrazie w grze decyduje build.
+  Czytanki bez zmian (v64) — nazwy mówców RPG/AbDlg nie występują w Czytankach
+  (sprawdzone: 0 wystąpień obu brzmień).
+- **Testy:** nowy `test_human_glossary_overrides_ai_speaker_entries`
+  (`tests/test_lang_pipeline.py`) — wpis AI mówcy + słownik Tłumacza → w paczce
+  brzmienie Tłumacza, `ai_leaves == 0`; `run_tests.py` **156/156**.
+- **Dokumentacja:** `docs/LANG_FORMAT.md` (kolejność pierwszeństwa),
+  `docs/STATUS.md` (v58), `README.md` (v58).

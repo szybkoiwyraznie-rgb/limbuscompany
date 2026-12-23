@@ -6,10 +6,11 @@ fabuły i lore. Projekt fanowski, niepowiązany z Project Moon. Tłumaczenie
 korzysta wyłącznie z oficjalnego mechanizmu *Custom Language* gry: nie
 modyfikuje plików gry, a odinstalowanie to usunięcie folderu.
 
-**Stan:** paczka produkcyjna `LCB_PL_Polski_27436545_v57.zip` (patch **v57**,
-build `27436545`, `195 554 / 195 581` = `99,986%` tekstów gry po polsku: przekład
-Tłumacza ze zwrotek `LC_PL1`–`LC_PL12` i paczek przyrostowych `LC_PL12.1`–`.4`
-+ nazwy mówców z tymczasowego przekładu AI) i Czytanki PL v64 (6 serii) są
+**Stan:** paczka produkcyjna `LCB_PL_Polski_27436545_v58.zip` (patch **v58**,
+build `27436545`, `195 554 / 195 581` = `99,986%` tekstów gry po polsku —
+w całości przekład Tłumacza ze zwrotek `LC_PL1`–`LC_PL12` i paczek
+przyrostowych `LC_PL12.1`–`.4`, 0 liści AI; po angielsku zostało 27
+technicznych znaczników scenariusza) i Czytanki PL v64 (6 serii) są
 zbudowane z repozytorium; tłumaczenie kolejnych części trwa — [docs/STATUS.md](docs/STATUS.md).
 
 ## Pobierz tłumaczenie

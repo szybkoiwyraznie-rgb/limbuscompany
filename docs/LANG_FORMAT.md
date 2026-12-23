@@ -80,6 +80,11 @@ Pełny schemat używany przez grę i narzędzia społeczności (`v.1.119.1`):
   `tlumaczenie/` (przyjęte przekłady z `tools/import_zwrotki.py`) +
   `assets/fonts/` (wymagane czcionki OFL w `Title/` i `Context/` — brak czcionki
   przerywa budowanie z błędem). **Nigdy** `local/`.
+- Kolejność pierwszeństwa tekstu: wpis Tłumacza → **słownik Tłumacza**
+  (mówcy, miejsca, model) → wpis AI → słownik AI → oryginał EN (E-144).
+  Słownik Tłumacza zastępuje wcześniejsze wpisy AI (inaczej nazwy mówców
+  z paczek AI zostawałyby w grze w starszym brzmieniu), ale nigdy nie nadpisuje
+  wpisu bezpośredniego Tłumacza.
 - Dla każdego pliku z `Localize/en` (oraz każdego przetłumaczonego pliku
   obecnego wyłącznie w `Localize/kr`) powstaje plik o tej samej ścieżce
   logicznej i **tej samej strukturze JSON**; podmieniane są tylko pola tekstowe

@@ -575,6 +575,72 @@ class LangPipelineTests(unittest.TestCase):
             )
         )
 
+    def test_human_glossary_overrides_ai_speaker_entries(self) -> None:
+        """Przekład Tłumacza ze słownika wygrywa z wcześniejszym wpisem AI (E-144)."""
+        tlum_dir = self.root / "tlum_ai_gl"
+        store = import_zwrotki.TranslationStore(tlum_dir)
+        kr_rpg = "Keeper kr"
+        en_rpg = "Keeper en"
+        store.files["RPGSystem/RPGDialog.json"] = {
+            "dataList[key=d1].texts[#0].speaker": {
+                "pl": "Strażnik AI",
+                "origin": "ai",
+                "kr_sha256": import_zwrotki.sha256_text(kr_rpg),
+                "en_sha256": import_zwrotki.sha256_text(en_rpg),
+            },
+            "dataList[key=d2].texts[#0].speaker": {
+                "pl": "Strażnik AI",
+                "origin": "ai",
+                "kr_sha256": import_zwrotki.sha256_text(kr_rpg),
+                "en_sha256": import_zwrotki.sha256_text(en_rpg),
+            },
+        }
+        store.files["AbDlg_Hero.json"] = {
+            "dataList[id=1].teller": {
+                "pl": "Opowiadacz AI",
+                "origin": "ai",
+                "kr_sha256": import_zwrotki.sha256_text("HeroTeller kr"),
+                "en_sha256": import_zwrotki.sha256_text("HeroTeller en"),
+            }
+        }
+        store.view_glossary["rpg_speaker"][
+            f"{import_zwrotki.encode_view_text(kr_rpg)}\t{import_zwrotki.encode_view_text(en_rpg)}"
+        ] = {
+            "src": kr_rpg,
+            "ref": en_rpg,
+            "pl": "Strażnik",
+            "kr_sha256": import_zwrotki.sha256_text(kr_rpg),
+            "en_sha256": import_zwrotki.sha256_text(en_rpg),
+        }
+        store.view_glossary["abdlg_teller"][
+            f"{import_zwrotki.encode_view_text('HeroTeller kr')}\t{import_zwrotki.encode_view_text('HeroTeller en')}"
+        ] = {
+            "src": "HeroTeller kr",
+            "ref": "HeroTeller en",
+            "pl": "Opowiadacz",
+            "kr_sha256": import_zwrotki.sha256_text("HeroTeller kr"),
+            "en_sha256": import_zwrotki.sha256_text("HeroTeller en"),
+        }
+        store.save_atomic(json.loads(self.manifest_path.read_text(encoding="utf-8")))
+
+        out_zip = self.root / "dist" / "LCB_PL_ai_gl.zip"
+        summary = build_lang.build_lang_pack(
+            localize_path=self.snap,
+            index_manifest_path=self.manifest_path,
+            tlumaczenie_dir=tlum_dir,
+            out_zip=out_zip,
+            require_fonts=False,
+        )
+        with zipfile.ZipFile(out_zip) as zf:
+            rpg = load_json(zf.read("LimbusCompany_Data/Lang/Polski/RPGSystem/RPGDialog.json"))
+            speakers = {row["texts"][0]["speaker"] for row in rpg["dataList"]}
+            abdlg = load_json(zf.read("LimbusCompany_Data/Lang/Polski/AbDlg_Hero.json"))
+        self.assertEqual(speakers, {"Strażnik"})
+        self.assertEqual(abdlg["dataList"][0]["teller"], "Opowiadacz")
+        # żaden z tych liści nie liczy się już jako wpis AI
+        self.assertEqual(summary.ai_leaves, 0)
+        self.assertGreaterEqual(summary.human_leaves, 3)
+
     def test_scenario_model_codes_nickname_fallback_checks_en_sha(self) -> None:
         for lang in ("kr", "en"):
             p = f"{lang.upper()}_"

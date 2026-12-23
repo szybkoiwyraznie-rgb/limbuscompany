@@ -1,9 +1,28 @@
 # Status
 
-Stan na **2026-12-17** (E-133…E-143).
+Stan na **2026-12-17** (E-133…E-144).
 
 ## Gdzie jesteśmy
 
+- **Paczka do gry — patch v58:** `LCB_PL_Polski_27436545_v58.zip` (Dysk,
+  folder kanału; `7 418 494` B, SHA-256 `e9bd25ff…52db3`, build Steam
+  **`27436545`**): 2 451 plików JSON (2 425 zmienionych), **`195 554 / 195 581`
+  = `99,986%`** liści po polsku — **wszystkie z przekładu Tłumacza
+  (`195 554`), AI `0`**, fallback EN `27` (techniczne znaczniki
+  `dataList[id=-1].content`), fabuła `88 107 / 88 134` = `99,97%`, 0 znaczników
+  diagnostycznych. Źródło: E-144 — słownik Tłumacza (mówcy, miejsca, model)
+  wygrywa z wcześniejszymi wpisami AI; wobec v57 zmienione 26 plików /
+  933 liście (nazwy mówców). Czytanki bez zmian (v64).
+- **E-144 (2026-12-17): pierwszeństwo Tłumacza przed AI w buildzie** —
+  polecenie właściciela; w `build_lang.py` kolejność: wpis Tłumacza → słownik
+  Tłumacza → wpis AI → słownik AI → EN (helper `_glossary_wins`, cztery
+  przebiegi słownikowe: fabuła, `ScenarioModelCodes`, `rpg_speaker`,
+  `abdlg_teller`). Skutek: 6 156 liści AI z v57 (wyłącznie nazwy mówców)
+  zniknęło z paczki — 870 nazw pokazuje teraz brzmienie Tłumacza
+  (np. „Oglądający klient” zamiast „Klient Tylko Oglądający”). Magazyn bez
+  zmian (`--check` bajt w bajt); Czytanki bez zmian — tych nazw w Czytankach
+  nie ma. Test `test_human_glossary_overrides_ai_speaker_entries`,
+  **156/156**.
 - **Paczka do gry — patch v57:** `LCB_PL_Polski_27436545_v57.zip` (Dysk,
   folder kanału; `7 418 593` B, SHA-256 `4fa223d0…8fa266e`, build Steam
   **`27436545`**): 2 451 plików JSON (2 425 zmienionych), **`195 554 / 195 581`
