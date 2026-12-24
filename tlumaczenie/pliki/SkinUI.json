@@ -70,6 +70,16 @@
       "kr_sha256": "b676d24371389ecc344d366af9c1611729dd4ae5c0b214f216c3677efb2f7ca6",
       "en_sha256": "0bce161bc2ebc7934fc8dcb499a48444c840ac2e27d8dd9210c7a4b20868e6df"
     },
+    "dataList[id=desc_skin_acquisition_Reward_40701].content": {
+      "pl": "Automat - zakup pakietu upamiętniającego wydarzenie świąteczne 2026",
+      "kr_sha256": "07a746193f50172425decd8c98c38c517354ec4e505c26637a835236a563d87a",
+      "en_sha256": "e0be2030759824cd3259f922bdd060cc1ea5db35055fb7925ecbc1cfde09674a"
+    },
+    "dataList[id=desc_skin_acquisition_Reward_41101].content": {
+      "pl": "Świąteczna lista obecności - nagroda za 14. dzień obecności",
+      "kr_sha256": "4aec1d19be8461c88c97a32ac4565140f0f1d35a3c4d50bdf3da7750654a07e8",
+      "en_sha256": "666abd6b7316da2c05f932076cff4bee4314d2f830b0dd9772c25be22c7dc30c"
+    },
     "dataList[id=exchange_confirm_popup_exchange_skin_currency].content": {
       "pl": "Wymienić {0} na {1} szt.?",
       "kr_sha256": "78a8d9c5385e8145e0e9c1a7003efd50cf4a54d69cbfccddf365a2f32547b7d1",
@@ -119,6 +129,11 @@
       "pl": "Niezdobyte",
       "kr_sha256": "129499b2ae6bc278ec11f249f426ed3596fa981f204e6446064a1cfd04fbbd77",
       "en_sha256": "e5c03daa88458c4bca5210f2efe3dc7390a88a85349eaa93cc2429c2f2d726c3"
+    },
+    "dataList[id=label_recommended_identity].content": {
+      "pl": "Polecana Tożsamość",
+      "kr_sha256": "cb0a81668ec0c90d0060694631a1f65148ffec8077b17d8632ebdb06a28bf9f8",
+      "en_sha256": "e5663cbf79ab0f1275e8502b96d2a019e3e883d795a465dc4a241c6a1edfe18f"
     },
     "dataList[id=label_skin_equip_warning].content": {
       "pl": "Po projekcji wyglądu animacje Tożsamości mogą nie działać prawidłowo.",

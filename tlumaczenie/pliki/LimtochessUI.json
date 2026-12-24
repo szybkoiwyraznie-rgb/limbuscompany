@@ -25,11 +25,6 @@
       "kr_sha256": "e327e26892511f494451ec3c2985019698e64779d5aa4f59d390b67557fec580",
       "en_sha256": "c4f67827a07b94a47bcdf79eedc26f7033b5dae4bac602d2d913c02da2d50ff5"
     },
-    "dataList[id=limtochess_battle_distortion_row].content": {
-      "pl": "Wypaczenie schematu",
-      "kr_sha256": "1e0d747167af12e4f7dd2c3d353e33252874aabecb891b11119242643925005b",
-      "en_sha256": "746528cab56aa8d12b19cf10fafe715ea825f52d0fbdc4faab6436b7f241bdb1"
-    },
     "dataList[id=limtochess_battle_effect_level].content": {
       "pl": "Poziom wroga {0}",
       "kr_sha256": "3d57565d25c7469dfcae689a98b0d6f7315f53c12ed3877da07f9d79ac5f4ac8",
@@ -154,11 +149,6 @@
       "pl": "Wyjdź",
       "kr_sha256": "22bfa6072aee5d1ee030ad3fc8df0389725a657c94c339bcad830380920860ec",
       "en_sha256": "d17d84a604994b722db37b35860b1ac7e8d9e43e725d0eb50702a9f7228a2999"
-    },
-    "dataList[id=limtochess_battleprep_level_label].content": {
-      "pl": "Obecny poziom Tożsamości",
-      "kr_sha256": "e60747ba5faba1cfd5be68696c0e6b285619e5ff9070a6084783a8f58ccbe8bc",
-      "en_sha256": "41864081d0a6da9ffb8e793152f418143faf1bd81e4c80a70ba9a10896a9c90a"
     },
     "dataList[id=limtochess_battleprep_sortie_label].content": {
       "pl": "Zdolni do walki",
@@ -355,11 +345,6 @@
       "kr_sha256": "0d0c0cbd6dbb660d4162d092857ac4fa348290e8584940db7af9f94b00beb2f4",
       "en_sha256": "ac02e8a21e27b95dc778c5e5ee244edf89adc8b0a03130d8a3de1eb43c783ce9"
     },
-    "dataList[id=limtochess_briefing_ally].content": {
-      "pl": "Sojusznicy",
-      "kr_sha256": "55c35f36a1a8c45b5fad1d77d4246d2423b4efe2288591a2150710579ebc4109",
-      "en_sha256": "177fd547e13732ad1d524e8f9ef63053fedf9a87bef70196aa92ba05e96327e4"
-    },
     "dataList[id=limtochess_briefing_appear].content": {
       "pl": "wrogów\nna polu",
       "kr_sha256": "68f33fea5dd20e2d468e7832f36dbd816c72ae11b446d0bffbb9c5ef34263359",
@@ -380,25 +365,10 @@
       "kr_sha256": "7b3bea27a078847f7813b4361e4694db388305fdeb3b26d5a695c1a42a7126a9",
       "en_sha256": "3ac51fc8a59c275d2e98fec482cc25b2b7f6e9e342a5fb7126465a3b201f487c"
     },
-    "dataList[id=limtochess_briefing_enemy].content": {
-      "pl": "Wróg",
-      "kr_sha256": "137f8ca799a5827448b3b821dc4d88c95c42bb682d148dc6510bdcdce696109c",
-      "en_sha256": "5ad26002ad2a7a7074c83d3988360918b23e0c55fb4292c7b53da9d7b8dce4f8"
-    },
     "dataList[id=limtochess_briefing_enemy_count].content": {
       "pl": "x{0}",
       "kr_sha256": "9d58d099bbdd310cf2dd592e0058ce72d8ed6c026856e456df7a5f60e4942b29",
       "en_sha256": "9d58d099bbdd310cf2dd592e0058ce72d8ed6c026856e456df7a5f60e4942b29"
-    },
-    "dataList[id=limtochess_briefing_enemy_status].content": {
-      "pl": "Statystyki wroga",
-      "kr_sha256": "85f859a50b18c03ec6c37230175a8370362bde47087fbf1e445e326020799380",
-      "en_sha256": "490acbac380c87afdfd7dadffdaa7ac4c520d9f2f4c52172350c19dc5043cdcb"
-    },
-    "dataList[id=limtochess_briefing_headcount].content": {
-      "pl": "Liczebność",
-      "kr_sha256": "4db37806d287be242e3efa91b3cb3701d6d7388dbb9376b6c97b4fab03a452f8",
-      "en_sha256": "b5ddb060c9cc11727bd6485ee3d794aa74a55114d001bbdb152621cc1e3cd50c"
     },
     "dataList[id=limtochess_briefing_multi_action_grow_tag].content": {
       "pl": "Ciągłe działania x{0}→x{1}",
@@ -410,16 +380,6 @@
       "kr_sha256": "00ee6b5c30c93e55664ebaace78f63ec269f02f727b67ff24359f1fbb79b445a",
       "en_sha256": "d71b7c191656da8e515bb294381058c617ced05fc24fbed88b8494d625a2efba"
     },
-    "dataList[id=limtochess_briefing_no_refill].content": {
-      "pl": "Nie pojawią się dodatkowi wrogowie.",
-      "kr_sha256": "f9e274c33ad17f455e1c77afeffbba88d6569a2fd4f0f08b2641939e269246a6",
-      "en_sha256": "e2506fc229ca4fed22e9eef63e05e5261838c1af28dd0720523b00ccceac9b2b"
-    },
-    "dataList[id=limtochess_briefing_refill].content": {
-      "pl": "W trakcie walki pojawią się dodatkowi wrogowie: {0}.",
-      "kr_sha256": "5cd85aba0c618bf225ce0d778fdaa510b831073d67cf8909b51ad71d35a392e7",
-      "en_sha256": "6e8e28d5c2eda6867e9a0ea90b94bf5ef9169d2ab26aba589e84020f5764240f"
-    },
     "dataList[id=limtochess_briefing_refill_card].content": {
       "pl": "Posiłki: {0}",
       "kr_sha256": "49ed2a0e35fd8b41dab80cbbcc2f61eb9f4302ca640710de05be346652d5c847",
@@ -430,95 +390,10 @@
       "kr_sha256": "8293a7791e1adb6e7f3a8bcdf04871e559426495de2cf5c133a602d687ef1718",
       "en_sha256": "0d584b0306fcf33a6b9ebeb38b095c8eb773c299c3e8991cc4e9c79265b1001b"
     },
-    "dataList[id=limtochess_briefing_script_0].content": {
-      "pl": "Normal",
-      "kr_sha256": "512989791c19de3fcf9c18e11580d2895d2a146264cc803e52c86bede3453e4e",
-      "en_sha256": "b455784ab53072773e72df494aa4b12ac467976447e250c694c11b6f1268e235"
-    },
-    "dataList[id=limtochess_briefing_script_1].content": {
-      "pl": "Elita",
-      "kr_sha256": "75811eaeaff30d1aefccfe69a6c71cf2cedf55a94bb461cf334ab9ddead7c919",
-      "en_sha256": "1d6953e03ac29b9aba73dfcd57d8a5cb47991342495891f19b1cb713da89eb5d"
-    },
-    "dataList[id=limtochess_briefing_script_2].content": {
-      "pl": "Boss",
-      "kr_sha256": "031bf95933a4931cb8a6db4a98487adab6a7a88508872a3bd5f061b972ea0876",
-      "en_sha256": "6a6ac8386005b00f2af86a300f1ae811527b9d979db505e11ae7c5b85fa679c3"
-    },
     "dataList[id=limtochess_briefing_skill].content": {
       "pl": "Umiejętność",
       "kr_sha256": "2a84c94ce3470ab2e486d581aa2f1e5b1f4b831f1b6b092ef6786c16b9d57ee6",
       "en_sha256": "66d0f523a379b2de6f8d5fba3a817ebc395f7bcaa54cc132ca9dfa665d1e9378"
-    },
-    "dataList[id=limtochess_briefing_speed].content": {
-      "pl": "Szybkość",
-      "kr_sha256": "c03f7e871a4127c448d96aa2c9754fb390b54eaaed7b58ff6be042d20ee0258e",
-      "en_sha256": "c372fee9b4566b85a592ae6e98e571f3929c8e262cf2feff7acba63a65a50f14"
-    },
-    "dataList[id=limtochess_briefing_speed_faster].content": {
-      "pl": "Sojusznicy zwykle ruszają się pierwsi.",
-      "kr_sha256": "934cdcc97000b35745dab13f4faad19059a9fc34796c5a17818849eb95bd02cf",
-      "en_sha256": "ed9501166c842563cc901c4b69dbb144bf51cf4039daa697ba522a810271ebde"
-    },
-    "dataList[id=limtochess_briefing_speed_similar].content": {
-      "pl": "Szybkość sojuszników i wrogów jest podobna.",
-      "kr_sha256": "ae3defd66954687866a7b7499a80efaf601633ab5fe2fd8c90196b8ce5ec4c8d",
-      "en_sha256": "af091e0ed2e70dedb37ba5e95e8c5de1efadb5a3449eaf1c8a04070f6a454c65"
-    },
-    "dataList[id=limtochess_briefing_speed_slower].content": {
-      "pl": "Wrogowie zwykle ruszają się pierwsi.",
-      "kr_sha256": "8e70aac8a3158bf9f3a0365c95ab2556579b53e8432fda1b58eca4aa2286b58d",
-      "en_sha256": "d9e982e96d44a3633b0db640df9779e84c4feef55a36566c0138f00ac7375581"
-    },
-    "dataList[id=limtochess_briefing_threat_0].content": {
-      "pl": "Niskie",
-      "kr_sha256": "6652674430e5064bcf87c4a187e33fe91a8a9b9349a1956969e04e02996c60f5",
-      "en_sha256": "f793de205ead5ac302c4a1627829dea41f176b1068b993a32373fc869918374b"
-    },
-    "dataList[id=limtochess_briefing_threat_1].content": {
-      "pl": "Norma",
-      "kr_sha256": "666599febd987f532ea6ab000ee16ee7d5838beed690d2f9b174aab30ce78307",
-      "en_sha256": "5c42afc7a23018d32dcff346792b575bcdf63be118b98a61084b1afac32b93e9"
-    },
-    "dataList[id=limtochess_briefing_threat_2].content": {
-      "pl": "Wysokie",
-      "kr_sha256": "baaff05e434f85e30d888fad9d2ea56c27823f3a5453d63e6ea85353ec10b356",
-      "en_sha256": "c4ebc6d4a5832cd9415f906ad03661110c705a72381c8b8b145761d02e2dd23a"
-    },
-    "dataList[id=limtochess_briefing_threat_3].content": {
-      "pl": "Rozpacz",
-      "kr_sha256": "f8907ed13bd075cc1008d716c35d69f29c206f1cbc6e4255b1cfbced4ddf3360",
-      "en_sha256": "dc2214db4cd0df740e4c523eb7b60d2fd62c323d7d841a216da7808e28f5b2a6"
-    },
-    "dataList[id=limtochess_briefing_threat_reason].content": {
-      "pl": "Różnica poziomów {0}",
-      "kr_sha256": "893776657b4f1bd3be8c3ccf53bf6801a0f87edcacaff8f1a7023465425a42bb",
-      "en_sha256": "71e2a5084fc6086e21e04e6ef9de80ecd760cf9760a385ad1033b43da85d9f8f"
-    },
-    "dataList[id=limtochess_briefing_threat_reason_script].content": {
-      "pl": "Różnica poziomów {0} · {2}",
-      "kr_sha256": "0959c23c10ee08c96282f19f7713dcbe1a29c14a4e9b72643db45a9039e231e0",
-      "en_sha256": "e8fa70a25badf36575fefabacf5d1f6dae20cea89f076e2050201b4a6f1c40e7"
-    },
-    "dataList[id=limtochess_briefing_threat_script_1].content": {
-      "pl": "Elita +1",
-      "kr_sha256": "6f439b3700a994c1243e21323f9f5b9dd32c1777e5d2ded05808767ec54c6e2f",
-      "en_sha256": "eff07fd97bf6e82bdf806a7a0a9904865aff8a22982081c19cd67052dd21be40"
-    },
-    "dataList[id=limtochess_briefing_threat_script_2].content": {
-      "pl": "Boss +2",
-      "kr_sha256": "bf023d3bf0f676add3f8f219291dd9240c62faecd7708574ad95f910b1487cd9",
-      "en_sha256": "4000be5952365efdd4d94e98c2b70757f1a52e444e30126b9fe22b91e6166932"
-    },
-    "dataList[id=limtochess_briefing_threat_title].content": {
-      "pl": "Poziom zagrożenia",
-      "kr_sha256": "e27e26c9e82c9e129a31f6fb81e1114a9290a4ebd2bb5d15cc240df89d19e1d6",
-      "en_sha256": "7157cc28bcaf2d4326fd6e7446152fde0561dd0b75b8ff9647d26cf841f77be9"
-    },
-    "dataList[id=limtochess_briefing_wave_tag].content": {
-      "pl": "Fala x{0}",
-      "kr_sha256": "5f3a3debc2f6c8c48ccd59e6ef08d582ffa2294707ad3b39deaf205ada7a2271",
-      "en_sha256": "fce9c9301061f6ab707ce635a015062da3c9bd7bd69b32e977515f2bec31ba8e"
     },
     "dataList[id=limtochess_briefing_weak_label].content": {
       "pl": "Słaby punkt",
@@ -789,11 +664,6 @@
       "pl": "Sprawdź skład",
       "kr_sha256": "ed20e2fb5e1faf8c387430d11c76c57dc5d428206125e6127f5a3c4efe28917c",
       "en_sha256": "15bb12eef5f318f707232864db5e9c0ee7d58b1bf79c9810804d2258adcb3e81"
-    },
-    "dataList[id=limtochess_current_deck_sync].content": {
-      "pl": "Synchronizacja {0}. stopnia",
-      "kr_sha256": "7ba442e899e807a2d5cd5e6b7cc3f9554486bc99312c5a5f6110e0df50ca9837",
-      "en_sha256": "d0337fa725a107440accf4a1b9d2879c5a311c113f72ce4c93220f0d5dae0363"
     },
     "dataList[id=limtochess_defense_all_default].content": {
       "pl": "Wszystkim domyślne",
@@ -1109,6 +979,11 @@
       "pl": "Używa obrony, gdy HP to najwyżej 10% i wchodzi do Przymierzalni, albo gdy w Przymierzalni ma HP poniżej maks. i się leczy",
       "kr_sha256": "13ac89ce7269ecfbcfe1d9fa5bdf5b8ba3f16b1a0c1aaac26c8b72165b915316",
       "en_sha256": "b3e1327f8cd1692bb40fd9d96d4ad4a6bdef2249bdb3105157be88f47891cbaf"
+    },
+    "dataList[id=limtochess_defense_identity_condition_10817].content": {
+      "pl": "Używa obrony, gdy nie ma Medium Nabłyszczającego i przychodzi kolej na Umiejętność 1 lub 2 albo, atakowana, ma Przyspieszenie Regulatora Gęstości Ściegu co najmniej 12",
+      "kr_sha256": "db14aec5d09db948b23e6c358527df66f403ae1de3d2880f67d656abfec52ff0",
+      "en_sha256": "e7944d57471c2b77a47097da02e61a2d7ebb76cc1bc02047e47ffb8bf7fdd204"
     },
     "dataList[id=limtochess_defense_identity_condition_10902].content": {
       "pl": "Używa obrony, gdy jest atakowany, Oddech wynosi co najmniej 5 i pasywka Kokuuntō pozwala na wzmocniony kontratak",
@@ -1685,11 +1560,6 @@
       "kr_sha256": "ccaf5541a57c988a96f25b84053d10b4488097a910d34d236859209ceb00a6d3",
       "en_sha256": "76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769"
     },
-    "dataList[id=limtochess_elite_base_ego].content": {
-      "pl": "Podstawowe E.G.O Grzesznika",
-      "kr_sha256": "cb28e6d5343db717fcf09a96aa2d278bb499ba8aad449437b7f10f845bb93f4e",
-      "en_sha256": "6059ad03c40193cfd7b04fead487fa38b704e166f117c3c507d3170d211151d8"
-    },
     "dataList[id=limtochess_elite_base_ego_equipped].content": {
       "pl": "Założone podstawowe E.G.O Grzesznika",
       "kr_sha256": "8e924ba3b12a742f44d207aeaa150a4f3af1abee6d147b6b556ea93376bbc0ad",
@@ -1860,11 +1730,6 @@
       "kr_sha256": "c34c69aee0d53d315e75b6cdda1423b0a7db79f7e03d20d298bd31285581e0dc",
       "en_sha256": "c2aa27a4487a4858d4e380aa32aa8cc8ae04f0e219667d09773337957c565f91"
     },
-    "dataList[id=limtochess_elite_growth_head].content": {
-      "pl": "Przyznaj odłamki 1 Grzesznikowi ze składu do walki",
-      "kr_sha256": "b8fca1c809d1083f56b3a078fd67fccd7cb0dd4e12c1f86cbc5128e1979bce2d",
-      "en_sha256": "47963040dcc127c3d19fc998438002219b05294a1b2812ad9d3225f2ead01f1a"
-    },
     "dataList[id=limtochess_elite_growth_target].content": {
       "pl": "Przyznaj odłamki ({0}) 1 Grzesznikowi ze składu do walki",
       "kr_sha256": "991dcea8d475e30bca1e1d9961fdc44a10b82520504faf9f045f516a25314ba1",
@@ -1890,30 +1755,15 @@
       "kr_sha256": "4ef4cf953d7833332895e2e3d1e90fafaa534bfc45b46652200a6270635931c5",
       "en_sha256": "a0b9f832bb1c8a49fe451a29c53728e0e254d9089b8adc75cf082c746bd2d491"
     },
-    "dataList[id=limtochess_elite_keyword_head].content": {
-      "pl": "Tożsamość z synchronizacją {0}. stopnia",
-      "kr_sha256": "beeaaed75e348c5343dd7cc8e62f0974164c13d8488f491a69353698c2b93568",
-      "en_sha256": "ce94ab28a19239b5b92d6cfd26afb0aa85c8af96fe6ed8904faecf3563d9b534"
-    },
     "dataList[id=limtochess_elite_personality_sync].content": {
       "pl": "{0}: synchronizacja {1}. stopnia",
       "kr_sha256": "f8dc34bb8a3a033db05d27576416ce08fafd4de0980f588b6626b1cd1a3289b4",
       "en_sha256": "b55dc9e488096365a69cdd69c415451a76c1c4dd465e2869c4c1b1925cd5734c"
     },
-    "dataList[id=limtochess_elite_recruit_title].content": {
-      "pl": "Do składu: {0}",
-      "kr_sha256": "52dfb8170adeb0643b819b5b0e3f531cd980050e284b268f096b10fcccc8ba4b",
-      "en_sha256": "c6e0c54a1bd0038c86c1a886af98535ba227c0f90f28c203a7df4c58c676c72c"
-    },
     "dataList[id=limtochess_elite_replace_target_label].content": {
       "pl": "Tożsamość do wymiany",
       "kr_sha256": "8839c44f2c5addd29346b8bee699a6ed3d5b39e9b7150fe97b9571dd7dbaaa01",
       "en_sha256": "b8196ec38764cf5c67bc62b072878f9abfd9315ea7737cddf428baa3b39990fa"
-    },
-    "dataList[id=limtochess_elite_replace_title].content": {
-      "pl": "Wymiana: {0}",
-      "kr_sha256": "2651030d46e976ad227b0f25c66d4ce4b42e029defe182d83043eb32b5fb463b",
-      "en_sha256": "5939bdbda95b6cb38311f2ad7621af661e832042d66aba17d17c5c46010323a7"
     },
     "dataList[id=limtochess_elite_roster_full_desc].content": {
       "pl": "Po wybraniu usuniesz dotychczasowe Tożsamości: {0}",
@@ -1935,30 +1785,15 @@
       "kr_sha256": "426ba408c24312f630c25d996a87f90b2b3628f0d2c5efb4c2649ba13e9408f6",
       "en_sha256": "78d4fdb370702cf7dc1a987b8971ee1f9b3524b382d58ec4048e5e8e685f3036"
     },
-    "dataList[id=limtochess_elite_skip_head].content": {
-      "pl": "Zachowaj obecny skład",
-      "kr_sha256": "a96a16bf6ae47314c8185df629981dce7bf063e5ccc26a10f4d7b7e3f29d98bd",
-      "en_sha256": "1ed1071af18482363b3e58d324df7d2c2951ed5d302457ca44b78a9955af9b67"
-    },
     "dataList[id=limtochess_elite_skip_title].content": {
       "pl": "Zrezygnuj",
       "kr_sha256": "a8ba80e8191641fd22d8fcb7128e46c99b07316d9c5acafd6ca40118c5b6eb2c",
       "en_sha256": "a2d285b352873457207a34a015267524bb4613c3e8c961c8998da4e08e0d5745"
     },
-    "dataList[id=limtochess_elite_swap_head].content": {
-      "pl": "Kogo wymienić",
-      "kr_sha256": "bc896d768b1ce38a57ea1228aac67404e3266f58f32acd25875d81bcfbac1728",
-      "en_sha256": "5f7b233e1ccb41684614f460f0e1330591d1ca43ce5ec04c615cba5f5a0c9424"
-    },
     "dataList[id=limtochess_elite_swap_title].content": {
       "pl": "Wymiana Tożsamości: {0}",
       "kr_sha256": "d26f08f17c859a84bb61e56e7837623d318078f139757531892ab93ff5f6fb79",
       "en_sha256": "22b02a27be034d8d1b5d1a3fd091f8afb07d0ba9e86b49ae05403b8513059361"
-    },
-    "dataList[id=limtochess_elite_sync].content": {
-      "pl": "Synchronizacja {0}. stopnia",
-      "kr_sha256": "7ba442e899e807a2d5cd5e6b7cc3f9554486bc99312c5a5f6110e0df50ca9837",
-      "en_sha256": "d0337fa725a107440accf4a1b9d2879c5a311c113f72ce4c93220f0d5dae0363"
     },
     "dataList[id=limtochess_ending_skip].content": {
       "pl": "SKIP",
@@ -3635,11 +3470,6 @@
       "kr_sha256": "10866a9df5f8be5be75c79314de01412b0b35db060b06fdc333c1d9cd82d73c0",
       "en_sha256": "10866a9df5f8be5be75c79314de01412b0b35db060b06fdc333c1d9cd82d73c0"
     },
-    "dataList[id=limtochess_packselect_deck_tag_more].content": {
-      "pl": "…",
-      "kr_sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
-      "en_sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46"
-    },
     "dataList[id=limtochess_packselect_desc_ego_equip].content": {
       "pl": "Po wybraniu zajmie pusty slot {0}.",
       "kr_sha256": "741053b97bf36c0f0033c0a96cb41c41e8853b9f81c9eab76de7b037c14b448d",
@@ -5175,31 +5005,6 @@
       "kr_sha256": "2e7b3269cfc73ba0fe936bcd4a75a8f7fdc008a3deeb51a4740bad21a284b037",
       "en_sha256": "c3ae71acac2c6a11cb07235c804f77114e7797496e19dae608465c8fb5802f6c"
     },
-    "dataList[id=limtochess_start_block_auto].content": {
-      "pl": "Trwa skład automatyczny",
-      "kr_sha256": "a7340f58f341f81cda7e7e644aa32112df51edb15ae619a35fba441025080701",
-      "en_sha256": "bc0033c7ccff1501466d739d8ea4299df42426b535cd13ebc753f49775180912"
-    },
-    "dataList[id=limtochess_start_block_budget].content": {
-      "pl": "Za mało Cost",
-      "kr_sha256": "df83f721fe154bab2113552607b85fdca669228e9183b767ed6176bdca1c1a96",
-      "en_sha256": "e89d7365cfd05551f1bbe40372a65b580687cc5c45cd0adb00ddcdfbd6e9d71f"
-    },
-    "dataList[id=limtochess_start_block_full].content": {
-      "pl": "Skład pełny",
-      "kr_sha256": "1775eae515e24cc9a9e22d1d4adbf1f285da2b4b765e912af71bda53fcbceb7f",
-      "en_sha256": "b297ce16a57790d671deab3950923ee43a8d45d09997acbb8911bdcd6ee811a9"
-    },
-    "dataList[id=limtochess_start_block_topcost].content": {
-      "pl": "Limit Cost {0}",
-      "kr_sha256": "0d53199c19b776dc8c3310f6203717764bf9e73b2b1c5cbc2b9cd1dcd772201e",
-      "en_sha256": "275fe42c9747bc34bf001b63c4498631919266381449fb67a98fdd671ff48724"
-    },
-    "dataList[id=limtochess_start_clear_all].content": {
-      "pl": "Usuń wszystkich",
-      "kr_sha256": "8b18ac858d5cd9d530717590b1a0a86ae69b94f29872f5c9dc4871a28be1db70",
-      "en_sha256": "5cd261bcc680ffdaef07096b65379d9358316948ef7fddce644405f7e518c848"
-    },
     "dataList[id=limtochess_start_count].content": {
       "pl": "{0}/{1}",
       "kr_sha256": "cca770ce6397400c6aafac0afd746ccc490210390d1c998a48d4d1148978eb6d",
@@ -5220,16 +5025,6 @@
       "kr_sha256": "722f9aa74a20bbfb183af1c0925afea60bb8d02d3b601cbe4565931e66c0fac3",
       "en_sha256": "63dd881b5d28bf9094ae2c2b0d626420a7b7fae831ff7699182685d9315baec4"
     },
-    "dataList[id=limtochess_start_locked_band].content": {
-      "pl": "Nie można wystawić",
-      "kr_sha256": "9b25a00b3cd6bb518a697613bc0bec901904dbb7b33c73b4d7b832d426be7d34",
-      "en_sha256": "0bd49426268bff8005ffd30d8c934f327745d40d179dac399ab0a2a623180bc0"
-    },
-    "dataList[id=limtochess_start_locked_list].content": {
-      "pl": "※ Przy składzie automatycznym nie można zmieniać listy.",
-      "kr_sha256": "468a098b3c4f706930081f6c75dd15b717389de9eff629d1c3734541728f676d",
-      "en_sha256": "41b36dd91711f61bd82f2d31494a38507e9a97d3bf8ff03902d192f9e20e4d7c"
-    },
     "dataList[id=limtochess_start_remaining_cost].content": {
       "pl": "Pozostały Cost",
       "kr_sha256": "ae4ebe2b45607caaf39c83d0c2c775395e312856fdb485c92acc97139b9a66bc",
@@ -5239,31 +5034,6 @@
       "pl": "Odśwież skład automatyczny",
       "kr_sha256": "b77fb483bdaa0bbb3fba2f47a2eac56366ac8f766a314ed102ecbb319cc01f6b",
       "en_sha256": "dc9c2ce82c9d3f6702e7ad1a08971becc52b068fe39c8090a87d6d136760435b"
-    },
-    "dataList[id=limtochess_start_reroll_help].content": {
-      "pl": "(atrapa) Losuje skład od nowa.\n\n· <color=#5f77fa>{0} razy</color> dziennie.\n· Po rozgrywce: <color=#f8c200>premia odświeżeń</color> na następną wg pokonanych bossów schematu (zastępuje starą).\n{1}\n· Premia idzie pierwsza i nie przepada.\n· Łącznie maks. {2} dziennie.\n\nPremia: <color=#f8c200>{3}</color>",
-      "kr_sha256": "9e40a2ffa8254938888402bae3fba74282badcfc50b1a151c892b5877cb3bffb",
-      "en_sha256": "9e40a2ffa8254938888402bae3fba74282badcfc50b1a151c892b5877cb3bffb"
-    },
-    "dataList[id=limtochess_start_reroll_help_open].content": {
-      "pl": "{0}+ raz(y)",
-      "kr_sha256": "660c1f360d08e920c8b1899ef76a16c115aab19f535201a3a3290ef002ae4396",
-      "en_sha256": "beebc3d446cc23b488ad6dbca21796a1f09a6b2633dc4e528f221b93bbcfb6dd"
-    },
-    "dataList[id=limtochess_start_reroll_help_range].content": {
-      "pl": "{0}~{1} raz(y)",
-      "kr_sha256": "ddde52abb3bd1a1812a9507b6a637e1ada02ee3724602a3770cfe702986c8889",
-      "en_sha256": "18f62f37bcf48cd07ba11d05ac493186e158f8ef446f86fa2e4609906f80c7b4"
-    },
-    "dataList[id=limtochess_start_reroll_help_single].content": {
-      "pl": "{0} raz(y)",
-      "kr_sha256": "1de7cb48dfc8c6ce90cebfd58392b041972ad8e41923357611a4e1e63cf86565",
-      "en_sha256": "0ae16c12c6e59baa7c896f6ee4ef4292fab7e25986b44f76ccfce6ce145b57a0"
-    },
-    "dataList[id=limtochess_start_reroll_help_tier].content": {
-      "pl": "- Pokonani bossowie schematu {0}: <color=#f8c200>+{1}</color>",
-      "kr_sha256": "7d23f8e7a6ad0479a1a5ea66bbae11428e8457753591f970e85a5b66b4318f5c",
-      "en_sha256": "ae505589166d1f261f0adccf10e0bd9a68ada65116577ed337838e87706f936c"
     },
     "dataList[id=limtochess_start_rolls_bonus].content": {
       "pl": "· Premia za poprzednią rozgrywkę: odświeżenia składu +{0}",
@@ -6065,6 +5835,11 @@
       "kr_sha256": "6a6b24828127792f01c8c50375a4f7e05ee2ad922c6a65b6c168678cf721b5de",
       "en_sha256": "166d0e5bf4041f428d8eb868a3d6795675150ed9443cae225eba7e35b23438ad"
     },
+    "dataList[id=mission_ui_condition_tags_401005016].content": {
+      "pl": "Ukończ walkę z bossem schematu 5, ani razu nie odświeżając pakietów w jednej rozgrywce",
+      "kr_sha256": "a8702103832672585e44bc74bf15bfde8912e14796619c32e1d9d3da5010d663",
+      "en_sha256": "9161d632dd51942ce8f5e8a36de652f8d7761c25a69922f603a2b11f1c3bae2b"
+    },
     "dataList[id=mission_ui_condition_tags_401005017].content": {
       "pl": "Ukończ walkę z bossem schematu 5, odświeżając Tożsamości co najmniej 5 razy w jednej rozgrywce",
       "kr_sha256": "4561f508cd82a71406f486554b88e469c0948d22059e78ee32d24c18a682b970",
@@ -6084,6 +5859,21 @@
       "pl": "Ukończ walkę z bossem schematu 5, ani razu nie odświeżając Tożsamości w jednej rozgrywce",
       "kr_sha256": "078bacb0a56a21973049ca010976d2b28e0e49c10fd14758d008176cd9979df6",
       "en_sha256": "cba70f9d879f733ca7afc1ab847fe00ce323c34cba9178c60152818e2c005de7"
+    },
+    "dataList[id=mission_ui_condition_tags_401005021].content": {
+      "pl": "Ukończ walkę z bossem schematu 5 po co najmniej 1 pokusie",
+      "kr_sha256": "f7ea006980be7e0d81d6d3b73b0fa2e9996e8e881c801f1fca2c8160b50caf61",
+      "en_sha256": "dcfd61529e83014b94928a22b1a5be33392aa34a23b6a781fd473673252d1f98"
+    },
+    "dataList[id=mission_ui_condition_tags_401005022].content": {
+      "pl": "Ukończ walkę z bossem schematu 5 po co najmniej 2 pokusach",
+      "kr_sha256": "412e1f944f85128b5fe9fbf0760002c4f93e8cb16ec54a817064c051ffe2a1ca",
+      "en_sha256": "24f19facd53f63b7bd99a29efdbd06d6ff572120d5c59d0f21e31b7e669da7fc"
+    },
+    "dataList[id=mission_ui_condition_tags_401005023].content": {
+      "pl": "Ukończ walkę z bossem schematu 5, odwiedzając co najmniej 2 zwykłe opcje wyboru (bez opcji zmiany komnaty bossa)",
+      "kr_sha256": "03d3eda44792ee42989c384b826d7eef6320c673ac3211019faa54eed6792922",
+      "en_sha256": "24ee85c5b520575c2e42c6bbc1650c2af358fbc5678afdf48ff8ce7702620642"
     },
     "dataList[id=mission_ui_condition_tags_401005025].content": {
       "pl": "Ukończ walkę z bossem schematu 5, wystawiając wszystkie Tożsamości z początkowego składu automatycznego, bez ich wymiany",
@@ -6115,6 +5905,21 @@
       "kr_sha256": "78da53f223788e0cf384e821925a9d82f34e078aa36848ea5f14f70e28d21968",
       "en_sha256": "f06116f968d76e83836999c8cf0558d5611628a1ae11687804b0a932d936122b"
     },
+    "dataList[id=mission_ui_condition_tags_401006005].content": {
+      "pl": "Ukończ walkę z bossem schematu 5, mając co najmniej 2 wypaczenia schematu w schemacie 5",
+      "kr_sha256": "707047d7e588f48d2ec1f1e5dd2eba1b8dccac315cf55c258fd0bfe28686d66b",
+      "en_sha256": "f709e717be88b35555fcd36606f647da9d9457134b0482ff5f21e849eaef1d9d"
+    },
+    "dataList[id=mission_ui_condition_tags_401006006].content": {
+      "pl": "Ukończ walkę z bossem schematu 5 bez ani jednego wypaczenia schematu",
+      "kr_sha256": "4ece668dcaeb12c88b2108a2d237513ad98715ab3756833a9967339c1547c9fd",
+      "en_sha256": "f5f7b05d380a11ba663249f5c3c31b78479693a9d387a7f656c94c09b36ffe42"
+    },
+    "dataList[id=mission_ui_condition_tags_401007001].content": {
+      "pl": "W jednej walce pokonaj co najmniej 5 wrogów 1 Tożsamością",
+      "kr_sha256": "4171ded15430ab4a8a2b519f9303c28b57eda4cf99826a4bf8293b86ba804514",
+      "en_sha256": "fe641c480408ad35ecc2e2f034303d4b677dece9e6c7a1e8a4fb273559512b04"
+    },
     "dataList[id=mission_ui_condition_tags_401007002].content": {
       "pl": "W jednej rozgrywce pokonaj co najmniej 30 wrogów 1 Tożsamością",
       "kr_sha256": "ea743ea1ce721b5a3ddf720f8cc0209291c543ba1ca93c4d8604a07420f9df99",
@@ -6134,6 +5939,21 @@
       "pl": "Ukończ walkę z bossem schematu 5, używając E.G.O co najmniej 5 razy",
       "kr_sha256": "4b97b5156abc9f73e4bf99c2ba6f8068d6f30ed11fce861a6d319710c135e5cc",
       "en_sha256": "2c24367dbe4654fe0b826880ae39297c44952f530614296c35ab48b9fb0e1582"
+    },
+    "dataList[id=mission_ui_condition_tags_401007006].content": {
+      "pl": "Ukończ walkę z bossem schematu bez śmierci sojuszników",
+      "kr_sha256": "3b38192e292c12904a4472ee823b67d2fa28af0882b38e2f2d3fae2b730348ad",
+      "en_sha256": "695ee41684fa8057126cc016c2ddfbd27cf98cad09db5ab1f92c7c6baaa122d5"
+    },
+    "dataList[id=mission_ui_condition_tags_401007007].content": {
+      "pl": "W jednej rozgrywce ukończ wszystko do walki z bossem schematu 5 z łącznie najwyżej 2 śmierciami sojuszników",
+      "kr_sha256": "3feba25b9fabb534165fb5275fb5a91f02c4c8f83e5bf4c1ba8e9ecd61f64f16",
+      "en_sha256": "36e6a8795bf3a0c4e4d6428d06ada70ee894ad97ab325e5ce59419f7391b7d26"
+    },
+    "dataList[id=mission_ui_condition_tags_401007008].content": {
+      "pl": "Co najmniej 2 razy przerwij ‘Postawę dobycia’ Mine, dowódcy 3. Oddziału Klanu Kurokumo, i ukończ walkę z bossem",
+      "kr_sha256": "5305e9e6a1ab1d41ef006205f8c4481ad00c8e5cc4ce03a2b79023d476bcc424",
+      "en_sha256": "657049b5145a332e0256c9e76ea861b8998f92c24c8993304fe9e0399a7bc748"
     }
   }
 }

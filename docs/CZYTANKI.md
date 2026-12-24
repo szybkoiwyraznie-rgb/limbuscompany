@@ -226,6 +226,7 @@ i zasadach odczytu”. Dane PL budowane są z produkcyjnej paczki
   Niepewność = jawna uwaga w dokumencie, nie zgadywanie.
 - Układ zaakceptowany przez właściciela jest **zamrożony** (lekcja SRW Y);
   bieżący jest propozycją do akceptacji (O-04).
+- EN/KR są poboczne (D-22): zostają w repozytorium, ale nie wchodzą do wydań.
 - Czytanki są częścią projektu i leżą w repozytorium: `czytanki/fabula_EN`,
   `czytanki/fabula_KR` (fabuła) i `czytanki/plik_ID_EN`, `czytanki/plik_ID_KR`
   (pliki ID), zbudowane z `index/` ([INDEX_FORMAT.md](INDEX_FORMAT.md)). Po zmianie `index/` lub

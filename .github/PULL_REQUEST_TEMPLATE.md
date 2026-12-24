@@ -7,7 +7,7 @@
 - [ ] `python tools/check_repository.py`
 - [ ] `python tools/run_tests.py`
 - [ ] `git diff --check`
-- [ ] CI: Ubuntu i Windows zielone
+- [ ] CI zielone
 
 ## Dane i prywatność
 

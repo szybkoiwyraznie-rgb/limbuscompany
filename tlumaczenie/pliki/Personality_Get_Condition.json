@@ -1230,6 +1230,16 @@
       "kr_sha256": "a1a3cdfb65dcad5e2afcd2f93fa8079d05628ffbc63bff928e923edf6f5a152d",
       "en_sha256": "4a6f2638d93fb9afd695dc59b34cc56f80b4aed20240c602144fb0b03e049bf0"
     },
+    "dataList[id=10817_getCondition_gacksung].content": {
+      "pl": "Synchronizacja 3. stopnia: Ishmael (Haute Couture:: Farbiarnia Le Noir, poziom -2)",
+      "kr_sha256": "28a7cedb775745a831864ec307fedaba94ec53d6a1389f77d71e9f1b03e294ed",
+      "en_sha256": "c844702cd354382a19d48866eea7b0234b23e23da161e462cb01d219e83b4baa"
+    },
+    "dataList[id=10817_getCondition_normal].content": {
+      "pl": "Pozyskaj: Ishmael (Haute Couture:: Farbiarnia Le Noir, poziom -2)",
+      "kr_sha256": "763e510a3d15bef65e771e8c15e1da19aa32b6f9b20a5634afac279df81e94a2",
+      "en_sha256": "46ff4605ecb3de4b19e5f6203de8fda39d11ece9b7a0ba4668c3249c0fc67465"
+    },
     "dataList[id=10902_getCondition_gacksung].content": {
       "pl": "Synchronizacja 3. stopnia: Rodion (Wakashu Klanu Kurokumo)",
       "kr_sha256": "b2f2adbe367ffab8cc996af69fc83f1ae8783f9db4e8df6c96ccafbb50a71822",

@@ -4084,3 +4084,76 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie dla Tłumacza już teraz:** `reszta-bez-tlumacza_2026-12-17.md`
   (24 elementy, 4 911 B) na Dysku w folderze kanału — ten sam plik, wygenerowany
   z bieżącego magazynu; jutro powstanie jego odpowiednik dla nowego builda.
+
+## E-147 · 2026-12-23 · Audyt PR #6 (scalony jako `3958edc`)
+
+- **Zakres:** domyślne zadanie startu sesji (`AGENTS.md`, punkt 1): kontrole na
+  czystym klonie, odtworzenie paczki i Czytanek, przegląd zmian E-135…E-146.
+  Bez plików z Dysku.
+- **Kontrole:** `check_repository.py` OK (11 512), `run_tests.py` 157/157,
+  `rebuild_store.py --check` bajt w bajt.
+- **Odtworzenie:** paczka v59 — `7 418 368` B, SHA-256 `5f07659e…48c1c1`,
+  `195 581 / 195 581`; Czytanki PL — `3 025 161` B, `4e4a085c…19fb0b` (v64),
+  0 różnic wobec Gita. Wydanie `pl-build-33-3958edc7` opublikowane; rozmiary
+  obu ZIP-ów zgodne z lokalnymi (bajtów nie porównano — host pobierania
+  niedostępny z piaskownicy).
+- **Plik `reszta-bez-tlumacza.md` (E-146):** próbny import z bieżącego magazynu
+  (kopia w `build/`): 24 elementy / 27 adresów, 0 ostrzeżeń.
+- **Skan paczki:** 0 niedomkniętych „ w dymkach i komentatorach (E-038/E-094),
+  0 przeciekających etykiet struktury (E-090); hangul w polach tekstowych tylko
+  w 5 polach `content` (komentarze reżyserskie z gry i `ruby`).
+- **Ustalenie 1 — regresja E-140 (otwarte):** w v59 są „Ogłoszenia wydarzeń”
+  (19 znaków) i „Komunikaty systemowe” (20), a nie „Wydarzenia” / „Systemowe”.
+  Zwrotka `LC_PL12` (pakiet z limitem 120) zgodnie z pierwszeństwem Tłumacza
+  nadpisała wpisy AI z `K26`; regresja jest od v56 (E-142) i nie została
+  zauważona. Układu w grze na tych napisach nie sprawdzono — ryzyko wynika
+  z długości (zrzut E-140). Przekładu Tłumacza nie zmieniono; poprawiono tylko
+  `wiedza/uwagi_tlumacza.json` (pole „obecnie” było nieprawdziwe).
+- **Ustalenie 2 — nieaktualne Czytanki EN/KR (otwarte):** pełny
+  `build_czytanki.py` zmienia 25 zatwierdzonych plików (`fabula_EN` 1,
+  `plik_ID_EN` 12, `plik_ID_KR` 12; +1 318 / −1 772 wierszy). Ostatni commit
+  tych katalogów to #4, więc brakuje im m.in. układu tagów z E-131.
+  `release.yml` sprawdza tylko PL, a wydanie zawiera tylko PL.
+- **Drobne:** E-143 twierdzi, że paczka pomija `id=-1` — nie pomija (E-145
+  wypełnił te wiersze i weszły do paczki).
+
+## E-148 · 2026-12-24 · Aktualizacja gry `27436545` → `27565855`: pakiet przyrostowy, patch v60, Czytanki v65
+
+- **Wejście:** `LCB_DANE_20261224_101553_0d9799.zip` (`19 553 164` B, SHA-256
+  `8fd25a87…d132`); walidator `passed`, 0 problemów, 7 442 pliki.
+- **Audyt:** `kr` +5 plików, liście +1 040 / −48 / 43 zmienione; `en` +5,
+  +1 040 / −48 / 33; dotknięte: 1 scena (nowa historia `P10817`) i 52 widoki.
+- **Magazyn:** `rebuild_store --write`, `--check` bajt w bajt; adresy
+  `170 837 → 170 746` (Tłumacz `164 654 → 164 563`, AI `6 183`): 43 nieaktualne
+  i 48 usuniętych. `StaticData` bez zmian (OpenLethe `281f0bf9`), więc nowe
+  Tożsamości nie mają w Czytankach statystyk z tych tabel.
+- **Pakiet przyrostowy (`items`):** `105 398` B, SHA-256 `a4a28fce…e484`;
+  `sceny.zip` 1 scena (100 pustych), `widoki.zip` 18 plików, razem 727 pustych
+  i 1 wypełnione; `reszta-bez-tlumacza.md` 24 elementy. Sprawdzone: wszystkie
+  981 liści bez przekładu w v60 są w pakiecie (881 w widokach wg `źródło:`,
+  100 w scenie `P10817`).
+- **Błąd E-146 naprawiony:** plik z resztą powtarzał 100 liści nowej sceny
+  (124 elementy zamiast 24); sceny z `sceny.zip` są teraz pomijane.
+- **Patch v60:** `7 453 176` B, SHA-256 `2d80cc12…4000`, 2 456 plików JSON,
+  `195 592 / 196 573`; „Wydarzenia” i „Systemowe” (D-21).
+- **Czytanki PL v65:** 112 plików, `3 030 231` B, SHA-256 `8578a63e…893f`;
+  8 plików zmienionych. EN/KR usunięte (D-22).
+- **Testy:** `run_tests.py` 158/158. Testu w grze nie było.
+
+## E-149 · 2026-12-24 · Zwrotka `LC_PL13`, patch v61, Czytanki v66 i przywrócone EN/KR
+
+- **Wejście:** `PL_delta_27565855.zip` z Dysku (`133 631` B, SHA-256
+  `caf6d192…e0b5`), 20 plików → `zwrotki/tlumacz/LC_PL13/`.
+- **Import:** `passed`, 752 przełożone + 198 powtórzeń = `1 010` adresów,
+  0 pustych, 0 błędów; `rebuild_store --write` i `--check` bajt w bajt.
+- **Ostrzeżenia (3, limit długości; przekładu nie zmieniano),**
+  `widoki/04_wrogowie_dymki_i_umiejetnosci.md`: element 68
+  (`Passives_Abnormality-mr8` `165002.summary`, 178/170), element 116
+  (`Skills_Abnormality_Mirror8-extreme` `164105` opis, 331/310), element 323
+  (152/150).
+- **Patch v61:** `7 448 044` B, SHA-256 `d8b295f8…7158`, 2 456 plików JSON,
+  `196 573 / 196 573`; krótkie etykiety menu nadal z D-21.
+- **Czytanki PL v66:** 112 plików, `3 028 907` B, SHA-256 `ce9ab60c…4bc`.
+- **Czytanki EN/KR (D-22):** przywrócone i przebudowane — 25 plików
+  (`+1 339` / `−1 793`), co zamyka ustalenie 2 z E-147.
+- Testu w grze nie było.

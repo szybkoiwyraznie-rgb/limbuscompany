@@ -1085,6 +1085,21 @@
       "kr_sha256": "cf6e4d47526c32a874d848fe104ae4d0913dd2e0f296e8e0e6441bd9e92246f6",
       "en_sha256": "113f60548c30922fc9cf30529400e118c1044eaf42104b8e4f481e1a4aaa7065"
     },
+    "dataList[id=314].content": {
+      "pl": "Wyróżnione: Outis",
+      "kr_sha256": "524f005fcb78e62e50dae976d6ef799b2e7597418ed32315f2f6791f41185611",
+      "en_sha256": "f9cc33f76fc6a123ccc26641e259ea9fd092a4ad3dea9bac5766b7bb5a54ae19"
+    },
+    "dataList[id=315].content": {
+      "pl": "Wyróżnione: Wskaziciel",
+      "kr_sha256": "b1ef6dafce71e20d20d12be53c729e4437ce66674654799cb76cda082045ca21",
+      "en_sha256": "14ab628ab8e0951876c1ba11c5b95ee126d25d75e1917454220e03f1852dd963"
+    },
+    "dataList[id=316].content": {
+      "pl": "Nowe wyróżnione: Haute Couture: Ishmael (Farbiarnia Le Noir, poziom -2) · Don Quixote (Praca w Święta)",
+      "kr_sha256": "8c5d823cd064da7d5b618e7095fd790db7d43d8321707fc2900ff8f6e1af031d",
+      "en_sha256": "f533035638b4ecbf962f76c7f0bab16cd670327471ea589f42fb5bfcbe887410"
+    },
     "dataList[id=3].content": {
       "pl": "Wydobycie powitalne dla nowego Kierownika",
       "kr_sha256": "aa2f06f83b8ee67f1cc6d113d0198ac0e144aff8c591dc22bc7b9c394a8656b0",

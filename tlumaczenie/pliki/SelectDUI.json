@@ -20,6 +20,11 @@
       "kr_sha256": "9aa17e189efe520acd8f96fb2ed5dbdee3d788f91ec65db410e1c5f66d4abac8",
       "en_sha256": "12c6e4867d21c82b4eaea0f27af20de57274dd2bdc98c0b2544ab03443ec7e10"
     },
+    "dataList[id=dui_skin_name_10002].content": {
+      "pl": "Wydarzenie świąteczne 2026 - skórka interfejsu",
+      "kr_sha256": "c530b9bfa2c7d001648c9154e27f6d28dca189c8c94333716f91580a24fe977a",
+      "en_sha256": "a010918eb0a3a9cd2a24f29e71555343531ace8226446688135c23e922e894d5"
+    },
     "dataList[id=dui_skin_name_1].content": {
       "pl": "Ciemny",
       "kr_sha256": "f1c3b57377016c9c29076b3c776831f89ebac35f4a37a7785427763ae9eea5b6",

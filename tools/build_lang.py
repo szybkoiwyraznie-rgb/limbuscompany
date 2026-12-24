@@ -56,7 +56,8 @@ from tools.localize import (
     load_json,
     transform_strings,
 )
-from tools.package_views import NON_TRANSLATABLE_FIELDS, encode_view_text
+from tools.package_views import (NON_TRANSLATABLE_FIELDS, encode_view_text, label_exceptions,
+                                 visible_len)
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -397,6 +398,10 @@ def build_lang_pack(
     def _allowed(entry: dict | None) -> bool:
         return bool(entry) and (include_ai or not is_ai_entry(entry))
 
+    # Wyjątki właściciela dla zbyt długich etykiet (D-21); to tekst agenta,
+    # więc --no-ai je pomija.
+    exceptions = label_exceptions() if include_ai else {}
+
     with Snapshot.open(localize_path) as snapshot:
         src_texts = Texts(snapshot, "kr") if "kr" in snapshot.files else None
         ref_texts = Texts(snapshot, "en")
@@ -530,6 +535,14 @@ def build_lang_pack(
                     g_hit = view_gl["abdlg_teller"].get(g_key)
                     if _glossary_wins(addr, g_hit):
                         _apply_entry(addr, g_hit)
+
+            # Wyjątki etykiet (D-21): tylko gdy przekład nie mieści się w slocie
+            # i koreański oryginał się nie zmienił.
+            for addr, item in exceptions.get(logical_file, {}).items():
+                if (addr in updates and kr_leaves.get(addr) == item["kr"]
+                        and visible_len(updates[addr]) > item["limit"]):
+                    updates[addr] = item["w_paczce"]
+                    ai_addrs_in_file.add(addr)
 
             # Validate translated updates against source tokens before applying probe
             for addr, pl_val in updates.items():

@@ -7,8 +7,8 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -24,29 +24,29 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                   | Sezon                                                           | Grzech wyróżniony | Tagi                                   | Słowa kluczowe   |
-| -------: | -------------------------- | --------------------------------------------------------------- | ----------------- | -------------------------------------- | ---------------- |
-|        0 | LCB 수감자                 | Standard                                                        | 분노              | 림버스 컴퍼니, LCB                     | 진동             |
-|      000 | R사 제 4무리 순록팀        | Standard                                                        | 우울              | R사                                    | 충전, 침잠       |
-|       00 | 남부 시 협회 5과           | Standard                                                        | 질투              | 해결사, 시 협회                        | 호흡             |
-|       00 | LCCB 대리                  | Season 1: Orientation                                           | 탐식              | 림버스 컴퍼니, LCC                     | 진동, 파열       |
-|       00 | 로보토미 E.G.O:: 출렁임    | Season 2: Reminiscence                                          | 탐식              | E.G.O 장비, 기술해방연합               | 진동, 파열       |
-|      000 | 남부 리우 협회 4과         | Standard                                                        | 색욕              | 해결사, 리우 협회                      | 화상             |
-|      000 | 어금니 보트 센터 해결사    | Season 2: Reminiscence [S.E.A]                                  | 나태              | 해결사, 어금니 사무소                  | 침잠, 진동       |
-|      000 | 피쿼드호 선장              | Season 3: Bon Voyage                                            | 오만              | 피쿼드호                               | 출혈, 화상, 호흡 |
-|       00 | 에드가 가문 버틀러         | Season 4: Clear All Cathy                                       | 오만              | 해결사, 에드가 가문                    | 호흡, 침잠       |
-|      000 | 서부 츠바이 협회 3과       | Standard                                                        | 오만              | 해결사, 츠바이 협회                    | 진동             |
-|      000 | 흑운회 부조장              | Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak] | 질투              | 조직, 흑운회                           | 출혈             |
-|      000 | 가주 후보                  | Season 6: Zàng Huā Yín                                          | 우울              | 가주 후보, 가씨 가문, H사              | 파열, 호흡       |
-|      000 | 정사무소 대표              | Walpurgisnacht - VII                                            | 분노              | 해결사, 정사무소, 협력 사무소 - 외우피 | 진동, 침잠       |
-|      000 | 거미집 중지 제자           | Season 7: Kumo no ito · oti on akA                              | 색욕              | 손가락, 중지, 거미집                   | 출혈, 화상       |
-|      000 | LCD 현장추리팀             | Season 7: Kumo no ito · oti on akA [Mnestic Experience]         | 분노              | 조직, 림버스 컴퍼니, LCD, 검계         | 출혈, 호흡       |
-|      000 | 오트쿠튀르:: 르루주 부티크 | Season 8: Punctum                                               | 분노              | 르루주, 시지프                         | 출혈, 충전       |
+| Rzadkość | Identity                   | Sezon                                         | Grzech wyróżniony | Słowa kluczowe   |
+| -------: | -------------------------- | --------------------------------------------- | ----------------- | ---------------- |
+|        0 | LCB 수감자                 | Standard                                      | 분노              | 진동             |
+|      000 | R사 제 4무리 순록팀        | Standard                                      | 우울              | 충전, 침잠       |
+|       00 | 남부 시 협회 5과           | Standard                                      | 질투              | 호흡             |
+|       00 | LCCB 대리                  | Season 1: Orientation                         | 탐식              | 진동, 파열       |
+|       00 | 로보토미 E.G.O:: 출렁임    | Season 2: Reminiscence                        | 탐식              | 진동, 파열       |
+|      000 | 남부 리우 협회 4과         | Standard                                      | 색욕              | 화상             |
+|      000 | 어금니 보트 센터 해결사    | Season 2: Reminiscence [우.미.다]             | 나태              | 침잠, 진동       |
+|      000 | 피쿼드호 선장              | Season 3: Bon Voyage                          | 오만              | 출혈, 화상, 호흡 |
+|       00 | 에드가 가문 버틀러         | Season 4: Clear All Cathy                     | 오만              | 호흡, 침잠       |
+|      000 | 서부 츠바이 협회 3과       | Standard                                      | 오만              | 진동             |
+|      000 | 흑운회 부조장              | Season 5: Oblivion [육참골단]                 | 질투              | 출혈             |
+|      000 | 가주 후보                  | Season 6: Zàng Huā Yín                        | 우울              | 파열, 호흡       |
+|      000 | 정사무소 대표              | Walpurgisnacht - VII                          | 분노              | 진동, 침잠       |
+|      000 | 거미집 중지 제자           | Season 7: Kumo no ito · oti on akA            | 색욕              | 출혈, 화상       |
+|      000 | LCD 현장추리팀             | Season 7: Kumo no ito · oti on akA [경험기억] | 분노              | 출혈, 호흡       |
+|      000 | 오트쿠튀르:: 르루주 부티크 | Season 8: Punctum                             | 분노              | 출혈, 충전       |
 
 ## Profile
 
 ### 0 LCB 수감자 — 이스마엘
-Standard
+Standard · 림버스 컴퍼니, LCB
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -58,7 +58,6 @@ Standard
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 60% / 30%                                        |
 | Grzech wyróżniony         | 분노                                             |
-| Tagi                      | 림버스 컴퍼니, LCB                               |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -144,7 +143,7 @@ Moneta 1: [적중시] 진동 폭발. 타격 취약 1 부여
 - **전투 패배:** …아까 제 말 무시하고 그대로 달려 나간 사람 누구예요?
 
 ### 000 R사 제 4무리 순록팀 — 이스마엘
-Standard
+Standard · R사
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -156,7 +155,6 @@ Standard
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 70% / 30%                                        |
 | Grzech wyróżniony         | 우울                                             |
-| Tagi                      | R사                                              |
 | Słowa kluczowe            | 충전, 침잠                                       |
 | Data aktualizacji         | 20230227                                         |
 
@@ -284,7 +282,7 @@ Moneta 4: [적중시] 피해량의 10%만큼 흐트러짐 손상을 입힘
 - **전투 패배:** 큭… 머리가… 다른 사람들은 모두 정신 괜찮나요?
 
 ### 00 남부 시 협회 5과 — 이스마엘
-Standard
+Standard · 해결사, 시 협회
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -296,7 +294,6 @@ Standard
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 80% / 60%                                        |
 | Grzech wyróżniony         | 질투                                             |
-| Tagi                      | 해결사, 시 협회                                  |
 | Słowa kluczowe            | 호흡                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -397,7 +394,7 @@ Moneta 1: [적중시] 호흡 횟수 1 증가
 - **전투 패배:** 제가 지나치게 빨랐던 건가요?
 
 ### 00 LCCB 대리 — 이스마엘
-Season 1: Orientation
+Season 1: Orientation · 림버스 컴퍼니, LCC
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -409,7 +406,6 @@ Season 1: Orientation
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 55% / 20%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Tagi                      | 림버스 컴퍼니, LCC                               |
 | Słowa kluczowe            | 진동, 파열                                       |
 | Data aktualizacji         | 20230227                                         |
 
@@ -510,7 +506,7 @@ Moneta 4: 탄환 1 소모. [적중시] 취약 5 부여.
 - **전투 패배:** 제 방식은 완벽했어요. 원인은 다른 곳에서 찾아보길 바란답니다.
 
 ### 00 로보토미 E.G.O:: 출렁임 — 이스마엘
-Season 2: Reminiscence
+Season 2: Reminiscence · E.G.O 장비, 기술해방연합
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -522,7 +518,6 @@ Season 2: Reminiscence
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 50% / 20%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Tagi                      | E.G.O 장비, 기술해방연합                         |
 | Słowa kluczowe            | 진동, 파열                                       |
 | Data aktualizacji         | 20230615                                         |
 
@@ -630,7 +625,7 @@ Moneta 1: [적중시] 진동 폭발
 - **전투 패배:** 젠장… 우린 해방에 실패했군요. 뭐하나 되는게 없네요.
 
 ### 000 남부 리우 협회 4과 — 이스마엘
-Standard
+Standard · 해결사, 리우 협회
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -642,7 +637,6 @@ Standard
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 색욕                                             |
-| Tagi                      | 해결사, 리우 협회                                |
 | Słowa kluczowe            | 화상                                             |
 | Data aktualizacji         | 20230706                                         |
 
@@ -751,19 +745,18 @@ Moneta 1: [적중시] 화상 횟수 1 증가
 - **전투 패배:** 좀 더… 단련과 경험의 시간이 필요한 것 같군요…
 
 ### 000 어금니 보트 센터 해결사 — 이스마엘
-Season 2: Reminiscence [S.E.A]
+Season 2: Reminiscence [우.미.다] · 해결사, 어금니 사무소
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | Season 2: Reminiscence [S.E.A]                   |
+| Sezon                     | Season 2: Reminiscence [우.미.다]                |
 | HP                        | 70 (+2,4 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 나태                                             |
-| Tagi                      | 해결사, 어금니 사무소                            |
 | Słowa kluczowe            | 침잠, 진동                                       |
 | Data aktualizacji         | 20230727                                         |
 
@@ -879,7 +872,7 @@ Moneta 3: [적중시] 자신의 진동 횟수 5를 소모하여 다음 턴에 �
 - **전투 패배:** 에휴… 이러면 위약금 물어야 하는 거 아닌가?
 
 ### 000 피쿼드호 선장 — 이스마엘
-Season 3: Bon Voyage
+Season 3: Bon Voyage · 피쿼드호
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -891,7 +884,6 @@ Season 3: Bon Voyage
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Tagi                      | 피쿼드호                                         |
 | Słowa kluczowe            | 출혈, 화상, 호흡                                 |
 | Data aktualizacji         | 20240208                                         |
 
@@ -1044,7 +1036,7 @@ Moneta 4: [적중시] 화상 횟수 1 증가
 - **전투 패배:** 이 무능한 놈들! 고작 이런 곳에서 쓰러지다니, 내가 네놈들에게 패배를 명령했더냐!
 
 ### 00 에드가 가문 버틀러 — 이스마엘
-Season 4: Clear All Cathy
+Season 4: Clear All Cathy · 해결사, 에드가 가문
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -1056,7 +1048,6 @@ Season 4: Clear All Cathy
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Tagi                      | 해결사, 에드가 가문                              |
 | Słowa kluczowe            | 호흡, 침잠                                       |
 | Data aktualizacji         | 20240418                                         |
 
@@ -1182,7 +1173,7 @@ Moneta 3: [적중시] 다음 턴에 [참격 취약] 1 부여
 - **전투 패배:** 료슈님께 또 한소리 듣겠네요. 어쩔 수 없죠.
 
 ### 000 서부 츠바이 협회 3과 — 이스마엘
-Standard
+Standard · 해결사, 츠바이 협회
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -1194,7 +1185,6 @@ Standard
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 55%                                              |
 | Grzech wyróżniony         | 오만                                             |
-| Tagi                      | 해결사, 츠바이 협회                              |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20241003                                         |
 
@@ -1358,21 +1348,20 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 지역 보호 실패… 하아… 제 실수 때문에 츠바이의 명예가 땅에 떨어지겠네요…
 
 ### 000 흑운회 부조장 — 이스마엘
-Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak]
+Season 5: Oblivion [육참골단] · 조직, 흑운회
 
-| Parametr                  | Wartość bazowa                                                  |
-| ------------------------- | --------------------------------------------------------------- |
-| Rzadkość                  | 000                                                             |
-| Sezon                     | Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak] |
-| HP                        | 93 (+2,28 za poziom)                                            |
-| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                           |
-| Poziom obrony             | poziom +3                                                       |
-| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약)                |
-| Progi Przełamania (HP)    | 70% / 40% / 20%                                                 |
-| Grzech wyróżniony         | 질투                                                            |
-| Tagi                      | 조직, 흑운회                                                    |
-| Słowa kluczowe            | 출혈                                                            |
-| Data aktualizacji         | 20250206                                                        |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | Season 5: Oblivion [육참골단]                    |
+| HP                        | 93 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 질투                                             |
+| Słowa kluczowe            | 출혈                                             |
+| Data aktualizacji         | 20250206                                         |
 
 #### Umiejętność 1 (×3): 뒷처리
 
@@ -1532,7 +1521,7 @@ Moneta 3: [적중시] 대상의 [출혈] 3회 발동. 대상의 출혈 횟수 3 
 - **전투 패배:** …이 되도 않는 싸움을 먼저 벌인 놈은 누구죠. 제. 가. 밖에서 사고치지 말라고… 했을 텐데…
 
 ### 000 가주 후보 — 이스마엘
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · 가주 후보, 가씨 가문, H사
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -1544,7 +1533,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 70% / 40% / 15%                                  |
 | Grzech wyróżniony         | 우울                                             |
-| Tagi                      | 가주 후보, 가씨 가문, H사                        |
 | Słowa kluczowe            | 파열, 호흡                                       |
 | Data aktualizacji         | 20250605                                         |
 
@@ -1752,7 +1740,7 @@ Moneta 2: [적중시] [파열] 1 부여
 - **전투 패배:** …손도 못 쓰고 당했다고…? 내… 세가가…? …후… 그, 아… 아니에요. 제 준비가… 부족했던 탓… 이겠죠.
 
 ### 000 정사무소 대표 — 이스마엘
-Walpurgisnacht - VII
+Walpurgisnacht - VII · 해결사, 정사무소, 협력 사무소 - 외우피
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -1764,7 +1752,6 @@ Walpurgisnacht - VII
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 분노                                             |
-| Tagi                      | 해결사, 정사무소, 협력 사무소 - 외우피           |
 | Słowa kluczowe            | 진동, 침잠                                       |
 | Data aktualizacji         | 20251106                                         |
 
@@ -1986,7 +1973,7 @@ Moneta 2: [적중시] [진동] 2 부여
 - **전투 패배:** 이 판은… 죽습니다. 이래가지곤 의뢰고 뭐고 제 몸 하나 건사하기도 어려워서… 하, 사무소에서 사람을 더 끌고 나와야겠네.
 
 ### 000 거미집 중지 제자 — 이스마엘
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · 손가락, 중지, 거미집
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -1998,7 +1985,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 50% / 30%                                        |
 | Grzech wyróżniony         | 색욕                                             |
-| Tagi                      | 손가락, 중지, 거미집                             |
 | Słowa kluczowe            | 출혈, 화상                                       |
 | Data aktualizacji         | 20260122                                         |
 
@@ -2182,21 +2168,20 @@ Moneta 2: [적중시] [출혈] 1 부여
 - **전투 패배:** 어… 어어!? 분명 이렇게만 하면 다 이길 수 있다고 엄마가 그랬는데… 왜…?
 
 ### 000 LCD 현장추리팀 — 이스마엘
-Season 7: Kumo no ito · oti on akA [Mnestic Experience]
+Season 7: Kumo no ito · oti on akA [경험기억] · 조직, 림버스 컴퍼니, LCD, 검계
 
-| Parametr                  | Wartość bazowa                                          |
-| ------------------------- | ------------------------------------------------------- |
-| Rzadkość                  | 000                                                     |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Mnestic Experience] |
-| HP                        | 85 (+2,96 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                   |
-| Poziom obrony             | poziom +3                                               |
-| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약)        |
-| Progi Przełamania (HP)    | 40%                                                     |
-| Grzech wyróżniony         | 분노                                                    |
-| Tagi                      | 조직, 림버스 컴퍼니, LCD, 검계                          |
-| Słowa kluczowe            | 출혈, 호흡                                              |
-| Data aktualizacji         | 20260611                                                |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [경험기억]    |
+| HP                        | 85 (+2,96 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 40%                                              |
+| Grzech wyróżniony         | 분노                                             |
+| Słowa kluczowe            | 출혈, 호흡                                       |
+| Data aktualizacji         | 20260611                                         |
 
 #### Umiejętność 1 (×3): 세법
 
@@ -2519,7 +2504,7 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 궁지에 몰린 절명의 형세. 상응하는 대책을 세우지 않으면… 아. 시말서요? 아뇨. 쓰기 싫은 게 아니라, 제가 시말서는 한 번도 써본 적이 없어서… 아… 네. 양식만 알려주시면 바로 제출하겠습니다…
 
 ### 000 오트쿠튀르:: 르루주 부티크 — 이스마엘
-Season 8: Punctum
+Season 8: Punctum · 르루주, 시지프
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -2531,7 +2516,6 @@ Season 8: Punctum
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 분노                                             |
-| Tagi                      | 르루주, 시지프                                   |
 | Słowa kluczowe            | 출혈, 충전                                       |
 | Data aktualizacji         | 20260917                                         |
 

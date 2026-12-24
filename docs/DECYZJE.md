@@ -366,6 +366,32 @@ prowadzi już `voice_extra` i nie ma `extra_voice_section()`; wiersze
 wspólnej/wrogów trafia pod kartę tylko wtedy, gdy jej id niesie kartę Grzesznika
 (`201011` → karta `20101`). Opis w [CZYTANKI.md](CZYTANKI.md).
 
+### D-21 · 2026-12-24 · Krótkie etykiety powiadomień mimo dłuższego przekładu Tłumacza
+
+Właściciel po audycie E-147: „Tak, skróć je” — `mainui_event_notice` →
+„Wydarzenia”, `mainui_system_notice` → „Systemowe”. To **wyjątek od
+pierwszeństwa Tłumacza tylko dla tych dwóch adresów**. Wykonanie: pole
+`w_paczce` w `wiedza/uwagi_tlumacza.json`, stosowane przez `build_lang.py`
+wyłącznie, gdy przekład przekracza `limit`, a KR się nie zmienił; zwrotki i
+`tlumaczenie/` bez zmian; `--no-ai` wyjątek pomija. Gdy Tłumacz skróci swój
+tekst, wyjątek przestaje działać sam.
+
+### D-22 · 2026-12-24 · Czytanki EN/KR: poboczne, ale zostają w repozytorium
+
+Właściciel: „Czytanki angielskie i koreańskie nie są elementem projektu”, po
+czym doprecyzował: „Przywróć i zaktualizuj […]. Nie są core projektu, ale skoro
+są już gotowe to niech sobie będą w repo.” Obowiązuje: `czytanki/fabula_{EN,KR}`
+i `czytanki/plik_ID_{EN,KR}` zostają i są przebudowywane
+(`build_czytanki.py --jezyki en kr`) przy zmianach `index/` lub generatorów;
+nie są częścią wydań ani bramki `release.yml`.
+
+### D-23 · 2026-12-24 · Bez osobnych kontroli przy każdym pushu
+
+Właściciel: jeśli testy nic nie wnoszą, usunąć. `ci.yml` (Ubuntu i Windows ×
+Python 3.11/3.12, przy pushu i PR — 8 przebiegów) dublował kontrole z
+`release.yml` — usunięty. Zostaje tylko `zbieracz.yml`: jedyny unikalny test
+(PowerShell na Windows), uruchamiany po zmianie zbieracza.
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa

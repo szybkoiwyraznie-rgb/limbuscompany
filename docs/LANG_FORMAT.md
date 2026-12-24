@@ -120,3 +120,9 @@ Pełny schemat używany przez grę i narzędzia społeczności (`v.1.119.1`):
    polskich znaków** na przycisku `Clear all caches [PL: ąćęłńóśźż ĄĆĘŁŃÓŚŹŻ]`
    (zamknięcie O-03 → D-10) oraz pokazał, że zbyt długi tekst przycisku wychodzi
    poza stałą ramkę UI bez automatycznego zmniejszania czcionki.
+
+## Wyjątki etykiet (D-21)
+
+Uwaga w `wiedza/uwagi_tlumacza.json` z polem `w_paczce` zastępuje w paczce zbyt
+długi przekład (ponad `limit`, przy niezmienionym KR). Magazyn bez zmian;
+w raporcie takie liście liczą się jako AI, a `--no-ai` je pomija.

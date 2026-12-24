@@ -2620,6 +2620,26 @@
       "kr_sha256": "76999ff23d075b9a5b9bc751a08b411a604a73e5959f1d43505a7bdbde370858",
       "en_sha256": "371ee5ad011a3aaf7701e427378a7f7025efab741c70cf6168f35985ddfdbcc8"
     },
+    "dataList[id=10817].desc": {
+      "pl": "Siedemnasta Tożsamość Ishmael",
+      "kr_sha256": "f1d9da22e298b039d36235c171a5114f90049b03594920faa68ea22085f2f843",
+      "en_sha256": "94add83e7388cbd52ab1ec5cc35aa8714af05e8217c6657df2370a6bbe5adad3"
+    },
+    "dataList[id=10817].name": {
+      "pl": "Ishmael",
+      "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
+      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94"
+    },
+    "dataList[id=10817].nameWithTitle": {
+      "pl": "Ishmael",
+      "kr_sha256": "c2074a2e5b6aa154dadc947a270215c99355a6f56e08a219d2acdb10a9e1f4e7",
+      "en_sha256": "1aa0fcc1147088ab255380f60b7d1b6394fd447a33ef5a067c188b79f9b81d94"
+    },
+    "dataList[id=10817].title": {
+      "pl": "Haute Couture::\nFarbiarnia Le Noir, poziom -2",
+      "kr_sha256": "301d3ebfee598a622c88551a094c644b24d9dc676d2b332dcd0ff5bfc093264a",
+      "en_sha256": "ad94bc6427d5c199d6d8990802c88434d334d5eb499073848bc656652b22c5d6"
+    },
     "dataList[id=10901].desc": {
       "pl": "Tożsamość nr 1: Rodion",
       "kr_sha256": "99f8bf233ea9bbd7e6f7ffe2cee3558a7a57a2406857d3bbe9ae77f273b323fb",
@@ -4004,6 +4024,36 @@
       "pl": "Noc, gdy trzeba było opuścić dom",
       "kr_sha256": "36115ba0f54c5b02332dae296c1f4a00475ed3390423d0e4e8bef1465019fdae",
       "en_sha256": "4e550277ab541cad5bb19fc2e6c8d5fe5eec5c82c44be230a7db7b110f783817"
+    },
+    "dataList[id=40701].name": {
+      "pl": "Heathcliff",
+      "kr_sha256": "bd7df81561966c0094b4e699fc9be526cbe1f5d1b0683ad4839658d69bf572ae",
+      "en_sha256": "2c65c7a0b54b04dd14b97535e92001897ff28ebdea30fd5d02144bbb9213d5ec"
+    },
+    "dataList[id=40701].skinItemTitle": {
+      "pl": "[Projekcja wyglądu] Wigilia, w którą szykowano prezenty dla sąsiadów z Peryferii",
+      "kr_sha256": "fc36e64ca189d93a167a2dca12d6b8264d286ea7065d65df60ca19c870b4265f",
+      "en_sha256": "54e05a96344edbc9f5d0bb91cfc70a522bd31c02d4a37c92739aec2190d14c1e"
+    },
+    "dataList[id=40701].title": {
+      "pl": "Wigilia, w którą szykowano prezenty dla sąsiadów z Peryferii",
+      "kr_sha256": "234722f0083197b8484f1135e134a71e4405206aa74ee3d6085dfd8618a4820a",
+      "en_sha256": "013c815cca56d00d81e16cfb2bfc18b766c0143b5064eb76f779729d2c0c0746"
+    },
+    "dataList[id=41101].name": {
+      "pl": "Outis",
+      "kr_sha256": "6a7b35722f0200adb7ccbb1f8997effef21a975f24c21be3e870cf1d5ff5ca78",
+      "en_sha256": "1a902be05b7a935924efad11e5354b78977bce10f07d091c8f12bca89dcfd497"
+    },
+    "dataList[id=41101].skinItemTitle": {
+      "pl": "[Projekcja wyglądu] Wigilia kazań o wadze nadgodzin przy prezentach dla sąsiadów z Peryferii",
+      "kr_sha256": "ff1dd2e8b17ed4e05841cba340cc4b391ffedbe3e308fd02e4cfd7393261b809",
+      "en_sha256": "ea6c7ac39223b1170b3e48216f9d7be42efde56e351a6820aa5234707627e092"
+    },
+    "dataList[id=41101].title": {
+      "pl": "Wigilia kazań o wadze nadgodzin przy prezentach dla sąsiadów z Peryferii",
+      "kr_sha256": "9773c4ce18fc18c7fc17f9cce91a2e5368362b3e54f2593bb299be7b1e064b41",
+      "en_sha256": "8e3f806b0e731a8e38d022e8211bb388bc24ed3477b2705ef35416646c6e3860"
     },
     "dataList[id=9999].name": {
       "pl": "Vergilius",

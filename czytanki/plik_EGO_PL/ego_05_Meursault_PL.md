@@ -778,7 +778,7 @@ Siła starcia +2 za każdy punkt efektu [Popielaty Nabój] na sobie
   
 [Po ataku] Zyskuje: [Czarne Skrzydło] 2  
 Moneta 1: [Niezniszczalna Moneta]  
-Moneta 1: Ta moneta trafia tylko główny cel  
+Moneta 1: Ta moneta atakuje tylko główny cel  
 Moneta 1: Zużywa: [Popielaty Nabój] 1  
 Moneta 1: Obrażenia krytyczne +10%  
 Moneta 1: Jeśli to pierwsza użyta moneta:  
@@ -801,7 +801,7 @@ Siła starcia +2 za każdy punkt efektu [Popielaty Nabój] na sobie
   
 [Po ataku] Zyskuje: [Czarne Skrzydło] 2  
 Moneta 1: [Niezniszczalna Moneta]  
-Moneta 1: Ta moneta trafia tylko główny cel  
+Moneta 1: Ta moneta atakuje tylko główny cel  
 Moneta 1: Zużywa: [Popielaty Nabój] 1  
 Moneta 1: Obrażenia krytyczne +15%  
 Moneta 1: Jeśli to pierwsza użyta moneta:  
@@ -826,7 +826,7 @@ Siła starcia +2 za każdy punkt efektu [Popielaty Nabój] na sobie
   
 [Po ataku] Zyskuje: [Czarne Skrzydło] 2  
 Moneta 1: [Niezniszczalna Moneta]  
-Moneta 1: Ta moneta trafia tylko główny cel  
+Moneta 1: Ta moneta atakuje tylko główny cel  
 Moneta 1: Zużywa: [Popielaty Nabój] 1  
 Moneta 1: Obrażenia krytyczne +20%  
 Moneta 1: Jeśli to pierwsza użyta moneta:  

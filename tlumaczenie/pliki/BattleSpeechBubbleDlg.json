@@ -1955,6 +1955,21 @@
       "kr_sha256": "c2818b83e6cfa7f4b55f0ef5441df6f44df809c197a8bd5975d0b041751ded1d",
       "en_sha256": "7f27f2a4a9d73994043f2a6d89499f4519f12c7e9581d88e5c67df27d651bce9"
     },
+    "dataList[id=battle_s2_40701_1_1-05].dlg": {
+      "pl": "O to chodzi?",
+      "kr_sha256": "999778260c790b0a9118a936e181204c5637d68083e87e8ceb5f483aa14c88c8",
+      "en_sha256": "b198bca196492932cfafc855f62453dbf522a78863621e6be460d5ffbf528b5f"
+    },
+    "dataList[id=battle_s2_40701_1_2-05].dlg": {
+      "pl": "Ech,",
+      "kr_sha256": "5038479714d72c8e9fcd99f9481a1fa11dfe3c70e668bd406642999f6d820bf9",
+      "en_sha256": "76d829f91a9f7c781153af999425894c05589e9caf05660e2feee02c5fc8b6fb"
+    },
+    "dataList[id=battle_s2_40701_1_3-05].dlg": {
+      "pl": "Mówiłem, żeby poczekać na dostawę...!",
+      "kr_sha256": "58ed443d0f28d0bad66b8e295b99a42b42777a5a392a4d445637a8fda66808b8",
+      "en_sha256": "6bdc40f2ed310624a1ef329a3a4a0bad35015353421567821157f4d01d90f1ce"
+    },
     "dataList[id=battle_s2_hysteric_10312_1_2].dlg": {
       "pl": "Miłość i sprawiedliwość… ha.",
       "kr_sha256": "bd8c98d1482cb3fd488286fa0d17334e905263879998eaa5b65053054b6f87e4",
@@ -3050,6 +3065,16 @@
       "kr_sha256": "65b266ea304be3440a829d4102481c82d2c6226059d3a2f211a349a2f7a62f2f",
       "en_sha256": "98da03e85b17c8a3cc43baf53f3b3bb690170cbdea844bccb1d02beeee799c91"
     },
+    "dataList[id=battle_s3_10817_1_2].dlg": {
+      "pl": "Nasycenie odrobinę...",
+      "kr_sha256": "aa7fe5a54849c11375c6c37012a6a33550cdfd843884a5e97eaf94282e3d2641",
+      "en_sha256": "4e5b8440c8ff09b871d68b57dc17db2130ddff9ab1ca91682246da0dca9b62ac"
+    },
+    "dataList[id=battle_s3_10817_1_3].dlg": {
+      "pl": "przygasimy.",
+      "kr_sha256": "1439024746a397ba068cf9e2f3027fc2b9bb912c9bb1c90cca7d6c87c0830654",
+      "en_sha256": "9138d6cbfede8d15e14e0039732b4f8e26816f7cacf63f323ce68204bcad7c0f"
+    },
     "dataList[id=battle_s3_10903_1_2].dlg": {
       "pl": "Breaching!",
       "kr_sha256": "ed9d36e4b24382bf365475c8df6b607fa620d4a5d3a62841697f4a6479bb83e4",
@@ -3655,6 +3680,31 @@
       "kr_sha256": "63666f127ebf8274ee3c36742eb536b6fe611bd3931f1edce112dc50433328e5",
       "en_sha256": "5391b5a303df60ee1dd8a8567339b8dccb0cbaec974d9f5d03c61a0b4838631d"
     },
+    "dataList[id=battle_s3_40701_1_2].dlg": {
+      "pl": "Czemu ten prezent ciągle się rusza?!",
+      "kr_sha256": "e5bff3994ff6398ffd63900ff4fa295f29736f276564d3e02fb3a8df2fbaa857",
+      "en_sha256": "23beb901234226f01d43a6c8adfd33e6608ab27b1dca44e08eda2e29f3bcd0b8"
+    },
+    "dataList[id=battle_s3_41101_1_1-01].dlg": {
+      "pl": "No proszę,",
+      "kr_sha256": "187913280ca352384099ce05921162844fc4f549d8236eb734a7324278800040",
+      "en_sha256": "ee010377dd2d4eb91c04c543f65d994c30162c12de638dabbcd0f5c28aa7e034"
+    },
+    "dataList[id=battle_s3_41101_1_1].dlg": {
+      "pl": "Ha!",
+      "kr_sha256": "1650cd1ed3aea88bd95c5695b51ee44f22aeab3700623e48aa66cb96f3d1d400",
+      "en_sha256": "185285d9f35f89ebfa90d6389a1c9cc3d1a87b2c8baf460629004b3d606065d9"
+    },
+    "dataList[id=battle_s3_41101_1_2-01].dlg": {
+      "pl": "Widać grzecznym dzieckiem się nie było.",
+      "kr_sha256": "99431369705858e134f733ec8fa2f0daa100e9a10fecd1134a1c262d59022290",
+      "en_sha256": "e91f19df1e9bd2e4ad4b57789e8e8cb909ea8040444d78ed2e172005bce29a0d"
+    },
+    "dataList[id=battle_s3_41101_1_2].dlg": {
+      "pl": "Jak się podoba prezent?",
+      "kr_sha256": "f35f9e6280b072cda5f447e0fda5837af0c7332f3ccd67cc5902083986c5e4e4",
+      "en_sha256": "da2381a461cc65b9f76739cb2404d6b7d6fa5dcbeea1ce4b9a3ed009fedc7f9d"
+    },
     "dataList[id=battle_s3_hysteric_10312_1_3-02].dlg": {
       "pl": "Znikaj…! Ugh, kh…",
       "kr_sha256": "f14f9ff663fe650eaae2a70d00af590c8dfb78c88f1d54a3bd8e450daf4ee7dd",
@@ -3679,6 +3729,16 @@
       "pl": "Wielki miecz… osłona!",
       "kr_sha256": "219b8a4e45634fac8874387f990346f6ed61c64bf2d71dc002b63dc70a0058e3",
       "en_sha256": "5a7ed1535331c02b8cd939046769b046ceca54984574c096b57bf19c75213785"
+    },
+    "dataList[id=battle_s4_40701_1_1-02].dlg": {
+      "pl": "Wszyscy...",
+      "kr_sha256": "02ba452c998e5ce1976373557351866f8e6482e5495477673656fbf12452bdc5",
+      "en_sha256": "6275aca9438dc2ef888dd49d12c843a2ec435836145fea72f486aea18dde9c08"
+    },
+    "dataList[id=battle_s4_40701_1_2-02].dlg": {
+      "pl": "Brać prezenty!",
+      "kr_sha256": "3d425da327c93359dc1caace36ebd7b135469313880c5fe2812e983682cfcdc9",
+      "en_sha256": "94d7586742aaf2625d9c4aeedfd981d27fcd370df347e73c791252e6777fdcc6"
     },
     "dataList[id=battle_select_30501_1].dlg": {
       "pl": "Nie ma słońca bez cienia,\nwięc i ten mrok przyjmę chętnie.",
@@ -4820,6 +4880,41 @@
       "kr_sha256": "a7b3cfd6c86b1f4248b7a8b0424f44f6d92a2172dccf418569ddcb15313c331d",
       "en_sha256": "11ff6f846d71d568cd38013c73395900f1c9d0de88bf093823e8d4ca0c04edbd"
     },
+    "dataList[id=battle_special_10817_1].dlg": {
+      "pl": "To obrona konieczna. To jasne, prawda?",
+      "kr_sha256": "6ab562b0f25b8e2ac80ce3655887fa258f177940f07a9a1216faa50ec35e81b4",
+      "en_sha256": "f60e3cb6db2a512969eaa21cee4d4698f83a0da93755d9ff059c97e2e8bb2367"
+    },
+    "dataList[id=battle_special_10817_2_1-04].dlg": {
+      "pl": "Tie.",
+      "kr_sha256": "791728aad424b982c970bc63c5b161ba4200b41c19e29bef5a210d44e50c9bc8",
+      "en_sha256": "064c78774fd0fa0d34296037a34bf327363ea8d05e8eaba43b848163f3211ec3"
+    },
+    "dataList[id=battle_special_10817_2_2-04].dlg": {
+      "pl": "And dye.",
+      "kr_sha256": "515b36482c289455d96e36f4eeb33b14960f476b1b32f20d7754a75ec4656fe9",
+      "en_sha256": "d0c656b62adcfcfdf0b70fe1c4e9e90e4294548f54e95aafa6185d3b7daffe2c"
+    },
+    "dataList[id=battle_special_10817_2_3-03].dlg": {
+      "pl": "Podwójne farbowanie.",
+      "kr_sha256": "5d8587dcfdc1aa5d47ce649417cdc02b353bf5784f1f0e10f7a27ae2592e0f08",
+      "en_sha256": "3e0219164349d3268cd54c6b187cdae183d0b281eaf8f9eae58e928f0b9f4bbf"
+    },
+    "dataList[id=battle_special_10817_2_3-04].dlg": {
+      "pl": "...C’est fini.",
+      "kr_sha256": "55e34b18b7cb63606f3d03215ce7b743a30cf7582d7601ccef9674c0c1129416",
+      "en_sha256": "61e51f8da9e54bad6eab76f7463c6155c56931a881d964c28b451e720f694f6e"
+    },
+    "dataList[id=battle_special_10817_3_1].dlg": {
+      "pl": "Trochę to mdłe.",
+      "kr_sha256": "06e8f55b39a784dca54fcd7da3a152c3dcc2dcbfcbfdc593ac1c72dc1c500cc1",
+      "en_sha256": "70c0e3817132ab8a9e74d6a359eaca7abcfb013bed16a30cb7dcc223b7ec22b3"
+    },
+    "dataList[id=battle_special_10817_3_4].dlg": {
+      "pl": "Jednak lepiej sprać gotową sztukę.",
+      "kr_sha256": "2810892a8b39ca9c83b48c0369f9a3b2f14ae832355d3af3f6e2faaf8963cae6",
+      "en_sha256": "3a5b01edb6d4e6d1df44b14299a1e38061c37bbd7580910d63732047b3a7379b"
+    },
     "dataList[id=battle_special_10910_1].dlg": {
       "pl": "Fiu, na razie odwrót. Jak dalej będę używać tej walizki, to mnie wykończy…",
       "kr_sha256": "9b26ad6a3caf4094beabc9651799cfc15cae073daa9099741af34e53b3146d3b",
@@ -5649,6 +5744,21 @@
       "pl": "Ukojenie.",
       "kr_sha256": "fbc6fd456f336f5fd9628319a7c2dccaf45c35b9e25f1ee3585b699d1979a45d",
       "en_sha256": "ac4825305f3ab2c8577141841d73a5472fe7565e6398c8b1ca5e529e857da235"
+    },
+    "dataList[id=battle_special_41101_1].dlg": {
+      "pl": "Obróbka skończona. Pakować.",
+      "kr_sha256": "54ab15f3dbe8c5b929945c27dcebafe885cef9c070809e1e7b69add8c4fb7cee",
+      "en_sha256": "5d0c87539f669fb1a58f4093ec27acd915f006437944b4331ede28e31a993440"
+    },
+    "dataList[id=battle_special_41101_2].dlg": {
+      "pl": "Prezent z wadą? Tak być nie może.",
+      "kr_sha256": "ac57dba852f7a4fb828960e0c5836a058a3dc0658fc53a52a2876acb9f436f33",
+      "en_sha256": "bf73a15416db11779330cd1b0954c6145a05087c769455ff8afe945e60043eec"
+    },
+    "dataList[id=battle_special_41101_3].dlg": {
+      "pl": "Towar wybrakowany.",
+      "kr_sha256": "f821ce20e3aea86bcedf321b31759fcafe0c3b70234fbdb1e36f61806a18f27a",
+      "en_sha256": "2b9597e49c2d124b4f0a6cbada164f3d82c9bcbb0cbac5a276a73c00fe1a88a5"
     },
     "dataList[id=battle_speechbubble_10408_1].desc": {
       "pl": "specjalny dymek: Chief Butler Rodu Edgarów Ryōshū",

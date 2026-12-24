@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=-1].content": {
-      "pl": "Łup!",
+      "pl": "Łup",
       "kr_sha256": "eac7ae59cf75b1a24fc41373791dcff90c8b97ebcdb660b9ec85674e07a067ef",
-      "en_sha256": "5c3a36eb4c654a467a21febfc48620a8ae8c6ba5fd2c4a851e626e2db9f1046e",
-      "origin": "ai"
+      "en_sha256": "5c3a36eb4c654a467a21febfc48620a8ae8c6ba5fd2c4a851e626e2db9f1046e"
     },
     "dataList[id=0].content": {
       "pl": "Niedaleko rozległ się znajomy, złowróżbny dźwięk wleczonego po ziemi gwoździa.",

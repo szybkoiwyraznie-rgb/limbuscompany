@@ -3,14 +3,12 @@
     "dataList[id=-1#2].content": {
       "pl": "Syrena",
       "kr_sha256": "024dc117fe76bd272df152a216e5436ecf70273488ee513de62c9c02e305fdf8",
-      "en_sha256": "248f1ca4059ee2a7c58451a37eba6e68ce531631748011a847b420f4c0bad2ce",
-      "origin": "ai"
+      "en_sha256": "248f1ca4059ee2a7c58451a37eba6e68ce531631748011a847b420f4c0bad2ce"
     },
     "dataList[id=-1].content": {
-      "pl": "ŁUP, ŁUP, ŁUP (huk mocno opadającej żelaznej bramy)",
+      "pl": "Bum, bum, bum (stalowe wrota z impetem uderzają o ziemię)",
       "kr_sha256": "0339a8c4cb4d036bfb03ab8bb5d2339e5fe473c3057ea15a950a30a7057598bc",
-      "en_sha256": "0339a8c4cb4d036bfb03ab8bb5d2339e5fe473c3057ea15a950a30a7057598bc",
-      "origin": "ai"
+      "en_sha256": "0339a8c4cb4d036bfb03ab8bb5d2339e5fe473c3057ea15a950a30a7057598bc"
     },
     "dataList[id=0].content": {
       "pl": "Kolejka szybko się przesuwa. Za jakieś dziesięć minut będzie nasza kolej.",

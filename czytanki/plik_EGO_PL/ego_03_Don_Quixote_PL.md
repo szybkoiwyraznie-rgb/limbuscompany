@@ -16,18 +16,19 @@
 
 ## Katalog E.G.O
 
-| Karta                       | Podtytuł                  |
-| --------------------------- | ------------------------- |
-| La Sangre de Sancho         | Bazowe E.G.O: Don Quixote |
-| Wodny Pęcherz               | E.G.O: Don Quixote        |
-| Słup Telegraficzny          | E.G.O: Don Quixote        |
-| Dożywotni Gulasz            | E.G.O: Don Quixote        |
-| Kamień Życzeń               | E.G.O: Don Quixote        |
-| Elektryczny Wrzask          | E.G.O: Don Quixote        |
-| Pragnienie-Mircalla         | E.G.O: Don Quixote        |
-| Czerwony Arkusz             | E.G.O: Don Quixote        |
-| W Imię Miłości i Nienawiści | E.G.O: Don Quixote        |
-| Ja pokażę nożyce, a ty?     | E.G.O: Don Quixote        |
+| Karta                             | Podtytuł                  |
+| --------------------------------- | ------------------------- |
+| La Sangre de Sancho               | Bazowe E.G.O: Don Quixote |
+| Wodny Pęcherz                     | E.G.O: Don Quixote        |
+| Słup Telegraficzny                | E.G.O: Don Quixote        |
+| Dożywotni Gulasz                  | E.G.O: Don Quixote        |
+| Kamień Życzeń                     | E.G.O: Don Quixote        |
+| Elektryczny Wrzask                | E.G.O: Don Quixote        |
+| Pragnienie-Mircalla               | E.G.O: Don Quixote        |
+| Czerwony Arkusz                   | E.G.O: Don Quixote        |
+| W Imię Miłości i Nienawiści       | E.G.O: Don Quixote        |
+| Ja pokażę nożyce, a ty?           | E.G.O: Don Quixote        |
+| Wydanie specjalne: Praca w Święta | E.G.O: Don Quixote        |
 
 ## Karty
 
@@ -790,3 +791,16 @@ Obrażenia umiejętności typu Zazdrość +10%
 Na początku tury zyskuje: [Wzrost Poziomu Ataku] w liczbie (obrażenia HP otrzymane łącznie w tej walce, wliczając obrażenia Tarczy, / 20) (maks. 3)  
   
 Jeśli na początku walki nastąpił pełny rezonans Zazdrości, nakłada na wszystkich wrogów: [Igła] 1 (w skupionej walce liczy się część)
+
+### Wydanie specjalne: Praca w Święta
+— · Dziesiąty renifer · —
+
+*E.G.O: Don Quixote*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Fuu…! Roboty huk, huk roboty! Ooo, czyżby i to było pakowaniem prezentu? Tak o, i tak o…! Proszę, gotowe!
+- **Aktywacja E.G.O:** Fuu…! Roboty huk, huk roboty! Ooo, czyżby i to było pakowaniem prezentu?
+- **Aktywacja E.G.O:** Tak o, i tak o…! Proszę, gotowe!
+- **Erozja E.G.O:** Khe… nadgodziny… kh… nie cier…
+- **Erozja E.G.O:** …Czemu, czemu! Gdybym umarła, mogłabym odpocząć w święto!!!

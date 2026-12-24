@@ -2189,7 +2189,7 @@ Before anyone had the chance to stop him, Heathcliff bolted up to the machine an
 **Dead Rabbits Boss:** …….
 **Heathcliff:** ... Two.
 **Heathcliff:** He's some deranged lunatic who's only pretending to be the boss. Some mental fuck who should never be allowed anywhere near Catherine.
-**Heathcliff:** If you're really him, you must know at least know your own name. What is it?!
+**Heathcliff:** If you're really him, you must at least know your own name. What is it?!
 **Dead Rabbits Boss:** Matt.
 **???:** ... I suppose he didn't go by 'Matt' here, then?
 **Heathcliff:** What...?

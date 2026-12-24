@@ -1,0 +1,164 @@
+{
+  "entries": {
+    "dataList[id=announcer_advatk_attr_62_1].dlg": {
+      "pl": "Jak się miesza po kolei, to nic złego się nie dzieje.",
+      "kr_sha256": "309025163623767958f49dce9a52640792d4913dd72ec4abaafcf89c12b96f1c",
+      "en_sha256": "1a082b9c511913df56783be6bbd1a3d7c94b564af09fc90b34aa4f578d8afb64"
+    },
+    "dataList[id=announcer_advatk_physical_62_1].dlg": {
+      "pl": "No, no, przebijasz lepiej, niż myślałam!",
+      "kr_sha256": "ad8f8edf90593ee6a68961c5eaa7da74f465e1bd762aa820fcdd51e5ced1e638",
+      "en_sha256": "3fc3c51235742a89d740d4209a9fefa5ced816c1612d7c70d73a77d34a9a6fe6"
+    },
+    "dataList[id=announcer_ally_adv_62_1].dlg": {
+      "pl": "Skoro już, to mogliście wziąć tę kadź na surowiec i nazbierać tamtych łez… Trzeba się zaopatrywać, póki jest luz. Szkoda.",
+      "kr_sha256": "30d15e7d6b3adc4728d82e4024241f0e06fe4cf66bcc7d4371f2a7c0142907f8",
+      "en_sha256": "b0de6bd7bfaced25e57a386f8299d227c8e93b6ef8dfd7a4dd5a22a1d5467103"
+    },
+    "dataList[id=announcer_ally_advex_62_1].dlg": {
+      "pl": "O, a myślałam, że całkiem spłowiało… a kolor znowu wraca. To, co robią obcy ze Źródła, chyba naprawdę nie trzyma się zdrowego rozsądku.",
+      "kr_sha256": "3eba520a5a48968dc2861f4370555c7c51e06cd7538dce9f8668c6741d6fa1ab",
+      "en_sha256": "e62362a15ea6f47be0e4cd0f1a2ab4210406a0d713666bb62e505ef4e59f66ed"
+    },
+    "dataList[id=announcer_ally_break_62_1].dlg": {
+      "pl": "Aj, zaraz cały kolor wycieknie… Zatkajcie to czymś.",
+      "kr_sha256": "0cfc6442f39ea1b637a4217c68bcb1f14c320a504d73fcfd40afd1a103269b3d",
+      "en_sha256": "915a6f0e5ffd43e1e12618638131c209d815af8dc0ed25b38b85362535d54143"
+    },
+    "dataList[id=announcer_ally_dead_62_1].dlg": {
+      "pl": "Niedobrze, że materiału ciągle ubywa… Wam zejdzie dłużej, a ja później skończę tę robotę.",
+      "kr_sha256": "4487a02a4c0238f05cca22dd761ffdbf2262da9dc2a3a71208b89c0b8a726fdb",
+      "en_sha256": "b20203ef72ab93ab7fc67e695fc760dbdf75eec422adcdce8cc0854fde94fd54"
+    },
+    "dataList[id=announcer_ally_specialbuff_62_1].dlg": {
+      "pl": "O, ładnie kolor wyszedł. Co domieszaliście? Całkiem niezły.",
+      "kr_sha256": "7f530b22956e48832b252758a2aef6a720da8c109f26cb499792f881ffd1b928",
+      "en_sha256": "264d226f677d9fd68ae25d15a922733ebb05579721456b68e7337ac3214d3920"
+    },
+    "dataList[id=announcer_ally_specialdebuff_62_1].dlg": {
+      "pl": "Na sercu to masz pełno kulek zmechacenia.",
+      "kr_sha256": "be60bc31321152ccf443bdd31ec249ddc62f0a420931e6d75cfd58a0ce3deb91",
+      "en_sha256": "52fdcfeaa8b9795eb632462174576751a4a0e244dc70a09fea47b2193bed8633"
+    },
+    "dataList[id=announcer_battle_defeat_62_1].dlg": {
+      "pl": "Wszystko wybielone… No trudno, zrobiłam, o co prosiliście, więc kłębek i tak… Co? Łamiecie słowo? A myślałam, że wy będziecie choć trochę inni.",
+      "kr_sha256": "60986a5dfcf7a5b4bfb5560cbdfbb5b3f58917bf5ab1a558b266177a0164a999",
+      "en_sha256": "d387c53e6a2c5abd175b5b2ebc755ddaac9428551e368be5cf63d835af4a1357"
+    },
+    "dataList[id=announcer_battle_win_62_1].dlg": {
+      "pl": "Skończyło się szybciej, niż myślałam. No to dawać ten kłębek. Siostro, rozłóż ręce, zdejmę ci miarę.",
+      "kr_sha256": "5f987b174945349668c56103e07b57c54055528960babe20d01788ed78ea5e7b",
+      "en_sha256": "cfa8909722be05120ef20d650ce1fb4045440bd6617fea75744ff82ab284d90a"
+    },
+    "dataList[id=announcer_cheer_62_1].dlg": {
+      "pl": "Po kolei, według numerków, raz-dwa. Za wami czeka jeszcze cała góra zaległości.",
+      "kr_sha256": "4c2987a26150b56e171deaf616ba7c27452c694b0b55bbe1c837d4d88489ca6f",
+      "en_sha256": "cc1779832150d542443ed576ac7b3252f980d36db8b9f200fd794b1116329453"
+    },
+    "dataList[id=announcer_cheer_62_2].dlg": {
+      "pl": "Mówiłam, że barwnik stygnie, a ciągle mnie wołają… No dobra, patrzę. Trzeba odrobić za ten kłębek.",
+      "kr_sha256": "0d647b90c47ac3faaee9e0e965a4145990d6c4e572b5f39c184e58cc3c17c8e3",
+      "en_sha256": "139d69c173bdb75953f67f19950ebaa490117d9f3a279a0255ef5070c3b98231"
+    },
+    "dataList[id=announcer_danger_62_1].dlg": {
+      "pl": "Dawno łokieć mojej siostry tak nie trzeszczał. Lepiej się bardziej spiąć.",
+      "kr_sha256": "61ac5b6fcb42a2371b2474ae825aca7df5a3acafb23f1dd06f9f61a4993e4228",
+      "en_sha256": "bea1da876ffd6c8f8fe940fa7ad58c7d95ceac4be9c99ff2c02ef17d5bab3c2c"
+    },
+    "dataList[id=announcer_disadvatk_attr_62_1].dlg": {
+      "pl": "Eksperymenty z mieszaniem barwników później. Bo zaraz zaprawa nam ucieknie.",
+      "kr_sha256": "a1d46805bf12f405a8ec470ab6cec86d368400b5bd92c8d68568e38cea47b05d",
+      "en_sha256": "365831ec65dc482994bc691abe32f318e8e1d1feaef2e03dddf5de3a51d0035a"
+    },
+    "dataList[id=announcer_disadvatk_physical_62_1].dlg": {
+      "pl": "W tym tempie nie skończycie i za trzydzieści sezonów.",
+      "kr_sha256": "029efc5a7cc3d7b1c3d8c72ded994498106248f6c7cf9df2aad2d99e90d78533",
+      "en_sha256": "c367f0031aef4dca487dc903347fcc6fdb99a7e95b13dad556665c6ad0aad681"
+    },
+    "dataList[id=announcer_enemy_adv_62_1].dlg": {
+      "pl": "Dajecie się rozstawiać po kątach jakimś manekinom? Moja siostra już dawno by ich przemalowała na wszystkie kolory i po sprawie.",
+      "kr_sha256": "d95398754f48c6ae7835999eff7bc970ae7869e1a9dabb2e8fd9262ffeffd3e0",
+      "en_sha256": "8b256fcd7527dc73dfc536926019e5e4baf45a80311425e08f29d202d67edbb3"
+    },
+    "dataList[id=announcer_enemy_break_62_1].dlg": {
+      "pl": "Im to się chyba nitki trochę porozłaziły. Albo przędzę mają do niczego. Tak czy siak, lepiej ich szybko zutylizować.",
+      "kr_sha256": "a19af99977f5d91c96b85fac96781fe94c9e0f3e037f713fbbbd55e4116330a2",
+      "en_sha256": "4f6f651f2b22f8b317962b24f7322cf2e19a7e154e64e34628a98bd2948cb35d"
+    },
+    "dataList[id=announcer_enemy_destroy_62_1].dlg": {
+      "pl": "Ten czerwony barwnik, co tam płynie… wystarczyłoby dolać odrobinę do tego pomarańczu i byłoby ślicznie…",
+      "kr_sha256": "5b4e56f1534b4121299ff0296b2fc5d5108e120d78a69ee2d8853ca84e65ae71",
+      "en_sha256": "b2ea0ab024d93075585f23e87902ad28d0bfc05c2304207a012a37080d524385"
+    },
+    "dataList[id=announcer_enemy_destroy_62_2].dlg": {
+      "pl": "Ja bym przebijała tylko te łzy, co są już pełne po brzegi. Mogą wcale nie mieć ochoty płakać… ale to już sami rozstrzygnijcie, obcy.",
+      "kr_sha256": "3cea9fa676c92ade516ea9cacd1ca5832700fdcce1755fd2152743941a68d14b",
+      "en_sha256": "f26437cb82644bff1f028ded85b7171f18cdb01ce5be1c610a1547af6e78728f"
+    },
+    "dataList[id=announcer_enemy_specialbuff_62_1].dlg": {
+      "pl": "Co, już zdążyli nałożyć kolejną warstwę barwnika? Semi-anilina, co… Nic dziwnego, że im tak wesoło.",
+      "kr_sha256": "24b17613fa7248594778f725ee46c8fd332140c63325de3247e9a1364b7eb812",
+      "en_sha256": "5e6d7fe2515d9b2dd49384a098f4df978426140db48f922a23fecd7fb50fd8c5"
+    },
+    "dataList[id=announcer_enemy_specialdebuff_62_1].dlg": {
+      "pl": "Czegoś zabrakło? Nasycenie w rozsypce, a i dogadać się chyba nie mogą, bo ton im na przemian czerwienieje i sinieje.",
+      "kr_sha256": "8e2f3a196922283f6b924cc14d97b706e84b10ef58d97d12892c5e6771c48dd8",
+      "en_sha256": "fffb33781ee6b3e91896c094a095feb2281424fd536d386ed31e49cf34f87104"
+    },
+    "dataList[id=announcer_enemy_specialgimmick_62_1].dlg": {
+      "pl": "A, to barwnik specjalny. Brokatowy albo taki, co zmienia kolor od temperatury. Wystarczy trochę źle zmieszać i wychodzi dziwaczny odcień, więc uważajcie.",
+      "kr_sha256": "a8c1e2293c2a4a8a32b347c79693983f51dd3e901243d62362c9914e1bdeddab",
+      "en_sha256": "13b8a3402c0d52d8a8e588cac860d00a006af8fe8e055b00554adfb26662a8ae"
+    },
+    "dataList[id=announcer_enemy_specialskill_62_1].dlg": {
+      "pl": "…Gryzie w nos. Taki zapach, jak się gotuje żrący barwnik. Lepiej nie łapać tego gołymi rękami.",
+      "kr_sha256": "2f26de60d021d3e8c0e2b01d5866a9b65bfbf7542ed52b1b774b387111db6b7c",
+      "en_sha256": "81dbc341f52a2fccc3c8b9c7dd9e20d8427e65996a471106408fefe2fef5f7d3"
+    },
+    "dataList[id=announcer_equip_62_1].dlg": {
+      "pl": "I tak mam urwanie głowy z samym robieniem barwników… ale skoro dają kłębek dla mojej siostry, to nie mogę odmówić. Trudno.\nMów mi Palette. Oczywiście możesz też nie mówić. Mniej kłopotu.",
+      "kr_sha256": "bc7568f8d7b184dd5399be925e293e6144dd6d8e822de277f3e87bd18f527b32",
+      "en_sha256": "9b82838442949a323fa6a6149077c5abca06b7837c4fbae8ecaa045d93e26395"
+    },
+    "dataList[id=announcer_killenemy_62_1].dlg": {
+      "pl": "Siostro, spokojnie. Ich nie ma w naszej Farbiarni. Te luźne nitki nie mają jak pobrudzić barwnika.",
+      "kr_sha256": "603384c04630e204af49dd035532147e12e41d03fea15974c6f15c003271ffc3",
+      "en_sha256": "05c3ef4111cc9d461cd2c88643412bbb336e0eec9fdf3b90a6bb24e210eddb3f"
+    },
+    "dataList[id=announcer_multikillenemy_62_1].dlg": {
+      "pl": "Do roboty masz głowę jak nikt, co? To może od razu popracujesz ze mną w Farbiarni? Twoi znajomi zawsze dostaną barwnik, którego szukają, bez kolejki.",
+      "kr_sha256": "ab12cea444ca5f472d1880945c20405f68201658195539fe5d5053629cae443d",
+      "en_sha256": "fd2fdea8717a1e3f9a85d52a6aca38e64e9f5bc806558fcd72dd83701e7ee8ac"
+    },
+    "dataList[id=announcer_round_givebigdmg_62_1].dlg": {
+      "pl": "No proszę, strzela jedna za drugą.",
+      "kr_sha256": "28428b09939f479a1da92c7b06f31cd84b5103df1e7b6e7873b298a1dd306246",
+      "en_sha256": "e2eff61c38b53895176015b1baec81ebc1d1e4a347c5cb516fef513e8813ed5e"
+    },
+    "dataList[id=announcer_round_givebigdmg_62_2].dlg": {
+      "pl": "Tylko się nie rozochoćcie i nie przebijajcie wszystkiego jak leci. Jak łzy całkiem wyschną, oni już nigdy nie poznają smutku.",
+      "kr_sha256": "7c0694471174afd7be864e3d6d559ad202e73cb944e786b5f4784031782ca7bb",
+      "en_sha256": "d1b5991a7acf57465f4bd9161894e94b30a0580540137173a40128f305b62de1"
+    },
+    "dataList[id=announcer_round_takebigdmg_62_1].dlg": {
+      "pl": "Ale się zrobiliście pstrokaci. No cóż, nie ma rady. Jak się kładzie kolor i łapie kontury, to trzeba się upaćkać wszystkimi barwami.",
+      "kr_sha256": "9d1c0d3d3a7a1a70d3e6aa2e71844484d37c6ce2efc701ebba85d686336c8fbf",
+      "en_sha256": "466dddd37d62ae5dd67f7abc9a69753f9cba36264ecef3dd2aa203b2dd6d8fd2"
+    },
+    "dataList[id=announcer_round_takebigdmg_62_2].dlg": {
+      "pl": "Cali jesteście we łzach. Mnie nic, ale was będzie mocno boleć. Lepiej szybko to zmyć.",
+      "kr_sha256": "6529c8d24b4fada58eacca972d31089766b43d684b8085664b398e3b65d30634",
+      "en_sha256": "bd68c46309efca4eb94ae9ed2cf3429a0a86519495d166e42cdbe73e3eb46baa"
+    },
+    "dataList[id=announcer_specialcheer_62_1].dlg": {
+      "pl": "Kolor całkiem zszedł. Tak bladym to chyba niczego się nie pomaluje…",
+      "kr_sha256": "96cc247851bc836d77d263433dbcbba6de209fc07ed7d26c5c32ff46664ff04b",
+      "en_sha256": "ba51bb5d5162a2b934d63597ad9091beca934e66497b9323cc2755e3cdbacb08"
+    },
+    "dataList[id=announcer_specialcheer_62_2].dlg": {
+      "pl": "Coś mi się widzi, że zaraz twoja kolej. No, popatrz sobie tak powoli, jak liczby maleją. Wtedy i to nudne czekanie się skończy.",
+      "kr_sha256": "abcec4173dc1acb0636a89b4cf6a946a9296fc44069ce29ac93fb6a9a39770a9",
+      "en_sha256": "757f253b71647baa7b6fad955dd773f6a44b162376ee633e438448caea3b090a"
+    }
+  }
+}

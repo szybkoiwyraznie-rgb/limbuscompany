@@ -11,6 +11,7 @@ from pathlib import Path
 import struct
 import tempfile
 import unittest
+from unittest import mock
 import zipfile
 
 from tools import build_lang, build_package, import_zwrotki, story_index
@@ -574,6 +575,39 @@ class LangPipelineTests(unittest.TestCase):
                 "원문노트", "원문노트", "원문노트", "SyntheticDevUI.json"
             )
         )
+
+    def test_label_exception_shortens_only_too_long_text(self) -> None:
+        """D-21: wyjątek etykiety działa tylko ponad limit i przy zgodnym KR."""
+        tlum_dir = self.root / "tlum_label"
+        store = import_zwrotki.TranslationStore(tlum_dir)
+        store.files["MainUIText.json"] = {
+            f"dataList[id=mainui_main_button{n}].content": {
+                "pl": pl,
+                "kr_sha256": import_zwrotki.sha256_text(kr),
+                "en_sha256": import_zwrotki.sha256_text(en),
+            }
+            for n, pl, kr, en in ((1, "Bardzo długi napis", "수감자", "Sinners"),
+                                  (2, "Teatr", "극장", "Theater"))
+        }
+        store.save_atomic(json.loads(self.manifest_path.read_text(encoding="utf-8")))
+        items = {
+            f"dataList[id=mainui_main_button{n}].content": {"kr": kr, "limit": 8, "w_paczce": "Krótko"}
+            for n, kr in ((1, "수감자"), (2, "극장"))
+        }
+        out_zip = self.root / "dist" / "LCB_PL_label.zip"
+        for include_ai, expected in ((True, "Krótko"), (False, "Bardzo długi napis")):
+            with mock.patch.object(build_lang, "label_exceptions", return_value={"MainUIText.json": items}):
+                summary = build_lang.build_lang_pack(
+                    localize_path=self.snap, index_manifest_path=self.manifest_path,
+                    tlumaczenie_dir=tlum_dir, out_zip=out_zip, require_fonts=False,
+                    include_ai=include_ai,
+                )
+            with zipfile.ZipFile(out_zip) as zf:
+                mui = load_json(zf.read("LimbusCompany_Data/Lang/Polski/MainUIText.json"))
+            by_id = {row["id"]: row["content"] for row in mui["dataList"]}
+            self.assertEqual(by_id["mainui_main_button1"], expected)
+            self.assertEqual(by_id["mainui_main_button2"], "Teatr")  # mieści się w limicie
+            self.assertEqual(summary.ai_leaves, int(include_ai))
 
     def test_human_glossary_overrides_ai_speaker_entries(self) -> None:
         """Przekład Tłumacza ze słownika wygrywa z wcześniejszym wpisem AI (E-144)."""

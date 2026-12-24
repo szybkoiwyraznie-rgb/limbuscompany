@@ -1,58 +1,49 @@
 {
   "entries": {
     "dataList[id=-1#2].content": {
-      "pl": "…Masz rację. Nie ma co niepotrzebnie przeciągać.",
+      "pl": "…No dobra, miałaś rację. Nie ma co niepotrzebnie zwlekać.",
       "kr_sha256": "3eb0ba20380b1002343777ddbed84e4555477cb176e1bd38c7cc247238b5b4e0",
-      "en_sha256": "aabab266d922ae340f13aefb8c1fc3e4b5069ff4d06ffd336bfc1f7304b5f768",
-      "origin": "ai"
+      "en_sha256": "aabab266d922ae340f13aefb8c1fc3e4b5069ff4d06ffd336bfc1f7304b5f768"
     },
     "dataList[id=-1#2].teller": {
       "pl": "Lew",
       "kr_sha256": "df410774e3dd128a2f39a456f9658b885f42e48fa7adaf0d9509a9c3461a23d1",
-      "en_sha256": "ffee89e3ddeb59c589c78e13fdde6702ab73bc0e3510fdaede786890360d3a48",
-      "origin": "ai"
+      "en_sha256": "ffee89e3ddeb59c589c78e13fdde6702ab73bc0e3510fdaede786890360d3a48"
     },
     "dataList[id=-1#2].title": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=-1#3].content": {
-      "pl": "Ach~ Zanadto się guzdrałem. Skończmy to wreszcie!",
+      "pl": "Ach~ Ale się guzdrałam. Teraz naprawdę kończmy!",
       "kr_sha256": "f96a1cc341d61c7c8a7be2fea82de8cf5aa2cc971ec0c6c559b6dd4d11917c3c",
-      "en_sha256": "115d52cf58802c6a2dd25d04a29f672e77533b9053e13b6ca3325b8fc61b0198",
-      "origin": "ai"
+      "en_sha256": "115d52cf58802c6a2dd25d04a29f672e77533b9053e13b6ca3325b8fc61b0198"
     },
     "dataList[id=-1#3].teller": {
       "pl": "Lew",
       "kr_sha256": "df410774e3dd128a2f39a456f9658b885f42e48fa7adaf0d9509a9c3461a23d1",
-      "en_sha256": "ffee89e3ddeb59c589c78e13fdde6702ab73bc0e3510fdaede786890360d3a48",
-      "origin": "ai"
+      "en_sha256": "ffee89e3ddeb59c589c78e13fdde6702ab73bc0e3510fdaede786890360d3a48"
     },
     "dataList[id=-1#3].title": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=-1].content": {
-      "pl": "Lwie, jak długo będziesz tak leżał? Nie mamy czasu.",
+      "pl": "Lew, długo jeszcze będziesz się wylegiwać? Nie mamy czasu.",
       "kr_sha256": "9d4ba573229596b45f747d9a05d6af86d80f70e9ddd8545c19c80cd0b77e8e9c",
-      "en_sha256": "913b1c0f84ebf776f3f573dd1aa5b4279e2ec4e9ac8a19bbe5a7a298889acb98",
-      "origin": "ai"
+      "en_sha256": "913b1c0f84ebf776f3f573dd1aa5b4279e2ec4e9ac8a19bbe5a7a298889acb98"
     },
     "dataList[id=-1].teller": {
       "pl": "Wilk",
       "kr_sha256": "ebffc5e113501903ad86692d51b48e4634c62b083c995d458a8048fbf03c6607",
-      "en_sha256": "ea858afbf837aae714617e89a36524aced28f7de921f7798e72810fd8839a462",
-      "origin": "ai"
+      "en_sha256": "ea858afbf837aae714617e89a36524aced28f7de921f7798e72810fd8839a462"
     },
     "dataList[id=-1].title": {
       "pl": "???",
       "kr_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615",
-      "origin": "ai"
+      "en_sha256": "a03b221c6c6eae7122ca51695d456d5222e524889136394944b2f9763b483615"
     },
     "dataList[id=0].content": {
       "pl": "Nie pojmuję. Coś takiego załatwiło Lwa?",

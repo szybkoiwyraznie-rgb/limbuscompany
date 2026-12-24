@@ -379,6 +379,131 @@
       "pl": "Nakłada: [AlriuneGift]",
       "kr_sha256": "a2916314957f5074ec58429515f13da3ab8f1cb4d32f312661970c0e29efe725",
       "en_sha256": "416ab45fd6609fdb1c78b49532d768af77c9247ca3b7abfa40bf4e0a5ade126f"
+    },
+    "dataList[id=9314].desc": {
+      "pl": "Umiejętności sojuszników: moc monety +(8 / liczba monet) (przy monetach dodatnich), moc końcowa +(8 / liczba monet) (przy monetach ujemnych) (min. +1, z zaokrągleniem <noparse>w dół</noparse>, także umiejętności E.G.O)\n\nPo trafieniu umiejętnością Uderzenia nakłada: [DefenseDown] 1\nObrażenia umiejętności Uderzenia zadawane Tarczy wroga +50%\n\nNa koniec walki wystrzeliwuje Wygarbowanego Więźnia w 1 losowego wroga: 30~120 obrażeń od Uderzenia\n- Efekt powtarza się tyle razy, ile wynosi numer tury (maks. 6)\n\nNa koniec walki nakłada na 1 wroga, który zadał sojusznikom najwięcej obrażeń: [RestrictDeniedExtreme] 1\nNa koniec walki, jeśli suma [RestrictDeniedExtreme] wszystkich wrogów wynosi co najmniej 3, pojawia się Nadzorca: zadaje wszystkim wrogom 360 ~ 1080 obrażeń od Uderzenia, nakłada na następną turę [Vulnerable] 2 i usuwa [RestrictDeniedExtreme] ze wszystkich celów (2 razy na walkę)",
+      "kr_sha256": "a85eadb07f7f2f0917cfbca4879f12053e48634750583ba6c6b93a54705dadeb",
+      "en_sha256": "eb9e4849baad49b0aa4735568aec40cf4014fbdfcf6638cd726ec0b57b0ce122"
+    },
+    "dataList[id=9314].name": {
+      "pl": "Proszę poddać się nadzorowi",
+      "kr_sha256": "61c9da70572d06fdc1616ef6504e48e85d370013042b22a66959dc81c2f85601",
+      "en_sha256": "6367a9763d0ecdfebd58248bfbae3f1f2d007db2fdde553d9489e7c9fe658b1b"
+    },
+    "dataList[id=9314].simpleDesc[abilityID=93141].simpleDesc": {
+      "pl": "Większe obrażenia zadawane Tarczy",
+      "kr_sha256": "54e064a327a1ef634358bf8e63d6d9c727c70f8bec6e0ffbc455a1c876f46334",
+      "en_sha256": "1783d192c7b0d3c58dcf5ffac91851dee38a68180e2b337c41b19926f416657e"
+    },
+    "dataList[id=9314].simpleDesc[abilityID=93142].simpleDesc": {
+      "pl": "Wystrzelenie Wygarbowanego Więźnia",
+      "kr_sha256": "2587ea178aa6386608e1ab40d2fdce00dd6de822fd770688b54a7d6d5363f7c0",
+      "en_sha256": "e2c42f99a9e5c73faae975c746c1847bc43848a48cb37949a07699ae293a30db"
+    },
+    "dataList[id=9314].simpleDesc[abilityID=93143].simpleDesc": {
+      "pl": "Nakłada: [RestrictDeniedExtreme]",
+      "kr_sha256": "448ac540fbb9bfe6afd5785d1cdf5f84ea42e71ff42eea7a79073eb902a695c6",
+      "en_sha256": "21e95e39780bf1d51f49ec65f19411754e1811805ca0543b840ab25616e6dae3"
+    },
+    "dataList[id=9314].simpleDesc[abilityID=93144].simpleDesc": {
+      "pl": "Pojawienie się Nadzorcy",
+      "kr_sha256": "160e35b121515e3aeec8c52712c7d9f15259b940be350a8a7d32d90285593c8b",
+      "en_sha256": "5cf2ea16600e1d9d677bcf4471fb1c40f7129f3a92264ae4bceba8d9e6c17080"
+    },
+    "dataList[id=9314].simpleDesc[abilityID=9314].simpleDesc": {
+      "pl": "Nakłada: [DefenseDown]",
+      "kr_sha256": "d06586b3fea0e84177003c05a02a6c9472e4608fb9b40e9726855be79bfff2da",
+      "en_sha256": "2012782724eeed6302801eee2a6e085d5bef34730d0d8520e7494a05099c75c3"
+    },
+    "dataList[id=9315].desc": {
+      "pl": "Umiejętności sojuszników: moc monety +(8 / liczba monet) (przy monetach dodatnich), moc końcowa +(8 / liczba monet) (przy monetach ujemnych) (min. +1, z zaokrągleniem <noparse>w dół</noparse>, także umiejętności E.G.O)\n\nSojusznicy <Le Rouge> zyskują następujące efekty\n- Za każdy 1% utraconego HP otrzymywane obrażenia -1% (maks. -80%), obrażenia bazowych umiejętności ataku +1%\n- Mając [BuffetSinclair]: moc końcowa bazowych umiejętności +1\n- Po aktywacji pełnego rezonansu Żądzy: HP -10%, moc końcowa +2\n\nTożsamość o najwcześniejszej pozycji w składzie zyskuje następujące efekty\n- Po trafieniu bazową umiejętnością ataku Przebicia, która zyskuje lub zużywa licznik [Charge] albo specjalny Ładunek, nakłada: [BuffetSwordMirror] 1\n· Jeśli umiejętność nakłada moc lub licznik [Laceration] albo specjalne Krwawienie, nakłada zamiast tego 2\n- Przy trafieniu ostatnią monetą tej umiejętności, jeśli [BuffetSwordMirror] głównego celu ma maks. wartość: obrażenia od Żądzy równe (10 + moc [Laceration] / 2)% końcowych obrażeń, po czym [BuffetSwordMirror] znika (z zaokrągleniem w górę)\n\n[Efekt tylko dla: Sinclair (Haute Couture:: Szkarłatny Bóg Le Rouge)]\n- Przy pierwszym pojawieniu się na etapie zyskuje: [BuffetSinclair] 3",
+      "kr_sha256": "79d3e9e51cc99b629b5275c526f25cbab2b6482e6df7a9e8295fc0256a628cf1",
+      "en_sha256": "10fa01a4a889463f11c02f4a7cd00d7a1ac8ee3d49c70e5bbaf4ff09dd7e9fc9"
+    },
+    "dataList[id=9315].name": {
+      "pl": "Miecz-bicz Szkarłatnego Boga",
+      "kr_sha256": "a64651686eee36c7b2cb5487d0c3f723a264f6c600432c0f83c1977ff01fb4ee",
+      "en_sha256": "6a1a5a3504e86644163a6c580d010110f6afe3641fdfdbb4f5b4bb4654e96b8e"
+    },
+    "dataList[id=9315].simpleDesc[abilityID=93151].simpleDesc": {
+      "pl": "Utrata HP, większa moc końcowa",
+      "kr_sha256": "9375d2015e0be4cadee4714c705a66dcfd4c1f0e472001198b82959a31d5ff94",
+      "en_sha256": "843c00c4da00b03a81f9072ec033d268f4bd6c3071df530e66c6c84d77a27275"
+    },
+    "dataList[id=9315].simpleDesc[abilityID=93152].simpleDesc": {
+      "pl": "Nakłada: [BuffetSwordMirror]",
+      "kr_sha256": "33ecbcdb1175dff427466bcb715bc92e1e0a20462ff944daac384bdc86caa3e2",
+      "en_sha256": "79fb042b62f25d79357a28efb8613bacab2f4ec34eba345720768b8b3750f16b"
+    },
+    "dataList[id=9315].simpleDesc[abilityID=93153].simpleDesc": {
+      "pl": "Obrażenia od Żądzy dla głównego celu",
+      "kr_sha256": "5d0d794515e7b3e4e5dfbb70690538af483c3e6999a052472aaecb5750bec6ff",
+      "en_sha256": "9987edb4ba0314246e4ea802fdef08a4db080afa27e619653f5926aeae6e3fe9"
+    },
+    "dataList[id=9315].simpleDesc[abilityID=93154].simpleDesc": {
+      "pl": "Zyskuje: [BuffetSinclair]",
+      "kr_sha256": "3a36e8cae41864a97b859221abf42d753071784afceb00b465646732e869fec9",
+      "en_sha256": "13a4d8f5095ecda7b22cd721089f744a518b74894ee9c35b2ab772ee160fd2a9"
+    },
+    "dataList[id=9315].simpleDesc[abilityID=9315].simpleDesc": {
+      "pl": "Mniejsze otrzymywane i większe zadawane obrażenia",
+      "kr_sha256": "2d87b1219e5a9f24176560ed329039644f79662fe7f7e824529a1e34a466d179",
+      "en_sha256": "c54ec9f258f110b95f7f1eb733eba5383478f567d384529d48784e0c5aebd965"
+    },
+    "dataList[id=9316].desc": {
+      "pl": "Umiejętności sojuszników: moc monety +(8 / liczba monet) (przy monetach dodatnich), moc końcowa +(8 / liczba monet) (przy monetach ujemnych) (min. +1, z zaokrągleniem <noparse>w dół</noparse>, także umiejętności E.G.O)\n\nNa początku etapu nakłada na wszystkich sojuszników: [UnresolvedFeelingsMirror] 30 (wliczając rezerwowych)\n\nNakłada na 1 losowego sojusznika na polu walki: [BirdFree] 1\n\nNakłada na wszystkich wrogów: [WarinessMirror] 6",
+      "kr_sha256": "ab30cc32c18651f798ee1ddb077c3e5954b47fdfb3d7376faa1292a87fc95cae",
+      "en_sha256": "9055be1fe63eebf965edc58c31c19629a4d8e31594a9f3e7b7edb51cb1b8103a"
+    },
+    "dataList[id=9316].name": {
+      "pl": "Wyzwolony Głos",
+      "kr_sha256": "c2b0dec74d011e10d45e80e27a63ac8308309fe5c72b7aa7e1baa1bf2c01783e",
+      "en_sha256": "360355d5c3b8e4fcd5f09764c7943b97d11d6d2fade072fe9a0e1a282291b97d"
+    },
+    "dataList[id=9316].simpleDesc[abilityID=93161].simpleDesc": {
+      "pl": "Nakłada: [BirdFree]",
+      "kr_sha256": "6f3a0d554ce34b5604ec547ab7d66050a9ef485daaf9e7fe72521eeb388a0a37",
+      "en_sha256": "dd6a95804a746b30a21bc328f7dfc53dff32b0264a9ffbe372192c8f8d95c08a"
+    },
+    "dataList[id=9316].simpleDesc[abilityID=93162].simpleDesc": {
+      "pl": "Nakłada: [WarinessMirror]",
+      "kr_sha256": "513132c60c7c2c3433cc6d1f7763d98ae345900282041a7fb44559109987d5b0",
+      "en_sha256": "5486f743303cfd37263747750202822c30b64d17b0ae997939769da523bd8c4b"
+    },
+    "dataList[id=9316].simpleDesc[abilityID=9316].simpleDesc": {
+      "pl": "Nakłada: [UnresolvedFeelingsMirror]",
+      "kr_sha256": "56944ae59b5456058e8b1eff31e320ea6474c8f8a066bd713c75ece16827025b",
+      "en_sha256": "54f3c4fab052f49c7d650735056e70089fd474c94ec5447c642fa187c906274c"
+    },
+    "dataList[id=9317].desc": {
+      "pl": "Umiejętności sojuszników: moc monety +(8 / liczba monet) (przy monetach dodatnich), moc końcowa +(8 / liczba monet) (przy monetach ujemnych) (min. +1, z zaokrągleniem <noparse>w dół</noparse>, także umiejętności E.G.O)\n\nPo wygraniu starcia bazową umiejętnością nakładającą wrogowi moc lub licznik [Vibration] albo specjalne Drżenie: [Switch_Vibration] głównego celu na [VibrationFocusing] i [VibrationExplosion]. Licznik [Vibration] celu -1 (maks. 1 raz na turę na cel)\n- Jeśli cel ma specjalne Drżenie inne niż [VibrationFocusing], efekt nie działa (ale działa przy [FusionVibration])\n\nPo wygraniu starcia bazową umiejętnością zużywającą lub zyskującą licznik [Charge] albo specjalny Ładunek: 1 raz [VibrationExplosion] (1 raz na umiejętność, maks. 3 razy na turę)\n\nSojusznicy <Sisyphe> zyskują następujące efekty\n- Obrażenia umiejętności w pełnym rezonansie +(liczba tych umiejętności x 4)% (maks. 28%)\n· U sojuszników <Le Noir> zamiast tego +(liczba tych umiejętności x 7)% (maks. 49%)\n\nSojusznicy <Le Noir> zyskują następujące efekty\n- Przy użyciu umiejętności: za każde 2 pkt mocy [ChargeNoirAlly] na sobie moc końcowa +1, obrażenia +8% (maks. 5 i 40%)\n- Gdy po raz pierwszy w tej walce obrażenia miałyby obniżyć HP do 33% lub mniej, HP nie spada poniżej 33% i natychmiast zyskuje Tarczę równą 25% maks. HP (1 raz na walkę na Tożsamość)",
+      "kr_sha256": "0448035367d694854dbce105f069e78ba27c3feb11be98fed7c1170bcd30c95a",
+      "en_sha256": "73bed9d6692e1e9935bde246cc4632f56c77cc615845fc1f84b2b75b4f03fe60"
+    },
+    "dataList[id=9317].name": {
+      "pl": "Biblia Sisyphe",
+      "kr_sha256": "8134b2768ec73eaa238d15720e2b3e0e93b73ab6970baf1cc9e0fff5477f9aee",
+      "en_sha256": "55b629be977074b2980b60eb8bd58e5e88724cf32f24a3ca54427875896a6c64"
+    },
+    "dataList[id=9317].simpleDesc[abilityID=93171].simpleDesc": {
+      "pl": "[VibrationExplosion]",
+      "kr_sha256": "677e27ce84d89068ebd2a9465458b9d43fc47e365bb2bb2249da18b81b68aa6a",
+      "en_sha256": "db2d99729b2205f1e3b8d37eb6c2320161e38a35deb2ccffbfafde6801152b51"
+    },
+    "dataList[id=9317].simpleDesc[abilityID=93172].simpleDesc": {
+      "pl": "Większe obrażenia",
+      "kr_sha256": "f3a9ea5842bd9bf39cb2f36917827490c3343536e333244a66bdd0232e9519b8",
+      "en_sha256": "9c84373452281ddd1e1615423bc0e05af41ca864ab48d5c0a009492e2678f459"
+    },
+    "dataList[id=9317].simpleDesc[abilityID=93173].simpleDesc": {
+      "pl": "Większa moc końcowa i obrażenia, zyskuje Tarczę",
+      "kr_sha256": "a3178683334761ec4cc87ee2242bf1d30406714361aa2c842c0b44e4e781e5ec",
+      "en_sha256": "40a89951f7e2cb07527de938b30e4eb96e46b7de1194becf21a336d705e692a2"
+    },
+    "dataList[id=9317].simpleDesc[abilityID=9317].simpleDesc": {
+      "pl": "[Switch_Vibration] na [VibrationFocusing] i [VibrationExplosion]",
+      "kr_sha256": "36b9f9b1cb60399779154f9a1f5f39ca284565ccd6d54278158fee2aec5ede35",
+      "en_sha256": "922484a6789f79788f46067c0db46d574016b5ee5e561d2bf44080c0f1d57e67"
     }
   }
 }

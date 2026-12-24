@@ -2,17 +2,17 @@
  "format": "lcb-indeks-fabuly-v1",
  "zrodla": {
   "static_data": "lustro LEAGUE-OF-NINE/OpenLethe, commit 281f0bf93e35b6f5f164d39081d21b97928c262a (2026-11-27, „update resources”; Localize/en tego commitu = build Steam 26917622 bajt w bajt); repozytorium bez pliku licencji",
-  "localize": "zbieracz LCB_DANE_20261217_102744_b7e9a2.zip (build Steam 27436545, SHA-256 e6d81a238e654bfed48dcafb01e895f2fbc843fa117b6ceab359ae14d3aa4704)"
+  "localize": "zbieracz LCB_DANE_20261224_101553_0d9799.zip (build Steam 27565855, SHA-256 8fd25a87bbd85e31e4f0e742dc4588c2a9e8fd50f89c1f2a59428689ce3fd132)"
  },
  "liczby": {
-  "pliki_storydata": 1005,
+  "pliki_storydata": 1006,
   "sceny_w_indeksie": 807,
   "z_teatru": 667,
   "z_etapow": 5,
   "z_walk": 82,
   "z_reguly_nazw": 53,
   "sceny_bez_pliku": 1,
-  "historie_identity": 188,
+  "historie_identity": 189,
   "nieprzypisane": 11
  },
  "rozdzialy": [
@@ -1318,6 +1318,7 @@
   {"postac": 8, "identity": 10814, "pliki": [ "P10814" ]},
   {"postac": 8, "identity": 10815, "pliki": [ "P10815" ]},
   {"postac": 8, "identity": 10816, "pliki": [ "P10816" ]},
+  {"postac": 8, "identity": 10817, "pliki": [ "P10817" ], "zrodlo": "regula_nazw"},
   {"postac": 9, "identity": 10901},
   {"postac": 9, "identity": 10902, "pliki": [ "P10902" ], "profil": "kurokumo_rodion_profile", "analiza": "kurokumo_rodion_analysis"},
   {"postac": 9, "identity": 10903, "pliki": [ "P10903" ], "profil": "lcb_rodion_profile", "analiza": "lcb_rodion_analysis"},

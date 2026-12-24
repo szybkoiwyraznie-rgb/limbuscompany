@@ -11,8 +11,8 @@
       "en_sha256": "482cdd85528addf2eac832d3d1e54a05c0e9ce281b8d88fdc203ed2b109a11b4"
     },
     "dataList[id=boss_raid_reward_ui_desc].content": {
-      "pl": "Zaliczaj walki Boju odbić][ićbdo jóB, by zdobywać <color=#f8c200>[Wypalone soczewki]</color>.\n\n<color=#f8c200>[Wypalone soczewki]</color> wymienisz na różne nagrody.",
-      "kr_sha256": "6e5edc86e64bc0742da4707eb13768655bbd3906b9a4f5d637a28e8294c49baf",
+      "pl": "Za Bój odbić][ićbdo jóB zdobędziesz <color=#f8c200>[Wypalone soczewki]</color>.\n\nWydaj <color=#f8c200>[Wypalone soczewki]</color> na nagrody.",
+      "kr_sha256": "ff3bcf5c4931b87c798fe6239af4c171b6c8b9bdc2274eece7044331cdf1b7eb",
       "en_sha256": "49a96e6b793d652e1a6815b862ae495851763da91991e9a3b328d7b49572c117"
     },
     "dataList[id=boss_raid_reward_ui_event_item_count].content": {

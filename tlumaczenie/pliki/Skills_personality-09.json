@@ -2566,9 +2566,9 @@
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=1091505].levelList[level=3].coinlist[#3].coindescs[#1].desc": {
-      "pl": "Ta moneta trafia wszystkie cele ataku",
-      "kr_sha256": "efbf5e1f2aaf196179ee48000bf484277422ab57099442b33a12026fa570e39c",
-      "en_sha256": "96bcb27dee093bf48a0fef68dcee42bb38542fee0cd7c3d15a6b90b7df4bcffc"
+      "pl": "Ta moneta atakuje wszystkie cele ataku",
+      "kr_sha256": "5167c3c2d3d22d0958d8c85fdd801b49c3f8c15bb5bddcdc7fc6b9d5734f7b86",
+      "en_sha256": "a969b48b1ad9115d2b5ca6f57744db21b1cd22463cddd34717db21f993237030"
     },
     "dataList[id=1091505].levelList[level=3].coinlist[#3].coindescs[#2].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",
@@ -2641,9 +2641,9 @@
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=1091505].levelList[level=4].coinlist[#3].coindescs[#1].desc": {
-      "pl": "Ta moneta trafia wszystkie cele ataku",
-      "kr_sha256": "efbf5e1f2aaf196179ee48000bf484277422ab57099442b33a12026fa570e39c",
-      "en_sha256": "96bcb27dee093bf48a0fef68dcee42bb38542fee0cd7c3d15a6b90b7df4bcffc"
+      "pl": "Ta moneta atakuje wszystkie cele ataku",
+      "kr_sha256": "5167c3c2d3d22d0958d8c85fdd801b49c3f8c15bb5bddcdc7fc6b9d5734f7b86",
+      "en_sha256": "a969b48b1ad9115d2b5ca6f57744db21b1cd22463cddd34717db21f993237030"
     },
     "dataList[id=1091505].levelList[level=4].coinlist[#3].coindescs[#2].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Laceration] (licznik +2)",

@@ -300,6 +300,16 @@
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
     },
+    "dataList[id=20311].desc": {
+      "pl": "E.G.O: Don Quixote",
+      "kr_sha256": "ed078dbbd856cdba3c50a239d29a8840f464eefdeceb7574e228d13c22878359",
+      "en_sha256": "4fcd1ae5216c2a033a8d2b37909a07250abd0a8a720171cee5c9888c14ecf860"
+    },
+    "dataList[id=20311].name": {
+      "pl": "Wydanie specjalne: Praca w Święta",
+      "kr_sha256": "744552913a77bf19ae56a21d97cd5a2458ccfc8d760a69d1b976c746dd766af0",
+      "en_sha256": "0e1a0b32e6693f1699f93d38854931610324c68342831e87a26878ff322d4851"
+    },
     "dataList[id=20401].desc": {
       "pl": "Bazowe E.G.O: Ryōshū",
       "kr_sha256": "2bec8863e69966cf9aca0ee9718a44f590911af52c989e5f9132e0daf97b8f56",

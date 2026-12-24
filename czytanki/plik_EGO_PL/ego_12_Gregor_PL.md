@@ -360,9 +360,9 @@ HE · Pogrzeb Martwych Motyli · Walpurgisnacht - IV
 |          4 | Przygnębienie | Hit |          8 |         +2 |      3 |           +2 |    3 |
 
 *Od ulepszenia 1:* Przy rzucie monetami tej umiejętności atakuje losowo wybrany jeden z celów ataku.  
-- Pierwsza moneta zawsze trafia w główny cel.  
-- Wszystkie efekty przy trafieniu i obrażenia monety dotyczą tylko celu wybranego jak wyżej.  
-Gdy ta umiejętność nakłada efekt [Motyl], z szansą na orła nakłada Martwe Motyle. W przeciwnym razie nakłada Żywe Motyle. (Osobny rzut za każdy punkt [Motyl])  
+- Pierwsza moneta zawsze atakuje główny cel.  
+- Wszystkie efekty przy trafieniu i obrażenia danej monety dotyczą tylko wybranego wyżej celu.  
+Gdy efekt tej umiejętności nakłada [Motyl], z szansą równą szansie na orła nakłada Martwy Motyl, w przeciwnym razie Żywy Motyl. (Osobny rzut za każdy punkt [Motyl])  
 Moneta 1: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
 Moneta 2: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
 Moneta 3: [Przy trafieniu] Nakłada losowo: [Motyl] 1 ~ 2  
@@ -370,10 +370,10 @@ Moneta 3: [Przy trafieniu] Poczytalność -2 ~ 6
 Moneta 3: [Przy trafieniu] Jeśli własna Poczytalność wynosi co najmniej 0, ponowne użycie tej monety (maks. 5 na umiejętność)
 
 *Od ulepszenia 3:* Przy rzucie monetami tej umiejętności atakuje losowo wybrany jeden z celów ataku.  
-- Pierwsza moneta zawsze trafia w główny cel.  
-- Wszystkie efekty przy trafieniu i obrażenia monety dotyczą tylko celu wybranego jak wyżej.  
-Gdy ta umiejętność nakłada efekt [Motyl], z szansą na orła nakłada Martwe Motyle. W przeciwnym razie nakłada Żywe Motyle. (Osobny rzut za każdy punkt [Motyl])  
-[Po ataku] Odzyskuje Poczytalność równą (liczba trafień 3. monetą x 2)  
+- Pierwsza moneta zawsze atakuje główny cel.  
+- Wszystkie efekty przy trafieniu i obrażenia danej monety dotyczą tylko wybranego wyżej celu.  
+Gdy efekt tej umiejętności nakłada [Motyl], z szansą równą szansie na orła nakłada Martwy Motyl, w przeciwnym razie Żywy Motyl. (Osobny rzut za każdy punkt [Motyl])  
+[Po ataku] Odzyskuje Poczytalność równą (liczba trafień monetą 3 x 2)  
 Moneta 1: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
 Moneta 2: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
 Moneta 3: [Przy trafieniu] Nakłada losowo: [Motyl] 1 ~ 2  
@@ -381,10 +381,10 @@ Moneta 3: [Przy trafieniu] Poczytalność -2 ~ 6
 Moneta 3: [Przy trafieniu] Jeśli własna Poczytalność wynosi co najmniej 0, ponowne użycie tej monety (maks. 5 na umiejętność)
 
 *Od ulepszenia 4:* Przy rzucie monetami tej umiejętności atakuje losowo wybrany jeden z celów ataku.  
-- Pierwsza moneta zawsze trafia w główny cel.  
-- Wszystkie efekty przy trafieniu i obrażenia monety dotyczą tylko celu wybranego jak wyżej.  
-Gdy ta umiejętność nakłada efekt [Motyl], z szansą na orła nakłada Martwe Motyle. W przeciwnym razie nakłada Żywe Motyle. (Osobny rzut za każdy punkt [Motyl])  
-[Po ataku] Odzyskuje Poczytalność równą (liczba trafień 3. monetą x 3)  
+- Pierwsza moneta zawsze atakuje główny cel.  
+- Wszystkie efekty przy trafieniu i obrażenia danej monety dotyczą tylko wybranego wyżej celu.  
+Gdy efekt tej umiejętności nakłada [Motyl], z szansą równą szansie na orła nakłada Martwy Motyl, w przeciwnym razie Żywy Motyl. (Osobny rzut za każdy punkt [Motyl])  
+[Po ataku] Odzyskuje Poczytalność równą (liczba trafień monetą 3 x 3)  
 Moneta 1: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
 Moneta 2: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
 Moneta 3: [Przy trafieniu] Nakłada losowo: [Motyl] 1 ~ 2  

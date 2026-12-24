@@ -291,6 +291,10 @@ class AuditUpdateTests(unittest.TestCase):
         self.assertNotIn(".teller", md)  # mówcę da słownik Tłumacza
         self.assertNotIn("PL: Przekład", md)
         self.assertTrue(md.endswith("\n"))
+        # scena obecna w sceny.zip nie jest powtarzana w pliku z resztą (E-148)
+        with Snapshot.open(self.old_snap) as snap:
+            md_skip, _ = audit_update._render_gap_md(snap, store, {"S001B"})
+        self.assertNotIn("StoryData/S001B.json ::", md_skip)
 
     def test_incremental_items_scope_excludes_unchanged_items_and_groups_new_identity(self) -> None:
         # Build a patch ZIP adding a brand-new Sinner 01 Identity 10199 (story + card + skill + passive + voice)

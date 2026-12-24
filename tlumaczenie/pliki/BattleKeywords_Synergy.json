@@ -9,6 +9,16 @@
       "pl": "Warunek aktywacji synergii",
       "kr_sha256": "93b23209d1c3b1e6453df8c3c9017785ad03fe01dc160b0b1678c299715d3304",
       "en_sha256": "20f2049e3380905a892a76ae688a53bd1c7f83a5e6752a47e047cb95293676fc"
+    },
+    "dataList[id=SynergyActivationConditions_OvertimeReindeer].desc": {
+      "pl": "[Wydanie specjalne: Praca w Święta] Don Quixote - interpretacja 4. stopnia\n[Holiday] Heathcliff - interpretacja 4. stopnia\n[Świąteczny Koszmar] Ishmael - interpretacja 4. stopnia\n[Holiday] Outis - interpretacja 4. stopnia\n[Świąteczny Koszmar] Gregor - interpretacja 4. stopnia",
+      "kr_sha256": "c7291d704ad3607a5387a6d9d4f84112e07d03f1b58d91864fdd7beec0cd3afc",
+      "en_sha256": "8479d59f15a9df41c86ecfde658f2cc4a46c72499e514dcd076727b8d4b8bafc"
+    },
+    "dataList[id=SynergyActivationConditions_OvertimeReindeer].name": {
+      "pl": "Warunek aktywacji synergii",
+      "kr_sha256": "93b23209d1c3b1e6453df8c3c9017785ad03fe01dc160b0b1678c299715d3304",
+      "en_sha256": "20f2049e3380905a892a76ae688a53bd1c7f83a5e6752a47e047cb95293676fc"
     }
   }
 }

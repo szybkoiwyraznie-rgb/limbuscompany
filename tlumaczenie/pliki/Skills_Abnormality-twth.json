@@ -321,9 +321,9 @@
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=142305].levelList[level=1].coinlist[#4].coindescs[#1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>Ta moneta trafia wszystkie cele</u></b></mark></color>",
-      "kr_sha256": "2ae351702c5f266907bec7759d1c71917dfb0ea43efa7cd97c4801fc4a29bd3d",
-      "en_sha256": "a203199cdcd9ffd75e51f175e5e0df2da5cd81cd805921693bf792d1b39861b1"
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>Ta moneta atakuje wszystkie cele</u></b></mark></color>",
+      "kr_sha256": "b37bf9b12bff8ac37298eb6b60e9c272b1e729972a787818364852da0d06fd13",
+      "en_sha256": "5409abc7427ed59092f27917714978f142a783c8b9b8852a254eda8929230210"
     },
     "dataList[id=142305].levelList[level=1].desc": {
       "pl": "[WideAreaRampage]\nWybiera najpierw cele z efektem [IntenseColors]\nNie uruchamia umiejętności obronnych celów (poza obroną podejmującą starcie)\nZ tą umiejętnością można wejść w starcie niezależnie od szybkości\n[WhenUse]\n- Moc końcowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy negatywny efekt na głównym celu</u></b></mark></color> (maks. 6)\n- <color=#ff6000><mark=#ff000040><b><u>Jeśli główny cel ma efekt [IntenseColors]:</u></b></mark></color> siła starcia +6\n- <color=#ff6000><mark=#ff000040><b><u>Jeśli cel ma efekt [IntenseColors]:</u></b></mark></color> obrażenia +100%\n(liczone osobno dla każdego celu)\n· Na cele z efektem [IntenseColors] i <color=#ff6000><mark=#ff000040><b><u>wyposażoną umiejętnością obronną</u></b></mark></color> zamiast tego obrażenia -90%\n[WinDuel]\n- Obrażenia +10% <color=#ff6000><mark=#ff000040><b><u>za każdy negatywny efekt na danym celu</u></b></mark></color> (maks. 60%, liczone osobno dla każdego celu)\n[DefeatDuel]\n- Zyskuje: [AttackDmgDown] 5, [Paralysis] 5\n- Obrażenia tej umiejętności nie przełamują celu, a przy trafieniu efekt [Sinking] celu się nie aktywuje\n[EndSkill] Kończy tę turę",
@@ -451,9 +451,9 @@
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=500705].levelList[level=1].coinlist[#4].coindescs[#1].desc": {
-      "pl": "<color=#ff6000><mark=#ff000040><b><u>Ta moneta trafia wszystkie cele</u></b></mark></color>",
-      "kr_sha256": "2ae351702c5f266907bec7759d1c71917dfb0ea43efa7cd97c4801fc4a29bd3d",
-      "en_sha256": "a203199cdcd9ffd75e51f175e5e0df2da5cd81cd805921693bf792d1b39861b1"
+      "pl": "<color=#ff6000><mark=#ff000040><b><u>Ta moneta atakuje wszystkie cele</u></b></mark></color>",
+      "kr_sha256": "b37bf9b12bff8ac37298eb6b60e9c272b1e729972a787818364852da0d06fd13",
+      "en_sha256": "5409abc7427ed59092f27917714978f142a783c8b9b8852a254eda8929230210"
     },
     "dataList[id=500705].levelList[level=1].desc": {
       "pl": "[WideAreaRampage]\nWybiera najpierw cele z efektem [IntenseColors]\nNie uruchamia umiejętności obronnych celów (poza obroną podejmującą starcie)\nZ tą umiejętnością można wejść w starcie niezależnie od szybkości\n[WhenUse]\n- Moc końcowa +1 <color=#ff6000><mark=#ff000040><b><u>za każdy negatywny efekt na głównym celu</u></b></mark></color> (maks. 6)\n- <color=#ff6000><mark=#ff000040><b><u>Jeśli główny cel ma efekt [IntenseColors]:</u></b></mark></color> siła starcia +6\n- <color=#ff6000><mark=#ff000040><b><u>Jeśli cel ma efekt [IntenseColors]:</u></b></mark></color> obrażenia +200%\n(liczone osobno dla każdego celu)\n· Na cele z efektem [IntenseColors] i <color=#ff6000><mark=#ff000040><b><u>wyposażoną umiejętnością obronną</u></b></mark></color> zamiast tego obrażenia -90%\n[WinDuel]\n- Obrażenia +10% <color=#ff6000><mark=#ff000040><b><u>za każdy negatywny efekt na danym celu</u></b></mark></color> (maks. 60%, liczone osobno dla każdego celu)\n[DefeatDuel]\n- Zyskuje: [AttackDmgDown] 5, [Paralysis] 5\n- Obrażenia tej umiejętności nie przełamują celu, a przy trafieniu efekt [Sinking] celu się nie aktywuje\n[EndSkill] Kończy tę turę",

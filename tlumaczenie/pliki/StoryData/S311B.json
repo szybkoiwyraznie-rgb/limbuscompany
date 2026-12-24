@@ -1,22 +1,19 @@
 {
   "entries": {
     "dataList[id=-1#2].content": {
-      "pl": "Piekielne, przeraźliwe krzyki.",
+      "pl": "Upiorne, piekielne wrzaski",
       "kr_sha256": "61470d5bd68aa64cdfcc31b056fb85f4c6bfd72f6966b7e71c50028c493474a1",
-      "en_sha256": "a019fa8652013bf1a05f0493d06edd733380a991e8134554c50ab681aee1a04e",
-      "origin": "ai"
+      "en_sha256": "a019fa8652013bf1a05f0493d06edd733380a991e8134554c50ab681aee1a04e"
     },
     "dataList[id=-1#4].content": {
-      "pl": "Łup.",
+      "pl": "Bęc.",
       "kr_sha256": "019ebe2f63f477969eb8687099ec2067cdebaa1b2ba36581e2c6df0f1c016da5",
-      "en_sha256": "68d01f106ddb405bf0cd556759a670336668fbf22fcc14e699517d68737093e5",
-      "origin": "ai"
+      "en_sha256": "68d01f106ddb405bf0cd556759a670336668fbf22fcc14e699517d68737093e5"
     },
     "dataList[id=-1].content": {
-      "pl": "Odgłosy z krótkofalówki.",
+      "pl": "Odgłosy krótkofalówki",
       "kr_sha256": "45f3c80104389e5b8fadf97418bde3898576e9ed63c2048ff10666a32161f17d",
-      "en_sha256": "595c75f6c427a3c4ab45d33baddee5bf88cf634c77efb647b465e5c10e55b355",
-      "origin": "ai"
+      "en_sha256": "595c75f6c427a3c4ab45d33baddee5bf88cf634c77efb647b465e5c10e55b355"
     },
     "dataList[id=0].content": {
       "pl": "Kiedy wsiedliśmy do autobusu, Vergilius beztrosko uniósł do nas rękę.",

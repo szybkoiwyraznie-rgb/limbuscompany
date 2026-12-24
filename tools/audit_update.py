@@ -863,12 +863,16 @@ def _format_incremental_readme(report: dict[str, object], delta_stats: dict[str,
 GAP_GLOSSARY_FIELDS = frozenset({"teller", "title", "place", "name", "nickName"})
 
 
-def _render_gap_md(snapshot: Snapshot, store: TranslationStore) -> tuple[str, int]:
+def _render_gap_md(snapshot: Snapshot, store: TranslationStore,
+                   in_scenes: set[str] | frozenset[str] = frozenset()) -> tuple[str, int]:
     """Lista liści fabuły bez przekładu Tłumacza (wpis AI albo brak wpisu, E-146).
 
     Trafia do pakietu przyrostowego jako ``reszta-bez-tlumacza.md``: Tłumacz
     dostaje w jednym pliku wszystko, co w grze jest jeszcze tymczasowe, w tym
     samym formacie co pozostałe pliki pakietu (``źródło:`` … ``PL:``).
+
+    ``in_scenes`` to sceny, które są już w ``sceny.zip`` — ich liści nie
+    powtarzamy (poza ``dataList[id=-1]``, których pakiet scen nie zawiera).
     """
     logicals = sorted({
         lf for lang in ("kr", "en") for lf in snapshot.files.get(lang, {}) if lf.startswith("StoryData/")
@@ -890,6 +894,8 @@ def _render_gap_md(snapshot: Snapshot, store: TranslationStore) -> tuple[str, in
         for addr in sorted(set(kr) | set(en)):
             field = field_name(addr)
             if field in NON_TRANSLATABLE_FIELDS:
+                continue
+            if PurePosixPath(logical).stem in in_scenes and "[id=-1" not in addr:
                 continue
             src_raw, ref_raw = kr.get(addr, ""), en.get(addr, "")
             if not src_raw.strip() and not ref_raw.strip():
@@ -1088,7 +1094,7 @@ def build_delta_package(
                     blank_total += rem
                     view_content_mds += 1
 
-        gap_md, gap_items = _render_gap_md(new_snap, store)
+        gap_md, gap_items = _render_gap_md(new_snap, store, impacted_stems)
 
     delta_stats = {
         "gap_items": gap_items,

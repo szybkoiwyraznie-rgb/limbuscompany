@@ -1,16 +1,14 @@
 {
   "entries": {
     "dataList[id=-1#2].content": {
-      "pl": "Dźg, dźg, dźg",
+      "pl": "Łup, łup, łup",
       "kr_sha256": "b597386c2a7c3274212f59f22831e3ec96b5f3a309e195e1d98ef17fd1468a21",
-      "en_sha256": "b597386c2a7c3274212f59f22831e3ec96b5f3a309e195e1d98ef17fd1468a21",
-      "origin": "ai"
+      "en_sha256": "b597386c2a7c3274212f59f22831e3ec96b5f3a309e195e1d98ef17fd1468a21"
     },
     "dataList[id=-1].content": {
       "pl": "Dźg! Dźg! Dźg! Dźg!",
       "kr_sha256": "6c08ba049f64858093edd67a3e3a0f273a9bd808f540bfc80010f91658c321ce",
-      "en_sha256": "6c08ba049f64858093edd67a3e3a0f273a9bd808f540bfc80010f91658c321ce",
-      "origin": "ai"
+      "en_sha256": "6c08ba049f64858093edd67a3e3a0f273a9bd808f540bfc80010f91658c321ce"
     },
     "dataList[id=0].content": {
       "pl": "W końcu Guido runął z ciężkim łoskotem.",

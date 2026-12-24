@@ -12,7 +12,7 @@ Format dialogów jak w Czytance fabuły (Cantos).
 | 5 | Meursault | 15 | 867 | 0 | [05_meursault_PL.md](05_meursault_PL.md) |
 | 6 | Hong Lu | 16 | 1115 | 0 | [06_hong_lu_PL.md](06_hong_lu_PL.md) |
 | 7 | Heathcliff | 17 | 1107 | 0 | [07_heathcliff_PL.md](07_heathcliff_PL.md) |
-| 8 | Ishmael | 15 | 854 | 0 | [08_ishmael_PL.md](08_ishmael_PL.md) |
+| 8 | Ishmael | 16 | 954 | 0 | [08_ishmael_PL.md](08_ishmael_PL.md) |
 | 9 | Rodion | 16 | 1332 | 0 | [09_rodion_PL.md](09_rodion_PL.md) |
 | 10 | Sinclair | 17 | 972 | 0 | [10_sinclair_PL.md](10_sinclair_PL.md) |
 | 11 | Outis | 15 | 983 | 0 | [11_outis_PL.md](11_outis_PL.md) |

@@ -7,8 +7,8 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -25,32 +25,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                | Sezon                                   | Grzech wyróżniony | Tagi                                            | Słowa kluczowe          |
-| -------: | --------------------------------------- | --------------------------------------- | ----------------- | ----------------------------------------------- | ----------------------- |
-|        0 | LCB Sinner                              | Standard                                | Gloom             | Limbus Company, LCB                             | Rupture                 |
-|       00 | Liu Assoc. South Section 6              | Standard                                | Wrath             | Fixer, Liu Association                          | Burn                    |
-|      000 | G Corp. Manager Corporal                | Season 1: Orientation                   | Glut.             | G Corp.                                         | Rupture                 |
-|       00 | R.B. Sous-chef                          | Season 1: Orientation [Hell's Chicken]  | Lust              | Syndicate, The Backstreets, R.B.                | Bleed                   |
-|       00 | Rosespanner Workshop Fixer              | Season 2: Reminiscence                  | Glut.             | Fixer, Rosespanner Workshop                     | Charge, Tremor, Rupture |
-|      000 | Zwei Assoc. South Section 4             | Standard                                | Sloth             | Fixer, Zwei Association                         | —                       |
-|      000 | Twinhook Pirates First Mate             | Season 3: Bon Voyage                    | Lust              | Syndicate, Twinhook Pirates                     | Poise, Bleed            |
-|       00 | Kurokumo Clan Captain                   | Season 3: Bon Voyage [Yield My Flesh to | Lust              | Syndicate, Kurokumo Clan                        | Bleed                   |
-|          |                                         |   Claim Their Bones]                    |                   |                                                 |                         |
-|      000 | Edgar Family Heir                       | Season 4: Clear All Cathy               | Gloom             | Edgar Family                                    | Sinking                 |
-|      000 | The Priest of La Manchaland             | Season 5: Oblivion                      | Gloom             | Bloodfiend, Third Kindred, La Manchaland        | Bleed, Rupture          |
-|      000 | Firefist Office Survivor                | Season 5: Oblivion                      | Lust              | Fixer, Firefist Office                          | Burn                    |
-|      000 | Heishou Pack - Si Branch                | Season 6: Zàng Huā Yín                  | Pride             | Heishou Pack, Heishou Pack - Si Branch, H Corp. | Rupture, Poise          |
-|      000 | Night Awls Capitano                     | Walpurgisnacht - VII                    | Sloth             | Syndicate, Night Awls                           | Tremor, Bleed           |
-|      000 | Lobotomy E.G.O::Lamp                    | Season 7: Kumo no ito · oti on akA      | Gloom             | E.G.O Gear, Limbus Company, LCE                 | Sinking, Burn           |
-|      000 | LCE E.G.O:: AEDD                        | Season 7: Kumo no ito · oti on akA [LCB | Envy              | E.G.O Gear, Limbus Company, LCE                 | Charge, Rupture         |
-|          |                                         |   Regular Check-Up BokGak]              |                   |                                                 |                         |
-|      000 | Dawn Office Rep                         | Walpurgisnacht - IX                     | Wrath             | Fixer, Dawn Office                              | Burn, Tremor            |
-|      000 | Haute Couture:: Le Rouge B2F Skein Nest | Season 8: Punctum                       | Glut.             | Le Rouge, Sisyphe                               | Bleed, Charge           |
+| Rzadkość | Identity                                | Sezon                                                      | Grzech wyróżniony | Słowa kluczowe          |
+| -------: | --------------------------------------- | ---------------------------------------------------------- | ----------------- | ----------------------- |
+|        0 | LCB Sinner                              | Standard                                                   | Gloom             | Rupture                 |
+|       00 | Liu Assoc. South Section 6              | Standard                                                   | Wrath             | Burn                    |
+|      000 | G Corp. Manager Corporal                | Season 1: Orientation                                      | Glut.             | Rupture                 |
+|       00 | R.B. Sous-chef                          | Season 1: Orientation [Hell’s Chicken]                     | Lust              | Bleed                   |
+|       00 | Rosespanner Workshop Fixer              | Season 2: Reminiscence                                     | Glut.             | Charge, Tremor, Rupture |
+|      000 | Zwei Assoc. South Section 4             | Standard                                                   | Sloth             | —                       |
+|      000 | Twinhook Pirates First Mate             | Season 3: Bon Voyage                                       | Lust              | Poise, Bleed            |
+|       00 | Kurokumo Clan Captain                   | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones] | Lust              | Bleed                   |
+|      000 | Edgar Family Heir                       | Season 4: Clear All Cathy                                  | Gloom             | Sinking                 |
+|      000 | The Priest of La Manchaland             | Season 5: Oblivion                                         | Gloom             | Bleed, Rupture          |
+|      000 | Firefist Office Survivor                | Season 5: Oblivion                                         | Lust              | Burn                    |
+|      000 | Heishou Pack - Si Branch                | Season 6: Zàng Huā Yín                                     | Pride             | Rupture, Poise          |
+|      000 | Night Awls Capitano                     | Walpurgisnacht - VII                                       | Sloth             | Tremor, Bleed           |
+|      000 | Lobotomy E.G.O::Lamp                    | Season 7: Kumo no ito · oti on akA                         | Gloom             | Sinking, Burn           |
+|      000 | LCE E.G.O:: AEDD                        | Season 7: Kumo no ito · oti on akA [LCB Regular Check-Up]  | Envy              | Charge, Rupture         |
+|      000 | Dawn Office Rep                         | Walpurgisnacht - IX                                        | Wrath             | Burn, Tremor            |
+|      000 | Haute Couture:: Le Rouge B2F Skein Nest | Season 8: Punctum                                          | Glut.             | Bleed, Charge           |
 
 ## Profile
 
 ### 0 LCB Sinner — Gregor
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -62,7 +60,6 @@ Standard
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -152,7 +149,7 @@ At the start of the combat phase, the ally with the least HP heals 5 HP.
 - **Defeat Wail:** Sorry ‘bout that. Couldn’t really keep my head in the game. Just one of those days, I guess.
 
 ### 00 Liu Assoc. South Section 6 — Gregor
-Standard
+Standard · Fixer, Liu Association
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -164,7 +161,6 @@ Standard
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Tagi                      | Fixer, Liu Association                                    |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -272,7 +268,7 @@ The 3rd and subsequent Coins of a skill inflict 1 Burn on hit.
 - **Defeat Wail:** Ignition’s not working well today…
 
 ### 000 G Corp. Manager Corporal — Gregor
-Season 1: Orientation
+Season 1: Orientation · G Corp.
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -284,7 +280,6 @@ Season 1: Orientation
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | G Corp.                                                   |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -385,19 +380,18 @@ The ally with the least HP heals 5 HP after winning a clash.
 - **Defeat Wail:** This… is what a war is. I was wholly unqualified.
 
 ### 00 R.B. Sous-chef — Gregor
-Season 1: Orientation [Hell's Chicken]
+Season 1: Orientation [Hell’s Chicken] · Syndicate, The Backstreets, R.B.
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | Season 1: Orientation [Hell's Chicken]                    |
+| Sezon                     | Season 1: Orientation [Hell’s Chicken]                    |
 | HP                        | 76 (+2,7 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Tagi                      | Syndicate, The Backstreets, R.B.                          |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230420                                                  |
 
@@ -497,7 +491,7 @@ Boost the healing of R.B. Chef de Cuisine Ryōshū’s Passive ‘Rustle Up’ b
 - **Defeat Wail:** Ugh… Bet it was bad meat anyway.
 
 ### 00 Rosespanner Workshop Fixer — Gregor
-Season 2: Reminiscence
+Season 2: Reminiscence · Fixer, Rosespanner Workshop
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -509,7 +503,6 @@ Season 2: Reminiscence
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | Fixer, Rosespanner Workshop                               |
 | Słowa kluczowe            | Charge, Tremor, Rupture                                   |
 | Data aktualizacji         | 20230608                                                  |
 
@@ -615,7 +608,7 @@ Inflict +1 Rupture to targets that have [Tremor]
 - **Defeat Wail:** Ah, shoot... My arm keeps refusing to work with the grease... It was a little squeaky.
 
 ### 000 Zwei Assoc. South Section 4 — Gregor
-Standard
+Standard · Fixer, Zwei Association
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -627,7 +620,6 @@ Standard
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Sloth                                                     |
-| Tagi                      | Fixer, Zwei Association                                   |
 | Słowa kluczowe            | —                                                         |
 | Data aktualizacji         | 20230810                                                  |
 
@@ -743,7 +735,7 @@ If 1 ally with the highest Max HP is targeted by 2 or more attacks, gain 3 Defen
 - **Defeat Wail:** Tsk... Mission failed, damn... Looks like I'll be forced to quit smoking for a while.
 
 ### 000 Twinhook Pirates First Mate — Gregor
-Season 3: Bon Voyage
+Season 3: Bon Voyage · Syndicate, Twinhook Pirates
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -755,7 +747,6 @@ Season 3: Bon Voyage
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Tagi                      | Syndicate, Twinhook Pirates                               |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20231116                                                  |
 
@@ -887,7 +878,7 @@ If 1 ally that has the most Poise defeats an enemy, gain 1 Pierce DMG Up next tu
 - **Defeat Wail:** Haah... I got your faces and names... Once the Big Sister gets here, you're finished. All of you.
 
 ### 00 Kurokumo Clan Captain — Gregor
-Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
+Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones] · Syndicate, Kurokumo Clan
 
 | Parametr                  | Wartość bazowa                                             |
 | ------------------------- | ---------------------------------------------------------- |
@@ -899,7 +890,6 @@ Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal)  |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                            |
 | Grzech wyróżniony         | Lust                                                       |
-| Tagi                      | Syndicate, Kurokumo Clan                                   |
 | Słowa kluczowe            | Bleed                                                      |
 | Data aktualizacji         | 20240222                                                   |
 
@@ -1021,7 +1011,7 @@ When 1 ally with the slowest Speed hits an enemy that has 7+ [Bleed], inflict 1 
 - **Defeat Wail:** ... No dinner for anyone tonight. Go back to the office and remain on standby because I'm going to teach you all a lesson. Prepare to see some shit, you useless bastards...!
 
 ### 000 Edgar Family Heir — Gregor
-Season 4: Clear All Cathy
+Season 4: Clear All Cathy · Edgar Family
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1033,7 +1023,6 @@ Season 4: Clear All Cathy
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Tagi                      | Edgar Family                                              |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240404                                                  |
 
@@ -1162,7 +1151,7 @@ Combat Start: 1 ally with the least SP loses 5 SP, then gains 1 [Gloom DMG Up]
 - **Defeat Wail:** It was simply not the time.
 
 ### 000 The Priest of La Manchaland — Gregor
-Season 5: Oblivion
+Season 5: Oblivion · Bloodfiend, Third Kindred, La Manchaland
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1174,7 +1163,6 @@ Season 5: Oblivion
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 80%                                                       |
 | Grzech wyróżniony         | Gloom                                                     |
-| Tagi                      | Bloodfiend, Third Kindred, La Manchaland                  |
 | Słowa kluczowe            | Bleed, Rupture                                            |
 | Data aktualizacji         | 20241031                                                  |
 
@@ -1365,7 +1353,7 @@ In this Encounter, when this unit takes damage that brings their HP down to 0, n
 - **Defeat Wail:** Not only did I defy my Father... I sought blood... This failure is the humiliation I deserve.
 
 ### 000 Firefist Office Survivor — Gregor
-Season 5: Oblivion
+Season 5: Oblivion · Fixer, Firefist Office
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1377,7 +1365,6 @@ Season 5: Oblivion
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 0%                                                  |
 | Grzech wyróżniony         | Lust                                                      |
-| Tagi                      | Fixer, Firefist Office                                    |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20250306                                                  |
 
@@ -1531,7 +1518,7 @@ At 1+ [District 12 Fuel] or [Overheated Fuel], if this unit Staggers or defeats 
 - **Defeat Wail:** ... I'll leave nothing but ashes next time. I won't leave even a drop of blood for you to lap on.
 
 ### 000 Heishou Pack - Si Branch — Gregor
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · Heishou Pack, Heishou Pack - Si Branch, H Corp.
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1543,7 +1530,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Tagi                      | Heishou Pack, Heishou Pack - Si Branch, H Corp.           |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20250515                                                  |
 
@@ -1689,7 +1675,7 @@ If this unit is killed in this Encounter: every turn, at Combat Start, apply 2 [
 - **Defeat Wail:** Gonna have to keep things low-key for a while. Failing such an easy mission... guess I'll be sticking with this lord for a bit, huh?
 
 ### 000 Night Awls Capitano — Gregor
-Walpurgisnacht - VII
+Walpurgisnacht - VII · Syndicate, Night Awls
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1701,7 +1687,6 @@ Walpurgisnacht - VII
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Tagi                      | Syndicate, Night Awls                                     |
 | Słowa kluczowe            | Tremor, Bleed                                             |
 | Data aktualizacji         | 20251106                                                  |
 
@@ -1928,7 +1913,7 @@ After ally Attack using Base Attack Skills, if the enemy(Core) has 20%- HP, use 
 - **Defeat Wail:** The Library, the Backstreets... It was pointless to think about escape routes. *shaky breath* Trying to outrun the Purge... couldn't cheat death... in the end.
 
 ### 000 Lobotomy E.G.O::Lamp — Gregor
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · E.G.O Gear, Limbus Company, LCE
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1940,7 +1925,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 40%                                                       |
 | Grzech wyróżniony         | Gloom                                                     |
-| Tagi                      | E.G.O Gear, Limbus Company, LCE                           |
 | Słowa kluczowe            | Sinking, Burn                                             |
 | Data aktualizacji         | 20260205                                                  |
 
@@ -2179,21 +2163,20 @@ Turn End: Apply the following to the ally with the earliest Deployment order amo
 - **Defeat Wail:** Hah... I see. There never was any beast... in this forest...
 
 ### 000 LCE E.G.O:: AEDD — Gregor
-Season 7: Kumo no ito · oti on akA [LCB Regular Check-Up BokGak]
+Season 7: Kumo no ito · oti on akA [LCB Regular Check-Up] · E.G.O Gear, Limbus Company, LCE
 
-| Parametr                  | Wartość bazowa                                                   |
-| ------------------------- | ---------------------------------------------------------------- |
-| Rzadkość                  | 000                                                              |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [LCB Regular Check-Up BokGak] |
-| HP                        | 86 (+3,14 za poziom)                                             |
-| Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                            |
-| Poziom obrony             | poziom +3                                                        |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)        |
-| Progi Przełamania (HP)    | 60% / 30%                                                        |
-| Grzech wyróżniony         | Envy                                                             |
-| Tagi                      | E.G.O Gear, Limbus Company, LCE                                  |
-| Słowa kluczowe            | Charge, Rupture                                                  |
-| Data aktualizacji         | 20260319                                                         |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [LCB Regular Check-Up] |
+| HP                        | 86 (+3,14 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
+| Grzech wyróżniony         | Envy                                                      |
+| Słowa kluczowe            | Charge, Rupture                                           |
+| Data aktualizacji         | 20260319                                                  |
 
 #### Umiejętność 1 (×3): Electric Release
 
@@ -2470,7 +2453,7 @@ Turn End: 3 allies with the earliest Deployment order each heal HP equal to (the
 - **Defeat Wail:** Wrath is but a hideous emotion, nothing more. Still... emotional fluctuations may inevitably occur in such recreations of the past. *puff*
 
 ### 000 Dawn Office Rep — Gregor
-Walpurgisnacht - IX
+Walpurgisnacht - IX · Fixer, Dawn Office
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -2482,7 +2465,6 @@ Walpurgisnacht - IX
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 55%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Tagi                      | Fixer, Dawn Office                                        |
 | Słowa kluczowe            | Burn, Tremor                                              |
 | Data aktualizacji         | 20260709                                                  |
 
@@ -2820,7 +2802,7 @@ The ally who has the highest current HP inflicts 2 [Tremor] On Hit against enemi
 - **Defeat Wail:** I always knew... it would end this way. I've no attachment to life, but... I'm simply worried about the kid's future...
 
 ### 000 Haute Couture:: Le Rouge B2F Skein Nest — Gregor
-Season 8: Punctum
+Season 8: Punctum · Le Rouge, Sisyphe
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -2832,7 +2814,6 @@ Season 8: Punctum
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 50% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | Le Rouge, Sisyphe                                         |
 | Słowa kluczowe            | Bleed, Charge                                             |
 | Data aktualizacji         | 20261126                                                  |
 

@@ -2373,7 +2373,7 @@
     "dataList[id=1011403].levelList[level=3].name": {
       "pl": "Szarża awangardy",
       "kr_sha256": "44e5ebef88cb8d32c0d3e285015fb564a944001a0c39d69e51fae0c721d8c02e",
-      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f"
+      "en_sha256": "70df53c308cd22cea52b9ed189c08c4c7943472db77fc5984f3dedc5bc142a6f"
     },
     "dataList[id=1011403].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Burst] 2",
@@ -2418,7 +2418,7 @@
     "dataList[id=1011403].levelList[level=4].name": {
       "pl": "Szarża awangardy",
       "kr_sha256": "44e5ebef88cb8d32c0d3e285015fb564a944001a0c39d69e51fae0c721d8c02e",
-      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f"
+      "en_sha256": "70df53c308cd22cea52b9ed189c08c4c7943472db77fc5984f3dedc5bc142a6f"
     },
     "dataList[id=1011404].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -3411,9 +3411,9 @@
       "en_sha256": "92f32385b3888231078c2de0402c0ecb2af3b531430d48506f923c6a8d619b1e"
     },
     "dataList[id=1011703].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
-      "pl": "Ta moneta trafia wszystkie cele ataku",
-      "kr_sha256": "efbf5e1f2aaf196179ee48000bf484277422ab57099442b33a12026fa570e39c",
-      "en_sha256": "96bcb27dee093bf48a0fef68dcee42bb38542fee0cd7c3d15a6b90b7df4bcffc"
+      "pl": "Ta moneta atakuje wszystkie cele ataku",
+      "kr_sha256": "5167c3c2d3d22d0958d8c85fdd801b49c3f8c15bb5bddcdc7fc6b9d5734f7b86",
+      "en_sha256": "a969b48b1ad9115d2b5ca6f57744db21b1cd22463cddd34717db21f993237030"
     },
     "dataList[id=1011703].levelList[level=3].coinlist[#2].coindescs[#2].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +1)",
@@ -3451,9 +3451,9 @@
       "en_sha256": "92f32385b3888231078c2de0402c0ecb2af3b531430d48506f923c6a8d619b1e"
     },
     "dataList[id=1011703].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "Ta moneta trafia wszystkie cele ataku",
-      "kr_sha256": "efbf5e1f2aaf196179ee48000bf484277422ab57099442b33a12026fa570e39c",
-      "en_sha256": "96bcb27dee093bf48a0fef68dcee42bb38542fee0cd7c3d15a6b90b7df4bcffc"
+      "pl": "Ta moneta atakuje wszystkie cele ataku",
+      "kr_sha256": "5167c3c2d3d22d0958d8c85fdd801b49c3f8c15bb5bddcdc7fc6b9d5734f7b86",
+      "en_sha256": "a969b48b1ad9115d2b5ca6f57744db21b1cd22463cddd34717db21f993237030"
     },
     "dataList[id=1011703].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +<style=\"highlight\">2</style>)",

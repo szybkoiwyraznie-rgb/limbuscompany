@@ -7,8 +7,8 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -24,36 +24,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                    | Sezon                                       | Grzech wyróżniony | Tagi                                  | Słowa kluczowe  |
-| -------: | ------------------------------------------- | ------------------------------------------- | ----------------- | ------------------------------------- | --------------- |
-|        0 | LCB Sinner                                  | Standard                                    | Gloom             | Limbus Company, LCB                   | Sinking         |
-|       00 | Seven Assoc. South Section 6                | Standard                                    | Gloom             | Fixer, Seven Association              | Rupture         |
-|      000 | Blade Lineage Salsu                         | Standard                                    | Pride             | Syndicate, Blade Lineage              | Poise           |
-|      000 | Effloresced E.G.O::Spicebush                | Season 2: Reminiscence                      | Sloth             | Technology Liberation Alliance        | Tremor, Sinking |
-|       00 | Molar Office Fixer                          | Season 2: Reminiscence [Special Attendance  | Sloth             | Fixer, Molar Office                   | Tremor          |
-|          |                                             |   Check Event]                              |                   |                                       |                 |
-|      000 | W Corp. L3 Cleanup Agent                    | Standard                                    | Envy              | W Corp.                               | Charge, Rupture |
-|       00 | The Pequod First Mate                       | Season 3: Bon Voyage                        | Pride             | The Pequod                            | Bleed, Poise    |
-|       00 | Dieci Assoc. South Section 4                | Standard                                    | Glut.             | Fixer, Dieci Association              | Sinking         |
-|      000 | The Ring Pointillist Student                | Standard                                    | Lust              | The Fingers, Student, School of       | Bleed           |
-|          |                                             |                                             |                   |   Pointillism, The Ring               |                 |
-|      000 | Lobotomy E.G.O:: Solemn Lament              | Walpurgisnacht - IV                         | Gloom             | Lobotomy Corp. Headquarters, E.G.O    | Sinking         |
-|          |                                             |                                             |                   |   Gear, L Corp.                       |                 |
-|       00 | LCE E.G.O:: Lantern                         | Season 5: Oblivion [LCB Regular Check-Up]   | Glut.             | E.G.O Gear, Limbus Company, LCE       | Rupture         |
-|      000 | Liu Assoc. South Section 3                  | Standard                                    | Sloth             | Fixer, Liu Association                | Burn            |
-|      000 | N Corp. E.G.O:: Fell Bullet                 | Season 6: Zàng Huā Yín                      | Wrath             | E.G.O Gear, N Corp.                   | Bleed, Poise    |
-|      000 | Heishou Pack - Wu Branch Adept              | Season 6: Zàng Huā Yín [Spring Cultivation] | Sloth             | Heishou Pack, Heishou Pack Adept, Jia | Rupture, Tremor |
-|          |                                             |                                             |                   |   Family, Heishou Pack - Wu Branch, H |                 |
-|          |                                             |                                             |                   |   Corp.                               |                 |
-|      000 | The House of Spiders: The Index Nursefather | Season 7: Kumo no ito · oti on akA          | Glut.             | The Fingers, The Oracle's Proxy, The  | Sinking, Poise  |
-|          |                                             |                                             |                   |   Index, The House of Spiders         |                 |
-|      000 | LCE E.G.O:: Dimension Shredder              | Season 7: Kumo no ito · oti on akA          | Pride             | E.G.O Gear, Limbus Company, LCE       | Charge, Rupture |
-|      000 | Haute Couture:: Le Noir B3F Drying Room     | Season 8: Punctum                           | Glut.             | Le Noir, Sisyphe                      | Charge, Tremor  |
+| Rzadkość | Identity                                    | Sezon                                                   | Grzech wyróżniony | Słowa kluczowe  |
+| -------: | ------------------------------------------- | ------------------------------------------------------- | ----------------- | --------------- |
+|        0 | LCB Sinner                                  | Standard                                                | Gloom             | Sinking         |
+|       00 | Seven Assoc. South Section 6                | Standard                                                | Gloom             | Rupture         |
+|      000 | Blade Lineage Salsu                         | Standard                                                | Pride             | Poise           |
+|      000 | Effloresced E.G.O::Spicebush                | Season 2: Reminiscence                                  | Sloth             | Tremor, Sinking |
+|       00 | Molar Office Fixer                          | Season 2: Reminiscence [Special Attendance Check Event] | Sloth             | Tremor          |
+|      000 | W Corp. L3 Cleanup Agent                    | Standard                                                | Envy              | Charge, Rupture |
+|       00 | The Pequod First Mate                       | Season 3: Bon Voyage                                    | Pride             | Bleed, Poise    |
+|       00 | Dieci Assoc. South Section 4                | Standard                                                | Glut.             | Sinking         |
+|      000 | The Ring Pointillist Student                | Standard                                                | Lust              | Bleed           |
+|      000 | Lobotomy E.G.O:: Solemn Lament              | Walpurgisnacht - IV                                     | Gloom             | Sinking         |
+|       00 | LCE E.G.O:: Lantern                         | Season 5: Oblivion [LCB Regular Check-Up]               | Glut.             | Rupture         |
+|      000 | Liu Assoc. South Section 3                  | Standard                                                | Sloth             | Burn            |
+|      000 | N Corp. E.G.O:: Fell Bullet                 | Season 6: Zàng Huā Yín                                  | Wrath             | Bleed, Poise    |
+|      000 | Heishou Pack - Wu Branch Adept              | Season 6: Zàng Huā Yín [Spring Cultivation]             | Sloth             | Rupture, Tremor |
+|      000 | The House of Spiders: The Index Nursefather | Season 7: Kumo no ito · oti on akA                      | Glut.             | Sinking, Poise  |
+|      000 | LCE E.G.O:: Dimension Shredder              | Season 7: Kumo no ito · oti on akA                      | Pride             | Charge, Rupture |
+|      000 | Haute Couture:: Le Noir B3F Drying Room     | Season 8: Punctum                                       | Glut.             | Charge, Tremor  |
 
 ## Profile
 
 ### 0 LCB Sinner — Yi Sang
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -65,7 +59,6 @@ Standard
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -153,7 +146,7 @@ Turn End: If 1 ally that has the lowest SP lost SP this turn, heal 10 SP for the
 - **Defeat Wail:** Thus, in a haze, it pales…
 
 ### 00 Seven Assoc. South Section 6 — Yi Sang
-Standard
+Standard · Fixer, Seven Association
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -165,7 +158,6 @@ Standard
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Tagi                      | Fixer, Seven Association                                  |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -261,7 +253,7 @@ In a Clash, the opponent has Clash Power -2
 - **Defeat Wail:** We ought to explore other modes…
 
 ### 000 Blade Lineage Salsu — Yi Sang
-Standard
+Standard · Syndicate, Blade Lineage
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -273,7 +265,6 @@ Standard
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Tagi                      | Syndicate, Blade Lineage                                  |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -376,7 +367,7 @@ Coin Power +1 for every 5 [Poise] Count (max 3)
 - **Defeat Wail:** My sword has cut its fair share. Nothing stops me from accepting this result.
 
 ### 000 Effloresced E.G.O::Spicebush — Yi Sang
-Season 2: Reminiscence
+Season 2: Reminiscence · Technology Liberation Alliance
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -388,7 +379,6 @@ Season 2: Reminiscence
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Tagi                      | Technology Liberation Alliance                            |
 | Słowa kluczowe            | Tremor, Sinking                                           |
 | Data aktualizacji         | 20230615                                                  |
 
@@ -503,7 +493,7 @@ When attacking 2 or more targets at once, deal +30% damage
 - **Defeat Wail:** We were simply in fortune's favor until now... It was only the land we tilled that was fertile...
 
 ### 00 Molar Office Fixer — Yi Sang
-Season 2: Reminiscence [Special Attendance Check Event]
+Season 2: Reminiscence [Special Attendance Check Event] · Fixer, Molar Office
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -515,7 +505,6 @@ Season 2: Reminiscence [Special Attendance Check Event]
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Tagi                      | Fixer, Molar Office                                       |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230920                                                  |
 
@@ -630,7 +619,7 @@ Upon triggering [Tremor Burst] on an enemy, inflict 1 [Defense Level Down] for e
 - **Defeat Wail:** I've made far too many mistakes... I apologize. I was of no help to you.
 
 ### 000 W Corp. L3 Cleanup Agent — Yi Sang
-Standard
+Standard · W Corp.
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -642,7 +631,6 @@ Standard
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Tagi                      | W Corp.                                                   |
 | Słowa kluczowe            | Charge, Rupture                                           |
 | Data aktualizacji         | 20231109                                                  |
 
@@ -771,7 +759,7 @@ Moneta 3: [On Kill] Gain 5 [Charge Barrier]
 - **Defeat Wail:** ... Please, take heed. I no longer believe that I am appropriate for this line of work. Revisit your assessment of my aptitude, if you will...
 
 ### 00 The Pequod First Mate — Yi Sang
-Season 3: Bon Voyage
+Season 3: Bon Voyage · The Pequod
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -783,7 +771,6 @@ Season 3: Bon Voyage
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Tagi                      | The Pequod                                                |
 | Słowa kluczowe            | Bleed, Poise                                              |
 | Data aktualizacji         | 20231207                                                  |
 
@@ -893,7 +880,7 @@ On Crit, 1 ally that has the highest [Poise] inflicts +2 more [Bleed] Potency us
 - **Defeat Wail:** ... Our vessel is far too damaged to continue... Let us anchor and repair. ... Then we shall set sail to the Lake once again.
 
 ### 00 Dieci Assoc. South Section 4 — Yi Sang
-Standard
+Standard · Fixer, Dieci Association
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -905,7 +892,6 @@ Standard
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | Fixer, Dieci Association                                  |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240125                                                  |
 
@@ -1037,7 +1023,7 @@ When 1 ally with the fastest Speed Discards a Skill, gain (5 x Discarded Skill r
 - **Defeat Wail:** You must be disappointed. It appears that my studies were not enough... I must delve deeper in my erudition.
 
 ### 000 The Ring Pointillist Student — Yi Sang
-Standard
+Standard · The Fingers, Student, School of Pointillism, The Ring
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1049,7 +1035,6 @@ Standard
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Tagi                      | The Fingers, Student, School of Pointillism, The Ring     |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20240516                                                  |
 
@@ -1205,7 +1190,7 @@ If the target has [Bleed], heal 3 additional SP
 - **Defeat Wail:** How dreadful... The ingredients lay broken, and not an ounce of inspiration remains. I have not felt such shame in a long time.
 
 ### 000 Lobotomy E.G.O:: Solemn Lament — Yi Sang
-Walpurgisnacht - IV
+Walpurgisnacht - IV · Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1217,7 +1202,6 @@ Walpurgisnacht - IV
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 60% / 30% / 15%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Tagi                      | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.          |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240905                                                  |
 
@@ -1447,7 +1431,7 @@ When an ally hits with a Skill, consume 2 [Sinking] on the target to inflict the
 - **Defeat Wail:** At the heart of a broken mirror, I see the fading butterfly. A wandering butterfly I cannot bloom, yet the duty of lamentation is mine; thus, it is also mine, this melancholy.
 
 ### 00 LCE E.G.O:: Lantern — Yi Sang
-Season 5: Oblivion [LCB Regular Check-Up]
+Season 5: Oblivion [LCB Regular Check-Up] · E.G.O Gear, Limbus Company, LCE
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1459,7 +1443,6 @@ Season 5: Oblivion [LCB Regular Check-Up]
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | E.G.O Gear, Limbus Company, LCE                           |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20250123                                                  |
 
@@ -1614,7 +1597,7 @@ When 1 ally that has the lowest current HP is killed, gain 2 E.G.O resources for
 - **Defeat Wail:** Worry not. To researchers, failure is like a shadow—one may not exist without it. Thus, all manner of failures are acceptable as long as they are used as building blocks to forge a path to a singular success.
 
 ### 000 Liu Assoc. South Section 3 — Yi Sang
-Standard
+Standard · Fixer, Liu Association
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1626,7 +1609,6 @@ Standard
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Tagi                      | Fixer, Liu Association                                    |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20250220                                                  |
 
@@ -1779,7 +1761,7 @@ For 2 allies that have the lowest SP: If they lost SP this turn, heal 5 SP at Tu
 - **Defeat Wail:** Ah... an overreliance on text over practice, is it? I must expand my trainings. Should such failures continue, I shan't be selected for dispatches to different regions, let alone claim promotion to Section 2...
 
 ### 000 N Corp. E.G.O:: Fell Bullet — Yi Sang
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · E.G.O Gear, N Corp.
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1791,7 +1773,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 30% / 15%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Tagi                      | E.G.O Gear, N Corp.                                       |
 | Słowa kluczowe            | Bleed, Poise                                              |
 | Data aktualizacji         | 20250703                                                  |
 
@@ -1996,21 +1977,20 @@ When the ally with the slowest Speed attacked an ally, Attack End: Gain 1 [Damag
 - **Defeat Wail:** Tsk... we must make ourselves scarce with haste. Those who would assist in our extraction have arrived; now, with me!
 
 ### 000 Heishou Pack - Wu Branch Adept — Yi Sang
-Season 6: Zàng Huā Yín [Spring Cultivation]
+Season 6: Zàng Huā Yín [Spring Cultivation] · Heishou Pack, Heishou Pack Adept, Jia Family, Heishou Pack - Wu Branch, H Corp.
 
-| Parametr                  | Wartość bazowa                                                                  |
-| ------------------------- | ------------------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                             |
-| Sezon                     | Season 6: Zàng Huā Yín [Spring Cultivation]                                     |
-| HP                        | 66 (+3,41 za poziom)                                                            |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                           |
-| Poziom obrony             | poziom +5                                                                       |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal)                       |
-| Progi Przełamania (HP)    | 60% / 30%                                                                       |
-| Grzech wyróżniony         | Sloth                                                                           |
-| Tagi                      | Heishou Pack, Heishou Pack Adept, Jia Family, Heishou Pack - Wu Branch, H Corp. |
-| Słowa kluczowe            | Rupture, Tremor                                                                 |
-| Data aktualizacji         | 20250828                                                                        |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 6: Zàng Huā Yín [Spring Cultivation]               |
+| HP                        | 66 (+3,41 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
+| Grzech wyróżniony         | Sloth                                                     |
+| Słowa kluczowe            | Rupture, Tremor                                           |
+| Data aktualizacji         | 20250828                                                  |
 
 #### Umiejętność 1 (×3): Cut Down and Trample
 
@@ -2069,7 +2049,7 @@ Moneta 2: [On Hit] Trigger [Tremor Burst]; then, reduce target's [Tremor] Count 
 Moneta 2: [On Hit] If target doesn't have Deathrite, inflict 1 [Concussion]  
 Moneta 2: [On Hit] If target has Deathrite, inflict 3 [Rupture]
 
-#### Umiejętność 3 (×1): Cavalry's Vanguard Charge
+#### Umiejętność 3 (×1): Cavalry's Vanguard Charge [先鋒走破]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2281,21 +2261,20 @@ Apply the following effect to 1 ally that has the highest max HP
 - **Defeat Wail:** ... The efforts have failed to bear fruit. It will take far too many years to reach the young Miss's ideal. I shall hold until His Majesty makes the next move. There lies too much fear in my heart to gallop on alone.
 
 ### 000 The House of Spiders: The Index Nursefather — Yi Sang
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · The Fingers, The Oracle's Proxy, The Index, The House of Spiders
 
-| Parametr                  | Wartość bazowa                                                   |
-| ------------------------- | ---------------------------------------------------------------- |
-| Rzadkość                  | 000                                                              |
-| Sezon                     | Season 7: Kumo no ito · oti on akA                               |
-| HP                        | 66 (+3,03 za poziom)                                             |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                            |
-| Poziom obrony             | poziom +2                                                        |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal)        |
-| Progi Przełamania (HP)    | 65%                                                              |
-| Grzech wyróżniony         | Glut.                                                            |
-| Tagi                      | The Fingers, The Oracle's Proxy, The Index, The House of Spiders |
-| Słowa kluczowe            | Sinking, Poise                                                   |
-| Data aktualizacji         | 20260219                                                         |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                        |
+| HP                        | 66 (+3,03 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65%                                                       |
+| Grzech wyróżniony         | Glut.                                                     |
+| Słowa kluczowe            | Sinking, Poise                                            |
+| Data aktualizacji         | 20260219                                                  |
 
 #### Umiejętność 1 (×3): "Enwrap 330 Times in Long Swaths of Frozen Blood"
 
@@ -2695,7 +2674,7 @@ Deal +5% damage with Slash, Pierce, and Blunt Base Attack Skills that are used f
 - **Defeat Wail:** There come moments wherein I find myself longing to be tagged unfrozen; alas, my darling daughter appears to have mislaid the memory to do so. **beep** Hah... how draining this is. Yet I persist, for the device is yet to quiet, and respite from the engenderment of this spiraling motion is a luxury well without my reach.
 
 ### 000 LCE E.G.O:: Dimension Shredder — Yi Sang
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · E.G.O Gear, Limbus Company, LCE
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -2707,7 +2686,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Tagi                      | E.G.O Gear, Limbus Company, LCE                           |
 | Słowa kluczowe            | Charge, Rupture                                           |
 | Data aktualizacji         | 20260805                                                  |
 
@@ -2909,7 +2887,7 @@ When 1 ally with the fastest Speed uses a Skill that gains or consumes [Charge] 
 - **Defeat Wail:** As a matter of fact, the alley is a dead end.
 
 ### 000 Haute Couture:: Le Noir B3F Drying Room — Yi Sang
-Season 8: Punctum
+Season 8: Punctum · Le Noir, Sisyphe
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -2921,7 +2899,6 @@ Season 8: Punctum
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | Le Noir, Sisyphe                                          |
 | Słowa kluczowe            | Charge, Tremor                                            |
 | Data aktualizacji         | 20261126                                                  |
 
@@ -2998,7 +2975,7 @@ Moneta 3: [On Hit] Trigger [Tremor Burst]; then, reduce target's [Tremor] Count 
 Moneta 1: [On Hit] Gain +4 [Preservation] Count  
 Moneta 2: [On Hit] Inflict 4 [Tremor]  
 Moneta 3: Spend 6 [Ammo - Prisoner]  
-Moneta 3: This Coin hits all targets of the attack  
+Moneta 3: This Coin attacks all targets of the attack  
 Moneta 3: [On Hit] Inflict +1 [Tremor] Count  
 Moneta 3: [On Hit] Trigger [Tremor Burst]; then, reduce target's [Tremor] Count by 1
 
@@ -3011,7 +2988,7 @@ Moneta 3: [On Hit] Trigger [Tremor Burst]; then, reduce target's [Tremor] Count 
 Moneta 1: [On Hit] Gain +4 [Preservation] Count  
 Moneta 2: [On Hit] Inflict 4 [Tremor]  
 Moneta 3: Spend 6 [Ammo - Prisoner]  
-Moneta 3: This Coin hits all targets of the attack  
+Moneta 3: This Coin attacks all targets of the attack  
 Moneta 3: [On Hit] Inflict +2 [Tremor] Count  
 Moneta 3: [On Hit] Trigger [Tremor Burst]; then, reduce target's [Tremor] Count by 1
 

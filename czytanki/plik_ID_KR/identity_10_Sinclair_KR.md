@@ -7,8 +7,8 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -24,30 +24,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                    | Sezon                                       | Grzech wyróżniony | Tagi                     | Słowa kluczowe |
-| -------: | --------------------------- | ------------------------------------------- | ----------------- | ------------------------ | -------------- |
-|        0 | LCB 수감자                  | Standard                                    | 오만              | 림버스 컴퍼니, LCB       | 파열           |
-|      000 | 검계 살수                   | Standard                                    | 탐식              | 조직, 검계               | 호흡, 출혈     |
-|       00 | 남부 츠바이 협회 6과        | Standard                                    | 우울              | 해결사, 츠바이 협회      | 진동           |
-|       00 | 마리아치 보스               | Season 1: Orientation                       | 나태              | 조직, 뒷골목, 마리아치   | 호흡, 침잠     |
-|      000 | 쥐어들 자                   | Season 1: Orientation                       | 분노              | N사, N사 광신도          | 출혈, 화상     |
-|       00 | 로보토미 E.G.O:: 홍적       | Season 2: Reminiscence                      | 색욕              | E.G.O 장비, 기술해방연합 | 파열           |
-|       00 | 어금니 보트 센터 해결사     | Season 2: Reminiscence [S.E.A]              | 우울              | 해결사, 어금니 사무소    | 진동           |
-|      000 | 남부 섕크 협회 4과 부장     | Standard                                    | 탐식              | 해결사, 섕크 협회        | 호흡           |
-|      000 | 새벽 사무소 해결사          | Walpurgisnacht - III                        | 우울              | 해결사, 새벽 사무소      | 화상           |
-|       00 | 서부 츠바이 협회 3과        | Season 5: Oblivion                          | 색욕              | 해결사, 츠바이 협회      | 진동           |
-|      000 | 북부 제뱌찌 협회 3과        | Standard                                    | 탐식              | 해결사, 제뱌찌 협회      | 파열           |
-|      000 | 중지 작은 아우              | Standard                                    | 탐식              | 손가락, 중지             | 출혈           |
-|      000 | 동부 엄지 솔다토II          | Season 6: Zàng Huā Yín                      | 분노              | 손가락, 솔다토 II, 엄지  | 화상, 진동     |
-|      000 | 흑수 - 유                   | Season 6: Zàng Huā Yín [Spring Cultivation] | 색욕              | 흑수, 흑수 - 유, H사     | 파열, 화상     |
-|      000 | 거미집 소지 제자            | Season 7: Kumo no ito · oti on akA          | 우울              | 거미집                   | 호흡, 출혈     |
-|      000 | 오트쿠튀르:: 르루주 붉은 신 | Season 8: Punctum                           | 탐식              | 르루주, 시지프           | 충전, 출혈     |
-|      000 | 쐐기 사무소 해결사          | Walpurgisnacht - X                          | 탐식              | 해결사, 쐐기 사무소      | 호흡, 진동     |
+| Rzadkość | Identity                    | Sezon                              | Grzech wyróżniony | Słowa kluczowe |
+| -------: | --------------------------- | ---------------------------------- | ----------------- | -------------- |
+|        0 | LCB 수감자                  | Standard                           | 오만              | 파열           |
+|      000 | 검계 살수                   | Standard                           | 탐식              | 호흡, 출혈     |
+|       00 | 남부 츠바이 협회 6과        | Standard                           | 우울              | 진동           |
+|       00 | 마리아치 보스               | Season 1: Orientation              | 나태              | 호흡, 침잠     |
+|      000 | 쥐어들 자                   | Season 1: Orientation              | 분노              | 출혈, 화상     |
+|       00 | 로보토미 E.G.O:: 홍적       | Season 2: Reminiscence             | 색욕              | 파열           |
+|       00 | 어금니 보트 센터 해결사     | Season 2: Reminiscence [우.미.다]  | 우울              | 진동           |
+|      000 | 남부 섕크 협회 4과 부장     | Standard                           | 탐식              | 호흡           |
+|      000 | 새벽 사무소 해결사          | Walpurgisnacht - III               | 우울              | 화상           |
+|       00 | 서부 츠바이 협회 3과        | Season 5: Oblivion                 | 색욕              | 진동           |
+|      000 | 북부 제뱌찌 협회 3과        | Standard                           | 탐식              | 파열           |
+|      000 | 중지 작은 아우              | Standard                           | 탐식              | 출혈           |
+|      000 | 동부 엄지 솔다토II          | Season 6: Zàng Huā Yín             | 분노              | 화상, 진동     |
+|      000 | 흑수 - 유                   | Season 6: Zàng Huā Yín [절차탁춘]  | 색욕              | 파열, 화상     |
+|      000 | 거미집 소지 제자            | Season 7: Kumo no ito · oti on akA | 우울              | 호흡, 출혈     |
+|      000 | 오트쿠튀르:: 르루주 붉은 신 | Season 8: Punctum                  | 탐식              | 충전, 출혈     |
+|      000 | 쐐기 사무소 해결사          | Walpurgisnacht - X                 | 탐식              | 호흡, 진동     |
 
 ## Profile
 
 ### 0 LCB 수감자 — 싱클레어
-Standard
+Standard · 림버스 컴퍼니, LCB
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -59,7 +59,6 @@ Standard
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Tagi                      | 림버스 컴퍼니, LCB                               |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -145,7 +144,7 @@ Moneta 3: [앞면 적중시] 파열 1 부여
 - **전투 패배:** 죄송해요. 제가 조금 더 잘했어야 했는데… 아직 미숙한 게 많나 봐요.
 
 ### 000 검계 살수 — 싱클레어
-Standard
+Standard · 조직, 검계
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -157,7 +156,6 @@ Standard
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 60% / 30%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Tagi                      | 조직, 검계                                       |
 | Słowa kluczowe            | 호흡, 출혈                                       |
 | Data aktualizacji         | 20230227                                         |
 
@@ -271,7 +269,7 @@ Moneta 1: [적중시] 출혈 3 부여
 - **전투 패배:** 결정적인 순간에 망설였어요. 제 탓이에요…
 
 ### 00 남부 츠바이 협회 6과 — 싱클레어
-Standard
+Standard · 해결사, 츠바이 협회
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -283,7 +281,6 @@ Standard
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 55% / 20%                                        |
 | Grzech wyróżniony         | 우울                                             |
-| Tagi                      | 해결사, 츠바이 협회                              |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -385,7 +382,7 @@ Moneta 1: [적중시] 타격 취약 2 부여
 - **전투 패배:** 제대로 못 지켜냈네요. 이번엔 다를 줄 알았는데…
 
 ### 00 마리아치 보스 — 싱클레어
-Season 1: Orientation
+Season 1: Orientation · 조직, 뒷골목, 마리아치
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -397,7 +394,6 @@ Season 1: Orientation
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 나태                                             |
-| Tagi                      | 조직, 뒷골목, 마리아치                           |
 | Słowa kluczowe            | 호흡, 침잠                                       |
 | Data aktualizacji         | 20230227                                         |
 
@@ -501,7 +497,7 @@ Moneta 1: [적중시] 피해량의 50%만큼 흐트러짐 회복
 - **전투 패배:** 기회는 또 있어요. 다시 흔들면 되는 거예요.
 
 ### 000 쥐어들 자 — 싱클레어
-Season 1: Orientation
+Season 1: Orientation · N사, N사 광신도
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -513,7 +509,6 @@ Season 1: Orientation
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 70% / 30%                                        |
 | Grzech wyróżniony         | 분노                                             |
-| Tagi                      | N사, N사 광신도                                  |
 | Słowa kluczowe            | 출혈, 화상                                       |
 | Data aktualizacji         | 20230504                                         |
 
@@ -633,7 +628,7 @@ Moneta 3: [적 처치 시] 다음 턴에 타격 위력 증가 1을 얻음
 - **전투 패배:** 젠장, 어째서? 으드득…
 
 ### 00 로보토미 E.G.O:: 홍적 — 싱클레어
-Season 2: Reminiscence
+Season 2: Reminiscence · E.G.O 장비, 기술해방연합
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -645,7 +640,6 @@ Season 2: Reminiscence
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 70% / 30%                                        |
 | Grzech wyróżniony         | 색욕                                             |
-| Tagi                      | E.G.O 장비, 기술해방연합                         |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20230629                                         |
 
@@ -748,19 +742,18 @@ Moneta 2: [적중시] 대상에게 [부적]이 있으면 파열 횟수 3 증가
 - **전투 패배:** 역시… 저주 받은 것은 누군가를 저주할 재목 조차 되지 못하는 걸까…
 
 ### 00 어금니 보트 센터 해결사 — 싱클레어
-Season 2: Reminiscence [S.E.A]
+Season 2: Reminiscence [우.미.다] · 해결사, 어금니 사무소
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | Season 2: Reminiscence [S.E.A]                   |
+| Sezon                     | Season 2: Reminiscence [우.미.다]                |
 | HP                        | 69 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 우울                                             |
-| Tagi                      | 해결사, 어금니 사무소                            |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20230727                                         |
 
@@ -865,7 +858,7 @@ Moneta 1: [적중시] 자신의 진동 횟수가 10 이상이면, 진동 횟수�
 - **전투 패배:** 아니… 이렇게 될 줄은… 뭔가 부족했던 걸까요…
 
 ### 000 남부 섕크 협회 4과 부장 — 싱클레어
-Standard
+Standard · 해결사, 섕크 협회
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -877,7 +870,6 @@ Standard
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Tagi                      | 해결사, 섕크 협회                                |
 | Słowa kluczowe            | 호흡                                             |
 | Data aktualizacji         | 20231221                                         |
 
@@ -994,7 +986,7 @@ Moneta 3: 크리티컬 피해량 +50%
 - **전투 패배:** 이렇게 끝날 리 없어. 아직, 아직 더 잘해볼 수 있는데!
 
 ### 000 새벽 사무소 해결사 — 싱클레어
-Walpurgisnacht - III
+Walpurgisnacht - III · 해결사, 새벽 사무소
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -1006,7 +998,6 @@ Walpurgisnacht - III
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 우울                                             |
-| Tagi                      | 해결사, 새벽 사무소                              |
 | Słowa kluczowe            | 화상                                             |
 | Data aktualizacji         | 20240502                                         |
 
@@ -1222,7 +1213,7 @@ Moneta 1: [적 처치 시] 처치한 대상의 [화상] 위력을 무작위 적�
 - **전투 패배:** 지금은 때가 아니야… 도움을 청해야만…
 
 ### 00 서부 츠바이 협회 3과 — 싱클레어
-Season 5: Oblivion
+Season 5: Oblivion · 해결사, 츠바이 협회
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -1234,7 +1225,6 @@ Season 5: Oblivion
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 60%                                              |
 | Grzech wyróżniony         | 색욕                                             |
-| Tagi                      | 해결사, 츠바이 협회                              |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20241010                                         |
 
@@ -1367,7 +1357,7 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 의뢰는… 실패했어요. 아무도 지키지 못했어… 전멸이야…
 
 ### 000 북부 제뱌찌 협회 3과 — 싱클레어
-Standard
+Standard · 해결사, 제뱌찌 협회
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -1379,7 +1369,6 @@ Standard
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 탐식                                             |
-| Tagi                      | 해결사, 제뱌찌 협회                              |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20241128                                         |
 
@@ -1557,7 +1546,7 @@ Moneta 3: [적중시] 이 스킬의 마지막 코인 위력이 증가하는 효�
 - **전투 패배:** 헉… 헉… 거, 거의 다 왔어요, 플루드니차! 조금만 더 가면 된다구요! 5분만 기다려 주시면…!
 
 ### 000 중지 작은 아우 — 싱클레어
-Standard
+Standard · 손가락, 중지
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -1569,7 +1558,6 @@ Standard
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 50% / 20%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Tagi                      | 손가락, 중지                                     |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20250403                                         |
 
@@ -1741,7 +1729,7 @@ Moneta 2: [적중시] [출혈] 1 부여
 - **전투 패배:** …실패는 상관없어. 그건 중지의 실패가 아닌 나의 실패이니. 그리고 중지는 반드시 복수에 성공한다.
 
 ### 000 동부 엄지 솔다토II — 싱클레어
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · 손가락, 솔다토 II, 엄지
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -1753,7 +1741,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 분노                                             |
-| Tagi                      | 손가락, 솔다토 II, 엄지                          |
 | Słowa kluczowe            | 화상, 진동                                       |
 | Data aktualizacji         | 20250619                                         |
 
@@ -1955,19 +1942,18 @@ Moneta 3: [적중시] 이 스킬에서 [작열 추진탄]을 3개 소모했으�
 - **전투 패배:** 탓할 것도 없이 제 몫을 못했으니… 부족함의 대가를 치뤄야죠.
 
 ### 000 흑수 - 유 — 싱클레어
-Season 6: Zàng Huā Yín [Spring Cultivation]
+Season 6: Zàng Huā Yín [절차탁춘] · 흑수, 흑수 - 유, H사
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | Season 6: Zàng Huā Yín [Spring Cultivation]      |
+| Sezon                     | Season 6: Zàng Huā Yín [절차탁춘]                |
 | HP                        | 75 (+2,5 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom −4                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 색욕                                             |
-| Tagi                      | 흑수, 흑수 - 유, H사                             |
 | Słowa kluczowe            | 파열, 화상                                       |
 | Data aktualizacji         | 20250828                                         |
 
@@ -2140,7 +2126,7 @@ Moneta 2: [적중시] [화상] 1 부여
 - **전투 패배:** 발톱이 깨지고… 날개가 그을리고… 살점이 뜯겨도… 남은 숨 한 올 까지… 더… 더… 싸워서…! 커억…
 
 ### 000 거미집 소지 제자 — 싱클레어
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · 거미집
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -2152,7 +2138,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 우울                                             |
-| Tagi                      | 거미집                                           |
 | Słowa kluczowe            | 호흡, 출혈                                       |
 | Data aktualizacji         | 20260205                                         |
 
@@ -2338,7 +2323,7 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 소생의 쓸모는… 여기까지였나 봅니다. 여전히 무르고 무딘 검… 여린 그분을 보필하는 것도, 검의 극한에 닿는 것도 전부 이도저도 아니게 되었을 뿐…
 
 ### 000 오트쿠튀르:: 르루주 붉은 신 — 싱클레어
-Season 8: Punctum
+Season 8: Punctum · 르루주, 시지프
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -2350,7 +2335,6 @@ Season 8: Punctum
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 55%                                              |
 | Grzech wyróżniony         | 탐식                                             |
-| Tagi                      | 르루주, 시지프                                   |
 | Słowa kluczowe            | 충전, 출혈                                       |
 | Data aktualizacji         | 20261015                                         |
 
@@ -2932,7 +2916,7 @@ Moneta 2: [적중시] 자신이 [폭주] 상태이면, [라브젝트(l'abject)] 
 - **전투 패배:** …이번에도 경험이었어. 나는 여전히 게걸스럽게 먹어치울 뿐인, 한낱 경험일 뿐…
 
 ### 000 쐐기 사무소 해결사 — 싱클레어
-Walpurgisnacht - X
+Walpurgisnacht - X · 해결사, 쐐기 사무소
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
@@ -2944,7 +2928,6 @@ Walpurgisnacht - X
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 60% / 30%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Tagi                      | 해결사, 쐐기 사무소                              |
 | Słowa kluczowe            | 호흡, 진동                                       |
 | Data aktualizacji         | 20261112                                         |
 

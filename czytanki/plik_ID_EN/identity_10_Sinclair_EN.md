@@ -7,8 +7,8 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -25,33 +25,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                    | Sezon                                       | Grzech wyróżniony | Tagi                                     | Słowa kluczowe |
-| -------: | ------------------------------------------- | ------------------------------------------- | ----------------- | ---------------------------------------- | -------------- |
-|        0 | LCB Sinner                                  | Standard                                    | Pride             | Limbus Company, LCB                      | Rupture        |
-|      000 | Blade Lineage Salsu                         | Standard                                    | Glut.             | Syndicate, Blade Lineage                 | Poise, Bleed   |
-|       00 | Zwei Assoc. South Section 6                 | Standard                                    | Gloom             | Fixer, Zwei Association                  | Tremor         |
-|       00 | Los Mariachis Jefe                          | Season 1: Orientation                       | Sloth             | Syndicate, The Backstreets, Los          | Poise, Sinking |
-|          |                                             |                                             |                   |   Mariachis                              |                |
-|      000 | The One Who Shall Grip                      | Season 1: Orientation                       | Wrath             | N Corp., N Corp. Fanatic                 | Bleed, Burn    |
-|       00 | Lobotomy E.G.O::Red Sheet                   | Season 2: Reminiscence                      | Lust              | E.G.O Gear, Technology Liberation        | Rupture        |
-|          |                                             |                                             |                   |   Alliance                               |                |
-|       00 | Molar Boatworks Fixer                       | Season 2: Reminiscence [S.E.A]              | Gloom             | Fixer, Molar Office                      | Tremor         |
-|      000 | Cinq Assoc. South Section 4 Director        | Standard                                    | Glut.             | Fixer, Cinq Association                  | Poise          |
-|      000 | Dawn Office Fixer                           | Walpurgisnacht - III                        | Gloom             | Fixer, Dawn Office                       | Burn           |
-|       00 | Zwei Assoc. West Section 3                  | Season 5: Oblivion                          | Lust              | Fixer, Zwei Association                  | Tremor         |
-|      000 | Devyat' Assoc. North Section 3              | Standard                                    | Glut.             | Fixer, Devyat' Association               | Rupture        |
-|      000 | The Middle Little Brother                   | Standard                                    | Glut.             | The Fingers, The Middle                  | Bleed          |
-|      000 | The Thumb East Soldato II                   | Season 6: Zàng Huā Yín                      | Wrath             | The Fingers, Soldato II, The Thumb       | Burn, Tremor   |
-|      000 | Heishou Pack - You Branch                   | Season 6: Zàng Huā Yín [Spring Cultivation] | Lust              | Heishou Pack, Heishou Pack - You Branch, | Rupture, Burn  |
-|          |                                             |                                             |                   |   H Corp.                                |                |
-|      000 | The House of Spiders: The Pinky Apprentice  | Season 7: Kumo no ito · oti on akA          | Gloom             | The House of Spiders                     | Poise, Bleed   |
-|      000 | Haute Couture:: The Crimson God of Le Rouge | Season 8: Punctum                           | Glut.             | Le Rouge, Sisyphe                        | Charge, Bleed  |
-|      000 | Wedge Office Fixer                          | Walpurgisnacht - X                          | Glut.             | Fixer, Wedge Office                      | Poise, Tremor  |
+| Rzadkość | Identity                                    | Sezon                                       | Grzech wyróżniony | Słowa kluczowe |
+| -------: | ------------------------------------------- | ------------------------------------------- | ----------------- | -------------- |
+|        0 | LCB Sinner                                  | Standard                                    | Pride             | Rupture        |
+|      000 | Blade Lineage Salsu                         | Standard                                    | Glut.             | Poise, Bleed   |
+|       00 | Zwei Assoc. South Section 6                 | Standard                                    | Gloom             | Tremor         |
+|       00 | Los Mariachis Jefe                          | Season 1: Orientation                       | Sloth             | Poise, Sinking |
+|      000 | The One Who Shall Grip                      | Season 1: Orientation                       | Wrath             | Bleed, Burn    |
+|       00 | Lobotomy E.G.O::Red Sheet                   | Season 2: Reminiscence                      | Lust              | Rupture        |
+|       00 | Molar Boatworks Fixer                       | Season 2: Reminiscence [S.E.A.]             | Gloom             | Tremor         |
+|      000 | Cinq Assoc. South Section 4 Director        | Standard                                    | Glut.             | Poise          |
+|      000 | Dawn Office Fixer                           | Walpurgisnacht - III                        | Gloom             | Burn           |
+|       00 | Zwei Assoc. West Section 3                  | Season 5: Oblivion                          | Lust              | Tremor         |
+|      000 | Devyat' Assoc. North Section 3              | Standard                                    | Glut.             | Rupture        |
+|      000 | The Middle Little Brother                   | Standard                                    | Glut.             | Bleed          |
+|      000 | The Thumb East Soldato II                   | Season 6: Zàng Huā Yín                      | Wrath             | Burn, Tremor   |
+|      000 | Heishou Pack - You Branch                   | Season 6: Zàng Huā Yín [Spring Cultivation] | Lust              | Rupture, Burn  |
+|      000 | The House of Spiders: The Pinky Apprentice  | Season 7: Kumo no ito · oti on akA          | Gloom             | Poise, Bleed   |
+|      000 | Haute Couture:: The Crimson God of Le Rouge | Season 8: Punctum                           | Glut.             | Charge, Bleed  |
+|      000 | Wedge Office Fixer                          | Walpurgisnacht - X                          | Glut.             | Poise, Tremor  |
 
 ## Profile
 
 ### 0 LCB Sinner — Sinclair
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -63,7 +60,6 @@ Standard
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -149,7 +145,7 @@ When an ally is defeated, gain 1 Attack Power Up next turn.
 - **Defeat Wail:** Sorry. I should have done better… I still have a lot of room for improvement.
 
 ### 000 Blade Lineage Salsu — Sinclair
-Standard
+Standard · Syndicate, Blade Lineage
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -161,7 +157,6 @@ Standard
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | Syndicate, Blade Lineage                                  |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -275,7 +270,7 @@ Whenever an ally other than this unit gains Poise Count, this unit gains +1 Pois
 - **Defeat Wail:** I let my reluctance hold me back when it mattered most. It’s my fault.
 
 ### 00 Zwei Assoc. South Section 6 — Sinclair
-Standard
+Standard · Fixer, Zwei Association
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -287,7 +282,6 @@ Standard
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Tagi                      | Fixer, Zwei Association                                   |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -389,7 +383,7 @@ At the start of the combat phase, apply 2 Defense Power Up and 1 Protection to a
 - **Defeat Wail:** I couldn’t protect the others. I thought things would be different this time…
 
 ### 00 Los Mariachis Jefe — Sinclair
-Season 1: Orientation
+Season 1: Orientation · Syndicate, The Backstreets, Los Mariachis
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -401,7 +395,6 @@ Season 1: Orientation
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Sloth                                                     |
-| Tagi                      | Syndicate, The Backstreets, Los Mariachis                 |
 | Słowa kluczowe            | Poise, Sinking                                            |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -505,7 +498,7 @@ After a successful evade, lower Stagger Threshold by the evade skill’s Power a
 - **Defeat Wail:** We can always try again. Nothing says we can’t give it another shake.
 
 ### 000 The One Who Shall Grip — Sinclair
-Season 1: Orientation
+Season 1: Orientation · N Corp., N Corp. Fanatic
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -517,7 +510,6 @@ Season 1: Orientation
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Tagi                      | N Corp., N Corp. Fanatic                                  |
 | Słowa kluczowe            | Bleed, Burn                                               |
 | Data aktualizacji         | 20230504                                                  |
 
@@ -637,7 +629,7 @@ If said ally is below 0 SP, further boost their Blunt damage the lower their SP 
 - **Defeat Wail:** Scheiße, just how did—? Grrmgh…
 
 ### 00 Lobotomy E.G.O::Red Sheet — Sinclair
-Season 2: Reminiscence
+Season 2: Reminiscence · E.G.O Gear, Technology Liberation Alliance
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -649,7 +641,6 @@ Season 2: Reminiscence
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Tagi                      | E.G.O Gear, Technology Liberation Alliance                |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230629                                                  |
 
@@ -752,19 +743,18 @@ On hit, if the target had [Rupture], gain 1 Talisman.
 - **Defeat Wail:** It must be... that the cursed can't so much as curse others...
 
 ### 00 Molar Boatworks Fixer — Sinclair
-Season 2: Reminiscence [S.E.A]
+Season 2: Reminiscence [S.E.A.] · Fixer, Molar Office
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | Season 2: Reminiscence [S.E.A]                            |
+| Sezon                     | Season 2: Reminiscence [S.E.A.]                           |
 | HP                        | 69 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Tagi                      | Fixer, Molar Office                                       |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230727                                                  |
 
@@ -869,7 +859,7 @@ On hit with Heads Coins at 10+ Tremor Count on self, Inflict +1 Tremor and Tremo
 - **Defeat Wail:** Noo... I didn't think it'd go this way... What was I missing...
 
 ### 000 Cinq Assoc. South Section 4 Director — Sinclair
-Standard
+Standard · Fixer, Cinq Association
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -881,7 +871,6 @@ Standard
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | Fixer, Cinq Association                                   |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20231221                                                  |
 
@@ -998,7 +987,7 @@ The fastest ally, On Evade, gains 1 [Haste] next turn (Max 5)
 - **Defeat Wail:** It can't end like this. I have—I know I can do better!
 
 ### 000 Dawn Office Fixer — Sinclair
-Walpurgisnacht - III
+Walpurgisnacht - III · Fixer, Dawn Office
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1010,7 +999,6 @@ Walpurgisnacht - III
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Tagi                      | Fixer, Dawn Office                                        |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20240502                                                  |
 
@@ -1229,7 +1217,7 @@ When the #1 Sinner to be Deployed Heads Hits, inflict +1 [Burn] Count (4 times p
 - **Defeat Wail:** Not yet... I've got to, I've got to go ask for help...!
 
 ### 00 Zwei Assoc. West Section 3 — Sinclair
-Season 5: Oblivion
+Season 5: Oblivion · Fixer, Zwei Association
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1241,7 +1229,6 @@ Season 5: Oblivion
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 60%                                                       |
 | Grzech wyróżniony         | Lust                                                      |
-| Tagi                      | Fixer, Zwei Association                                   |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20241010                                                  |
 
@@ -1374,7 +1361,7 @@ Turn End: apply 1 [Haste] and 3 [Defense Level Up] to 1 ally with the lowest HP 
 - **Defeat Wail:** We... failed the contract. I couldn't protect anyone... They're... all dead...
 
 ### 000 Devyat' Assoc. North Section 3 — Sinclair
-Standard
+Standard · Fixer, Devyat' Association
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1386,7 +1373,6 @@ Standard
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | Fixer, Devyat' Association                                |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20241128                                                  |
 
@@ -1564,7 +1550,7 @@ When 1 ally with the fastest Speed hits an enemy with [Rupture], inflict 1 [Defe
 - **Defeat Wail:** Pant... pant... I-I'm almost there, Poludnitsa! I just need five more minutes, please...!
 
 ### 000 The Middle Little Brother — Sinclair
-Standard
+Standard · The Fingers, The Middle
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1576,7 +1562,6 @@ Standard
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50% / 20%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | The Fingers, The Middle                                   |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20250403                                                  |
 
@@ -1748,7 +1733,7 @@ Combat Start: 1 ally with the least current HP percentage gains 2 [Defense Level
 - **Defeat Wail:** ... I don't care that we failed. It's my failure, not the Middle's. And the Middle always pays its debts.
 
 ### 000 The Thumb East Soldato II — Sinclair
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · The Fingers, Soldato II, The Thumb
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1760,7 +1745,6 @@ Season 6: Zàng Huā Yín
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Tagi                      | The Fingers, Soldato II, The Thumb                        |
 | Słowa kluczowe            | Burn, Tremor                                              |
 | Data aktualizacji         | 20250619                                                  |
 
@@ -1962,7 +1946,7 @@ When the 1 ally Identity with the earliest Deployment order among those using [A
 - **Defeat Wail:** I won't blame anyone else or make excuses. ... I must pay for my inadequacies.
 
 ### 000 Heishou Pack - You Branch — Sinclair
-Season 6: Zàng Huā Yín [Spring Cultivation]
+Season 6: Zàng Huā Yín [Spring Cultivation] · Heishou Pack, Heishou Pack - You Branch, H Corp.
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1974,7 +1958,6 @@ Season 6: Zàng Huā Yín [Spring Cultivation]
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Tagi                      | Heishou Pack, Heishou Pack - You Branch, H Corp.          |
 | Słowa kluczowe            | Rupture, Burn                                             |
 | Data aktualizacji         | 20250828                                                  |
 
@@ -2147,7 +2130,7 @@ When an ally with the fastest Speed inflicts [Burn] or [Rupture] Potency with th
 - **Defeat Wail:** My talons may break... my wings may burn... and my flesh may tear, but... I need to fight... more...! More...! Nngh...
 
 ### 000 The House of Spiders: The Pinky Apprentice — Sinclair
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · The House of Spiders
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -2159,7 +2142,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Tagi                      | The House of Spiders                                      |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20260205                                                  |
 
@@ -2345,7 +2327,7 @@ The ally with the fastest Speed heals 5 SP and gains 5 Shield when starting comb
 - **Defeat Wail:** It seems my lowly self's usefulness... has run its course here. This sword of mine is still soft and dull—unable to safeguard the fragile, delicate master I serve, nor attain the uttermost height of the Way of the Blade. In the end, I have achieved nothing of worth...
 
 ### 000 Haute Couture:: The Crimson God of Le Rouge — Sinclair
-Season 8: Punctum
+Season 8: Punctum · Le Rouge, Sisyphe
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -2357,7 +2339,6 @@ Season 8: Punctum
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 55%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | Le Rouge, Sisyphe                                         |
 | Słowa kluczowe            | Charge, Bleed                                             |
 | Data aktualizacji         | 20261015                                                  |
 
@@ -2938,7 +2919,7 @@ The said ally heals 5% HP at Attack Skill End (min 1, once per turn)
 - **Defeat Wail:** ... I am once again reduced to an experience. I am still nothing more than an experience that ravenously devours...
 
 ### 000 Wedge Office Fixer — Sinclair
-Walpurgisnacht - X
+Walpurgisnacht - X · Fixer, Wedge Office
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -2950,7 +2931,6 @@ Walpurgisnacht - X
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | Fixer, Wedge Office                                       |
 | Słowa kluczowe            | Poise, Tremor                                             |
 | Data aktualizacji         | 20261112                                                  |
 

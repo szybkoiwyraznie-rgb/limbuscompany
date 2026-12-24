@@ -5105,6 +5105,56 @@
       "kr_sha256": "915c29092aa81f3c2adde3a194e64f80e00ff2fbebcda0e8b7e53a4bad29fb4e",
       "en_sha256": "c1234d3f9783db4f33cf57445deb0213ecbab0e752f3d843a615c1f7ff55f0e3"
     },
+    "dataList[id=1081701].desc": {
+      "pl": "Na początku walki zyskuje Tarczę równą (moc [ChargeNoirAlly] + [Agility] x 2)% maks. HP (maks. 8%)\n\nGdy wróg trafi sojuszniczą Tożsamość <Le Noir> (także tę), po tej umiejętności atakuje napastnika jednostronnie: ‘Nawlekanie’ (1 raz na turę)",
+      "kr_sha256": "1b747173c86eb102fe2eb8bd3ab6fb4d44e6de7749ebba6529fdedc3ccd9f47d",
+      "en_sha256": "50a2cd5af388d8a048c564b372a4a8967fe1a9733993e454441c5ddc45a9968b"
+    },
+    "dataList[id=1081701].name": {
+      "pl": "Tryb auto-ochrony",
+      "kr_sha256": "92135e9cb85fabd476ca14533c9933b735b4272f35cb7e8eb364949974e1673d",
+      "en_sha256": "cbf8276253f7cad345b57e56a4b30f0fe07499cedc7986db0a3649715cce6537"
+    },
+    "dataList[id=1081702].desc": {
+      "pl": "Za każde łącznie 10 punktów licznika [ChargeNoirAlly] zużytych w walce zyskuje: [ChargeNoirAlly] (moc 1)\n\nNa koniec walki zużywa: [ChargeNoirAlly] (licznik 2), by zyskać na następną turę: [Agility] 1 (maks. 2)\n\nPrzy zyskaniu [Agility] zyskuje w tej turze tyle samo: [CompressedCylinderIgnition]",
+      "kr_sha256": "d43bcb50294b71af09cfad7ff8714609d1d628b9f230f5d2fce1b075dcbb4b74",
+      "en_sha256": "a2ec8075dc917be83186cd04075de98e84ad896833aae345add7a8280b2cc88b"
+    },
+    "dataList[id=1081702].name": {
+      "pl": "Ultraszybkie SPM",
+      "kr_sha256": "cf2b7d76ac133b790ab420010fac5caab0d1bff87503bb51e413ab84fba47ffe",
+      "en_sha256": "a2c2483d83ab7828e1d71923c367da9edc2cb6018f88694dec580c22ef4627d0"
+    },
+    "dataList[id=1081703].desc": {
+      "pl": "Przy trafieniu bazową umiejętnością nakłada na cel: [ThreadDyeAlly] 1 (1 raz na umiejętność; w Walce skupionej liczone części)\n- Jeśli ma efekt [SpreadingDyeAlly], nakłada też na 2 losowych wrogów poza trafionym: [ThreadDyeAlly] 1",
+      "kr_sha256": "5723e96206c462b191e14300b06ca50252996f65dade5149cc813f74715c5e11",
+      "en_sha256": "5ef675a73e14d67eefd282c50c50c472dc31a978ad5d4a3e9a4f111f9ec37a63"
+    },
+    "dataList[id=1081703].name": {
+      "pl": "Color Stitch",
+      "kr_sha256": "5ce4801bd28e2bbf7f57ee2d8bd9f54e74d1088f79f461e29896a579eb8edfa7",
+      "en_sha256": "baa0fbff1a995e5a35c624404eebc5c0018bfd63a583ddc7b4bd303386539719"
+    },
+    "dataList[id=1081711].desc": {
+      "pl": "Na początku walki zyskuje Tarczę równą (moc [ChargeNoirAlly] <style=\"highlight\">x 2</style> + [Agility] x <style=\"highlight\">4</style>)% maks. HP (maks. <style=\"highlight\">16%</style>)\n\nGdy wróg trafi sojuszniczą Tożsamość <Le Noir> (także tę), po tej umiejętności atakuje napastnika jednostronnie: ‘Nawlekanie’ (1 raz na turę)",
+      "kr_sha256": "eaa8bb8641ca46e633b0f755be3dccd592e1ff1b844f427cb669f3a4e078b2e2",
+      "en_sha256": "7ebb39a0f70f56e7f6f6dc7e8b3636eef521747ceca9b5a321a320e63c9f2757"
+    },
+    "dataList[id=1081711].name": {
+      "pl": "Tryb auto-ochrony",
+      "kr_sha256": "92135e9cb85fabd476ca14533c9933b735b4272f35cb7e8eb364949974e1673d",
+      "en_sha256": "cbf8276253f7cad345b57e56a4b30f0fe07499cedc7986db0a3649715cce6537"
+    },
+    "dataList[id=1081721].desc": {
+      "pl": "Na koniec walki 1 wróg z najwyższym maks. HP spośród mających co najmniej 6 negatywnych efektów otrzymuje na następną turę: [Binding] 1 (w Walce skupionej liczone części)\n- Jeśli na polu walki są co najmniej 3 sojusznicze Tożsamości <Le Noir>, wystarczą 4 efekty zamiast 6",
+      "kr_sha256": "40a5a9af3899ec39909aa8a53877e2be2f38d4be2f77309c5a2ac7903afb2c58",
+      "en_sha256": "e67fd3d8158b20d42de3601e14902668eaa65c62848c97930449aff545cb218f"
+    },
+    "dataList[id=1081721].name": {
+      "pl": "Nailed Stitch",
+      "kr_sha256": "ce06e687d1209f97caa493c1fd1ab49b01bbcc71e4ac013e47791517ae1f414b",
+      "en_sha256": "441262f9cedddc40aa2a5e780bdecde277386d008ba6e63a9cf76f15de7de20a"
+    },
     "dataList[id=1090101].desc": {
       "pl": "Przy trafieniu atakiem 50% szans na nałożenie: Krwawienie 1",
       "kr_sha256": "e9510060120a97daf7e11642428d31fba8727b5add0a87f6928bc7eea4a42aa8",

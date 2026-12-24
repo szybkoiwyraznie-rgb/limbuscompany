@@ -7,8 +7,8 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
-- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N` — a po „·” tagi Tożsamości (E-131).
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich. Stoją w wierszu pod tytułem, po przydziale — w tabelach (parametry profilu, katalog) ich nie ma.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -25,34 +25,29 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                  | Sezon                                     | Grzech wyróżniony | Tagi                                         | Słowa kluczowe |
-| -------: | ----------------------------------------- | ----------------------------------------- | ----------------- | -------------------------------------------- | -------------- |
-|        0 | LCB Sinner                                | Standard                                  | Pride             | Limbus Company, LCB                          | —              |
-|       00 | W Corp. L2 Cleanup Agent                  | Standard                                  | Envy              | W Corp.                                      | Charge         |
-|       00 | Lobotomy Corp. Remnant                    | Season 1: Orientation                     | Lust              | Fixer, Lobotomy Corp. Branch, L Corp.        | Rupture, Poise |
-|      000 | The One Who Grips                         | Season 1: Orientation                     | Lust              | N Corp., N Corp. Fanatic                     | Bleed          |
-|       00 | Zwei Assoc. South Section 4               | Standard                                  | Envy              | Fixer, Zwei Association                      | —              |
-|      000 | Seven Assoc. South Section 4              | Standard                                  | Glut.             | Fixer, Seven Association                     | Rupture        |
-|      000 | Lobotomy E.G.O::Regret                    | Walpurgisnacht - I                        | Wrath             | Lobotomy Corp. Headquarters, E.G.O Gear, L   | Tremor         |
-|          |                                           |                                           |                   |   Corp.                                      |                |
-|      000 | Blade Lineage Salsu                       | Season 3: Bon Voyage [Yield My Flesh to   | Pride             | Syndicate, Blade Lineage                     | Poise, Bleed   |
-|          |                                           |   Claim Their Bones]                      |                   |                                              |                |
-|       00 | Wuthering Heights Butler                  | Season 4: Clear All Cathy                 | Pride             | Fixer, Wuthering Heights                     | Sinking        |
-|      000 | MultiCrack Office Rep                     | Season 4: Clear All Cathy [Murder on the  | Gloom             | Fixer, Mechanical Amalgam, MultiCrack Office | Charge         |
-|          |                                           |   WARP Express]                           |                   |                                              |                |
-|      000 | LCE E.G.O:: Ardor Blossom Star            | Season 5: Oblivion [LCB Regular Check-Up] | Wrath             | E.G.O Gear, Limbus Company, LCE              | Burn           |
-|      000 | Heishou Pack - Mao Branch Adept           | Season 6: Zàng Huā Yín                    | Glut.             | Heishou Pack, Heishou Pack Adept, Heishou    | Rupture        |
-|          |                                           |                                           |                   |   Pack - Mao Branch, H Corp.                 |                |
-|      000 | Shi Assoc. East Section 3                 | Standard                                  | Wrath             | Fixer, Shi Association                       | Bleed, Poise   |
-|      000 | The Index Proselyte: 【Paper Slip】       | Season 7: Kumo no ito · oti on akA        | Sloth             | The Fingers, The Index                       | Poise, Sinking |
-|      000 | The House of Spiders: The Ring Apprentice | Season 7: Kumo no ito · oti on akA        | Glut.             | Mechanical Amalgam, The Fingers, School of   | Bleed, Charge  |
-|          |                                           |                                           |                   |   Corporism, The Ring, The House of Spiders  |                |
-|      000 | Dawn Office Fixer                         | Walpurgisnacht - IX                       | Pride             | Fixer, Dawn Office                           | Burn, Tremor   |
+| Rzadkość | Identity                                  | Sezon                                                      | Grzech wyróżniony | Słowa kluczowe |
+| -------: | ----------------------------------------- | ---------------------------------------------------------- | ----------------- | -------------- |
+|        0 | LCB Sinner                                | Standard                                                   | Pride             | —              |
+|       00 | W Corp. L2 Cleanup Agent                  | Standard                                                   | Envy              | Charge         |
+|       00 | Lobotomy Corp. Remnant                    | Season 1: Orientation                                      | Lust              | Rupture, Poise |
+|      000 | The One Who Grips                         | Season 1: Orientation                                      | Lust              | Bleed          |
+|       00 | Zwei Assoc. South Section 4               | Standard                                                   | Envy              | —              |
+|      000 | Seven Assoc. South Section 4              | Standard                                                   | Glut.             | Rupture        |
+|      000 | Lobotomy E.G.O::Regret                    | Walpurgisnacht - I                                         | Wrath             | Tremor         |
+|      000 | Blade Lineage Salsu                       | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones] | Pride             | Poise, Bleed   |
+|       00 | Wuthering Heights Butler                  | Season 4: Clear All Cathy                                  | Pride             | Sinking        |
+|      000 | MultiCrack Office Rep                     | Season 4: Clear All Cathy [Murder on the WARP Express]     | Gloom             | Charge         |
+|      000 | LCE E.G.O:: Ardor Blossom Star            | Season 5: Oblivion [LCB Regular Check-Up]                  | Wrath             | Burn           |
+|      000 | Heishou Pack - Mao Branch Adept           | Season 6: Zàng Huā Yín                                     | Glut.             | Rupture        |
+|      000 | Shi Assoc. East Section 3                 | Standard                                                   | Wrath             | Bleed, Poise   |
+|      000 | The Index Proselyte: 【Paper Slip】       | Season 7: Kumo no ito · oti on akA                         | Sloth             | Poise, Sinking |
+|      000 | The House of Spiders: The Ring Apprentice | Season 7: Kumo no ito · oti on akA                         | Glut.             | Bleed, Charge  |
+|      000 | Dawn Office Fixer                         | Walpurgisnacht - IX                                        | Pride             | Burn, Tremor   |
 
 ## Profile
 
 ### 0 LCB Sinner — Faust
-Standard
+Standard · Limbus Company, LCB
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -64,7 +59,6 @@ Standard
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 60% / 30% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | —                                                         |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -146,7 +140,7 @@ Deal +10% damage to targets that have negative status effects
 - **Defeat Wail:** Much wasn’t expected out of you.
 
 ### 00 W Corp. L2 Cleanup Agent — Faust
-Standard
+Standard · W Corp.
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -158,7 +152,6 @@ Standard
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Tagi                      | W Corp.                                                   |
 | Słowa kluczowe            | Charge                                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -259,7 +252,7 @@ A random ally gains +1 [Charge] Count at Attack End
 - **Defeat Wail:** Some personnel made rather unnecessary movements.
 
 ### 00 Lobotomy Corp. Remnant — Faust
-Season 1: Orientation
+Season 1: Orientation · Fixer, Lobotomy Corp. Branch, L Corp.
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -271,7 +264,6 @@ Season 1: Orientation
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Tagi                      | Fixer, Lobotomy Corp. Branch, L Corp.                     |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -367,7 +359,7 @@ At the next Turn Start, at 4+ [Poise] Count, gain 2 [Haste]
 - **Defeat Wail:** It’s fortunate that we have another chance.
 
 ### 000 The One Who Grips — Faust
-Season 1: Orientation
+Season 1: Orientation · N Corp., N Corp. Fanatic
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -379,7 +371,6 @@ Season 1: Orientation
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Tagi                      | N Corp., N Corp. Fanatic                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230323                                                  |
 
@@ -498,7 +489,7 @@ If the ally is an "N Corp. Fanatic", also apply 2 [Fanatic]
 - **Defeat Wail:** Defeat…? This is unbelievable. Where are my hammers?
 
 ### 00 Zwei Assoc. South Section 4 — Faust
-Standard
+Standard · Fixer, Zwei Association
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -510,7 +501,6 @@ Standard
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Tagi                      | Fixer, Zwei Association                                   |
 | Słowa kluczowe            | —                                                         |
 | Data aktualizacji         | 20230810                                                  |
 
@@ -629,7 +619,7 @@ If the ally has less than 50% HP, apply an additional 2 [Defense Level Up]
 - **Defeat Wail:** It's... okay. There are other shields at Zwei. Please reconsider your decision to terminate our contract...
 
 ### 000 Seven Assoc. South Section 4 — Faust
-Standard
+Standard · Fixer, Seven Association
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -641,7 +631,6 @@ Standard
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | Fixer, Seven Association                                  |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230907                                                  |
 
@@ -754,7 +743,7 @@ If the ally is a Seven Association Fixer, deal additional damage (+0.5% for ever
 - **Defeat Wail:** That was... unexpected. We must not have ingested enough tea. Let us take some time off for tea before our next attempt.
 
 ### 000 Lobotomy E.G.O::Regret — Faust
-Walpurgisnacht - I
+Walpurgisnacht - I · Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -766,7 +755,6 @@ Walpurgisnacht - I
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Tagi                      | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.          |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20231026                                                  |
 
@@ -905,7 +893,7 @@ In a Clash, if the target of the ally with the slowest Speed has 3+ types of neg
 - **Defeat Wail:** Control Team's Suppression Work failed. Requesting assistance from the other departments...
 
 ### 000 Blade Lineage Salsu — Faust
-Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
+Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones] · Syndicate, Blade Lineage
 
 | Parametr                  | Wartość bazowa                                             |
 | ------------------------- | ---------------------------------------------------------- |
@@ -917,7 +905,6 @@ Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)  |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                            |
 | Grzech wyróżniony         | Pride                                                      |
-| Tagi                      | Syndicate, Blade Lineage                                   |
 | Słowa kluczowe            | Poise, Bleed                                               |
 | Data aktualizacji         | 20240222                                                   |
 
@@ -1042,7 +1029,7 @@ When the ally with the earliest Deployment order hits Critically using a Slash S
 - **Defeat Wail:** We are... wanderers without destinations. Seeds without soil to take root in... When will our home be found?
 
 ### 00 Wuthering Heights Butler — Faust
-Season 4: Clear All Cathy
+Season 4: Clear All Cathy · Fixer, Wuthering Heights
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1054,7 +1041,6 @@ Season 4: Clear All Cathy
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Tagi                      | Fixer, Wuthering Heights                                  |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240404                                                  |
 
@@ -1167,7 +1153,7 @@ When 1 ally that has the lowest SP hits an enemy that has 5+ [Sinking], the ally
 - **Defeat Wail:** My most sincere apologies; our response was far from acceptable. ... I shall try my utmost to not disappoint you.
 
 ### 000 MultiCrack Office Rep — Faust
-Season 4: Clear All Cathy [Murder on the WARP Express]
+Season 4: Clear All Cathy [Murder on the WARP Express] · Fixer, Mechanical Amalgam, MultiCrack Office
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1179,7 +1165,6 @@ Season 4: Clear All Cathy [Murder on the WARP Express]
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Tagi                      | Fixer, Mechanical Amalgam, MultiCrack Office              |
 | Słowa kluczowe            | Charge                                                    |
 | Data aktualizacji         | 20240808                                                  |
 
@@ -1306,7 +1291,7 @@ When 1 ally that has the lowest [Charge] Count kills an enemy, the ally gains +3
 - **Defeat Wail:** This expedition was a failure. Expeditious retreat and prosthetic replacement are necessary before we prepare for the expedition once again.
 
 ### 000 LCE E.G.O:: Ardor Blossom Star — Faust
-Season 5: Oblivion [LCB Regular Check-Up]
+Season 5: Oblivion [LCB Regular Check-Up] · E.G.O Gear, Limbus Company, LCE
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1318,7 +1303,6 @@ Season 5: Oblivion [LCB Regular Check-Up]
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50% / 20%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Tagi                      | E.G.O Gear, Limbus Company, LCE                           |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20250123                                                  |
 
@@ -1520,21 +1504,20 @@ When 1 ally that has the lowest SP inflicts [Burn] with a Base Skill's On Hit ef
 - **Defeat Wail:** ... E.G.O:Ardor Blossom Star damage level at 70%. Experiment continuation is infeasible. ... Further preparation seems necessary before the continuation of this experiment.
 
 ### 000 Heishou Pack - Mao Branch Adept — Faust
-Season 6: Zàng Huā Yín
+Season 6: Zàng Huā Yín · Heishou Pack, Heishou Pack Adept, Heishou Pack - Mao Branch, H Corp.
 
-| Parametr                  | Wartość bazowa                                                       |
-| ------------------------- | -------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                  |
-| Sezon                     | Season 6: Zàng Huā Yín                                               |
-| HP                        | 76 (+3,19 za poziom)                                                 |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                                |
-| Poziom obrony             | poziom +3                                                            |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)            |
-| Progi Przełamania (HP)    | 50%                                                                  |
-| Grzech wyróżniony         | Glut.                                                                |
-| Tagi                      | Heishou Pack, Heishou Pack Adept, Heishou Pack - Mao Branch, H Corp. |
-| Słowa kluczowe            | Rupture                                                              |
-| Data aktualizacji         | 20250522                                                             |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 6: Zàng Huā Yín                                    |
+| HP                        | 76 (+3,19 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 50%                                                       |
+| Grzech wyróżniony         | Glut.                                                     |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20250522                                                  |
 
 #### Umiejętność 1 (×3): Blinkstep [瞬步]
 
@@ -1781,7 +1764,7 @@ When 1 ally with the fastest Speed inflicts [Rupture] damage, gain 1 [Offense Le
 - **Defeat Wail:** ... The rising sun brings me shame. ... My display of incompetence today was no different from my years as an ordinary human.
 
 ### 000 Shi Assoc. East Section 3 — Faust
-Standard
+Standard · Fixer, Shi Association
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -1793,7 +1776,6 @@ Standard
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 50% / 20%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Tagi                      | Fixer, Shi Association                                    |
 | Słowa kluczowe            | Bleed, Poise                                              |
 | Data aktualizacji         | 20251009                                                  |
 
@@ -2024,7 +2006,7 @@ Turn End: Apply 1 [Pierce DMG Up] next turn to the ally who inflicted the most [
 - **Defeat Wail:** Though I infused this bow with my very own blood... neither opportunity nor luck were on my side. As a failure to complete a contract results in death... this shall be my end, for I have slipped to the wrong side of the boundary of death.
 
 ### 000 The Index Proselyte: 【Paper Slip】 — Faust
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · The Fingers, The Index
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -2036,7 +2018,6 @@ Season 7: Kumo no ito · oti on akA
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Tagi                      | The Fingers, The Index                                    |
 | Słowa kluczowe            | Poise, Sinking                                            |
 | Data aktualizacji         | 20251231                                                  |
 
@@ -2236,21 +2217,20 @@ Combat Start: If this unit's leftmost Skill on the Dashboard and other allies ta
 - **Defeat Wail:** ... I do not deem this a failure of the Prescript—it is I who have failed, and that, too, is part of the Prescript's design. I am but a speck that will fade from the City, and soon, another Proselyte or Proxy will arrive to take my place. Such must be the direction to which the Prescript points.
 
 ### 000 The House of Spiders: The Ring Apprentice — Faust
-Season 7: Kumo no ito · oti on akA
+Season 7: Kumo no ito · oti on akA · Mechanical Amalgam, The Fingers, School of Corporism, The Ring, The House of Spiders
 
-| Parametr                  | Wartość bazowa                                                                       |
-| ------------------------- | ------------------------------------------------------------------------------------ |
-| Rzadkość                  | 000                                                                                  |
-| Sezon                     | Season 7: Kumo no ito · oti on akA                                                   |
-| HP                        | 92 (+3,19 za poziom)                                                                 |
-| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 3–6 / 3–6                                                                |
-| Poziom obrony             | poziom +2                                                                            |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)                            |
-| Progi Przełamania (HP)    | 50% / 30%                                                                            |
-| Grzech wyróżniony         | Glut.                                                                                |
-| Tagi                      | Mechanical Amalgam, The Fingers, School of Corporism, The Ring, The House of Spiders |
-| Słowa kluczowe            | Bleed, Charge                                                                        |
-| Data aktualizacji         | 20260402                                                                             |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                        |
+| HP                        | 92 (+3,19 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 50% / 30%                                                 |
+| Grzech wyróżniony         | Glut.                                                     |
+| Słowa kluczowe            | Bleed, Charge                                             |
+| Data aktualizacji         | 20260402                                                  |
 
 #### Umiejętność 1 (×3): Butcher - Ribs
 
@@ -2627,7 +2607,7 @@ When hit, allies that equipped Defense Skill on their Slots this turn inflict 4 
 - **Defeat Wail:** Faust only wished to be friends with you... Is this where the curtains are drawn upon Faust's art? Ah... Sorry, Fascia... Faust was in too much of a hurry...
 
 ### 000 Dawn Office Fixer — Faust
-Walpurgisnacht - IX
+Walpurgisnacht - IX · Fixer, Dawn Office
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
@@ -2639,7 +2619,6 @@ Walpurgisnacht - IX
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 55% / 25%                                                 |
 | Grzech wyróżniony         | Pride                                                     |
-| Tagi                      | Fixer, Dawn Office                                        |
 | Słowa kluczowe            | Burn, Tremor                                              |
 | Data aktualizacji         | 20260709                                                  |
 

@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=-1].content": {
-      "pl": "Odgłosy strzałów i eksplozji",
+      "pl": "Strzały i wybuchy",
       "kr_sha256": "fabc96cc79a05957b4e18bb77da6e1e78ec9874b241b39fa0918e50f477c26ab",
-      "en_sha256": "fabc96cc79a05957b4e18bb77da6e1e78ec9874b241b39fa0918e50f477c26ab",
-      "origin": "ai"
+      "en_sha256": "fabc96cc79a05957b4e18bb77da6e1e78ec9874b241b39fa0918e50f477c26ab"
     },
     "dataList[id=0].content": {
       "pl": "<Przywykłem już do takich sytuacji, ale tym razem wygląda to poważnie.>",

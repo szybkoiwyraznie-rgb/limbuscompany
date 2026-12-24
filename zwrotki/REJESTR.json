@@ -444,6 +444,15 @@
    ],
    "starszy_pakiet": false,
    "opis": "Resztki dataList[id=-1] w StoryData (24 elementy / 27 liści) — wyjątek od D-11 na polecenie właściciela, E-145."
+  },
+  {
+   "id": "LC_PL13",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL13"
+   ],
+   "starszy_pakiet": false,
+   "opis": "Zwrotka Tłumacza do pakietu przyrostowego 27436545 → 27565855 (E-149; z `PL_delta_27565855.zip`, SHA-256 caf6d192…e0b5): sceny/identity-08.md (historia P10817), 18 plików widoków i reszta-bez-tlumacza.md — 752 przełożone, 198 powtórzeń, 0 pustych, 3 przekroczenia limitu długości."
   }
  ]
 }

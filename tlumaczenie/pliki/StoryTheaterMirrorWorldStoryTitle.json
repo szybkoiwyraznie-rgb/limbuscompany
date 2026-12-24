@@ -615,6 +615,11 @@
       "kr_sha256": "178a5f372585f5e930a2eb9120b90d2cccfc6dd2173bfb448d9a2851a59a78cd",
       "en_sha256": "88eede0f4ca91e83c2bdb40c584085fa0c64d21612691b6755e79c2aaea569f0"
     },
+    "dataList[id=MirrorWorld_Story_Title_P10817].content": {
+      "pl": "Haute Couture:: Farbiarnia Le Noir, poziom -2: historia Ishmael",
+      "kr_sha256": "64370487c1bd401d55ab6d4ea96fb1c732dec2c92ad6a034a78dfa22817abe56",
+      "en_sha256": "b1bbc59a8102e3214d54dd66f82c5e7a1c9651ea8992b50587cd6ae7a9da1b8c"
+    },
     "dataList[id=MirrorWorld_Story_Title_P10902].content": {
       "pl": "Wakashu Klanu Kurokumo: historia Rodion",
       "kr_sha256": "8a1260f3b3cfb0a414b2336d409645834bfbdd9a21061326fe849a8014018de7",
