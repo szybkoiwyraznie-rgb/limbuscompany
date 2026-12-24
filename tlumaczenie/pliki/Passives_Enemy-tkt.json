@@ -6,7 +6,7 @@
       "en_sha256": "7021aa81fb0110f125e1016280219981438acfb32fefcb3afe70d44828486d4d"
     },
     "dataList[id=9014201].name": {
-      "pl": "Pilna pożyczka czasu",
+      "pl": "Pilna Pożyczka Czasu",
       "kr_sha256": "f528b3af5f14b6ee78faaf8003247103eb7653e03b5a2d14e0d5c4595bfb9439",
       "en_sha256": "8ce5343d4bd0af97c1035d29cafe7ee89405792da585c39b5df81977d757db41"
     },
@@ -16,7 +16,7 @@
       "en_sha256": "b73ba1646e83c975bd48a8d2e808287476c46a6935a71980b1827ac2dc732ebf"
     },
     "dataList[id=9014202].name": {
-      "pl": "Złota godzina I",
+      "pl": "Złota Godzina I",
       "kr_sha256": "9c87a049c65156d94f6071e2b23cd1b31c952907d7c2fff471c2a657dfeed15e",
       "en_sha256": "9f2955a83f510d1d3bf5e990d0a2f5db5af194eaa1a0acffe94560beafcff4ac"
     },
@@ -26,7 +26,7 @@
       "en_sha256": "10a04f51d52b431e740044cef812f7a1bc8366d6dc7a08b6f6f3633f8e0544d0"
     },
     "dataList[id=9014203].name": {
-      "pl": "Odrzut czasu I",
+      "pl": "Odrzut Czasu I",
       "kr_sha256": "8d5463bb3e916ba13b1760a40156e92a0ebfefb2a6ed277be828b3d92db665c6",
       "en_sha256": "61ed770468760a0e75cdc363b7699b317e83f83cb29c28656f38541dfc043072"
     },
@@ -36,7 +36,7 @@
       "en_sha256": "1ec50aec59617c173d16dc727e81f8f61946c5673def59669680c9402852c777"
     },
     "dataList[id=9014204].name": {
-      "pl": "Gotowość do pożyczki czasu",
+      "pl": "Gotowość do Pożyczki Czasu",
       "kr_sha256": "a494217edabb38fb2d326618eab46809621034a59d37cff1f2aca8b8d062f7f8",
       "en_sha256": "36bbdab079c5e03de57b3f856f455ec7c91dc235cab6a9329327e7a9b155375c"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "0124c12ec862cbed3f683961c3fe06b0f6aa9e23e75ba8569a43f83ea0e6bbe4"
     },
     "dataList[id=9014301].name": {
-      "pl": "Złota godzina II",
+      "pl": "Złota Godzina II",
       "kr_sha256": "9d8574b69de977c95d7944db0621f0148df124a3ab4c6abe5a8648b1c680f96b",
       "en_sha256": "0a53af0cb52cf0158fbb3f74a7be214cbad517b4354cc272c686bdc20163b41c"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "e6d35eb2056693567cfed12fb5bdd0cee9df4ac11992f7a17eef1200e1d188d1"
     },
     "dataList[id=9014302].name": {
-      "pl": "Odrzut czasu II",
+      "pl": "Odrzut Czasu II",
       "kr_sha256": "e0b720cbb93a44349ce56ef973a3e531ab98b6c9662eb3d9727b7f39f317e7ec",
       "en_sha256": "63b517be7eb04756f64a9ba73ead9948d8cd8f084025a16c50c4e4a781b817c6"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "04d99301cdd996d549fb42d79a82d10aa609ba2aed61d2c9b342c96cbb4b0171"
     },
     "dataList[id=9014303].name": {
-      "pl": "Pożyczony czas",
+      "pl": "Pożyczony Czas",
       "kr_sha256": "95171872520fb873df76db5551918f8e3c53e234543704204f5afdcc25f4c280",
       "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "795e4422ae80634f2b96cf784960f570b16c0a805819b3cd9c641e60c59eb471"
     },
     "dataList[id=9101701].name": {
-      "pl": "Wspólne osiągnięcie",
+      "pl": "Wspólne Osiągnięcie",
       "kr_sha256": "a61f7b0b6a3a8564d322fa3c0f9a03fe0c24d42636011aa7e36f710cda82850d",
       "en_sha256": "9082b2b81b38baf299672d887fc7f87ff4539ba32c0db7fe3e361058d0868c24"
     }

@@ -29,25 +29,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Wydłużająca się dłoń (×3)
+##### Umiejętność: Wydłużająca się Dłoń (×3)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ramię przebijającego węża (×2)
+##### Umiejętność: Ramię Przebijającego Węża (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ukryte pchnięcie węża
+##### Umiejętność: Ukryte Pchnięcie Węża
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |        +13 |      1 |    1 |
 
-##### Umiejętność: Wyczekiwanie okazji
+##### Umiejętność: Wyczekiwanie Okazji
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -55,9 +55,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Teraz albo nigdy** — Jeśli w tej turze ta jednostka, zużywając [Wyrok [Jad]], sprowadzi wartość do 0, zyskuje na następną turę: [Wzrost Obrażeń od Przebicia] 1 (maks. 2)
-- **Wężowy jad** — Jeśli cel ma efekt [Wyrok [Jad]]: obrażenia +2,5% za każdy punkt efektu [Wężowe Ramię] na sobie (maks. 7,5%)
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Teraz albo Nigdy** — Jeśli w tej turze ta jednostka, zużywając [Wyrok [Jad]], sprowadzi wartość do 0, zyskuje na następną turę: [Wzrost Obrażeń od Przebicia] 1 (maks. 2)
+- **Wężowy Jad** — Jeśli cel ma efekt [Wyrok [Jad]]: obrażenia +2,5% za każdy punkt efektu [Wężowe Ramię] na sobie (maks. 7,5%)
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Wataha Heishou - Gałąź Si : Cios Cienia
 
@@ -80,25 +80,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Wydłużające się ramię (×3)
+##### Umiejętność: Wydłużające się Ramię (×3)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ramię kąsającego węża (×2)
+##### Umiejętność: Ramię Kąsającego Węża (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cieniste pchnięcie węża
+##### Umiejętność: Cieniste Pchnięcie Węża
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Szukanie okazji
+##### Umiejętność: Szukanie Okazji
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -106,9 +106,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Teraz albo nigdy** — Jeśli w tej turze ta jednostka, zużywając [Wyrok [Jad]], sprowadzi wartość do 0, zyskuje na następną turę: [Wzrost Obrażeń od Przebicia] 1 (maks. 2)
-- **Wężowy jad** — Jeśli cel ma efekt [Wyrok [Jad]]: obrażenia +2,5% za każdy punkt efektu [Wężowe Ramię] na sobie (maks. 7,5%)
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Teraz albo Nigdy** — Jeśli w tej turze ta jednostka, zużywając [Wyrok [Jad]], sprowadzi wartość do 0, zyskuje na następną turę: [Wzrost Obrażeń od Przebicia] 1 (maks. 2)
+- **Wężowy Jad** — Jeśli cel ma efekt [Wyrok [Jad]]: obrażenia +2,5% za każdy punkt efektu [Wężowe Ramię] na sobie (maks. 7,5%)
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Wataha Heishou - Gałąź Si : Cios Głębi
 
@@ -131,25 +131,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Zmutowane wydłużające się ramię (×3)
+##### Umiejętność: Zmutowane Wydłużające się Ramię (×3)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wydłużające się wężowe ramię (×2)
+##### Umiejętność: Wydłużające się Wężowe Ramię (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wężowa włócznia
+##### Umiejętność: Wężowa Włócznia
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |        +16 |      1 |    1 |
 
-##### Umiejętność: Czyhanie na okazję
+##### Umiejętność: Czyhanie na Okazję
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -157,10 +157,10 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Widzę słaby punkt** — Przy ataku [Rozproszony Ostrzał] w ten sam cel: obrażenia +20%, nakładane [Rozerwanie]: moc lub licznik +1
-- **Widzę okazję** — Jeśli w tej turze ta jednostka, zużywając [Wyrok [Jad]], sprowadzi wartość do 0, zyskuje na następną turę: [Wzrost Obrażeń od Przebicia] 1 (maks. 2)
-- **Śmiertelny wężowy jad** — Jeśli cel ma efekt [Wyrok [Jad]]: obrażenia +5% za każdy punkt efektu [Wężowe Ramię] na sobie (maks. 15%)
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Widzę Słaby Punkt** — Przy ataku [Rozproszony Ostrzał] w ten sam cel: obrażenia +20%, nakładane [Rozerwanie]: moc lub licznik +1
+- **Widzę Okazję** — Jeśli w tej turze ta jednostka, zużywając [Wyrok [Jad]], sprowadzi wartość do 0, zyskuje na następną turę: [Wzrost Obrażeń od Przebicia] 1 (maks. 2)
+- **Śmiertelny Wężowy Jad** — Jeśli cel ma efekt [Wyrok [Jad]]: obrażenia +5% za każdy punkt efektu [Wężowe Ramię] na sobie (maks. 15%)
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 7 · Akcja ratowania głowy rodu 2
 
@@ -207,25 +207,25 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Żelazny rumak tratuje
+##### Umiejętność: Żelazny Rumak Tratuje
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          8 |         −3 |      2 |    1 |
 
-##### Umiejętność: Tratujące kopyto
+##### Umiejętność: Tratujące Kopyto
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          9 |         −2 |      4 |    1 |
 
-##### Umiejętność: Szarża miażdżąca szyki
+##### Umiejętność: Szarża Miażdżąca Szyki
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |         10 |         −6 |      1 |    1 |
 
-##### Umiejętność: Stratować i ściąć
+##### Umiejętność: Stratować i Ściąć
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -237,7 +237,7 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |         12 |         −2 |      4 |    3 |
 
-##### Umiejętność: Rącza szarża przez szyki
+##### Umiejętność: Rącza Szarża Przez Szyki
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -249,7 +249,7 @@ ZAYIN
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |         12 |         −2 |      4 |    1 |
 
-##### Umiejętność: Szalony rumak rozdziera pustkę
+##### Umiejętność: Szalony Rumak Rozdziera Pustkę
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -264,7 +264,7 @@ Trafienie zniszczoną własną monetą typu [Niezniszczalna Moneta] nie wywołuj
 
 Obrażenia zadawane przełamanym wrogom +50%
 - **Stratuję… i zmiażdżę na miazgę** — Jeśli ma efekt [Siła Nóg [Wu]], przy każdym trafieniu z efektem [Wybuch Drżenia] nakłada na główny cel: [Wstrząs Mózgu] 1
-- **Dusza ulatuje w biały dzień** — Jeśli ma efekt [Siła Nóg [Wu]], przy trafieniu celu bez efektu [Drżenie] monetą z efektem [Wybuch Drżenia] zyskuje: [Odrzut] 1 (nie zyskuje, gdy [Odrzut] ma wartość maksymalną)
+- **Dusza Ulatuje w Biały Dzień** — Jeśli ma efekt [Siła Nóg [Wu]], przy trafieniu celu bez efektu [Drżenie] monetą z efektem [Wybuch Drżenia] zyskuje: [Odrzut] 1 (nie zyskuje, gdy [Odrzut] ma wartość maksymalną)
 
 Jeśli na koniec tury [Odrzut] na sobie ma wartość maksymalną, zużywa go w całości, a [Siła Nóg [Wu]] -1
 - **Nie zostawię ani jednej plugawej łuski…** — Na początku tury za każde 2 punkty własnej szybkości zyskuje: [Wzrost Poziomu Ataku] 1 (maks. 2)
@@ -311,13 +311,13 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Wirujące cięcie z frontu
+##### Umiejętność: Wirujące Cięcie z Frontu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +7 |      1 |    1 |
 
-##### Umiejętność: Picie duszkiem
+##### Umiejętność: Picie Duszkiem
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -335,19 +335,19 @@ ZAYIN
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Pijacki cios powrotny
+##### Umiejętność: Pijacki Cios Powrotny
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Ostateczne ścięcie
+##### Umiejętność: Ostateczne Ścięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |        +20 |      1 |    1 |
 
-##### Umiejętność: Pijackie przechylenie
+##### Umiejętność: Pijackie Przechylenie
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -357,7 +357,7 @@ ZAYIN
 
 - **No, no… hik. Tak nie można** — Gdy zostanie 50% HP, wychodzi z przełamania i kończy turę.
 W następnej turze szybkość jest stale równa 10
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 10 · Akcja ratowania głowy rodu 3
@@ -405,19 +405,19 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Cięcie z obrotu
+##### Umiejętność: Cięcie z Obrotu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Picie na rozwartą gardziel
+##### Umiejętność: Picie na Rozwartą Gardziel
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wodospad trunku
+##### Umiejętność: Wodospad Trunku
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -429,37 +429,37 @@ ZAYIN
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ostateczne ścięcie
+##### Umiejętność: Ostateczne Ścięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +8 |      1 |    2 |
 
-##### Umiejętność: Pijackie oparcie
+##### Umiejętność: Pijackie Oparcie
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: blok |          7 |        +13 |      1 |    1 |
 
-##### Umiejętność: Pijacki kontratak z obrotu
+##### Umiejętność: Pijacki Kontratak z Obrotu
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Prawda - Ostateczne ścięcie
+##### Umiejętność: Prawda - Ostateczne Ścięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Pijackie cięcie z góry
+##### Umiejętność: Pijackie Cięcie z Góry
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: Pijacki krok cienia
+##### Umiejętność: Pijacki Krok Cienia
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -467,7 +467,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Wataha Heishou - Gałąź Si : Cios Zasłony (wariant 2)
@@ -505,25 +505,25 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Wydłużająca się dłoń
+##### Umiejętność: Wydłużająca się Dłoń
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ramię przebijającego węża
+##### Umiejętność: Ramię Przebijającego Węża
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ukryte pchnięcie węża
+##### Umiejętność: Ukryte Pchnięcie Węża
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |        +13 |      1 |    1 |
 
-##### Umiejętność: Wyczekiwanie okazji
+##### Umiejętność: Wyczekiwanie Okazji
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -531,7 +531,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Wataha Heishou - Gałąź Si : Cios Cienia (wariant 2)
 
@@ -568,25 +568,25 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Wydłużające się ramię
+##### Umiejętność: Wydłużające się Ramię
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ramię kąsającego węża
+##### Umiejętność: Ramię Kąsającego Węża
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cieniste pchnięcie węża
+##### Umiejętność: Cieniste Pchnięcie Węża
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Szukanie okazji
+##### Umiejętność: Szukanie Okazji
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -594,7 +594,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Wataha Heishou - Gałąź Si : Cios Głębi (wariant 2)
 
@@ -631,25 +631,25 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Zmutowane wydłużające się ramię
+##### Umiejętność: Zmutowane Wydłużające się Ramię
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wydłużające się wężowe ramię
+##### Umiejętność: Wydłużające się Wężowe Ramię
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wężowa włócznia
+##### Umiejętność: Wężowa Włócznia
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |        +16 |      1 |    1 |
 
-##### Umiejętność: Czyhanie na okazję
+##### Umiejętność: Czyhanie na Okazję
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -657,4 +657,4 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.

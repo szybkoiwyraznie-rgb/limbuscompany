@@ -6,7 +6,7 @@
       "en_sha256": "c24813eef6a59ccefe8394b34a5bbf3a0a303509a103bfbc059c3a99de30cb6b"
     },
     "dataList[id=128901].name": {
-      "pl": "Odwrócenie uwagi",
+      "pl": "Odwrócenie Uwagi",
       "kr_sha256": "f140ee233cca4fdcfcf69ca9fe0f2bd2c245c44fc1fdcf07202cdc2663885177",
       "en_sha256": "cb09c599618476f24605b2844680f290599d1cf61c5a91140c28b266e8786a21"
     },
@@ -16,7 +16,7 @@
       "en_sha256": "b9a7e11c53ff80d9a23f539d28c74d874bb4ca4e062dfd48baff37941fa1e012"
     },
     "dataList[id=128902].name": {
-      "pl": "Zatrute ostrze",
+      "pl": "Zatrute Ostrze",
       "kr_sha256": "29fa645af9205c7d431ee2ae243febf7cc689b3e43a0dc27ccb2677d9987027e",
       "en_sha256": "4ac777d270744048324781cdd68e18e60b7785c93bca042c2d40a21a5305c6e0"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "dabc46c74ebd533b1d83efdfbef15473039dbb10271116f30c1924b43d6acbbe"
     },
     "dataList[id=9102903].name": {
-      "pl": "Odruch przetrwania",
+      "pl": "Odruch Przetrwania",
       "kr_sha256": "3fc52ed656e43bd30cd810587dfc7aa6679b0b86a6ea9c732085ff51a5a8787a",
       "en_sha256": "452e5d924fa7e7788ebf319f410a90bb0400bc91e8a2625ba7a1859e2bc9b75e"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "a5888cca84f1f9087964e33b1d2542de98f65658c9356c7815f96afb8b2d20f6"
     },
     "dataList[id=9103001].name": {
-      "pl": "Głębokie poznanie",
+      "pl": "Głębokie Poznanie",
       "kr_sha256": "fb35b9892e08eef1c09727c60da5aa8396cf543369799fba2eb51d47347122be",
       "en_sha256": "3000aa6d7b18a7847007ee8d484a53fdd1b4efc9941a4a1d99db37a61f333d5e"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "da0b88b5dd1f42196a9485550da7e63f2eaaa887c18e4b978855baacc09e1ab4"
     },
     "dataList[id=9103002].name": {
-      "pl": "Instynkt rozprzestrzeniania",
+      "pl": "Instynkt Rozprzestrzeniania",
       "kr_sha256": "f581bade39956b6a3015aacd90b8ae525ff6937928deae4855a9d3cfc52992da",
       "en_sha256": "3be89c048eefe61664b59f02b0f1483710c2e9336444689971a8c96ee6354ff9"
     },
@@ -151,7 +151,7 @@
       "en_sha256": "e2f57c24a119e09da0a644cf101f14955a73aa489e1a8473d201dcdbc4833f8b"
     },
     "dataList[id=9103201].name": {
-      "pl": "Usuwanie szczątków",
+      "pl": "Usuwanie Szczątków",
       "kr_sha256": "adc90855e5df2f1a1a9c04aeb38c9e64f0192c0d2f8b54d1b7f866b15173aed2",
       "en_sha256": "2d78bcc416b37eab1b1fc397ab34e37bc943d903e5afcf5c1acf2ac2fabf4e1d"
     },

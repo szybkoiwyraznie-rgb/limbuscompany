@@ -41,7 +41,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozpierzchłe chmury
+##### Umiejętność: Rozpierzchłe Chmury
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -88,7 +88,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ostre cięcie
+##### Umiejętność: Ostre Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -129,13 +129,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Cięcie w dół
+##### Umiejętność: Cięcie w Dół
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Cięcie z obrotu
+##### Umiejętność: Cięcie z Obrotu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -182,13 +182,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Wwiercające się cięcie
+##### Umiejętność: Wwiercające się Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Precyzyjny cios
+##### Umiejętność: Precyzyjny Cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -290,7 +290,7 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy gniew
+##### Umiejętność: Wybuchowy Gniew
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -349,7 +349,7 @@ ZAYIN · S-08-10-01
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuch przygnębienia
+##### Umiejętność: Wybuch Przygnębienia
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -409,13 +409,13 @@ Najlepiej jak najszybciej go stłuc, żeby nie mógł się ruszać.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Smagnięcie ogonem
+##### Umiejętność: Smagnięcie Ogonem
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Tchnięcie oddechu
+##### Umiejętność: Tchnięcie Oddechu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -479,13 +479,13 @@ TETH
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Ostra odpowiedź
+##### Umiejętność: Ostra Odpowiedź
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Bomba wodna
+##### Umiejętność: Bomba Wodna
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -524,7 +524,7 @@ TETH
 
 *Opis:* Korpus
 
-##### Umiejętność: Czarna chmura
+##### Umiejętność: Czarna Chmura
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -536,19 +536,19 @@ TETH
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie chmury
+##### Umiejętność: Cięcie Chmury
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wyostrzone ostrze
+##### Umiejętność: Wyostrzone Ostrze
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie na pogodne niebo
+##### Umiejętność: Cięcie na Pogodne Niebo
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -600,7 +600,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Dobycie miecza
+##### Umiejętność: Dobycie Miecza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -624,7 +624,7 @@ ZAYIN
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |         14 |         −4 |      3 |    1 |
 
-##### Umiejętność: Zmiażdżyć kości
+##### Umiejętność: Zmiażdżyć Kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -636,7 +636,7 @@ ZAYIN
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: unik |         12 |         −8 |      1 |    1 |
 
-##### Umiejętność: Poświęcić ciało
+##### Umiejętność: Poświęcić Ciało
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -644,7 +644,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Pochwa Pełna Żalu** — Gdy ‘Zmiażdżyć kości’ jest w slocie ataku, na początku tury zyskuje efekt [Narastająca Uraza]. Na koniec tury usuwa efekt [Narastająca Uraza]
+- **Pochwa Pełna Żalu** — Gdy ‘Zmiażdżyć Kości’ jest w slocie ataku, na początku tury zyskuje efekt [Narastająca Uraza]. Na koniec tury usuwa efekt [Narastająca Uraza]
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 12 · Wyobrażenia upiora ostrza
@@ -1300,7 +1300,7 @@ Dziękuję.
 
 *Opis:* Część
 
-##### Umiejętność: Dobycie miecza
+##### Umiejętność: Dobycie Miecza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1324,7 +1324,7 @@ Dziękuję.
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |         14 |         −4 |      3 |    1 |
 
-##### Umiejętność: Zmiażdżyć kości
+##### Umiejętność: Zmiażdżyć Kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1336,19 +1336,19 @@ Dziękuję.
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: unik |         12 |         −8 |      1 |    1 |
 
-##### Umiejętność: Poświęcić ciało
+##### Umiejętność: Poświęcić Ciało
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |         10 |         −5 |      1 |    1 |
 
-##### Umiejętność: Taniec ostrzy
+##### Umiejętność: Taniec Ostrzy
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |         11 |         −2 |      3 |    1 |
 
-##### Umiejętność: Zmiażdżyć kości
+##### Umiejętność: Zmiażdżyć Kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1356,10 +1356,10 @@ Dziękuję.
 
 **Pasywki:**
 
-- **Pochwa Pełna Żalu** — Gdy ‘Zmiażdżyć kości’ jest w slocie ataku, na początku tury zyskuje efekt [Narastająca Uraza]. Na koniec tury usuwa efekt [Narastająca Uraza]
-- **Taniec ostrzy** — Gdy zostaje 20% HP, zmienia się schemat działania.
+- **Pochwa Pełna Żalu** — Gdy ‘Zmiażdżyć Kości’ jest w slocie ataku, na początku tury zyskuje efekt [Narastająca Uraza]. Na koniec tury usuwa efekt [Narastająca Uraza]
+- **Taniec Ostrzy** — Gdy zostaje 20% HP, zmienia się schemat działania.
 Przy HP 20% lub mniej od następnej tury co turę zyskuje: [Narastająca Uraza] 20. Efekt [Narastająca Uraza] nie znika
-- **Narastająca uraza** — Po obrażeniach od Zatonięcia w następnej turze zyskuje Spadek Poziomu Obrony 1. (5 razy na turę)
+- **Narastająca Uraza** — Po obrażeniach od Zatonięcia w następnej turze zyskuje Spadek Poziomu Obrony 1. (5 razy na turę)
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 **Intervallo III - loch “Poświęcić ciało” (trudny) — walki i wydarzenia**
@@ -2147,7 +2147,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Dobycie miecza
+##### Umiejętność: Dobycie Miecza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2171,7 +2171,7 @@ ZAYIN
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |         14 |         −4 |      3 |    1 |
 
-##### Umiejętność: Zmiażdżyć kości
+##### Umiejętność: Zmiażdżyć Kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2183,19 +2183,19 @@ ZAYIN
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: unik |         12 |         −8 |      1 |    1 |
 
-##### Umiejętność: Poświęcić ciało
+##### Umiejętność: Poświęcić Ciało
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |         10 |         −5 |      1 |    1 |
 
-##### Umiejętność: Taniec ostrzy
+##### Umiejętność: Taniec Ostrzy
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |         11 |         −2 |      3 |    1 |
 
-##### Umiejętność: Zmiażdżyć kości
+##### Umiejętność: Zmiażdżyć Kości
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2203,8 +2203,8 @@ ZAYIN
 
 **Pasywki:**
 
-- **Pochwa Pełna Żalu** — Gdy ‘Zmiażdżyć kości’ jest w slocie ataku, na początku tury zyskuje efekt [Narastająca Uraza]. Na koniec tury usuwa efekt [Narastająca Uraza]
-- **Taniec ostrzy** — Gdy zostaje 20% HP, zmienia się schemat działania.
+- **Pochwa Pełna Żalu** — Gdy ‘Zmiażdżyć Kości’ jest w slocie ataku, na początku tury zyskuje efekt [Narastająca Uraza]. Na koniec tury usuwa efekt [Narastająca Uraza]
+- **Taniec Ostrzy** — Gdy zostaje 20% HP, zmienia się schemat działania.
 Przy HP 20% lub mniej od następnej tury co turę zyskuje: [Narastająca Uraza] 20. Efekt [Narastająca Uraza] nie znika
-- **Narastająca uraza** — Po obrażeniach od Zatonięcia w następnej turze zyskuje Spadek Poziomu Obrony 1. (5 razy na turę)
+- **Narastająca Uraza** — Po obrażeniach od Zatonięcia w następnej turze zyskuje Spadek Poziomu Obrony 1. (5 razy na turę)
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności

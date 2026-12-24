@@ -16,7 +16,7 @@
       "en_sha256": "7daa3a3cfdfa7234e4a87a6a5266deb654c7e6615a54935be3ae8afe3f204813"
     },
     "dataList[id=955001].levelList[level=1].name": {
-      "pl": "Kres życia",
+      "pl": "Kres Życia",
       "kr_sha256": "f5bece0b4245c62c1abab0d3aecc92ae17b9c4be641b896c4936d4e30ef4ced3",
       "en_sha256": "c146c1bc4a22dd9a5deb9da9c4486634985d5928334828367b06bc5d1f3b9c3a"
     },
@@ -166,7 +166,7 @@
       "en_sha256": "e9c5eb9b60f6b8b026e1e9b66b7dba2fbc0ccca5e23a8d68e671fff965e8e0a5"
     },
     "dataList[id=955209].levelList[level=1].name": {
-      "pl": "Wytnij kształt ostro wykutym sekretem",
+      "pl": "Wytnij Kształt Ostro Wykutym Sekretem",
       "kr_sha256": "5f7660988b20bb9d4611d8eff15f789b5f24bea4c1d84d6884b13a1a66645f57",
       "en_sha256": "eec0c104681a5a7ed54aabe6e4c2511200cafdaedb79ba93e19c5d6508d65f3e"
     },
@@ -316,7 +316,7 @@
       "en_sha256": "89f18a8cd760f06d7f67e17a260a0b38e683cac5e8ff007e0b1275684640ffba"
     },
     "dataList[id=955404].levelList[level=1].name": {
-      "pl": "Melodia Tibii - rozebrane rozbiera nierozebrane",
+      "pl": "Melodia Tibii - Rozebrane Rozbiera Nierozebrane",
       "kr_sha256": "c5f6bbab8be494d2327aef443220120fc0d3123d85dc00f9e41579382bf76d77",
       "en_sha256": "e836f2502a7f82112dbae880decfba4d50f4a61a1f6446d1feceac09dbc21e52"
     },
@@ -381,7 +381,7 @@
       "en_sha256": "768dd4a76c30bce155520c258536dc0f4735a9a56ac22360d2e341b3d8c59894"
     },
     "dataList[id=955505].levelList[level=1].name": {
-      "pl": "Wyzwolenie stłamszonego ciała",
+      "pl": "Wyzwolenie Stłamszonego Ciała",
       "kr_sha256": "901bfbc2f188904d2f634d7f4fb7ab2843e3755470438916a13dafeae2f9065e",
       "en_sha256": "bb7e127d3689cae7c5c89701baff46a9f42221aad8d7265d02953cdb3c35190c"
     },
@@ -396,7 +396,7 @@
       "en_sha256": "c77acb325ba50a8638ecb1da99b7c50f134a189982221709cd77830513b576c4"
     },
     "dataList[id=955601].levelList[level=1].name": {
-      "pl": "Obroń mnie",
+      "pl": "Obroń Mnie",
       "kr_sha256": "50a39901c097beae4410fc49ff6ee484c53f277764cbcd08bffd0dc0d91fa9f6",
       "en_sha256": "646347249c2b5cbd2d78b7af19021330a5e4ffaa3fedb6e0b49854c412d56bc6"
     },
@@ -566,7 +566,7 @@
       "en_sha256": "9d1a4069c62b29a445672fae0b4302c95950c6ecaea69dc82fe6f126df0af3fd"
     },
     "dataList[id=956301].levelList[level=1].name": {
-      "pl": "Chaotyczny atak",
+      "pl": "Chaotyczny Atak",
       "kr_sha256": "15c37b14162e9f2e4a81fdad451cd01b40cf872e16b44bba3d0c639eb37727d6",
       "en_sha256": "6e182e6251054020ee0804ad3dba17b7b128058beed7abb18f8b453d33dd1612"
     },
@@ -611,7 +611,7 @@
       "en_sha256": "19779b30707a22b8e5ca595396b53cdfa677714e05b01ebef8b31b576d3009ff"
     },
     "dataList[id=956303].levelList[level=1].name": {
-      "pl": "Pierwsze poruszenia",
+      "pl": "Pierwsze Poruszenia",
       "kr_sha256": "78dec8ad9b06667703f4fb1a6c0dd4205a7fdb5860a18338941dda4ed6539f1c",
       "en_sha256": "5fb39afcbaabaa04e8bc1a7010cb6395bec2d482c26e284cae699aac66ede736"
     },
@@ -626,7 +626,7 @@
       "en_sha256": "49de3ab81c5442f0f64f81ed1c81340d2de57f413d490e12ceda7825a7606b21"
     },
     "dataList[id=956304].levelList[level=1].name": {
-      "pl": "Splątane żywoty - Powrót",
+      "pl": "Splątane Żywoty - Powrót",
       "kr_sha256": "26f92ae6cf2b7c5bda1563781df34e3cc4db6f4f8d670244a8e6cc7261765939",
       "en_sha256": "fffa333740b8f8cc8a2c65fea7e63ab6d4b57fb91e11b46c94692e9bc73909d8"
     },
@@ -641,7 +641,7 @@
       "en_sha256": "c50dda20aec5fe538dc7bc24fb6a7f75c1aed8131b55e6d4c22563a4a9c1a5b0"
     },
     "dataList[id=956305].levelList[level=1].name": {
-      "pl": "Splątane żywoty - Objawienie",
+      "pl": "Splątane Żywoty - Objawienie",
       "kr_sha256": "36993f0b8410b57b87f58d0e192b40dda7d184efcde36e3ab1e1f6108ff1273c",
       "en_sha256": "0214dd5f86495a511a75bf52544498e76f43c1bb0cdadb916f0a21affe505de9"
     },
@@ -656,7 +656,7 @@
       "en_sha256": "eda44b88452e27318dbfcf3631055474dd3c8bf0fa1891bc20dac66820804ac1"
     },
     "dataList[id=956306].levelList[level=1].name": {
-      "pl": "Splątane żywoty - Nadejście",
+      "pl": "Splątane Żywoty - Nadejście",
       "kr_sha256": "9b25a822e2143d0d803f6aba7dabfb0be34c288447aa1ce447dc0104546a3e17",
       "en_sha256": "faf5e68a55691b549b9a7f65d188dcc05caad9cadbcd1504c842f10961efee1f"
     },
@@ -731,7 +731,7 @@
       "en_sha256": "a7ad1ffa80395d91fe81f14216766829f5e5f1de5477137963e3f539bf65f131"
     },
     "dataList[id=956701].levelList[level=1].name": {
-      "pl": "Chaotyczny atak",
+      "pl": "Chaotyczny Atak",
       "kr_sha256": "15c37b14162e9f2e4a81fdad451cd01b40cf872e16b44bba3d0c639eb37727d6",
       "en_sha256": "6e182e6251054020ee0804ad3dba17b7b128058beed7abb18f8b453d33dd1612"
     },
@@ -816,7 +816,7 @@
       "en_sha256": "1ca482b5fac3545b57ef3868dce648ac2bfa1012370a4db8cf01a3cad06e7209"
     },
     "dataList[id=956704].levelList[level=1].name": {
-      "pl": "Kucie i odlew",
+      "pl": "Kucie i Odlew",
       "kr_sha256": "60a962644a3ebf84482c4e4816915f9b8bdc258d8b768b8df29826234ab25f5f",
       "en_sha256": "561a919ce9412745209cd856f1f7133b2e80ae019691d20336eeda09e49c1b39"
     },
@@ -906,7 +906,7 @@
       "en_sha256": "6e7bbdbc62019217b29a9ecfa692306b910153ac60cc2188241e82ac197b6b55"
     },
     "dataList[id=956706].levelList[level=1].name": {
-      "pl": "Ogień kalpy",
+      "pl": "Ogień Kalpy",
       "kr_sha256": "6dde3d8777129af80e557c7a5af412d61da129625d1bb7bf24a28e04b5e6d62b",
       "en_sha256": "18b5fb7d0f9ee51789bc08b9dadbec163b22c720081d4921d4f91fb1a04b7fa3"
     },
@@ -976,7 +976,7 @@
       "en_sha256": "548b223f396d8d412970f9f53804b0469b41546ebba8932e6ff834cc967e0e3a"
     },
     "dataList[id=956708].levelList[level=1].name": {
-      "pl": "Przebicie nieba",
+      "pl": "Przebicie Nieba",
       "kr_sha256": "6c7ff857849c8f2863b6872a4ee99a2529e6ea053a894d95aabc8f8a07c1a21a",
       "en_sha256": "87db34b22c20cc65183f155f13b9e47c6b30251a176e769b7160dc39e56d01e9"
     },
@@ -1001,7 +1001,7 @@
       "en_sha256": "0c70a5950930da2da9f725ddf85dae5f3b5bd2f213e1871191f1348b527a5be2"
     },
     "dataList[id=956709].levelList[level=1].name": {
-      "pl": "Pogromienie zła",
+      "pl": "Pogromienie Zła",
       "kr_sha256": "d43bba78c3efa40ed344ce00ebe8ba46f9b39f963ccaa7f77169ec40cce30054",
       "en_sha256": "c1917040d789bfb1680a1306056854fdc8cc5f65d8277e4b5ec88b77ec546e9a"
     },
@@ -1046,7 +1046,7 @@
       "en_sha256": "52de99085fd4d972dbe34dfb3489f93837b444bc22493467c98cfebe53ca7218"
     },
     "dataList[id=956711].levelList[level=1].name": {
-      "pl": "Gnijąca zagłada",
+      "pl": "Gnijąca Zagłada",
       "kr_sha256": "b22c55fa7a598385f17375bd556fa8dea334ccdaa145c317598a53faab3c23fb",
       "en_sha256": "4e161f32460fe4f368a0c0a32baa20bf33d9e2cbaea755393b3844d53190ef23"
     },
@@ -1086,7 +1086,7 @@
       "en_sha256": "e6070648bac304bc561cd1939b3a52336a4f46bac0262e18770ead678bb0e4ef"
     },
     "dataList[id=956712].levelList[level=1].name": {
-      "pl": "Krwawy kwiat",
+      "pl": "Krwawy Kwiat",
       "kr_sha256": "42ea72bbae847197489cbb0885bbff166e89740d42c3ea9d0594daaeff5e1475",
       "en_sha256": "d847eadf7ca089866e732823056154c5f6e3804fd93e4a9071da078573b243a3"
     },
@@ -1141,7 +1141,7 @@
       "en_sha256": "6a691c8c776c7a2cbec13e2bf5e7db9a0cad8e5a9cd92680f33fd55fc157eb35"
     },
     "dataList[id=956802].levelList[level=1].name": {
-      "pl": "Błysk gromu",
+      "pl": "Błysk Gromu",
       "kr_sha256": "71bd4ac37f6705a417993407d12e7e8b4da7c3fdba90478400c39fac6f8f79e6",
       "en_sha256": "6d31604818c30cdab5adbab47bb7c750930b8f8d3bbc7a8ca8c5f45e8b1d126e"
     },
@@ -1161,7 +1161,7 @@
       "en_sha256": "5021a20127b1520d0d537fcc8e7f80925cc54fbd4b1498ebad57ddc5d6bd72ff"
     },
     "dataList[id=956803].levelList[level=1].name": {
-      "pl": "Głos smoka",
+      "pl": "Głos Smoka",
       "kr_sha256": "d6ef336511b980c4f53c1a84bb598b3b835d888436ce4e60882f898ed05b93cf",
       "en_sha256": "947f01d5a1ab4b88fb6224ef841535ffa9c275df698b2ace4f21860eda81b276"
     },
@@ -1176,7 +1176,7 @@
       "en_sha256": "3f8a8241ddac17e658df2f23599c8569b07f1800a4024291bbb37dd4aa72b499"
     },
     "dataList[id=956804].levelList[level=1].name": {
-      "pl": "Spadająca szpila",
+      "pl": "Spadająca Szpila",
       "kr_sha256": "27c719383d9f5b3f05f0b0d7e851b2aae5414cc649d6a4a460096e139c6bc000",
       "en_sha256": "5dc85bc6e731f7f52a1996d53c1a74e3af737e56ba1e4877ffec28ac5af5bcec"
     },
@@ -1201,7 +1201,7 @@
       "en_sha256": "0e76149f7573f7c1c34f1545e9f62824e8cec1d2768ed54f6892965e3927dd80"
     },
     "dataList[id=956805].levelList[level=1].name": {
-      "pl": "Smoczy wir",
+      "pl": "Smoczy Wir",
       "kr_sha256": "743d211117cdde5960aeadab56ce4c1fa480727aff36c8d4ccbe356dced219b0",
       "en_sha256": "22c67eb4197a3d752f11330c69422f1d4f98fda4b4f0d67604ccd724ac1f024d"
     },
@@ -1241,7 +1241,7 @@
       "en_sha256": "63830f43ef5cd1fb275e938573fa96e418dbf41cf44448a072c7b28634173907"
     },
     "dataList[id=956806].levelList[level=1].name": {
-      "pl": "Zbierający się deszcz",
+      "pl": "Zbierający się Deszcz",
       "kr_sha256": "2731cf6759bf00736d3de2d52e97ab64f833b5eabcfcad8db53830cf6c761317",
       "en_sha256": "7a049099f2e781d647fe644e335ad9b6ac0a3b7e72ee06c3ccda8595853f39ab"
     },
@@ -1261,7 +1261,7 @@
       "en_sha256": "366b5dfaa786f9d737e0f6ffaf329e09b06a94adf07c1bb28c7de72cfccaa4f4"
     },
     "dataList[id=956807].levelList[level=1].name": {
-      "pl": "Uderzenie pioruna",
+      "pl": "Uderzenie Pioruna",
       "kr_sha256": "fc660c2f326cd4f7033c9759ca62d4c254256ed830de8da324c9397167839638",
       "en_sha256": "8eeb2873d9ec20b7ce2ea38df3c1956549d187690cbc9f7a2f887ffe6d8677aa"
     },
@@ -1276,7 +1276,7 @@
       "en_sha256": "cb5ebd4411f51701c2fc317b0304ea1e0ae0874708e14a60d4c1907f267d7c47"
     },
     "dataList[id=956901].levelList[level=1].name": {
-      "pl": "Smoczy klin",
+      "pl": "Smoczy Klin",
       "kr_sha256": "9edd31e85be56ade36ef5e1a4b7c393511b1100e4e4854074f8202b5b3159024",
       "en_sha256": "e6d0c276394a1c663c88cfb0c6580923029dd1b73f321f85550b45e22ba7e373"
     },
@@ -1361,7 +1361,7 @@
       "en_sha256": "5f4f969d83e1af5e814681415309ec4bcaea8972e24ef3300a36be88643c7703"
     },
     "dataList[id=956903].levelList[level=1].name": {
-      "pl": "Błysk gromu",
+      "pl": "Błysk Gromu",
       "kr_sha256": "71bd4ac37f6705a417993407d12e7e8b4da7c3fdba90478400c39fac6f8f79e6",
       "en_sha256": "6d31604818c30cdab5adbab47bb7c750930b8f8d3bbc7a8ca8c5f45e8b1d126e"
     },
@@ -1396,7 +1396,7 @@
       "en_sha256": "6c43d40b8b481b629a7e1ad3d92edccf3c05adf42cd6f99df9245cf07f11aa56"
     },
     "dataList[id=956904].levelList[level=1].name": {
-      "pl": "Głos smoka",
+      "pl": "Głos Smoka",
       "kr_sha256": "d6ef336511b980c4f53c1a84bb598b3b835d888436ce4e60882f898ed05b93cf",
       "en_sha256": "947f01d5a1ab4b88fb6224ef841535ffa9c275df698b2ace4f21860eda81b276"
     },
@@ -1416,7 +1416,7 @@
       "en_sha256": "56eb5f82882066214d3862a64b454b0639c70deff542eaf892e01242fbb4d060"
     },
     "dataList[id=956905].levelList[level=1].name": {
-      "pl": "Spadająca szpila",
+      "pl": "Spadająca Szpila",
       "kr_sha256": "27c719383d9f5b3f05f0b0d7e851b2aae5414cc649d6a4a460096e139c6bc000",
       "en_sha256": "5dc85bc6e731f7f52a1996d53c1a74e3af737e56ba1e4877ffec28ac5af5bcec"
     },
@@ -1456,7 +1456,7 @@
       "en_sha256": "34c8f818a2fa38f1d2ac343678c18ed5f163651e9735be0e564287664666497b"
     },
     "dataList[id=956906].levelList[level=1].name": {
-      "pl": "Smoczy wir",
+      "pl": "Smoczy Wir",
       "kr_sha256": "743d211117cdde5960aeadab56ce4c1fa480727aff36c8d4ccbe356dced219b0",
       "en_sha256": "22c67eb4197a3d752f11330c69422f1d4f98fda4b4f0d67604ccd724ac1f024d"
     },
@@ -1506,7 +1506,7 @@
       "en_sha256": "63830f43ef5cd1fb275e938573fa96e418dbf41cf44448a072c7b28634173907"
     },
     "dataList[id=956907].levelList[level=1].name": {
-      "pl": "Zbierający się deszcz",
+      "pl": "Zbierający się Deszcz",
       "kr_sha256": "2731cf6759bf00736d3de2d52e97ab64f833b5eabcfcad8db53830cf6c761317",
       "en_sha256": "7a049099f2e781d647fe644e335ad9b6ac0a3b7e72ee06c3ccda8595853f39ab"
     },
@@ -1526,7 +1526,7 @@
       "en_sha256": "366b5dfaa786f9d737e0f6ffaf329e09b06a94adf07c1bb28c7de72cfccaa4f4"
     },
     "dataList[id=956908].levelList[level=1].name": {
-      "pl": "Uderzenie pioruna",
+      "pl": "Uderzenie Pioruna",
       "kr_sha256": "fc660c2f326cd4f7033c9759ca62d4c254256ed830de8da324c9397167839638",
       "en_sha256": "8eeb2873d9ec20b7ce2ea38df3c1956549d187690cbc9f7a2f887ffe6d8677aa"
     },
@@ -1586,7 +1586,7 @@
       "en_sha256": "a9a07215726a537531e6637be4def11d2e2d2b5be732028e63d087b2204ea946"
     },
     "dataList[id=956909].levelList[level=1].name": {
-      "pl": "Fale zrodzone ze smoczych łez",
+      "pl": "Fale Zrodzone ze Smoczych Łez",
       "kr_sha256": "a72a60edf56e885508576b8d1fe75fa2153838f31cad765d7ab567e6b980901f",
       "en_sha256": "ed2328b4dd4b8cdede027afc53e7dedf98f4bc32604e913571349634f10f9e9c"
     },
@@ -1631,7 +1631,7 @@
       "en_sha256": "6de1fc9f0f5857b5605cd467bd73290a8c2adbb27b00565697e5d6d9b4854ffb"
     },
     "dataList[id=957101].levelList[level=1].name": {
-      "pl": "Szpila nasycona smoczą mocą",
+      "pl": "Szpila Nasycona Smoczą Mocą",
       "kr_sha256": "61e9fe4b76f709cb027480eb45de94782f9fdb43bf048662790c39811da2075e",
       "en_sha256": "fd2044b06452bb4b52dba7b9aa27acc7e5d40e85d4c8dbe715facd9d63edf90b"
     }

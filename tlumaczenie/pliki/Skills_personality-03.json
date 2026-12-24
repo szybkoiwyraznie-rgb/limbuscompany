@@ -11,7 +11,7 @@
       "en_sha256": "cfbc9c9dff6385ae5e41e1153a3cb60def20093b0a06c9625aabd1f546d10c43"
     },
     "dataList[id=1030601].levelList[level=1].name": {
-      "pl": "Sprawdzanie księgi",
+      "pl": "Sprawdzanie Księgi",
       "kr_sha256": "a6d6786773ebcbae3f9591e3fa93621df78a6158c66bce03e4c528000632d397",
       "en_sha256": "97c22d1e7fa7840fc36ece587a1768c4683350c781a4e11236cb8f8222bde638"
     },
@@ -31,7 +31,7 @@
       "en_sha256": "b18bd8f383b83cc3125050a282628ad2937d4e5288c2ac30b63e8d7e80c5dd1a"
     },
     "dataList[id=1030601].levelList[level=2].name": {
-      "pl": "Sprawdzanie księgi",
+      "pl": "Sprawdzanie Księgi",
       "kr_sha256": "a6d6786773ebcbae3f9591e3fa93621df78a6158c66bce03e4c528000632d397",
       "en_sha256": "97c22d1e7fa7840fc36ece587a1768c4683350c781a4e11236cb8f8222bde638"
     },
@@ -51,7 +51,7 @@
       "en_sha256": "b18bd8f383b83cc3125050a282628ad2937d4e5288c2ac30b63e8d7e80c5dd1a"
     },
     "dataList[id=1030601].levelList[level=4].name": {
-      "pl": "Sprawdzanie księgi",
+      "pl": "Sprawdzanie Księgi",
       "kr_sha256": "a6d6786773ebcbae3f9591e3fa93621df78a6158c66bce03e4c528000632d397",
       "en_sha256": "97c22d1e7fa7840fc36ece587a1768c4683350c781a4e11236cb8f8222bde638"
     },
@@ -71,7 +71,7 @@
       "en_sha256": "4bb7decad8c2134e5b431a1506d6d0afae3fcd36d68d97c720109782275b5d38"
     },
     "dataList[id=1030602].levelList[level=1].name": {
-      "pl": "Dowód lojalności",
+      "pl": "Dowód Lojalności",
       "kr_sha256": "935fdba85c97b6b9db3c3c9b98966fb0c5c8dd0f59da126021e10f8d389e32b1",
       "en_sha256": "05cd0571a9a5384969ddcd150b1cacf7ee5ba795a947d81b1a9278dcd5755eb3"
     },
@@ -91,7 +91,7 @@
       "en_sha256": "94ab5217c97530a7c00c518e3976e737d7b0b276b9dd0f10257155a73df8397e"
     },
     "dataList[id=1030602].levelList[level=2].name": {
-      "pl": "Dowód lojalności",
+      "pl": "Dowód Lojalności",
       "kr_sha256": "935fdba85c97b6b9db3c3c9b98966fb0c5c8dd0f59da126021e10f8d389e32b1",
       "en_sha256": "05cd0571a9a5384969ddcd150b1cacf7ee5ba795a947d81b1a9278dcd5755eb3"
     },
@@ -111,7 +111,7 @@
       "en_sha256": "90d4f654e69ab1a24325dab67aed3d298a7f0efca9742aae28ff86aea0018883"
     },
     "dataList[id=1030602].levelList[level=4].name": {
-      "pl": "Dowód lojalności",
+      "pl": "Dowód Lojalności",
       "kr_sha256": "935fdba85c97b6b9db3c3c9b98966fb0c5c8dd0f59da126021e10f8d389e32b1",
       "en_sha256": "05cd0571a9a5384969ddcd150b1cacf7ee5ba795a947d81b1a9278dcd5755eb3"
     },
@@ -141,7 +141,7 @@
       "en_sha256": "ca7a3d4a28030e2a9fe9a0952facdbb4c1023f91d3d8f3cfca2a50a6efe7779f"
     },
     "dataList[id=1030603].levelList[level=3].name": {
-      "pl": "Sprawiedliwa zemsta",
+      "pl": "Sprawiedliwa Zemsta",
       "kr_sha256": "b4bd11732bfdb062ee1b77c0ff7e86efbf6c5b7cce74ea50ec4117dadcda5e19",
       "en_sha256": "c95a57a1f6c939832091e23894776ba03893a4e614da90038e64d5a7e82eda6d"
     },
@@ -171,7 +171,7 @@
       "en_sha256": "90d4f654e69ab1a24325dab67aed3d298a7f0efca9742aae28ff86aea0018883"
     },
     "dataList[id=1030603].levelList[level=4].name": {
-      "pl": "Sprawiedliwa zemsta",
+      "pl": "Sprawiedliwa Zemsta",
       "kr_sha256": "b4bd11732bfdb062ee1b77c0ff7e86efbf6c5b7cce74ea50ec4117dadcda5e19",
       "en_sha256": "c95a57a1f6c939832091e23894776ba03893a4e614da90038e64d5a7e82eda6d"
     },
@@ -201,7 +201,7 @@
       "en_sha256": "4a215ed97cea44306a966a8df2ecacc7bf72a139e5c1bc45e7d19ef426c8f7a3"
     },
     "dataList[id=1030604].levelList[level=4].desc": {
-      "pl": "[StartBattle] Przy sumie pełnych rezonansów Zazdrości co najmniej 6 kontruje umiejętnością ‘Sprawiedliwa zemsta’.\nTyp tej umiejętności zmienia się wtedy na Zazdrość.\n(Najpierw od lewych slotów panelu sterowania. Maks. 2 razy na turę)",
+      "pl": "[StartBattle] Przy sumie pełnych rezonansów Zazdrości co najmniej 6 kontruje umiejętnością ‘Sprawiedliwa Zemsta’.\nTyp tej umiejętności zmienia się wtedy na Zazdrość.\n(Najpierw od lewych slotów panelu sterowania. Maks. 2 razy na turę)",
       "kr_sha256": "c96ffd58bb24ffb74243a18e8cd3519342da4ee54ea5d0b8232ed9134c2a0ff2",
       "en_sha256": "2e3418bf92d0d03140ff53789fad34b15cb2063408e178b0a4f74e42545ff57c"
     },
@@ -236,7 +236,7 @@
       "en_sha256": "94ab5217c97530a7c00c518e3976e737d7b0b276b9dd0f10257155a73df8397e"
     },
     "dataList[id=1030605].levelList[level=3].name": {
-      "pl": "Sprawiedliwa zemsta",
+      "pl": "Sprawiedliwa Zemsta",
       "kr_sha256": "b4bd11732bfdb062ee1b77c0ff7e86efbf6c5b7cce74ea50ec4117dadcda5e19",
       "en_sha256": "c95a57a1f6c939832091e23894776ba03893a4e614da90038e64d5a7e82eda6d"
     },
@@ -266,7 +266,7 @@
       "en_sha256": "efaf932f4aad2284deaab62bc9de042c232a4582d7707921873a53992aa25e11"
     },
     "dataList[id=1030605].levelList[level=4].name": {
-      "pl": "Sprawiedliwa zemsta",
+      "pl": "Sprawiedliwa Zemsta",
       "kr_sha256": "b4bd11732bfdb062ee1b77c0ff7e86efbf6c5b7cce74ea50ec4117dadcda5e19",
       "en_sha256": "c95a57a1f6c939832091e23894776ba03893a4e614da90038e64d5a7e82eda6d"
     },
@@ -326,7 +326,7 @@
       "en_sha256": "55d80a39375df37e25f9a668bdb37810e8d80d817f368b72c6c6d49dad30b41f"
     },
     "dataList[id=1030702].levelList[level=1].name": {
-      "pl": "Błyskająca przynęta",
+      "pl": "Błyskająca Przynęta",
       "kr_sha256": "22b91cbca2ad65f365419ed7afb43f7aeca845a99695fb95934720125d656eb0",
       "en_sha256": "c53562898ac9937feb543a6ee00c91060616dfbe734a51bb1e06e9481357efc1"
     },
@@ -356,7 +356,7 @@
       "en_sha256": "bd84408e2e9cc434a9190fe009017fe93dea37de8f1afcd5f5285ba4bb0ff3de"
     },
     "dataList[id=1030702].levelList[level=2].name": {
-      "pl": "Błyskająca przynęta",
+      "pl": "Błyskająca Przynęta",
       "kr_sha256": "22b91cbca2ad65f365419ed7afb43f7aeca845a99695fb95934720125d656eb0",
       "en_sha256": "c53562898ac9937feb543a6ee00c91060616dfbe734a51bb1e06e9481357efc1"
     },
@@ -386,7 +386,7 @@
       "en_sha256": "0381bcf9db52db9bc368c7ac4005d307bddb881f8f8211439d2accb4a94d964a"
     },
     "dataList[id=1030702].levelList[level=4].name": {
-      "pl": "Błyskająca przynęta",
+      "pl": "Błyskająca Przynęta",
       "kr_sha256": "22b91cbca2ad65f365419ed7afb43f7aeca845a99695fb95934720125d656eb0",
       "en_sha256": "c53562898ac9937feb543a6ee00c91060616dfbe734a51bb1e06e9481357efc1"
     },
@@ -486,7 +486,7 @@
       "en_sha256": "1cf73c8e22e654454c8af614fc4f30bee5d45aca58cb2247ed4a10ac3e2c23d1"
     },
     "dataList[id=1030801].levelList[level=1].name": {
-      "pl": "Dobycie miecza",
+      "pl": "Dobycie Miecza",
       "kr_sha256": "4df915a1488bb4ab09941c0fd95a8974a67b304879bf81487c4bb7304b9d13b4",
       "en_sha256": "207d026e1ef460be4af9b61111bc8534d4e2e92e9469a7ccfcb6bf552b9bd59d"
     },
@@ -506,7 +506,7 @@
       "en_sha256": "1cf73c8e22e654454c8af614fc4f30bee5d45aca58cb2247ed4a10ac3e2c23d1"
     },
     "dataList[id=1030801].levelList[level=2].name": {
-      "pl": "Dobycie miecza",
+      "pl": "Dobycie Miecza",
       "kr_sha256": "4df915a1488bb4ab09941c0fd95a8974a67b304879bf81487c4bb7304b9d13b4",
       "en_sha256": "207d026e1ef460be4af9b61111bc8534d4e2e92e9469a7ccfcb6bf552b9bd59d"
     },
@@ -526,7 +526,7 @@
       "en_sha256": "d5e9f2cee3b14a4e27fd75d2995e5e950b8f5a9e8b4a6c8b315f13ece7d5cdd0"
     },
     "dataList[id=1030801].levelList[level=4].name": {
-      "pl": "Dobycie miecza",
+      "pl": "Dobycie Miecza",
       "kr_sha256": "4df915a1488bb4ab09941c0fd95a8974a67b304879bf81487c4bb7304b9d13b4",
       "en_sha256": "207d026e1ef460be4af9b61111bc8534d4e2e92e9469a7ccfcb6bf552b9bd59d"
     },
@@ -546,7 +546,7 @@
       "en_sha256": "1cf73c8e22e654454c8af614fc4f30bee5d45aca58cb2247ed4a10ac3e2c23d1"
     },
     "dataList[id=1030802].levelList[level=1].name": {
-      "pl": "Łuk ostrza",
+      "pl": "Łuk Ostrza",
       "kr_sha256": "127dd5cfca0a4d46928d70010857321118133a48d947d6a53f6cbae9fad36151",
       "en_sha256": "abd621d9c0d7f0aba4f1f84c478b5a2006fd9250fa5dc9ebd5c2a19929464be8"
     },
@@ -566,7 +566,7 @@
       "en_sha256": "1cf73c8e22e654454c8af614fc4f30bee5d45aca58cb2247ed4a10ac3e2c23d1"
     },
     "dataList[id=1030802].levelList[level=2].name": {
-      "pl": "Łuk ostrza",
+      "pl": "Łuk Ostrza",
       "kr_sha256": "127dd5cfca0a4d46928d70010857321118133a48d947d6a53f6cbae9fad36151",
       "en_sha256": "abd621d9c0d7f0aba4f1f84c478b5a2006fd9250fa5dc9ebd5c2a19929464be8"
     },
@@ -586,7 +586,7 @@
       "en_sha256": "5ce4e5de7bbb75547de453a323b736c6d478f90c3f26c460fcbbccb24e830dd3"
     },
     "dataList[id=1030802].levelList[level=4].name": {
-      "pl": "Łuk ostrza",
+      "pl": "Łuk Ostrza",
       "kr_sha256": "127dd5cfca0a4d46928d70010857321118133a48d947d6a53f6cbae9fad36151",
       "en_sha256": "abd621d9c0d7f0aba4f1f84c478b5a2006fd9250fa5dc9ebd5c2a19929464be8"
     },
@@ -676,7 +676,7 @@
       "en_sha256": "ee1510fdffa50e997c3e71112ac4443f3f585affa2b0f54fa68ca3f80984e810"
     },
     "dataList[id=1030901].levelList[level=1].name": {
-      "pl": "Przygotujmyż się do poboru",
+      "pl": "Przygotujmyż się do Poboru",
       "kr_sha256": "ad563f9c88cdaaf2501daf8c0e0f413ceead2c1822176afe1968b5b200a8a038",
       "en_sha256": "8014251ae976cfa2aee9ee10d5a05aad614e1f3ef99b287f776b92a5855b06af"
     },
@@ -691,7 +691,7 @@
       "en_sha256": "b6808202d4dbc205dbd39690c5c58ece5712753c57fcf710aaeb663fdeb72a2c"
     },
     "dataList[id=1030901].levelList[level=2].name": {
-      "pl": "Przygotujmyż się do poboru",
+      "pl": "Przygotujmyż się do Poboru",
       "kr_sha256": "ad563f9c88cdaaf2501daf8c0e0f413ceead2c1822176afe1968b5b200a8a038",
       "en_sha256": "8014251ae976cfa2aee9ee10d5a05aad614e1f3ef99b287f776b92a5855b06af"
     },
@@ -711,7 +711,7 @@
       "en_sha256": "f35649a67604e49d5d1b3100b9d3e111abd48d58df24436fa8088c0c237c8862"
     },
     "dataList[id=1030901].levelList[level=4].name": {
-      "pl": "Przygotujmyż się do poboru",
+      "pl": "Przygotujmyż się do Poboru",
       "kr_sha256": "ad563f9c88cdaaf2501daf8c0e0f413ceead2c1822176afe1968b5b200a8a038",
       "en_sha256": "8014251ae976cfa2aee9ee10d5a05aad614e1f3ef99b287f776b92a5855b06af"
     },
@@ -876,7 +876,7 @@
       "en_sha256": "8d3fd38db720aa6c01b057a78899050c00a9a821a53effe3eeb93432538f1063"
     },
     "dataList[id=1031001].levelList[level=1].name": {
-      "pl": "Dość tego",
+      "pl": "Dość Tego",
       "kr_sha256": "b1c96275c27b7ff9b43a6105a81f33b36f1bb415f07c7bff22e6ddd548e87f29",
       "en_sha256": "4cc7dd2f38fdcafbfdff24a0a60c967e0e0ead11a486cc325f34f57e48bd40f5"
     },
@@ -891,7 +891,7 @@
       "en_sha256": "8adcdac77524b76b441687d14c70ae75a97950a8496a0d68d908d84135813fb1"
     },
     "dataList[id=1031001].levelList[level=2].name": {
-      "pl": "Dość tego",
+      "pl": "Dość Tego",
       "kr_sha256": "b1c96275c27b7ff9b43a6105a81f33b36f1bb415f07c7bff22e6ddd548e87f29",
       "en_sha256": "4cc7dd2f38fdcafbfdff24a0a60c967e0e0ead11a486cc325f34f57e48bd40f5"
     },
@@ -911,7 +911,7 @@
       "en_sha256": "a1916a96ecd0c7231d561ed1a2ff9a34345e0d60f1211320c11fda3f1f4ccb83"
     },
     "dataList[id=1031001].levelList[level=4].name": {
-      "pl": "Dość tego",
+      "pl": "Dość Tego",
       "kr_sha256": "b1c96275c27b7ff9b43a6105a81f33b36f1bb415f07c7bff22e6ddd548e87f29",
       "en_sha256": "4cc7dd2f38fdcafbfdff24a0a60c967e0e0ead11a486cc325f34f57e48bd40f5"
     },
@@ -936,7 +936,7 @@
       "en_sha256": "32b91c50df02b1f220cebf6ab695dd997b3738f4c1c92f5f05ec60f7d6a67309"
     },
     "dataList[id=1031002].levelList[level=1].name": {
-      "pl": "Niech wszystko rozkwitnie",
+      "pl": "Niech Wszystko Rozkwitnie",
       "kr_sha256": "97e80b2d988ed828bb806623d7417c88ae3fc479b3ecfa222694c45550bb0a50",
       "en_sha256": "a08421520842124356fb5c6b1a612678b0bfd66bee303e4d40c31a6981efd16a"
     },
@@ -961,7 +961,7 @@
       "en_sha256": "3cce59787d827b35eb3c4ecec3334fe07ed9356aa833397f2daf817c28f009a8"
     },
     "dataList[id=1031002].levelList[level=2].name": {
-      "pl": "Niech wszystko rozkwitnie",
+      "pl": "Niech Wszystko Rozkwitnie",
       "kr_sha256": "97e80b2d988ed828bb806623d7417c88ae3fc479b3ecfa222694c45550bb0a50",
       "en_sha256": "a08421520842124356fb5c6b1a612678b0bfd66bee303e4d40c31a6981efd16a"
     },
@@ -986,7 +986,7 @@
       "en_sha256": "8097d023e0d5389d062c9695e910c0c37d3aecb2c823b54a4eacd067603ac89b"
     },
     "dataList[id=1031002].levelList[level=4].name": {
-      "pl": "Niech wszystko rozkwitnie",
+      "pl": "Niech Wszystko Rozkwitnie",
       "kr_sha256": "97e80b2d988ed828bb806623d7417c88ae3fc479b3ecfa222694c45550bb0a50",
       "en_sha256": "a08421520842124356fb5c6b1a612678b0bfd66bee303e4d40c31a6981efd16a"
     },
@@ -1286,7 +1286,7 @@
       "en_sha256": "f0357955f9768e787cd49d84c7c6b0e47c9ccf23b9188ec3a06fac715b55425f"
     },
     "dataList[id=1031007].levelList[level=3].name": {
-      "pl": "Sekretna technika Twardej Krwi Sancho - La Sangre",
+      "pl": "Sekretna Technika Twardej Krwi Sancho - La Sangre",
       "kr_sha256": "ed6d45fab768c8d170fc8c4b9246b51e081e6820bee350eb7669defe0da535f0",
       "en_sha256": "1765bfd60a10b2afa26914f456c78c7914bb225d6b53441d330a5a9afd97d6b9"
     },
@@ -1326,7 +1326,7 @@
       "en_sha256": "3bbdcdb6467e67943d302c4320d58f8b69478bc71af36cd6a4d6594a6ee0b6b6"
     },
     "dataList[id=1031007].levelList[level=4].name": {
-      "pl": "Sekretna technika Twardej Krwi Sancho - La Sangre",
+      "pl": "Sekretna Technika Twardej Krwi Sancho - La Sangre",
       "kr_sha256": "ed6d45fab768c8d170fc8c4b9246b51e081e6820bee350eb7669defe0da535f0",
       "en_sha256": "1765bfd60a10b2afa26914f456c78c7914bb225d6b53441d330a5a9afd97d6b9"
     },
@@ -1461,7 +1461,7 @@
       "en_sha256": "056e84345d13efa952e11a3d0154338eb2a9c4a992e790444bfc074ace47e64e"
     },
     "dataList[id=1031102].levelList[level=1].name": {
-      "pl": "Dłoń zielonego płomienia",
+      "pl": "Dłoń Zielonego Płomienia",
       "kr_sha256": "996fc0eba9a130eb8a61439bbb6b74f51215c141ab51051a0c1a12bd27af858e",
       "en_sha256": "1f768df191fec473f779978855b93f96344efd458f3c6215d7888d762320831a"
     },
@@ -1491,7 +1491,7 @@
       "en_sha256": "36ec60f2b3f84265cd230aa1167bb9faac66c4935efd8ac01cba96aba429254c"
     },
     "dataList[id=1031102].levelList[level=2].name": {
-      "pl": "Dłoń zielonego płomienia",
+      "pl": "Dłoń Zielonego Płomienia",
       "kr_sha256": "996fc0eba9a130eb8a61439bbb6b74f51215c141ab51051a0c1a12bd27af858e",
       "en_sha256": "1f768df191fec473f779978855b93f96344efd458f3c6215d7888d762320831a"
     },
@@ -1521,7 +1521,7 @@
       "en_sha256": "a0a166b4a7a6634c2f354aa5c48976dd5ac8ad96f204ec0c9238a3337b308630"
     },
     "dataList[id=1031102].levelList[level=4].name": {
-      "pl": "Dłoń zielonego płomienia",
+      "pl": "Dłoń Zielonego Płomienia",
       "kr_sha256": "996fc0eba9a130eb8a61439bbb6b74f51215c141ab51051a0c1a12bd27af858e",
       "en_sha256": "1f768df191fec473f779978855b93f96344efd458f3c6215d7888d762320831a"
     },
@@ -1551,7 +1551,7 @@
       "en_sha256": "77fa5e0066c47cd240484e42f3a50694f0c6df504ab0ed26f68cf4a2fd518bef"
     },
     "dataList[id=1031103].levelList[level=3].name": {
-      "pl": "Racz mnie oświecić w tym starciu",
+      "pl": "Racz Mnie Oświecić w Tym Starciu",
       "kr_sha256": "e2a01e93ad6f406dc8a8577bc6cdc17f0e69018f10ddae6c2f386ec2be0a1b7a",
       "en_sha256": "cfc745ee2423189f91b66718eb000a36271a4887cbbaa84e49f158f11135defa"
     },
@@ -1586,7 +1586,7 @@
       "en_sha256": "19331c4de5cc1541c204c71775a6ae1c740dc283a8b83fbef0b32a2ba4570f9e"
     },
     "dataList[id=1031103].levelList[level=4].name": {
-      "pl": "Racz mnie oświecić w tym starciu",
+      "pl": "Racz Mnie Oświecić w Tym Starciu",
       "kr_sha256": "e2a01e93ad6f406dc8a8577bc6cdc17f0e69018f10ddae6c2f386ec2be0a1b7a",
       "en_sha256": "cfc745ee2423189f91b66718eb000a36271a4887cbbaa84e49f158f11135defa"
     },
@@ -2141,7 +2141,7 @@
       "en_sha256": "bba4074e2584735669f45b37598f8d70a7cafda170a988c23e9e58436df3caec"
     },
     "dataList[id=1031302].levelList[level=1].name": {
-      "pl": "Niepowstrzymany impet",
+      "pl": "Niepowstrzymany Impet",
       "kr_sha256": "86f6a8bce676bb2124f266316a65ec1780576b48d694610c7ec4489f7716b304",
       "en_sha256": "40013b81b1bd011e65695b0b210f6e1ae352062966b03dd67f954b975119ed3f"
     },
@@ -2176,7 +2176,7 @@
       "en_sha256": "ccd3a7bfcfe93cabd815d9f0070d5e9363688142697265b60736018e7f44777f"
     },
     "dataList[id=1031302].levelList[level=2].name": {
-      "pl": "Niepowstrzymany impet",
+      "pl": "Niepowstrzymany Impet",
       "kr_sha256": "86f6a8bce676bb2124f266316a65ec1780576b48d694610c7ec4489f7716b304",
       "en_sha256": "40013b81b1bd011e65695b0b210f6e1ae352062966b03dd67f954b975119ed3f"
     },
@@ -2211,7 +2211,7 @@
       "en_sha256": "780580457fdbe42e52ab94b281c6fd7f31c3600689d1df699e42704f4af73d81"
     },
     "dataList[id=1031302].levelList[level=4].name": {
-      "pl": "Niepowstrzymany impet",
+      "pl": "Niepowstrzymany Impet",
       "kr_sha256": "86f6a8bce676bb2124f266316a65ec1780576b48d694610c7ec4489f7716b304",
       "en_sha256": "40013b81b1bd011e65695b0b210f6e1ae352062966b03dd67f954b975119ed3f"
     },
@@ -2256,7 +2256,7 @@
       "en_sha256": "357f1953282447b97b8fd64bf039f1d10972a9a6d8fae161b7c1f4e6f3907891"
     },
     "dataList[id=1031303].levelList[level=3].name": {
-      "pl": "Kruszące rogi",
+      "pl": "Kruszące Rogi",
       "kr_sha256": "643665de38f8512aea179344812f92af2417cc023e09ca352a88539f18d272df",
       "en_sha256": "e44c617dee5999e072b1c3d10a44acd896e9a611f8e37e3819b23584724ed363"
     },
@@ -2301,7 +2301,7 @@
       "en_sha256": "2aef895e632280de790ab4a249330cdc0b2eabe1216ab76eaac1d3bd2913adee"
     },
     "dataList[id=1031303].levelList[level=4].name": {
-      "pl": "Kruszące rogi",
+      "pl": "Kruszące Rogi",
       "kr_sha256": "643665de38f8512aea179344812f92af2417cc023e09ca352a88539f18d272df",
       "en_sha256": "e44c617dee5999e072b1c3d10a44acd896e9a611f8e37e3819b23584724ed363"
     },
@@ -2361,7 +2361,7 @@
       "en_sha256": "3d7b1ed0645f7dfb3d71a0c27c7f2c2ff20929568a28058cb6badbd3144a1045"
     },
     "dataList[id=1031401].levelList[level=1].name": {
-      "pl": "Miażdżenie czaszki",
+      "pl": "Miażdżenie Czaszki",
       "kr_sha256": "0f6d000fabc0ece068a96afaf54f67831b47e0765b7d28ea1bf42030838b3169",
       "en_sha256": "8efedbd30460ccc826ca29fc65ac146da1cea9f58ab0ca50a6bd93582740515d"
     },
@@ -2381,7 +2381,7 @@
       "en_sha256": "968881d35fc5c40e6a30a472fb3b7dbf55e6818825d7199e9661bba0db1561eb"
     },
     "dataList[id=1031401].levelList[level=2].name": {
-      "pl": "Miażdżenie czaszki",
+      "pl": "Miażdżenie Czaszki",
       "kr_sha256": "0f6d000fabc0ece068a96afaf54f67831b47e0765b7d28ea1bf42030838b3169",
       "en_sha256": "8efedbd30460ccc826ca29fc65ac146da1cea9f58ab0ca50a6bd93582740515d"
     },
@@ -2406,7 +2406,7 @@
       "en_sha256": "677c52f69cb18ef44c78e0d56756d59133224b0f9d5564a5729df36053348772"
     },
     "dataList[id=1031401].levelList[level=4].name": {
-      "pl": "Miażdżenie czaszki",
+      "pl": "Miażdżenie Czaszki",
       "kr_sha256": "0f6d000fabc0ece068a96afaf54f67831b47e0765b7d28ea1bf42030838b3169",
       "en_sha256": "8efedbd30460ccc826ca29fc65ac146da1cea9f58ab0ca50a6bd93582740515d"
     },
@@ -3446,7 +3446,7 @@
       "en_sha256": "aadf8e6a92d7c6c765c232d8f61ab731cde43b659b8f9c810c1d8c1990de5249"
     },
     "dataList[id=1031602].levelList[level=1].name": {
-      "pl": "Cios w lukę",
+      "pl": "Cios w Lukę",
       "kr_sha256": "22a8bc6fab8dcf69d29778b76d0289488ab84a6b1a8bd62021765af23997457d",
       "en_sha256": "4487cccadc7fe3df182b4530919ae75b5930cff99967f148577ec147510969fc"
     },
@@ -3471,7 +3471,7 @@
       "en_sha256": "14b09d8893cdb608632be7864b22906a4c2380f7e31ba8ebbc1e99be434e2e98"
     },
     "dataList[id=1031602].levelList[level=2].name": {
-      "pl": "Cios w lukę",
+      "pl": "Cios w Lukę",
       "kr_sha256": "22a8bc6fab8dcf69d29778b76d0289488ab84a6b1a8bd62021765af23997457d",
       "en_sha256": "4487cccadc7fe3df182b4530919ae75b5930cff99967f148577ec147510969fc"
     },
@@ -3496,7 +3496,7 @@
       "en_sha256": "d572587af8bd4db7ec6b9a738fc9c0a540d5e4d4f3099d3a19bd4301c726e86d"
     },
     "dataList[id=1031602].levelList[level=4].name": {
-      "pl": "Cios w lukę",
+      "pl": "Cios w Lukę",
       "kr_sha256": "22a8bc6fab8dcf69d29778b76d0289488ab84a6b1a8bd62021765af23997457d",
       "en_sha256": "4487cccadc7fe3df182b4530919ae75b5930cff99967f148577ec147510969fc"
     },
@@ -3536,7 +3536,7 @@
       "en_sha256": "3d520054c9936a888310bb646f619bcd1c340c0dfa5d9878c3dd1cb63b27852b"
     },
     "dataList[id=1031603].levelList[level=3].name": {
-      "pl": "Zamach włócznią",
+      "pl": "Zamach Włócznią",
       "kr_sha256": "240e28117cec0530102170f627771b15dcfb638f7178d354a54a1318b25956c3",
       "en_sha256": "6966ddd42e4e667d26c4a319e20c1a793e4c5eebc24fb150aba6174cec5d489f"
     },
@@ -3576,7 +3576,7 @@
       "en_sha256": "fa348b62ed481ac961b33758d12d4e46507e021f3c6f929058fd821e8cd390a4"
     },
     "dataList[id=1031603].levelList[level=4].name": {
-      "pl": "Zamach włócznią",
+      "pl": "Zamach Włócznią",
       "kr_sha256": "240e28117cec0530102170f627771b15dcfb638f7178d354a54a1318b25956c3",
       "en_sha256": "6966ddd42e4e667d26c4a319e20c1a793e4c5eebc24fb150aba6174cec5d489f"
     },

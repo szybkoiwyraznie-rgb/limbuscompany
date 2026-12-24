@@ -81,7 +81,7 @@
       "en_sha256": "1485a47382b2dd3d3fbd26be45634318cd137bebd0e639684dfb30e2bdc716f5"
     },
     "dataList[id=838104].levelList[level=1].name": {
-      "pl": "Parada cudów",
+      "pl": "Parada Cudów",
       "kr_sha256": "07a61aded3ba7b3855c51edcf4cc809a0f0e2b41a36eba03fbbe5d11359e7c1a",
       "en_sha256": "a336a4ef624be4b2da99bbc560b511f6de8faf84742608287372fa5889372b37"
     },
@@ -121,7 +121,7 @@
       "en_sha256": "e4c83c4bf81e28b9ce59450c881a3fdf53db9fce401e6bd5d0ce80c1a1592801"
     },
     "dataList[id=838105].levelList[level=1].name": {
-      "pl": "Parada będzie trwać w nieskończoność",
+      "pl": "Parada Będzie Trwać w Nieskończoność",
       "kr_sha256": "c3fffcd67f2951b103ed01bf8b4c49e7cb5ce56dc2ea069d2d5193d90bb3ebdb",
       "en_sha256": "11500c344b34eaf0aff14def4af49c57952cc4ca8dba3989ee922af153fdd65a"
     },
@@ -211,7 +211,7 @@
       "en_sha256": "8fd8d26a92b8667418f6f14902009e49fb9344ba6f5694489713ce2df553daa6"
     },
     "dataList[id=838901].levelList[level=1].name": {
-      "pl": "Smok ze źródła",
+      "pl": "Smok ze Źródła",
       "kr_sha256": "18f82b55643c5a99d10cd6544a9fe488fa5f89b7d5693a9188fd3c2a810b4f2c",
       "en_sha256": "e16caecef5b89a5be01032a78465fe1281deaee3048650fc213fea41f6e02c67"
     },
@@ -231,7 +231,7 @@
       "en_sha256": "8fd8d26a92b8667418f6f14902009e49fb9344ba6f5694489713ce2df553daa6"
     },
     "dataList[id=838902].levelList[level=1].name": {
-      "pl": "Lotos jesienią",
+      "pl": "Lotos Jesienią",
       "kr_sha256": "674b4c59355077a9a56748db0cb261bb29eb08459a36e69c5f65bbfd8a1f7c91",
       "en_sha256": "bd612225e1f7979b22c0e95747ccd106ad81e5223c4af095fdf09a3a261faef1"
     },
@@ -251,7 +251,7 @@
       "en_sha256": "145eb246c957f9f538c327025480644d817bbe52dfc2b5099fecb8b329cbc9d3"
     },
     "dataList[id=838903].levelList[level=1].name": {
-      "pl": "Mglisty ślad",
+      "pl": "Mglisty Ślad",
       "kr_sha256": "67e821b08156dd3765b81385dea2fc1a4d87130a9c96cd7d9236c0144ca31a5c",
       "en_sha256": "06c97fe6347a1eceb7339572ab10f1847e4dc173e536ee85137117d0a0e30b70"
     },
@@ -271,7 +271,7 @@
       "en_sha256": "627edc212d759acd1e2f6ca1901243ee9f4a389a09613f33013852f86b58723d"
     },
     "dataList[id=838904].levelList[level=1].name": {
-      "pl": "Blady ślad",
+      "pl": "Blady Ślad",
       "kr_sha256": "73bde892d3dfe0407e70d7603a1a3fcabcc445475f6c1a1e355144cb586e41d7",
       "en_sha256": "d8167207f62f8706b71e8c714c7b1e611c5f77f21b50ad90b6568da7c3d54e9b"
     },
@@ -291,7 +291,7 @@
       "en_sha256": "8fd8d26a92b8667418f6f14902009e49fb9344ba6f5694489713ce2df553daa6"
     },
     "dataList[id=838905].levelList[level=1].name": {
-      "pl": "Czerwona strzała",
+      "pl": "Czerwona Strzała",
       "kr_sha256": "9dc4009c05087be1df67cc315a1b647a0acc0b291755876fe19b1be001fbe5bd",
       "en_sha256": "01cefb5aaea2338de0c41b67ba9923e241fe46e6c67207f37c28c8c7067a6dbf"
     },
@@ -311,7 +311,7 @@
       "en_sha256": "8fd8d26a92b8667418f6f14902009e49fb9344ba6f5694489713ce2df553daa6"
     },
     "dataList[id=838906].levelList[level=1].name": {
-      "pl": "Czarna strzała",
+      "pl": "Czarna Strzała",
       "kr_sha256": "ba7f46e40880e3cf20a3d719a017c3995c0e06cbdca997d14877c9d4108415d4",
       "en_sha256": "b242369feebb983b8394f3bfb56ecbcf6a145158c2af76ffb396faf45d91aa96"
     },
@@ -326,7 +326,7 @@
       "en_sha256": "6f0fdc9ee6e9f15d835d4395966eb1b3696f70c114f6528176315ffdfb669b83"
     },
     "dataList[id=838907].levelList[level=1].name": {
-      "pl": "Wodne lustro",
+      "pl": "Wodne Lustro",
       "kr_sha256": "840adf78db1eee9d94a3bf9f9ebc23351e99e57baf7432aec48a6c2cfc2f4aa8",
       "en_sha256": "00452b6f121c61535fc71ff87f001fb11f6747aefac5e8cc9d64fad5c000df95"
     },
@@ -336,7 +336,7 @@
       "en_sha256": "faa14132d95b9af1f6390dc1f2f304b2449f12d07a940d54aa640ef737642e6f"
     },
     "dataList[id=838908].levelList[level=1].name": {
-      "pl": "Aktywacja szyny akceleratora elektronów",
+      "pl": "Aktywacja Szyny Akceleratora Elektronów",
       "kr_sha256": "45d88fe57adf9a4e127e49062e4dd128e06a59e5c9837b0088b049560911f0f3",
       "en_sha256": "20df5660f72c7bffb949671d37604baa03aa3827aa848af422d787e5d7e5ac79"
     },

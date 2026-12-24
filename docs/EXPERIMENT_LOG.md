@@ -4157,3 +4157,111 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Czytanki EN/KR (D-22):** przywrócone i przebudowane — 25 plików
   (`+1 339` / `−1 793`), co zamyka ustalenie 2 z E-147.
 - Testu w grze nie było.
+
+## E-150 · 2026-12-24 · Audyt PR #7 (scalony jako `8ac219b`)
+
+- **Zakres:** domyślne zadanie startu sesji (`AGENTS.md`, punkt 1) —
+  kontrole na czystym drzewie, odtworzenie patcha v61, Czytanek PL v66
+  i Czytanek EN/KR z repozytorium oraz przegląd zmian E-147…E-149, D-21,
+  D-22 i D-23. Do odtworzenia bez plików z Dysku; metadane Dysku tylko do
+  weryfikacji obecności i sum plików właściciela.
+- **Kontrole:** `check_repository.py` OK (11 547 wpisów), `run_tests.py`
+  **158/158**, `rebuild_store.py --check` bajt w bajt (`LC_PL13`: 1 010
+  adresów, 3 ostrzeżenia — zgodnie z E-149).
+- **Odtworzenie:** patch v61 — `7 448 044` B, SHA-256
+  `d8b295f8dabf930c1cf7bde714f380a17b2380e17b4c76333e48bee454297158`,
+  2 456 plików JSON, `196 573 / 196 573`, 0 znaczników diagnostycznych;
+  Czytanki PL v66 — 112 plików, `3 028 907` B, SHA-256
+  `ce9ab60c1f6340adf8ca4dd4478f87cf26fb69928c823033fef0c9f37e92a4bc`
+  (w E-149 suma była ucięta do `…4bc`), `git status` bez różnic po
+  przebudowie; Czytanki EN/KR przebudowane również bez różnic (D-22).
+- **Wydanie z merge'a PR #7:** przebieg `release.yml` dla `8ac219b` —
+  success; wydanie `pl-build-40-8ac219b0` (Latest) opublikowane.
+  Lokalne `build_release.py --version 40-8ac219b0 --sprawdz-czytanki`
+  odtwarza assety co do rozmiaru (patch `7 448 044` B, Czytanki
+  `3 028 907` B, `PL_COVERAGE.json` 673 B, `SHA256SUMS.txt` 286 B);
+  pokrycie: Tłumacz 196 571, **AI 2** (wyłącznie krótkie etykiety D-21),
+  EN 0; fabuła Tłumacza `88 336 / 88 336`.
+- **D-21 w paczce:** `mainui_event_notice` → „Wydarzenia”,
+  `mainui_system_notice` → „Systemowe” (wyjątek tylko ponad limit 12
+  i przy zgodnym KR; `--no-ai` go pomija).
+- **Reszta bez Tłumacza domknięta przez Tłumacza:** `LC_PL13/reszta-bez-
+  tlumacza.md` ma 24 wypełnione `PL:`; w magazynie wszystkie 27 adresów
+  `id=-1` w `StoryData/` jest po Tłumaczu (0 wpisów AI w fabule) —
+  E-149 nie podawał tego rozbicia dla v61.
+- **Skan paczki:** 0 niedomkniętych „ w dymkach i komentatorach,
+  0 przeciekających etykiet; hangul w polach `content` tylko w 5 polach
+  (2 komentarze reżyserskie, 3 `<ruby=…>`) — jak w E-125/E-147.
+- **Dysk:** pliki v61 i v66 są w folderze kanału; ich rozmiary i sumy
+  SHA-256 z metadanych Dysku są zgodne z odtworzeniem. Brak nowszych
+  plików `LCB_*` po E-149 — nic nowego nie czeka na import.
+- **Poprawki dokumentacji z audytu:** `docs/STATUS.md` wskazywał w
+  „Następnym kroku” patch v55 i Czytanki v62 oraz scalenie PR #7 (już
+  scalony, wydanie opublikowane); podsumowania na końcu `STATUS.md`,
+  `ENVIRONMENT.md` i tabela w `WORKFLOW.md` opisywały usunięte `ci.yml`
+  i build `27436545` — zaktualizowane do D-23 i buildu `27565855`.
+- **Ograniczenia:** testu patcha v61 w grze nadal brak (po stronie
+  właściciela); host pobierania assetów wydania jest niedostępny
+  z piaskownicy (jak w E-147) — porównano rozmiary assetów i lokalne
+  odtworzenie `build_release.py`.
+
+## E-151 · 2026-12-24 · Zwrotka zbiorcza Tłumacza `LC_PL_2026-12-24.zip` — patch v62, Czytanki v67
+
+- **Wejście:** `LC_PL_2026-12-24.zip` z Dysku (`16 701 302` B, SHA-256
+  `5a281a6ee5dd79f8a0a798dfbc2729da8eb609ef7106d73f48f9b6c603c0c8eb`;
+  MD5 zgodny z metadanymi Dysku) — paczka zbiorcza przesłana na prośbę
+  właściciela po zmianie formatowania przekładów przez Tłumacza.
+  Zawartość: `PL/` (baza: 66 scen + 102 widoki) i pięć delt wg buildów
+  (`26917622`: 20 plików, `27030324`: 11, `27283367`: 28,
+  `27436545`: 11, `27565855`: 20); kolejność importu wg `CZYTAJ_MNIE.md`
+  Tłumacza. Baza wobec `LC_PL12`: 70 plików zmienionych, 56 identycznych,
+  a 42 pliki scen bez odpowiednika w `LC_PL12` to dokładnie te, które
+  E-142 pominął jako identyczne z wcześniejszymi zwrotkami.
+- **Charakter zmian:** wg Tłumacza ujednolicenie wielkich liter w
+  nazwach Umiejętności, pasywek, E.G.O i statusów; potwierdzone na
+  magazynie po imporcie — zmienia się 4 679 wpisów i **każdy wyłącznie
+  wielkością liter** (porównanie `casefold` równe), 0 dodanych/0 usuniętych
+  adresów, `slowniki.json` i MANIFEST bez zmian.
+- **Import (D-13, addytywnie):** `LC_PL14` (baza, 156 817 adresów,
+  414 ostrzeżeń) + `LC_PL14.1`–`.4` (`starszy_pakiet`, jak odpowiedniki
+  z `LC_PL12.x`) + `LC_PL14.5` (delta `27565855` bez `starszy_pakiet`:
+  752 przełożone + 198 powtórzeń = 1 010 adresów, 3 ostrzeżenia o limicie
+  — te same co w `LC_PL13`). Rejestr: 52 → 58 pozycji. Poprawki
+  techniczne znaczników TMP jak w E-142 (2 elementy: `02_tozsamosc_02_
+  Faust_a` 384 i `04_wrogowie_dymki_i_umiejetnosci_t` 8 — zamknięcia
+  `</link></u></color>` zamiast `</color></link></u>`, treść bez zmian);
+  bez nich importer odrzuca bazę (7 błędów LIFO).
+- **Magazyn:** `rebuild_store.py --write` + `--check` bajt w bajt;
+  225 plików zmienionych (4 679 wierszy wpisów).
+- **Rozbieżność do decyzji właściciela:** baza `PL/` nie zawiera
+  `05_muzyka_i_piosenki.md` (Tłumacz: „teksty piosenek celowo
+  nieprzetłumaczone”). Import addytywny zostawia dotychczasowy przekład
+  piosenek z `LC_PL12` (883 wypełnione `PL:`) w magazynie i paczce —
+  usunięcie wymagałoby osobnej decyzji właściciela.
+- **Patch v62:** `LCB_PL_Polski_27565855_v62.zip` — `7 449 264` B,
+  SHA-256 `bddd869c45fb14300ba4108ad4353f8d463368d92e9742487181339785b0f599`,
+  2 456 plików JSON (2 430 zmienionych), **`196 573 / 196 573`**,
+  0 znaczników diagnostycznych; etykiety D-21 nadal „Wydarzenia” /
+  „Systemowe”.
+- **Czytanki PL v67:** 112 plików, `3 029 865` B, SHA-256
+  `77f718c931492fa9b52c7305fbebd23a55f158928c01f5f2b2e49422a4ca470b`;
+  wobec v66 zmienionych 57 plików (same linie z nazwami w nowym zapisie).
+- **Testy:** `run_tests.py` 158/158, `check_repository.py` OK. Testu
+  w grze nie było — patch v61 nie został przetestowany przed
+  zastąpieniem go przez v62; do testu jest v62.
+
+## E-152 · 2026-12-24 · Piosenki: decyzja właściciela (D-24) i weryfikacja
+
+- **Decyzja właściciela:** piosenki przetłumaczył inny tłumacz i zostają
+  dokładnie w wersji z poprzedniej paczki (`LC_PL12`); nie będzie nowych
+  tłumaczeń piosenek. Zapisane jako **D-24** — rozstrzyga rozbieżność
+  z E-151 (brak `05_muzyka_i_piosenki.md` w bazie `LC_PL14`).
+- **Weryfikacja (bez zmian w magazynie i paczce):** `git diff` katalogu
+  `tlumaczenie/pliki/BgmLyrics/` oraz plików `LobbyBGM*` między stanem
+  sprzed `LC_PL14` (`db6819a`) a obecnym (`048d354`) jest pusty —
+  17 plików, 662 wpisy, wszystkie ludzkie (`origin` brak), 0 AI.
+  Patch v62 zawiera przekład piosenek z `LC_PL12` bez zmian
+  (kontrola: `BgmLyrics_10948` id=0 „Araya wcale nie czeka.”).
+- Import addytywny `LC_PL14`–`.5` z E-151 już spełnia D-24; przyszłe
+  paczki zbiorcze bez pliku piosenek również ich nie usuwają.
+  Opis `LC_PL14` w `zwrotki/REJESTR.json` doprecyzowany do D-24.

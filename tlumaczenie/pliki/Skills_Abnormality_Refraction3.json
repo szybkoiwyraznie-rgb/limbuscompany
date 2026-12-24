@@ -41,7 +41,7 @@
       "en_sha256": "b832e072eea65b7aae7e8eba683c79d263353e774856e95ea0144501f29bf451"
     },
     "dataList[id=857102].levelList[level=1].name": {
-      "pl": "Nie gardź proroctwem",
+      "pl": "Nie Gardź Proroctwem",
       "kr_sha256": "128b989cb019c481ab5625033a605398c916a270a17f7c9bd52a976d0aee7124",
       "en_sha256": "610f5d3d76a789f7b30031e9c0fdf0007cbeecc74c370a2c8a6bd862418469d3"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "9d93185bd2c20d9409d792e46b688417f2a2469eddb2fa08415de026a33fc235"
     },
     "dataList[id=857701].levelList[level=1].name": {
-      "pl": "Płomienne uderzenie",
+      "pl": "Płomienne Uderzenie",
       "kr_sha256": "b0a74d8ba19c9da26e788bc9260a4b37bf33849bfc6483584efb8ddd1c06bf2e",
       "en_sha256": "5a00094785687f0258a0624d2725165daa71f267fc0605ad10b0c33dc657f168"
     },
@@ -126,7 +126,7 @@
       "en_sha256": "1cef3e378781d126a20bc2f711b03cbad72f8fea5b8de7bf707c7141be78ee67"
     },
     "dataList[id=857704].levelList[level=1].name": {
-      "pl": "Wybuch pyłu",
+      "pl": "Wybuch Pyłu",
       "kr_sha256": "5e4d1716090d9c73dea340b2cdd32be6b0f162c05a4763bccb150d446b97f61d",
       "en_sha256": "e2d4e698a7218c2659a7781aefd76eaf35c682772350bd80ee74d754fc57b627"
     },
@@ -191,7 +191,7 @@
       "en_sha256": "7e3e6f0218dccecdd546aa3e989962e969630c170b2a0d1081bef910713c7418"
     },
     "dataList[id=857712].levelList[level=1].name": {
-      "pl": "Podsycanie ognia",
+      "pl": "Podsycanie Ognia",
       "kr_sha256": "8dd46e15f1afaea7fba8f2306c8f12c8a6c879c24671c89a62aef7f14f9104da",
       "en_sha256": "efbd16f9756b85a56ac00b47f18887da836742d9a78d122ad370fae6dc91f514"
     },
@@ -206,7 +206,7 @@
       "en_sha256": "d3273297b929971588301c3fbbbb561cdd041159196b19b921066d0f581bf8fe"
     },
     "dataList[id=857801].levelList[level=1].name": {
-      "pl": "Sadzenie bawełny",
+      "pl": "Sadzenie Bawełny",
       "kr_sha256": "320c0de8128687e6d6d5ad8ccd4017f3e6f33e99f0d1c089a6f4111e87db8b46",
       "en_sha256": "df02d83a0e6cc80b169711c5b6785c32475f2dfe93279da92bb9f6e836ee673e"
     },
@@ -221,7 +221,7 @@
       "en_sha256": "e2e06b080a5f50e3e2aa7df569b02e1fd7be9e5160f0de173fc18989e6d84aaf"
     },
     "dataList[id=857802].levelList[level=1].name": {
-      "pl": "Sadzenie ran",
+      "pl": "Sadzenie Ran",
       "kr_sha256": "fe840a7cdc7080cbadc95154168fb3117073184ce74ade7438f2190f1e392bdd",
       "en_sha256": "287ed0a76c94489ebcbfb6f375892cbf9e50e93af2ca70b329cf6cf6983b5e76"
     },
@@ -241,7 +241,7 @@
       "en_sha256": "4a011979fd46e9c2efab1ed5288d538561d09ee66a83c617d7961c9a725e9816"
     },
     "dataList[id=857803].levelList[level=1].name": {
-      "pl": "Wysysające korzenie",
+      "pl": "Wysysające Korzenie",
       "kr_sha256": "82638290755668069a30fc5a04365c3ed091de1d912a1e8b7a941cb7fb68537d",
       "en_sha256": "945c2dfc62f2a5594ddc6908f89c11c990e3b6685c86c861b02bcd8d5c6c7cef"
     },
@@ -261,7 +261,7 @@
       "en_sha256": "a766d54c160edc5faea11073fe3c8e03b2109a44b4688e67b621e8eba501cdb0"
     },
     "dataList[id=857804].levelList[level=1].name": {
-      "pl": "Zarastająca bawełna",
+      "pl": "Zarastająca Bawełna",
       "kr_sha256": "e3380c9716d1252abcfbef2374a1d1e33d8ab7b2ca59a03e4ff821b79215aca0",
       "en_sha256": "c5c3a3593edd26590f0e6e0d82b8900ef6e09e368dd78c3a21f72b5a06580e9f"
     },
@@ -281,7 +281,7 @@
       "en_sha256": "0a02b386136026fddf4f5b3d48afb1fb023756c94938e4b5ec4b75cbc11632cb"
     },
     "dataList[id=857805].levelList[level=1].name": {
-      "pl": "Rozsiewana bawełna",
+      "pl": "Rozsiewana Bawełna",
       "kr_sha256": "e769584741c7634aeea061d588dd16ab47b0537d3374c8d6b555d9eb832c6b8e",
       "en_sha256": "717a6daf7704dde90a884f9f5b879243c64822f3128504071f9efe8d1d65b984"
     },
@@ -291,7 +291,7 @@
       "en_sha256": "17c20b10c4915f8de4c81827e07c09e74248f790e937cb8715223e9943ef56ba"
     },
     "dataList[id=857806].levelList[level=1].name": {
-      "pl": "Rozwiewający wiatr",
+      "pl": "Rozwiewający Wiatr",
       "kr_sha256": "f2813fec08fef1b0c7c8b9598e509c9068bb40e81d8ba7f92173e6e525bb79b9",
       "en_sha256": "de566d58e6ed97adb9385a3af101e064e4d05b6888b4aafc2d8b7b9c7a571755"
     },
@@ -306,7 +306,7 @@
       "en_sha256": "e9138eb5436097a9f5285c66dada527548db8d3b146126832daee564cdd9ec22"
     },
     "dataList[id=857807].levelList[level=1].name": {
-      "pl": "Nadciągająca bawełna",
+      "pl": "Nadciągająca Bawełna",
       "kr_sha256": "b4508837130f5ea68702d664e021b884ab90ad1bb3b69fcde228710fb6084e3a",
       "en_sha256": "479d4ac403cfe24056103235536b319028cbf34a81c0c70b046606d31240c8b8"
     },
@@ -336,7 +336,7 @@
       "en_sha256": "e30a643b746c7a8ff6269d6f4b323c5c9d10287e62374509aae316129cc17548"
     },
     "dataList[id=857808].levelList[level=1].name": {
-      "pl": "Rozsiewana bawełna zbroczona czerwienią",
+      "pl": "Rozsiewana Bawełna Zbroczona Czerwienią",
       "kr_sha256": "b7555852ad18895a0f9b8c0af3962ff29c41135a44bb52a1b68a1df2fa575684",
       "en_sha256": "9bc62d499485bc2b5f14016d1ce54eb94648f68957b4c3febc05eb271f8e2915"
     },
@@ -356,7 +356,7 @@
       "en_sha256": "e099da11541f8c27b33e8a4034310582fb6e9e16d8c46462779f33c15ed21a54"
     },
     "dataList[id=858201].levelList[level=1].name": {
-      "pl": "Szerzące się zblaknięcie",
+      "pl": "Szerzące się Zblaknięcie",
       "kr_sha256": "e151f066fe2e6dc2edacc842204fbb0c490f57101c6dcbfa29150761284c4504",
       "en_sha256": "32a02e441a2757122aff919a853f84e07c9759c71b815a0e728e9839f7d4e625"
     },
@@ -371,7 +371,7 @@
       "en_sha256": "1d94a82be09cf2a94bf197c59df52abc8840c54b23a968c1df8bcc8d7d33ea09"
     },
     "dataList[id=858501].levelList[level=1].name": {
-      "pl": "Niechaj przebije",
+      "pl": "Niechaj Przebije",
       "kr_sha256": "c4685e5ffd2b06df222ef806ebde8d3141f15dd6b738f127e0f2029789f231c3",
       "en_sha256": "5e29f2a955bb9cb29aa6646fc8c244b7f66274575c3484c965889a08bdd36bc1"
     },
@@ -406,7 +406,7 @@
       "en_sha256": "b99194a14b2902fa99f5d8fb936ed05393b6fdd94209592961293fcaa4cc5399"
     },
     "dataList[id=858502].levelList[level=1].name": {
-      "pl": "Niechaj wolno przenika",
+      "pl": "Niechaj Wolno Przenika",
       "kr_sha256": "658235d400db7393077c6970b404c29811875e375bb7a37d6f95bc15586f7487",
       "en_sha256": "ca2e17a34f6b9352f464322cb3f057090c898fe54e12b519dfbb11b1b9f5720f"
     },
@@ -431,7 +431,7 @@
       "en_sha256": "1c69e3d59b632168a4cc1afc68210ce8ffc9bb0c6437153069ff92f4d8f213e1"
     },
     "dataList[id=858503].levelList[level=1].name": {
-      "pl": "Niechaj pochwyci",
+      "pl": "Niechaj Pochwyci",
       "kr_sha256": "52977aa3fa2f65fd38d68fd2f455ad2dd0e6cd0b21a91f502da76cc95521cb2e",
       "en_sha256": "4e9800b0c3f8ff8e30215772e9bb359e3c6201c88c8f1c93e9f03b2a8ff38095"
     },
@@ -456,7 +456,7 @@
       "en_sha256": "3f84938fc9b7bfaad13129d197bcefa30fc9acfc03b51f5964da6c54b137601b"
     },
     "dataList[id=858504].levelList[level=1].name": {
-      "pl": "Niechaj zaciśnie",
+      "pl": "Niechaj Zaciśnie",
       "kr_sha256": "981458652ae8b406b16bb2a80108d972476d4c663d563e5bdf2db55aee32ab28",
       "en_sha256": "55e4b0ae35f966b0d8b7777683dc1515a82f2c35f178b66d33889e1eb1541359"
     },
@@ -481,7 +481,7 @@
       "en_sha256": "47b9ab8ef2838d92714039d459246562d017cd043ea15fa8e5af35d4491c9d64"
     },
     "dataList[id=858505].levelList[level=1].name": {
-      "pl": "Niechaj ominie",
+      "pl": "Niechaj Ominie",
       "kr_sha256": "b3ff77a85c15dc2106c354aee4965785a82a420ddb6cef7decf0f2964bad93e3",
       "en_sha256": "133843e0664b6ed8b4f52d32399f9c90f09de0f6876dec26f59caac5629dfa49"
     },
@@ -511,7 +511,7 @@
       "en_sha256": "d3131b534eac17ed970546c104cb8c2df37cbd0ff629c311ae7943cac2880ab9"
     },
     "dataList[id=858506].levelList[level=1].name": {
-      "pl": "Niechaj wszystkim gardzi",
+      "pl": "Niechaj Wszystkim Gardzi",
       "kr_sha256": "6d0176bbf9026c0615e011e4dfc8283f6a8589b4812d6730c5f105f7debc19a9",
       "en_sha256": "1716c7fd4d73d38b59fe3f29494b8fa42dd8c953d9b85873744f6a6e1586a548"
     },

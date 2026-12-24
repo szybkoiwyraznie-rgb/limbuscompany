@@ -20,7 +20,7 @@
 | ----------------------- | ------------------- |
 | To Páthos Máthos        | Bazowe E.G.O: Outis |
 | Czarna Łodyga           | E.G.O: Outis        |
-| Pustka jest formą       | E.G.O: Outis        |
+| Pustka Jest Formą       | E.G.O: Outis        |
 | Ślepy Deszcz            | E.G.O: Outis        |
 | Holiday                 | E.G.O: Outis        |
 | Więzy                   | E.G.O: Outis        |
@@ -70,7 +70,7 @@ Obrażenia +30%, gdy HP celu jest poniżej 50%
 Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 4  
 Moneta 1: [Po zabiciu wroga] Nakłada na 1 losowego sojusznika: [Wzrost Obrażeń] 1
 
-#### Pasywka: Taktyczna perfekcja
+#### Pasywka: Taktyczna Perfekcja
 
 W każdej turze bez przyjęcia ciosu zyskuje na następną turę Wzrost Obrażeń 1 (kumuluje się maks. 3 razy)
 
@@ -118,12 +118,12 @@ Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie 5
 Moneta 1: [Przy trafieniu] Nakłada: Krwawienie 5  
 Moneta 1: [Przy trafieniu] Nakłada: Podatność na Obżarstwo 3
 
-#### Pasywka: Łodyga nieufności
+#### Pasywka: Łodyga Nieufności
 
 Co turę zyskuje: Wzrost Obrażeń od Przebicia 1  
 Przy trafieniu orłem nakłada na następną turę: Spętanie 1, Rozerwanie (licznik +1)
 
-### Pustka jest formą
+### Pustka Jest Formą
 TETH · Moja Postać Się Opróżnia · Standard
 
 *E.G.O: Outis*
@@ -133,7 +133,7 @@ TETH · Moja Postać Się Opróżnia · Standard
 - **Aktywacja E.G.O:** Cała karma powróci i spadnie ci na głowę.
 - **Erozja E.G.O:** Ucichnij… jakby od początku nie było żadnej udręki…
 
-#### Przebudzenie: Pustka jest formą
+#### Przebudzenie: Pustka Jest Formą
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -148,7 +148,7 @@ Moneta 1: [Przy trafieniu] Nakłada: Podatność na Żądzę 1
 [Po ataku] Nakłada na 2 losowych sojuszników (poza sobą): Wzrost Mocy Ataku 1  
 Moneta 1: [Przy trafieniu] Nakłada: Podatność na Żądzę 2
 
-#### Erozja: Pustka jest formą
+#### Erozja: Pustka Jest Formą
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -235,7 +235,7 @@ Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie 6
 Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spętanie 3  
 Moneta 1: [Przy trafieniu krytycznym] Wywołuje: Wybuch Drżenia. Nakłada: Zatonięcie (licznik +3), Rozerwanie (licznik +3)
 
-#### Pasywka: Oddech łowów
+#### Pasywka: Oddech Łowów
 
 Po starciu zyskuje: Oddech 2  
 W stanie przełamania zyskuje: Ochrona 2; po wyjściu z niego: Oddech 5
@@ -299,7 +299,7 @@ Moneta 1: [Przy trafieniu] Wywołuje: Wybuch Drżenia
 Moneta 1: [Przy trafieniu] Nakłada: Podatność na typ o najwyższym rezonansie 2  
 Moneta 1: [Po ataku reszką] Zyskuje: Wzrost Obrażeń od typu o najwyższym rezonansie 1
 
-#### Pasywka: Sprawiedliwe prezenty
+#### Pasywka: Sprawiedliwe Prezenty
 
 Gdy efektem umiejętności lub monety nakłada na innego sojusznika pozytywne wzmocnienie, nakłada na 1 losowego wroga moc 1 losowego efektu: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (maks. 5 razy na turę; maks. 5 razy na wroga; u Anomalii: na losową część).
 
@@ -587,7 +587,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] o wartości efektu [Zaczarowana
 Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +([Zaczarowana Kula] / 2)) (zaokrągla w dół)  
 Moneta 1: [Przy trafieniu] Nakłada: [Czarny Płomień] o wartości [Zaczarowana Kula] (maks. 1 raz na turę na każdy cel)
 
-#### Pasywka: Siedem kul
+#### Pasywka: Siedem Kul
 
 Przy trafieniu podstawową umiejętnością ataku nakłada: [Oparzenie] o wartości ([Zaczarowana Kula] / 3) (maks. 3 razy na turę)  
 - Tożsamość Outis Lobotomy E.G.O::Zaczarowana Kula nakłada zamiast tego: [Oparzenie] o wartości efektu [Zaczarowana Kula] (maks. 3 razy na turę)  
@@ -682,7 +682,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Klątwa] 2
 Moneta 3: [Niezniszczalna Moneta]  
 Moneta 3: [Przy trafieniu] Nakłada: [Gwoździe] 1
 
-#### Pasywka: Kara dla przegranego: klątwa
+#### Pasywka: Kara dla Przegranego: Klątwa
 
 Po wygranym starciu zadaje celowi 4 pkt obrażeń od Zazdrości  
 - Jeśli HP celu lub własne HP jest poniżej 33%, nakłada na następną turę: [Spadek Mocy] 1 (1 raz na turę)  

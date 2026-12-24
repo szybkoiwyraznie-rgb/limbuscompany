@@ -46,7 +46,7 @@
       "en_sha256": "74f318fd29db407532f8bd7ab6465a2bf8b9825588d836d84d528b26ce2e95c0"
     },
     "dataList[id=113505].name": {
-      "pl": "Nie patrzcie tylko na mnie",
+      "pl": "Nie Patrzcie Tylko na Mnie",
       "kr_sha256": "02a0b76d1d0b2a6cae97b208b8be5f18eff08f1bb20e42b052f2252a97041f95",
       "en_sha256": "c2ed3a787eebd65198faaf03c5d7e404f4b1eed28816a3b2ae3cea7616843d1e"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "96248a00103d825c12e8a0f44c08b0202523b50e1a0de552361bb0c1262b4849"
     },
     "dataList[id=114503].name": {
-      "pl": "Wybór zwierzyny",
+      "pl": "Wybór Zwierzyny",
       "kr_sha256": "413218540755005fe4f1944e16a6cc9a7a8780f6c0fb177db58561ccfd8680c1",
       "en_sha256": "e7fd96dd41815ee18d9bb2ce6dc8db7c760f9100d09cb6f19b6dcc5b001a5745"
     },
@@ -136,12 +136,12 @@
       "en_sha256": "dd65ac61d8141af1b17e29d60b8c196df572a10ba136e725759261d1ecccc817"
     },
     "dataList[id=114505].name": {
-      "pl": "Ładowanie tygrysiego pocisku",
+      "pl": "Ładowanie Tygrysiego Pocisku",
       "kr_sha256": "3605648a0ec2b6530724880ebb5d934d36a013611f8439b2f5da8f0e8283a2a8",
       "en_sha256": "47243f08d809250a6357089c60c4b9997bf8869f49a4debd2a9f3bcf634b4ad5"
     },
     "dataList[id=114506].desc": {
-      "pl": "Jeśli na koniec tury HP spadło do 80% lub mniej albo kończy się 4. tura, w następnej turze zmienia wzorzec\n- Używa potężnego ataku (‘Przecięcie węzła gordyjskiego’), powtarzając go co 3. turę. W turach z tą umiejętnością minimalna i maksymalna szybkość +10\n- Na początku takiej tury zyskuje: [BattleSense] 25\n- Jeśli trwa przełamanie, kończy je",
+      "pl": "Jeśli na koniec tury HP spadło do 80% lub mniej albo kończy się 4. tura, w następnej turze zmienia wzorzec\n- Używa potężnego ataku (‘Przecięcie Węzła Gordyjskiego’), powtarzając go co 3. turę. W turach z tą umiejętnością minimalna i maksymalna szybkość +10\n- Na początku takiej tury zyskuje: [BattleSense] 25\n- Jeśli trwa przełamanie, kończy je",
       "kr_sha256": "ddd79355289d2056b53a858cb8a106e8acebca946b07c5caaaecd92ebb795f4a",
       "en_sha256": "acc5825ef60fe3cc02e44e4034360a0017b24a2244506c8185f250980efec2c8"
     },
@@ -151,7 +151,7 @@
       "en_sha256": "a93a06ac397da9cb538f85b3c70deb73bc56f15df290953ad9532d626724996c"
     },
     "dataList[id=114507].desc": {
-      "pl": "Jeśli na koniec tury HP spadło do 60% lub mniej albo w następnej turze ma po raz drugi w tej walce użyć potężnego ataku (‘Przecięcie węzła gordyjskiego’), w następnej turze zmienia wzorzec\n- Na początku takiej tury zyskuje: [Irritation] 1\n- Na początku takiej tury zyskuje: [BulletPropellantSpecial] 18 i od razu przeładowuje\n· Po zużyciu całego efektu [BulletPropellantSpecial] zmienia się on w: [BulletPropellant], a w następnej turze przyzywa 2 jednostki Surowy Soldato Kciuka, by uzupełniły zapas: [BulletPropellantSpecial]\n- Jeśli trwa przełamanie, kończy je",
+      "pl": "Jeśli na koniec tury HP spadło do 60% lub mniej albo w następnej turze ma po raz drugi w tej walce użyć potężnego ataku (‘Przecięcie Węzła Gordyjskiego’), w następnej turze zmienia wzorzec\n- Na początku takiej tury zyskuje: [Irritation] 1\n- Na początku takiej tury zyskuje: [BulletPropellantSpecial] 18 i od razu przeładowuje\n· Po zużyciu całego efektu [BulletPropellantSpecial] zmienia się on w: [BulletPropellant], a w następnej turze przyzywa 2 jednostki Surowy Soldato Kciuka, by uzupełniły zapas: [BulletPropellantSpecial]\n- Jeśli trwa przełamanie, kończy je",
       "kr_sha256": "5b707dba3ef514016c3295c602d45836ef76ab42656cc8b2e36f72ac4b6711b0",
       "en_sha256": "eceb790a49acc6de52bed9d645ab097fdf00f2611444132cbb1b63f48ad39898"
     },
@@ -161,7 +161,7 @@
       "en_sha256": "d1c7efebf5a98e3d3aa34b0589eb7d5693958a551702a1ba48f1f9ca87083ee9"
     },
     "dataList[id=114508].desc": {
-      "pl": "Jeśli na koniec tury HP spadło do 40% lub mniej albo w następnej turze ma po raz trzeci w tej walce użyć potężnego ataku (‘Przecięcie węzła gordyjskiego’), w następnej turze zmienia wzorzec\n- Potężny atak ‘Przecięcie węzła gordyjskiego’ zmienia się w ‘Doskonała nawała ostrzy Pogromcy Tygrysów’. W turach z tą umiejętnością minimalna i maksymalna szybkość +15\n- [BattleSense] zmienia się w: [RestoredBattleSense]\n- [Irritation] zmienia się w: [HugeIrritation]\n- Jeśli trwa przełamanie, kończy je",
+      "pl": "Jeśli na koniec tury HP spadło do 40% lub mniej albo w następnej turze ma po raz trzeci w tej walce użyć potężnego ataku (‘Przecięcie Węzła Gordyjskiego’), w następnej turze zmienia wzorzec\n- Potężny atak ‘Przecięcie Węzła Gordyjskiego’ zmienia się w ‘Doskonała Nawała Ostrzy Pogromcy Tygrysów’. W turach z tą umiejętnością minimalna i maksymalna szybkość +15\n- [BattleSense] zmienia się w: [RestoredBattleSense]\n- [Irritation] zmienia się w: [HugeIrritation]\n- Jeśli trwa przełamanie, kończy je",
       "kr_sha256": "440b9b5369d3bda1bd5600c5f9ea9bad182c393017f56621455a01c749e4db55",
       "en_sha256": "7f4bf3f4530c8949e8f0692bdfac96c30c419b71faa68783a45075e2625f1663"
     },
@@ -181,12 +181,12 @@
       "en_sha256": "1e4eb7f246c9a0b9eeb242d2ba47d93a4acd7c56954c3a00d238f004968a621b"
     },
     "dataList[id=114512].desc": {
-      "pl": "Po użyciu potężnego ataku (‘Przecięcie węzła gordyjskiego’, ‘Doskonała nawała ostrzy Pogromcy Tygrysów’) zyskuje na następną turę: [Complacency] w wartości równej liczbie użyć potężnych ataków w tej walce (maks. 5)",
+      "pl": "Po użyciu potężnego ataku (‘Przecięcie Węzła Gordyjskiego’, ‘Doskonała Nawała Ostrzy Pogromcy Tygrysów’) zyskuje na następną turę: [Complacency] w wartości równej liczbie użyć potężnych ataków w tej walce (maks. 5)",
       "kr_sha256": "8c88e5c7ad236441372c07b348957b231e2162c96566fa3a17aaf139d84a1f86",
       "en_sha256": "9eab523fce708b0937a84622e48a1530dec82bcda833bd146a8a64d0c2b4141e"
     },
     "dataList[id=114512].name": {
-      "pl": "Ostrze Gwiazdy Odwrotu Niebios - przegrzanie",
+      "pl": "Ostrze Gwiazdy Odwrotu Niebios - Przegrzanie",
       "kr_sha256": "b1777961f058279d78a8d72bba6e7f134dc46a8750366b89c090f4c40878b661",
       "en_sha256": "4f261ae5aa7be01cd43373a7723371efd04d57850fe15336eb9c1b739670919a"
     },
@@ -196,7 +196,7 @@
       "en_sha256": "74a9033ccb2eda769b305140c340618d0b8df7148157726f89bb37d170a46671"
     },
     "dataList[id=114513].name": {
-      "pl": "Wyjście z paniki",
+      "pl": "Wyjście z Paniki",
       "kr_sha256": "e3eea3f6529e6ea9565259f8e85095edeb4be438bbfe369a0fada18fd86a7598",
       "en_sha256": "a1848737a6c2cddb3006496555ff7af839eee9d501150244fb99855fcccf2d14"
     },
@@ -236,7 +236,7 @@
       "en_sha256": "89d23f78000e35bc4e18c3c66535c44cc8dce619dde8409754b2ccaa13b7222d"
     },
     "dataList[id=114604].name": {
-      "pl": "Asymilacja Złotej Gałęzi - Złe zestrojenie",
+      "pl": "Asymilacja Złotej Gałęzi - Złe Zestrojenie",
       "kr_sha256": "f8c3ec52fff835c822f960638306e03465cd486ef9fdcdb1a8164cbeaa6de49e",
       "en_sha256": "edf661a683ed112d39d2342bfca276a382abf711663c3a8a909ce105016a40cd"
     },
@@ -246,7 +246,7 @@
       "en_sha256": "707315a1d7085c2583fc24cb2669444e0275d9f8b1c4b8c454e511d6e72d6ff9"
     },
     "dataList[id=114605].name": {
-      "pl": "Zakazana pigułka Hongyuan - Pigułka Czarnego Nieśmiertelnego",
+      "pl": "Zakazana Pigułka Hongyuan - Pigułka Czarnego Nieśmiertelnego",
       "kr_sha256": "a02f3ad08c51743fd5fc60b80c8619b037ca207f5a296ad8cc0e9dfcc8b50e0f",
       "en_sha256": "b25607c5bf1f921b733a145a88d950b140d32dc8c3d55a2e4386c8ef4322067a"
     },
@@ -256,7 +256,7 @@
       "en_sha256": "6d54a57e84d86cc78cd84d7bbacc1b418b735ee8ccdc2162aca8d8839f748eb2"
     },
     "dataList[id=114606].name": {
-      "pl": "Od zawsze Hongyuan rządzi się wolą Niebiańskich Starszych",
+      "pl": "Od Zawsze Hongyuan Rządzi się Wolą Niebiańskich Starszych",
       "kr_sha256": "a21c13aa9e51062d0a595cd067ffaa2b9145d97259d51ee10fa219ba3be0fe99",
       "en_sha256": "b943cf736467f4e0d6cc02eaae73b5de63c2c3bd4227c7f1af4b4b94ad7fbc44"
     },
@@ -376,7 +376,7 @@
       "en_sha256": "480557deb09a764062a1cf0784277c62ad43de421898e65d34aeeaae4320255b"
     },
     "dataList[id=115303].name": {
-      "pl": "Opuszczenie domu",
+      "pl": "Opuszczenie Domu",
       "kr_sha256": "a796439e9043455b6c32b29d75f7cb64aa06ea1221670df7ce3126299e53660b",
       "en_sha256": "8356983b07321db40ed23cfe8c3a3ef0ab12c18b6b873cb5588d8604e1310bdc"
     },
@@ -406,7 +406,7 @@
       "en_sha256": "c7dce9319d3f474e3be13ffdbe93d501ed41a7ec4dd575136a99ed6a142d4f3d"
     },
     "dataList[id=115402].name": {
-      "pl": "Wolni od starości i śmierci na wieki",
+      "pl": "Wolni od Starości i Śmierci na Wieki",
       "kr_sha256": "562218e0250dfdd5bc58c926e5d30c505483b690af810c11cd29ec9740d254e2",
       "en_sha256": "a390734d331880f8fa0c96e20446334151a85b97f560b76b67e54ea8bb1fb970"
     },
@@ -416,7 +416,7 @@
       "en_sha256": "47502540c739d22765d4728590084036472be117f11697c9530199223a3966a8"
     },
     "dataList[id=115403].name": {
-      "pl": "Wiedza o nieśmiertelności",
+      "pl": "Wiedza o Nieśmiertelności",
       "kr_sha256": "55acd614626d2780e36ec677b9085f2fab51169b76d4d8fd8f863267068cce35",
       "en_sha256": "a4a9358a021d726c17c8bb431e6e608f25d5d31168dd6a1a105a71bc619b3f6b"
     },
@@ -426,7 +426,7 @@
       "en_sha256": "8530fe56ebeab00b196c34227b3773658e0c0612340cb870778d09f8b021414b"
     },
     "dataList[id=117101].name": {
-      "pl": "Wsparcie dzikim tygrysim pociskiem",
+      "pl": "Wsparcie Dzikim Tygrysim Pociskiem",
       "kr_sha256": "ecee0bd70d5cf67b139d604b2c455c69991fe2c68ddb4885ea51ca793b3a9d16",
       "en_sha256": "932c682270fe97e59df00a69ea29de658e839d67fd80b40c12670b4469e2b04a"
     }

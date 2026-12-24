@@ -72,7 +72,7 @@ Moneta 1: [Po ataku] W następnej turze skuteczność obniżania Poczytalności 
 [Po ataku] Usuwa Oparzenie z siebie i sojuszników  
 Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 5
 
-#### Pasywka: Zmarszczki na wodzie
+#### Pasywka: Zmarszczki na Wodzie
 
 Na początku walki sojusznik z najniższą Poczytalnością odzyskuje tyle pkt Poczytalności, ile wynosi najwyższy własny pełny rezonans na panelu sterowania  
 Nie dotyczy sojuszników w Panice
@@ -130,7 +130,7 @@ Moneta 1: [Przy trafieniu] Nakłada: Spadek Mocy Obrony 2
 Moneta 1: [Przy trafieniu] Nakłada: Spadek Poziomu Obrony 5  
 Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spętanie 4
 
-#### Pasywka: Krępujące wstążki
+#### Pasywka: Krępujące Wstążki
 
 Po ataku pierwszą od lewej umiejętnością na panelu sterowania nakłada na jej cel  
 na następną turę: Podatność na Żądzę (wartość: pełny rezonans Żądzy / 4)
@@ -185,7 +185,7 @@ Atakuje cel z największym obecnym HP
 Zużywa: Ładunek (licznik 10), by nakładane przy trafieniu Podatność i Pęknięcie Wymiaru wzrosły o +2  
 Moneta 1: [Przy trafieniu] Nakłada: Podatność 1, Pęknięcie Wymiaru 4
 
-#### Pasywka: Przywrócenie splątanych zjawisk
+#### Pasywka: Przywrócenie Splątanych Zjawisk
 
 Po trafieniu wroga z negatywnym efektem licznik Ładunku +1 (maks. 4 razy na turę)  
 Gdy HP spada do 0, zużywa cały licznik Ładunku i odzyskuje HP proporcjonalnie do zużytej wartości (1 raz na walkę; maks. 25% całkowitego HP)
@@ -242,7 +242,7 @@ Atakuje cel z najniższym HP
 Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spętanie 1  
 Moneta 1: [Przy trafieniu] Nakłada: Drżenie 5
 
-#### Pasywka: Krzyk mew z dalekich mórz
+#### Pasywka: Krzyk Mew z Dalekich Mórz
 
 Po śmierci wroga 1 sojusznik z najniższą Poczytalnością odzyskuje 1 pkt Poczytalności  
 Z każdą śmiercią wroga odzyskiwana wartość rośnie o 2 (maks. 9)  
@@ -305,7 +305,7 @@ Moneta 1: [Przy trafieniu] Licznik Rozerwania rośnie o (rezonans Obżarstwa / 3
 Moneta 1: [Przy trafieniu] Odzyskuje HP równe 50% zadanych obrażeń  
 Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spętanie 2
 
-#### Pasywka: Zielony śluz
+#### Pasywka: Zielony Śluz
 
 Po przyjęciu ciosu, jeśli HP jest poniżej 50% maks. HP, nakłada na atakującego: Rozerwanie 1. (Liczba aktywacji na turę: najwyższy pełny rezonans Obżarstwa)
 
@@ -456,7 +456,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +2)
 Moneta 3: [Przy trafieniu] Obrażenia +1% za każdy punkt efektu [Krwawienie] celu (maks. 30%)  
 Moneta 3: [Przy trafieniu] Obrażenia +1% za każdy punkt efektu [Rozerwanie] celu (maks. 30%)
 
-#### Pasywka: Czas łowów
+#### Pasywka: Czas Łowów
 
 Gdy wróg lub sojusznik zginie od obrażeń efektu [Rozerwanie] lub [Krwawienie], nakłada na 1 losowego wroga: [Pętla] 2 i zyskuje na następną turę: [Przyspieszenie] 1 (1 raz na turę)
 
@@ -591,7 +591,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 Moneta 4: [Niezniszczalna Moneta]  
 Moneta 4: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 
-#### Pasywka: Ronienie łez
+#### Pasywka: Ronienie Łez
 
 Jeśli po zakończeniu własnej umiejętności ataku lub Kontry cel zginął:  
 - Zyskuje na następną turę: [Przyspieszenie] 2 (1 raz na turę)  
@@ -706,7 +706,7 @@ Moneta 3: Jeśli ma efekt [Wyższy Thunderer]: obrażenia krytyczne +(moc [Oddec
 Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 2, [Zatonięcie] (licznik +2)  
 Moneta 3: [Przy trafieniu] Obrażenia od Pychy równe 25% zadanych obrażeń (maks. 25)
 
-#### Pasywka: Pisać wiersze i upijać się winem
+#### Pasywka: Pisać Wiersze i Upijać się Winem
 
 Na koniec tury zyskuje 1 zasób E.G.O tego z typów zużywanych przez E.G.O Wolę Być Sobą Hong Lu (Lenistwo, Przygnębienie, Pycha), którego ma najmniej  
   
@@ -955,7 +955,7 @@ Moneta 3: Obrażenia krytyczne +30%
 Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Podatność na Przebicie] 1  
 Moneta 3: [Przy trafieniu] Zyskuje na następną turę: [Wzrost Obrażeń od Pychy] 1 (1 raz na turę)
 
-#### Pasywka: Z otchłani rozpaczy
+#### Pasywka: Z Otchłani Rozpaczy
 
 Własne odporności fizyczne powyżej 1,5 są ustalane na 1,5 (nie dotyczy stanu przełamania)  
 W stanie przełamania (także wymuszonego) otrzymywane obrażenia -30%  

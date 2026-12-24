@@ -116,7 +116,7 @@
       "en_sha256": "f1187849fcd8339da55d4bc9ff840e957511ea4245c61afad3349b5b44b1e948"
     },
     "dataList[id=960201].levelList[level=1].name": {
-      "pl": "Słodkie wróżkowe wino",
+      "pl": "Słodkie Wróżkowe Wino",
       "kr_sha256": "16d337ccb8c9fc480f03870ec5a3ba60da1447e20189802700c4ac94de1862db",
       "en_sha256": "f51c8365c997e28e1b6878571a6697931e848054877fc790d68486b73c85a527"
     },
@@ -136,7 +136,7 @@
       "en_sha256": "b6a7210ee81efe5effcd9a594e38b78ce17c7c646116dd7aac0c5e11c6ebc9f2"
     },
     "dataList[id=960301].levelList[level=1].name": {
-      "pl": "Przejechanie po ranach",
+      "pl": "Przejechanie po Ranach",
       "kr_sha256": "b20806e19382ccc584bf967557b80d438a65264e43c99d8eeaac7b0fa0ffea33",
       "en_sha256": "8c504685be9f9d42da5ae9c4dfc2a1883b8def8a2ddc17d80bb1e1be3e84bba5"
     },
@@ -146,7 +146,7 @@
       "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=960302].levelList[level=1].name": {
-      "pl": "Oplecione rany",
+      "pl": "Oplecione Rany",
       "kr_sha256": "714344e500cc7293adb41c750b86d8cb06fd87bc7499bf6c70f68a11eeb81e03",
       "en_sha256": "dd2f86864936265cc6e06d5fead4600d8f33b7edce04e48ec99de1917267f33e"
     },
@@ -171,7 +171,7 @@
       "en_sha256": "07a90dc08d672752f3718349ba52fdcbe10e10b5d0e0919597c5d8b9a855fbf2"
     },
     "dataList[id=960303].levelList[level=1].name": {
-      "pl": "Przylepione strzępy ciała",
+      "pl": "Przylepione Strzępy Ciała",
       "kr_sha256": "19fae44876783df7f59112fa843a6307f11a3e7fce339a48167acdc906b1f6d9",
       "en_sha256": "d2fa128e0b2eda94eba05071ccf3bf3b7f12d24bf5a8b7d9d65a8bb87a287d6b"
     },
@@ -196,7 +196,7 @@
       "en_sha256": "b40db547c8d90c10c116ebfff67109f518550468007667dfe8ac98b7d91145d3"
     },
     "dataList[id=960304].levelList[level=1].name": {
-      "pl": "Rzucany cień",
+      "pl": "Rzucany Cień",
       "kr_sha256": "09b3740a3059abaa6158a83e585985ae2c49b2897e542e2e72de3cf4230892fb",
       "en_sha256": "e0b37ab990f0de1c7225e8df94912d752b6f1d8469e88d3ecc24373a19a66396"
     },
@@ -231,7 +231,7 @@
       "en_sha256": "f8d14e7870fa391a1d5897b9b502cc63616bf10b86ca005c371980dcab437c73"
     },
     "dataList[id=960501].levelList[level=1].name": {
-      "pl": "Przecięcie wymiaru",
+      "pl": "Przecięcie Wymiaru",
       "kr_sha256": "eedb58a315901c8568132850f53fdf7f15e7675553f1da7bdc5a59742ad8a356",
       "en_sha256": "1bedc9eca3e893b48974f9b9dd8117c60363a597b6fb95a2e9a547a526c46601"
     },
@@ -251,7 +251,7 @@
       "en_sha256": "f8d14e7870fa391a1d5897b9b502cc63616bf10b86ca005c371980dcab437c73"
     },
     "dataList[id=960502].levelList[level=1].name": {
-      "pl": "Seria przecięć wymiaru",
+      "pl": "Seria Przecięć Wymiaru",
       "kr_sha256": "1ff37aee26cdf10f6d831d63503fdf7b4824b2640953b6d50136b1cceb767930",
       "en_sha256": "879de0fec233dc79216438d1ddfb288bce138241e54651ebacc2465f0727192b"
     },
@@ -266,7 +266,7 @@
       "en_sha256": "8d99a2847ba469a8990b1558e57c6ea78abe3cbd2d35e4811f399ef546608967"
     },
     "dataList[id=960503].levelList[level=1].name": {
-      "pl": "Wyplucie produktów ubocznych",
+      "pl": "Wyplucie Produktów Ubocznych",
       "kr_sha256": "0f03a099c76060b7ee630535db2b881a6ef42f9ed1f2e533d923ba92d4defdeb",
       "en_sha256": "badae18f352e1aee0ca37521c1b6ffb83551c05f97c078f4070dec9c9e72c750"
     },
@@ -306,7 +306,7 @@
       "en_sha256": "6d8c13d8f88bd6a0d13f7310cb22133831ee6692037200e2b1882f2474fd09cc"
     },
     "dataList[id=960504].levelList[level=1].name": {
-      "pl": "Rozdarcie przestrzeni",
+      "pl": "Rozdarcie Przestrzeni",
       "kr_sha256": "dea82ec45f4f99eb55f1e623cba52697261f3b52aaeda95ed19d46fcc16f26f4",
       "en_sha256": "aa87f257221d0ddeac59c8057f9173e60991acbdb6e753db657068cafcdd2c41"
     },
@@ -326,7 +326,7 @@
       "en_sha256": "0bce29306f13a596f603a3850cdcc90dd2d896ddd7515328035f032bdb3101c4"
     },
     "dataList[id=960505].levelList[level=1].name": {
-      "pl": "Przygotowany odwet",
+      "pl": "Przygotowany Odwet",
       "kr_sha256": "3e9a9a996b0fff28554999ad28246d7a709130f2cfc83da2296015c5d4eae76c",
       "en_sha256": "28e71369da0be515895547ac6290435fbbcb3792239ee6ed0b157c9eb9db0ad8"
     },
@@ -346,7 +346,7 @@
       "en_sha256": "c14b505223ad844dfae082ddc2c99facbff46056ea195e7b4fab79b9ae50162e"
     },
     "dataList[id=960506].levelList[level=1].name": {
-      "pl": "Zwymiotowanie produktów ubocznych",
+      "pl": "Zwymiotowanie Produktów Ubocznych",
       "kr_sha256": "4e4ad29965124329f2b50de42ca83f024d898a3ea13ad9345c67697fedddd673",
       "en_sha256": "8be437bf84f17ad5ca31e7ca5b312dfaa21fd3cd51bae851f3eeef1c6f9a4009"
     },
@@ -366,7 +366,7 @@
       "en_sha256": "809db9bdbd16388212e837c92507b82f10513e1e6e255bca82ad0650fabae09c"
     },
     "dataList[id=960507].levelList[level=1].name": {
-      "pl": "Szybkie rozdarcie przestrzeni",
+      "pl": "Szybkie Rozdarcie Przestrzeni",
       "kr_sha256": "a8ca1e03c0d5bc4f39ca252f1b0595d734ce0e010a8c732096148fa22c90b521",
       "en_sha256": "60eb3ace43db5187c89cdd36bf03371471b62c7da42680620ee45d76080a9f92"
     },
@@ -381,7 +381,7 @@
       "en_sha256": "7a36d0ebe80d8364c41d74e23142ccbf041cab1ed021571d9dc264fce8b13767"
     },
     "dataList[id=960508].levelList[level=1].name": {
-      "pl": "Dostrzeżona okazja",
+      "pl": "Dostrzeżona Okazja",
       "kr_sha256": "b913e979c571c3a799dce7c5d8e0960c1c8ee7e09da1075a80aa652cc3631ad4",
       "en_sha256": "369a255aa7456950e151c52c8ccf17354ed2570f5dc976274d1f72caafa0e138"
     },
@@ -396,7 +396,7 @@
       "en_sha256": "02087ce7fa82d720d8bf43a209f708be226ea5c178b011475f0bb4cead29f20d"
     },
     "dataList[id=960509].levelList[level=1].name": {
-      "pl": "Atak przez szczelinę",
+      "pl": "Atak Przez Szczelinę",
       "kr_sha256": "2ff5b990481557f5a2c4a57e8671bad88bd06d79a38162619494c36b9f4787c7",
       "en_sha256": "c862f87e02a1d8b988190e175dd928abea42d8aa01ef2669878cd92fa2440d4c"
     },
@@ -406,7 +406,7 @@
       "en_sha256": "a0227f717faca86951c69ac59266521a03c289575e46e5b8bd2345ae3b2b4865"
     },
     "dataList[id=960601].levelList[level=1].name": {
-      "pl": "Skok międzywymiarowy",
+      "pl": "Skok Międzywymiarowy",
       "kr_sha256": "9c865b5f4a06473dca97a01877ce53e6dc387cec997080072f46bd4f33c05127",
       "en_sha256": "9d617764d4a390067e776efbeb1c3de1b1457918a6dfc0088ccc089f4ea65ec8"
     },
@@ -416,7 +416,7 @@
       "en_sha256": "df06c420fec7123a26cd8382c194dcf65e6c6a6d0830f97bb86e10b351010596"
     },
     "dataList[id=960701].levelList[level=1].name": {
-      "pl": "Skok międzywymiarowy",
+      "pl": "Skok Międzywymiarowy",
       "kr_sha256": "9c865b5f4a06473dca97a01877ce53e6dc387cec997080072f46bd4f33c05127",
       "en_sha256": "9d617764d4a390067e776efbeb1c3de1b1457918a6dfc0088ccc089f4ea65ec8"
     },
@@ -426,7 +426,7 @@
       "en_sha256": "539e703c0da5b0d451cdbc9d52b361f4ab14721627b2e8eb84ee8117a61adc5e"
     },
     "dataList[id=960801].levelList[level=1].name": {
-      "pl": "Skok międzywymiarowy",
+      "pl": "Skok Międzywymiarowy",
       "kr_sha256": "9c865b5f4a06473dca97a01877ce53e6dc387cec997080072f46bd4f33c05127",
       "en_sha256": "9d617764d4a390067e776efbeb1c3de1b1457918a6dfc0088ccc089f4ea65ec8"
     },
@@ -436,7 +436,7 @@
       "en_sha256": "af84238031dc88998beb922977662353ed60a12f802e20861aa1d6370aa8c70d"
     },
     "dataList[id=960901].levelList[level=1].name": {
-      "pl": "Skok międzywymiarowy",
+      "pl": "Skok Międzywymiarowy",
       "kr_sha256": "9c865b5f4a06473dca97a01877ce53e6dc387cec997080072f46bd4f33c05127",
       "en_sha256": "9d617764d4a390067e776efbeb1c3de1b1457918a6dfc0088ccc089f4ea65ec8"
     },
@@ -446,7 +446,7 @@
       "en_sha256": "fccb42916514adb9617518718997b3ae5d5c945e63a2ad053dbec5f2e303500c"
     },
     "dataList[id=961001].levelList[level=1].name": {
-      "pl": "Do ogrodu wieczności",
+      "pl": "Do Ogrodu Wieczności",
       "kr_sha256": "4c0e2fa1af81abad54d84492fb0668573eec8a03f0757fd21cef64c34d037994",
       "en_sha256": "36b12dc8fb392d7e9f52d17aff016644a4d285fdf6128d19a958a7815744aee6"
     },
@@ -561,7 +561,7 @@
       "en_sha256": "3c650061a78a28dee2edfdbf0c20afca8a701555a6c375980b5a873044b68de3"
     },
     "dataList[id=961004].levelList[level=1].name": {
-      "pl": "Nieskończone kwitnienie",
+      "pl": "Nieskończone Kwitnienie",
       "kr_sha256": "4857f5d4d99963bda2a67ddf3263e73d71a692d44bc7d4fa10b778c1c5a1a16b",
       "en_sha256": "e02a67a3a875fe92e879fc26d7bf681168253cc03361f16ac7cd5844cb1ac0d5"
     },
@@ -576,7 +576,7 @@
       "en_sha256": "e5e387402107d396d3c561708d9051266e8feef3373d1dbc0b028722e01de4b0"
     },
     "dataList[id=961005].levelList[level=1].name": {
-      "pl": "Mur rozłąki",
+      "pl": "Mur Rozłąki",
       "kr_sha256": "f409770a517f0fd7fd842803049b0a2be4de6b9cede69194932e598a344084b0",
       "en_sha256": "bf28c9af1bcf5f89656ee97d35a1e3090b31dc10daa4db1a85ce97dbe09a29a1"
     },
@@ -586,7 +586,7 @@
       "en_sha256": "86d92be4e4a0e041f168b337d2e0e568280e482ff16919c80b5380b320c03225"
     },
     "dataList[id=961006].levelList[level=1].name": {
-      "pl": "Pragnąc wieczności",
+      "pl": "Pragnąc Wieczności",
       "kr_sha256": "909eb904b6c2e8b66f87556116e1ce2accd433db9a80804fa377f27a90e84fce",
       "en_sha256": "2b3a27bad3e1256b4d6bc114a1595e6de762a3ec15ec0e44182f5d972924203e"
     },
@@ -621,7 +621,7 @@
       "en_sha256": "6af5786494df94d2a5c1980c192d5bad48d463fcf0bc3b3255136d147726a9fb"
     },
     "dataList[id=961101].levelList[level=1].name": {
-      "pl": "Płonący gniew",
+      "pl": "Płonący Gniew",
       "kr_sha256": "5a3e359aee047c8cabdc96e2e9eee6be90748239d5f2811604c2d4de64b54d01",
       "en_sha256": "fde5f17c7b258d14788688414dd576ee85b2507d39c205faa8d2cc74991bded8"
     },
@@ -641,7 +641,7 @@
       "en_sha256": "6af5786494df94d2a5c1980c192d5bad48d463fcf0bc3b3255136d147726a9fb"
     },
     "dataList[id=961102].levelList[level=1].name": {
-      "pl": "Rozsiany gniew",
+      "pl": "Rozsiany Gniew",
       "kr_sha256": "65d460d723b04e3004e8bcc7c29ba63fd1ce7d4b41019eb880d02cab9b7ede14",
       "en_sha256": "ddd10f631eadea684e4c315e86c1b8d63618b150d6f7974d004a085d6a90209c"
     },
@@ -681,7 +681,7 @@
       "en_sha256": "6af5786494df94d2a5c1980c192d5bad48d463fcf0bc3b3255136d147726a9fb"
     },
     "dataList[id=961201].levelList[level=1].name": {
-      "pl": "Nadciągająca żądza",
+      "pl": "Nadciągająca Żądza",
       "kr_sha256": "e97733f851e67d4c2c856c625e48cab4adddeb55a8907611ac4790df6e40adc5",
       "en_sha256": "b74a28efbf87abf1ebac837fef5cfa523d80e60483a19da1f03bc04400f078a1"
     },
@@ -706,7 +706,7 @@
       "en_sha256": "6af5786494df94d2a5c1980c192d5bad48d463fcf0bc3b3255136d147726a9fb"
     },
     "dataList[id=961202].levelList[level=1].name": {
-      "pl": "Wdzierająca się żądza",
+      "pl": "Wdzierająca się Żądza",
       "kr_sha256": "e64d3ac882077023d666e6b2c23bd9505f935d98c78570b5b4ac036965eacfc5",
       "en_sha256": "53169b3f3b72b0c035845a7e7daa463dcfb680dff808f6859a35ed241c522e61"
     },
@@ -721,7 +721,7 @@
       "en_sha256": "6af5786494df94d2a5c1980c192d5bad48d463fcf0bc3b3255136d147726a9fb"
     },
     "dataList[id=961301].levelList[level=1].name": {
-      "pl": "Skamieniałe lenistwo",
+      "pl": "Skamieniałe Lenistwo",
       "kr_sha256": "bbd7e397cfe896c607698f8312a3dbc815a2eb3dfba498757b2b8b81550d1b11",
       "en_sha256": "96cef6ff68fd3d61b9629a72f1f4319abcbbe6899c16a92e2b6d63094a5a69ba"
     },
@@ -741,7 +741,7 @@
       "en_sha256": "6af5786494df94d2a5c1980c192d5bad48d463fcf0bc3b3255136d147726a9fb"
     },
     "dataList[id=961302].levelList[level=1].name": {
-      "pl": "Uparte lenistwo",
+      "pl": "Uparte Lenistwo",
       "kr_sha256": "c65d0d687fe7cf1607265cace79a8ee286328551e24cfdaf6d664d9b4c7e40da",
       "en_sha256": "eae0eb15acff499f2aa615e2842130b62810a52c3428b0e42311c39c21dc7592"
     },
@@ -751,7 +751,7 @@
       "en_sha256": "8177f3e339f2e5a305b0ed5309ea6cb2dd300e9d2b68541e198720262d30175c"
     },
     "dataList[id=961303].levelList[level=1].name": {
-      "pl": "Uśpione lenistwo",
+      "pl": "Uśpione Lenistwo",
       "kr_sha256": "621abb942d89899844f3754f769f536c2fac03de5730de7ed1aec507c27d7bb6",
       "en_sha256": "e3ba6ef1a42e1756c45c3c422d131f8e77589598f89c977c7369d726a5ef71eb"
     },
@@ -766,7 +766,7 @@
       "en_sha256": "6af5786494df94d2a5c1980c192d5bad48d463fcf0bc3b3255136d147726a9fb"
     },
     "dataList[id=961401].levelList[level=1].name": {
-      "pl": "Żarłoczne obżarstwo",
+      "pl": "Żarłoczne Obżarstwo",
       "kr_sha256": "227e3c747a651ba209d68ab52473fa917edbfd18d5268b64f3af5f3422a65840",
       "en_sha256": "46666fd42dd0866c5931dbedf058a04d736a739f5561b40a4ee270cd966d2e24"
     },
@@ -781,7 +781,7 @@
       "en_sha256": "6af5786494df94d2a5c1980c192d5bad48d463fcf0bc3b3255136d147726a9fb"
     },
     "dataList[id=961402].levelList[level=1].name": {
-      "pl": "Bujne obżarstwo",
+      "pl": "Bujne Obżarstwo",
       "kr_sha256": "d4df9129185b226f1fdb0b8d415bbe99edd01c4e243a623877fc2890d461a054",
       "en_sha256": "1853fe0deb52c18de57411c7d6dd70dac98da893fb1e161ec89c1b28e2655a81"
     },
@@ -811,7 +811,7 @@
       "en_sha256": "6af5786494df94d2a5c1980c192d5bad48d463fcf0bc3b3255136d147726a9fb"
     },
     "dataList[id=961403].levelList[level=1].name": {
-      "pl": "Nienasycone obżarstwo",
+      "pl": "Nienasycone Obżarstwo",
       "kr_sha256": "db8f567f855e5ca225950de8b70531d68d600fe8d462ce0fce57a97d255ce667",
       "en_sha256": "d60b8f817fa0e7316c2782b06dde237ba7e1464f078b07ee3dd659acc84e5dc9"
     },
@@ -826,7 +826,7 @@
       "en_sha256": "6af5786494df94d2a5c1980c192d5bad48d463fcf0bc3b3255136d147726a9fb"
     },
     "dataList[id=961501].levelList[level=1].name": {
-      "pl": "Przelewające się przygnębienie",
+      "pl": "Przelewające się Przygnębienie",
       "kr_sha256": "d896fe136a7fc54939a9de2fa1458f1e3819697f007f9fca0a75ae01638e7f8a",
       "en_sha256": "e3bc0b681116ffe479ff5f9266665576f84698d7962a8f3e113c5610b45915bd"
     },
@@ -846,7 +846,7 @@
       "en_sha256": "6af5786494df94d2a5c1980c192d5bad48d463fcf0bc3b3255136d147726a9fb"
     },
     "dataList[id=961502].levelList[level=1].name": {
-      "pl": "Wzbierające przygnębienie",
+      "pl": "Wzbierające Przygnębienie",
       "kr_sha256": "e037cc66166004de3b4e24719f14e307fbdd6f6702487d026524b9b16e72b37d",
       "en_sha256": "b413e56a4307c0158dac988c9d3944d4d3c15c38370e2b2050d0e0436a38d221"
     },
@@ -856,7 +856,7 @@
       "en_sha256": "c4068da29151c1b6b24b898175fe1e3b68c9ed45c7ba66049ed11b8838b70d99"
     },
     "dataList[id=961503].levelList[level=1].name": {
-      "pl": "Otulające przygnębienie",
+      "pl": "Otulające Przygnębienie",
       "kr_sha256": "7b85556d6a69cb3361a539061c40f9412480114fce8bb61ae4d23894aac59dab",
       "en_sha256": "5e62ddbb79e8d1e3aa6929c8584f4a3244a36404efc77fa0ee47176e4d4be5cc"
     },
@@ -866,7 +866,7 @@
       "en_sha256": "39e2096eb5135c5f32607b30f8e424f9aeb81b1ee6a6a277cfd9b1b70be7ad9f"
     },
     "dataList[id=961601].levelList[level=1].name": {
-      "pl": "Wypluta pycha",
+      "pl": "Wypluta Pycha",
       "kr_sha256": "327f58b039a293210628f606751e5a835c2626d37edf8a0f5f29ff1620c25086",
       "en_sha256": "21e4d777455a3691335c8e8144442ddc73760313e5f4eb2265073e89d00ac0b3"
     },
@@ -886,7 +886,7 @@
       "en_sha256": "a7c5374ef8c14302667a0cb0fd35b8887259585a9c59f805f8bb019dfbcd121f"
     },
     "dataList[id=961602].levelList[level=1].name": {
-      "pl": "Zadarta pycha",
+      "pl": "Zadarta Pycha",
       "kr_sha256": "80963bf7221212ba85f2ba41eb94ea58e0d46d45f0c93a48d466fe6095d3ebb4",
       "en_sha256": "93a8d9ca240dc8ead0ec5f0adbda31ecfd1141c57e14147d90f5f863b7889a41"
     },
@@ -896,7 +896,7 @@
       "en_sha256": "6af5786494df94d2a5c1980c192d5bad48d463fcf0bc3b3255136d147726a9fb"
     },
     "dataList[id=961603].levelList[level=1].name": {
-      "pl": "Drażliwa pycha",
+      "pl": "Drażliwa Pycha",
       "kr_sha256": "bf67d6f27e436483d12ab52533dbc57081c68b52063e8312830118147a8473b0",
       "en_sha256": "b353cd0c4fbb209afa871dab8525f6d547d6e93685bcf65d33a2e5d2d75767fb"
     },
@@ -916,7 +916,7 @@
       "en_sha256": "55c0b9a5d8fdcc390ab75478faf07a68517797c6f081aaeec015cf42a221b742"
     },
     "dataList[id=961701].levelList[level=1].name": {
-      "pl": "Narastająca zazdrość",
+      "pl": "Narastająca Zazdrość",
       "kr_sha256": "0a4b0d8f4dbaae0ed7caeaf0df8fe513578aa01edaaef0ea2e354a6a9091b76d",
       "en_sha256": "5979745f1c10f7e2b733e30c1979483840a4504887d11650ba0360368fb6b59c"
     },
@@ -926,7 +926,7 @@
       "en_sha256": "b1cc656437f749951c668736c79ca78aecf7d60ceb9273fbef04b2bc142ca6e9"
     },
     "dataList[id=961702].levelList[level=1].name": {
-      "pl": "Rozrastająca się zazdrość",
+      "pl": "Rozrastająca się Zazdrość",
       "kr_sha256": "afd451a9e44e5f2c62d408c1391b0ea8cac84dcc63ff92181bbea23910a3eb17",
       "en_sha256": "f788fb78019d232750c547250f5d6494037e7822bac14dead92e6b869c908796"
     },
@@ -951,7 +951,7 @@
       "en_sha256": "84a86dbc6b3a5d4956ff997b6bf1198f4e55d0835e9552c42ad4d435ed63c899"
     },
     "dataList[id=961801].levelList[level=1].name": {
-      "pl": "Zazębiona chwila",
+      "pl": "Zazębiona Chwila",
       "kr_sha256": "61bd372273bc2a8ea15431f6cbf199f31fb1b29c7fb93cf4a5833535ee6d6bc5",
       "en_sha256": "c2a2f5ed258a86a59de7e2334d52654b2adadbc8e0f5784ed50b19ea107e47b8"
     },
@@ -971,7 +971,7 @@
       "en_sha256": "4a9951e9ae0aa902dd14eb82d2dc46ead9bf3533ea2c5cf4a41000e6f6f732fb"
     },
     "dataList[id=961802].levelList[level=1].name": {
-      "pl": "Wchłonięcie czasu",
+      "pl": "Wchłonięcie Czasu",
       "kr_sha256": "8400437f80fe587ffe9c3de5bad2e651f22b0f8b17ae274551545c1ac6f82497",
       "en_sha256": "885a4de60a472a8c67d1a6623208109f70713b36d2711e56846015770968df1e"
     },
@@ -1016,7 +1016,7 @@
       "en_sha256": "4558b27a1cecd868448c8f2b84e6c3cc9352469a8e4bf1abcfe4553a73e46d19"
     },
     "dataList[id=961803].levelList[level=1].name": {
-      "pl": "Przyspieszająca chwila",
+      "pl": "Przyspieszająca Chwila",
       "kr_sha256": "011c6506180c9ebcaebeda2f886bae6f6a3b2d53f622514b46011d9f6e9e6af0",
       "en_sha256": "175fcc29cec5ee8efa058f62907badbd9535ecd38155e1201c16c4b2f179c65c"
     },
@@ -1026,7 +1026,7 @@
       "en_sha256": "b82b2c19d72675dde75568ae9af29b26cdbc6809fdace0a2f6b5c5e3e1ec5b15"
     },
     "dataList[id=961804].levelList[level=1].name": {
-      "pl": "Naładowana obrona",
+      "pl": "Naładowana Obrona",
       "kr_sha256": "7a94c185ed92e2bb2f6118e424dc1d506ef4ed3f44b3c7c3ff1a0c13d0136360",
       "en_sha256": "2fdf5ed7d93ef16f27374283c3a8ade144fd3af034b031326eb7b8e804e0735a"
     },
@@ -1051,7 +1051,7 @@
       "en_sha256": "59d40b7a512fcad71868d69bca2c8cd6d26609618b84444ce40b1907e0b87368"
     },
     "dataList[id=962001].levelList[level=1].name": {
-      "pl": "Połknięta przynęta",
+      "pl": "Połknięta Przynęta",
       "kr_sha256": "433c74988158a2f8654641d32e25f3f74f49f750828a19673317eca4e63f3e49",
       "en_sha256": "bdb788649feb0858bcea300065940153764d90ad32528c2450feb83fc4c204ff"
     },
@@ -1066,7 +1066,7 @@
       "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60"
     },
     "dataList[id=962002].levelList[level=1].name": {
-      "pl": "Wwiercające się korzenie",
+      "pl": "Wwiercające się Korzenie",
       "kr_sha256": "7bfa4325d535d6481524006388d40057776a0d818683657e87472bffa88a642a",
       "en_sha256": "81a13efd95a7aad2736df920be980e7ab9f6bcfc5792a6dbb051b416a43cb617"
     },
@@ -1081,7 +1081,7 @@
       "en_sha256": "ae97aee4410048ee6c9fd227c1c6ed6b2a1637b235aa4f2163f25acfd394fe36"
     },
     "dataList[id=962003].levelList[level=1].name": {
-      "pl": "Rozrastające się korzenie",
+      "pl": "Rozrastające się Korzenie",
       "kr_sha256": "78cf5638ea4018d37b0c4ad8d8ef0dd27c75de83f77c2f3b4f23efb3e131fe64",
       "en_sha256": "13ba1d5c8ad0431c63433357b2e35ef590d1b2a27ac2082ce3bc82104a76c42d"
     },
@@ -1101,7 +1101,7 @@
       "en_sha256": "a0eb4f4d8439c96f11855aa0d7b7c493331a38ecf7efad46941495230ca0365e"
     },
     "dataList[id=962004].levelList[level=1].name": {
-      "pl": "Przenikające łodygi",
+      "pl": "Przenikające Łodygi",
       "kr_sha256": "09197ddd807ae1a984c578df24a0e786c7a9738fd1272c0db07ebc494e38197d",
       "en_sha256": "1bb5eb00f7fa1323deaac55768aec3bc6847a422d13fbbbc50c49bf45beaf695"
     },
@@ -1116,7 +1116,7 @@
       "en_sha256": "80149d4191ea6a300154cc320051bdd743412b28388732f9cf6c87826be933a7"
     },
     "dataList[id=962005].levelList[level=1].name": {
-      "pl": "Odsłonięta otchłań",
+      "pl": "Odsłonięta Otchłań",
       "kr_sha256": "0e7ceb54804ad594cb69763af3b5813f1bf3221d1321fa80c72ef557317b8405",
       "en_sha256": "6707a4fc853592d6b7ce2c8b7e966596463360cae58382f311dcfb4b7278e554"
     },
@@ -1126,7 +1126,7 @@
       "en_sha256": "3ef0a477cb723af27273a5bfd9980e212b80bae93619ae8ac0b2e49ca3c9d746"
     },
     "dataList[id=962006].levelList[level=1].name": {
-      "pl": "Oczarowana jaźń",
+      "pl": "Oczarowana Jaźń",
       "kr_sha256": "7c1cf978410e8de6bf66087f663d0a50056f73de107b45f81b3be187ac5ce7c6",
       "en_sha256": "c6ff40a2e12def1717af2f745cd553253783ac0423f0ee7f1fc08d3c65594aa3"
     },
@@ -1151,7 +1151,7 @@
       "en_sha256": "59d40b7a512fcad71868d69bca2c8cd6d26609618b84444ce40b1907e0b87368"
     },
     "dataList[id=962007].levelList[level=1].name": {
-      "pl": "Połknięta przynęta",
+      "pl": "Połknięta Przynęta",
       "kr_sha256": "433c74988158a2f8654641d32e25f3f74f49f750828a19673317eca4e63f3e49",
       "en_sha256": "bdb788649feb0858bcea300065940153764d90ad32528c2450feb83fc4c204ff"
     },
@@ -1166,7 +1166,7 @@
       "en_sha256": "4189d0c4e5aac4bbf0f5fc1bfe029dc4285718f07ec66ca910bdfcdcad5b727a"
     },
     "dataList[id=962101].levelList[level=1].name": {
-      "pl": "Rozszarpanie zębami",
+      "pl": "Rozszarpanie Zębami",
       "kr_sha256": "f2a6f92047a8143ff4c57a92c5176f3e3004cf63b2ae696578d330901f3bbc39",
       "en_sha256": "6e5597953e98e07b763c9f7c837239daf41a26a239b0616631539b9a04b559ad"
     },
@@ -1186,7 +1186,7 @@
       "en_sha256": "3d7705f396a0c55ce311e5ace79155efb85a495486f963d4d420ab6df9276a3f"
     },
     "dataList[id=962102].levelList[level=1].name": {
-      "pl": "Dźgnięcie ogonem",
+      "pl": "Dźgnięcie Ogonem",
       "kr_sha256": "a3a2ee8f75f6f824f6d37ca45a14e5bca20ebc8175d6fa7e5b7aec3019034899",
       "en_sha256": "39aa83d60986038d5cde577086957d5973bffcb7ffda946177c69eb107133a1d"
     },
@@ -1211,7 +1211,7 @@
       "en_sha256": "0143caf8098ce3b85717589bf632aa0874e410a2260afa2a9f88f7d307aa0dac"
     },
     "dataList[id=962103].levelList[level=1].name": {
-      "pl": "Oplecenie i ściśnięcie",
+      "pl": "Oplecenie i Ściśnięcie",
       "kr_sha256": "689931ea0ee39d6297b3c0029561965270faf346b42c657cfa7d1126a61333bb",
       "en_sha256": "5e36a36fa63c65dd1a7dc167fa9ca70b4ea7982f354cb60967a038aa68fa02da"
     },
@@ -1231,7 +1231,7 @@
       "en_sha256": "9c4c3e4d8d7cbe474eb94226647ea98d8ef14242684afabe66c3b731a26d9783"
     },
     "dataList[id=962104].levelList[level=1].name": {
-      "pl": "Ładunek elektryczny",
+      "pl": "Ładunek Elektryczny",
       "kr_sha256": "fc2533d3d86786a3fedfe76b6a796d1fb758510c75aaafc90991b8a11b37fd99",
       "en_sha256": "ad4d7115044be0af559fbbb1bfc9d79017ac90586e3f75d7d5f9846dd4b55240"
     },
@@ -1256,7 +1256,7 @@
       "en_sha256": "c0fbc6b6e3b3df087e7877dc0b7d5d9de84dc374f843cf35ac5ca13d595e0eaf"
     },
     "dataList[id=962105].levelList[level=1].name": {
-      "pl": "Uwolnienie prądu",
+      "pl": "Uwolnienie Prądu",
       "kr_sha256": "777899f2c4d0fe4bf590b6ba4c12e780a626cc9e5b268acc7535fa80e9310a5c",
       "en_sha256": "d43a50ccd66612dad48de0b42b382a7074e2c9c5fb4cd80b834b8e2c2b6e86f9"
     },
@@ -1276,7 +1276,7 @@
       "en_sha256": "f2d0349e81c5a5ea3f03f9f617832d0e382747401fcd8e71f2d6e2235a2ecc8a"
     },
     "dataList[id=962106].levelList[level=1].name": {
-      "pl": "Wyładowanie elektryczne",
+      "pl": "Wyładowanie Elektryczne",
       "kr_sha256": "00dbc57d82cc3956ec3739ab5df9012ba7d50ae190c1e6a099dfd95533d90c0c",
       "en_sha256": "f967352e31f62b29c598204580e2198e8358fbe54126b222acc08afd5e567ef4"
     },
@@ -1316,7 +1316,7 @@
       "en_sha256": "a9f27015f58086525f295c5d0c12e68dfd8de8c554eda924713e7ba75e259dd6"
     },
     "dataList[id=962107].levelList[level=1].name": {
-      "pl": "Wysokonapięciowe wyładowanie",
+      "pl": "Wysokonapięciowe Wyładowanie",
       "kr_sha256": "acdcfe32d6fdfd42178cb40ea5a678d52b43e9247ef1e061d0b83454775b6b26",
       "en_sha256": "be75e635d997a0ecf525082c2b8943032e56f64fe8da0ff48be8f411bcda49da"
     },
@@ -1326,7 +1326,7 @@
       "en_sha256": "77633b99d8d24186b40557a2bf4f319e876efac98defb071d5c74d26caa84c48"
     },
     "dataList[id=962108].levelList[level=1].name": {
-      "pl": "Zwinięcie się w kłębek",
+      "pl": "Zwinięcie się w Kłębek",
       "kr_sha256": "ade2606cc63e08f2bbe8ed44c0fe49660fdfb0a8d9d57f748b864d632ca946d7",
       "en_sha256": "8271f3bf3fb116047a3d48c8422171f9ccaad3d87b6939be52ce0771395abe09"
     },
@@ -1346,7 +1346,7 @@
       "en_sha256": "275820bcee88edcb690cf1c2a41723087110bc699218581b72101271fb3e5ab3"
     },
     "dataList[id=962109].levelList[level=1].name": {
-      "pl": "Wijąca się głowa",
+      "pl": "Wijąca się Głowa",
       "kr_sha256": "ec4b39c44c99afa145f86e9a3d404b8a350dd630f3fdba3ce3f058a50273e523",
       "en_sha256": "24a93ae94c3797c46ad42df3ac795405c4578f69ff75cfba5f263bded8d42e40"
     },
@@ -1371,7 +1371,7 @@
       "en_sha256": "275820bcee88edcb690cf1c2a41723087110bc699218581b72101271fb3e5ab3"
     },
     "dataList[id=962110].levelList[level=1].name": {
-      "pl": "Wijący się ogon",
+      "pl": "Wijący się Ogon",
       "kr_sha256": "16aad1d9db70fa1f43ac79ea1b8d78b1771dc9fd4f782f21cf51c608dd6a89e6",
       "en_sha256": "df149127884993e34a36e6883690efe40969a49fbd409b484cdd437c75ea831d"
     },
@@ -1391,7 +1391,7 @@
       "en_sha256": "82f9dfa687761ac3b51c89f7c6d431a8cd0bd712097e48edf6795662aaa6043e"
     },
     "dataList[id=962201].levelList[level=1].name": {
-      "pl": "Oplatający talizman",
+      "pl": "Oplatający Talizman",
       "kr_sha256": "415ecece10bef57fe27c5d20adc059f5b4d0f36c9daacec1a518ced4122f0f46",
       "en_sha256": "ab0dca084a0193377abafed929ee8fbe090a365b359905e3f925f44f26ca3023"
     },
@@ -1411,7 +1411,7 @@
       "en_sha256": "d9f221643d93a830efc896e36aa9890e2bc88d26b8cc35533005809dbc002d77"
     },
     "dataList[id=962202].levelList[level=1].name": {
-      "pl": "Narastająca klątwa",
+      "pl": "Narastająca Klątwa",
       "kr_sha256": "2a43b93e3f7825d92c4ee0dc8d251e29c4c2d8e2fbdf020f598e2c0ca3d3f4a8",
       "en_sha256": "5c25b0366576239e6a8dfcf9416df72a39a66d3ee51c3d3c55643241c6b1fe07"
     },
@@ -1461,7 +1461,7 @@
       "en_sha256": "7dd486d81e734a93fd05efc24383d9101b5d0ac61c184f564f87b1b05efb84dd"
     },
     "dataList[id=962204].levelList[level=1].name": {
-      "pl": "Przenoszący się talizman",
+      "pl": "Przenoszący się Talizman",
       "kr_sha256": "78d8451376b03663036482a4aa83cdef1dd3fb4c8264741a964f4853e418cffe",
       "en_sha256": "008ca36f09dbc7ffbb0d119aee6b2c79fce7fa4e242a83f2fd1e180d3aab6c49"
     },
@@ -1471,7 +1471,7 @@
       "en_sha256": "d9f221643d93a830efc896e36aa9890e2bc88d26b8cc35533005809dbc002d77"
     },
     "dataList[id=962205].levelList[level=1].name": {
-      "pl": "Mnożąca się klątwa",
+      "pl": "Mnożąca się Klątwa",
       "kr_sha256": "f35b4c376775beb3ae962ac9b8d91b9d0fb1202f6617393eac067496306eda67",
       "en_sha256": "2a7feaec6a5c737514428737ffeaaec044cb05db1838228e4264dd3318ad8b3a"
     },
@@ -1666,7 +1666,7 @@
       "en_sha256": "c6832b362776f3c8eb8d709b2becac57e02daaefa3ecf740ec93e4928c60bd81"
     },
     "dataList[id=962401].levelList[level=1].name": {
-      "pl": "Ponury jęk",
+      "pl": "Ponury Jęk",
       "kr_sha256": "925871376a96b6455ba77cbe608ce4ce508506dce6cb6216d8ee2e82005cd1e3",
       "en_sha256": "3f21e49f5fb3d560de8636eeb00804205456740b3a53f97c635e567a0d832385"
     },
@@ -1686,7 +1686,7 @@
       "en_sha256": "21a0e544aa46875a5bc626f289615b6481d901ad19b2faf30e2ab202cdc5b2a9"
     },
     "dataList[id=962402].levelList[level=1].name": {
-      "pl": "Nawałnica przygnębienia",
+      "pl": "Nawałnica Przygnębienia",
       "kr_sha256": "7541b1cfcc845281b7e546c923ef2e5f6a319254d922d695bbe66bb0bff2ddf4",
       "en_sha256": "76a6057da25f6692266b8b881150b51454040e3b6a31ab6243e2d04bb7366606"
     },
@@ -1706,7 +1706,7 @@
       "en_sha256": "21a0e544aa46875a5bc626f289615b6481d901ad19b2faf30e2ab202cdc5b2a9"
     },
     "dataList[id=962403].levelList[level=1].name": {
-      "pl": "Odrzut smutku",
+      "pl": "Odrzut Smutku",
       "kr_sha256": "6da1709bd9441ed8d365e5abe32a2f5695c214a2b9b00cbe4b4d18c598337ca0",
       "en_sha256": "61145e2a30fa9fcc32cb5b321bb5305b858fdcfa9b7a1f9f719eb1696d0135fa"
     },
@@ -1731,7 +1731,7 @@
       "en_sha256": "21a0e544aa46875a5bc626f289615b6481d901ad19b2faf30e2ab202cdc5b2a9"
     },
     "dataList[id=962404].levelList[level=1].name": {
-      "pl": "Rwący nurt smutku",
+      "pl": "Rwący Nurt Smutku",
       "kr_sha256": "84077e4882fe8d729def8a5ff80e4ae407e8db3bdecbb8d1cd531d41039b2fea",
       "en_sha256": "bec35645f6f98a364129b6da6e819f7c0cabd481b2f103fbbfbe53570cd024c9"
     },
@@ -1771,7 +1771,7 @@
       "en_sha256": "9132f9ebda9174c5573746992e6c642889f87d0f3e1f7d5fa68dc30f7fe5cfdb"
     },
     "dataList[id=962407].levelList[level=1].name": {
-      "pl": "Nerwowa reakcja",
+      "pl": "Nerwowa Reakcja",
       "kr_sha256": "57d4abe8903ba94387bd4da4e0ecd10fc1620a491562600ae5a17ab34b970a85",
       "en_sha256": "5bd834e5a47cff1b3367b5c2a8c61bc1717523a596edb97e803e66394751d4ec"
     },
@@ -1781,7 +1781,7 @@
       "en_sha256": "9132f9ebda9174c5573746992e6c642889f87d0f3e1f7d5fa68dc30f7fe5cfdb"
     },
     "dataList[id=962408].levelList[level=1].name": {
-      "pl": "Nerwowa reakcja",
+      "pl": "Nerwowa Reakcja",
       "kr_sha256": "57d4abe8903ba94387bd4da4e0ecd10fc1620a491562600ae5a17ab34b970a85",
       "en_sha256": "031863da944c3f778700c875c85dcb0292332e5eaf7f0d478772cee9a73aee75"
     },
@@ -1801,7 +1801,7 @@
       "en_sha256": "0d3e57ec251a0462d1ec736bfe35a265db1caa38911a83cb1515ee834b52eb90"
     },
     "dataList[id=962409].levelList[level=1].name": {
-      "pl": "Błagalny płacz",
+      "pl": "Błagalny Płacz",
       "kr_sha256": "f94d327456f52de5cad059f36b965f1526b8f570507d010cce9c5f7ae3dacbde",
       "en_sha256": "e38501da97e068a8e74cdbf779f6385e50aa62aad78b2eb346f99f72c075a910"
     },
@@ -1811,7 +1811,7 @@
       "en_sha256": "52d95558d1363e5ff151099c8144afd5067993a750a5a61141fce0ae24fe0dc7"
     },
     "dataList[id=962501].levelList[level=1].name": {
-      "pl": "Rozsiewany smutek",
+      "pl": "Rozsiewany Smutek",
       "kr_sha256": "8ad6c0a78caf99c74af716745f5bbcc8870d9ee402704441fe2456751bd26644",
       "en_sha256": "b927443608a1259e49785e1e0777f61e1c398702eb3bb0ca1422f24d0b0e78d0"
     }

@@ -44,13 +44,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Piana z pyska
+##### Umiejętność: Piana z Pyska
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Krabi unik
+##### Umiejętność: Krabi Unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -58,7 +58,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+- **Krab Krabowi Wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
 Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
 Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
@@ -98,13 +98,13 @@ Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Piana z pyska
+##### Umiejętność: Piana z Pyska
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Krabi unik
+##### Umiejętność: Krabi Unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -112,7 +112,7 @@ Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+- **Krab Krabowi Wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
 Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
 Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
@@ -152,13 +152,13 @@ Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Piana z pyska
+##### Umiejętność: Piana z Pyska
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Krabi unik
+##### Umiejętność: Krabi Unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -166,7 +166,7 @@ Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+- **Krab Krabowi Wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
 Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
 Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
@@ -211,7 +211,7 @@ Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Piana z pyska
+##### Umiejętność: Piana z Pyska
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -231,7 +231,7 @@ Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+- **Krab Krabowi Wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
 Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
 Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
@@ -282,7 +282,7 @@ Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Piana z pyska
+##### Umiejętność: Piana z Pyska
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -294,7 +294,7 @@ Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Wystrzał ze starej skorupy
+##### Umiejętność: Wystrzał ze Starej Skorupy
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -308,10 +308,10 @@ Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+- **Krab Krabowi Wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
 Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
 Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
-- **Pocisk ze starej skorupy** — Na początku etapu zyskuje 1 Pocisk ze Starej Skorupy
+- **Pocisk ze Starej Skorupy** — Na początku etapu zyskuje 1 Pocisk ze Starej Skorupy
 
 ### Etap 11 · Ostatni kawałek
 
@@ -361,7 +361,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Piana z pyska
+##### Umiejętność: Piana z Pyska
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -381,7 +381,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+- **Krab Krabowi Wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
 Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
 Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
@@ -434,13 +434,13 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Piana z pyska
+##### Umiejętność: Piana z Pyska
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Krabi unik
+##### Umiejętność: Krabi Unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -448,7 +448,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+- **Krab Krabowi Wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
 Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
 Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
@@ -501,13 +501,13 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Piana z pyska
+##### Umiejętność: Piana z Pyska
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Krabi unik
+##### Umiejętność: Krabi Unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -515,7 +515,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+- **Krab Krabowi Wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
 Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
 Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
@@ -561,7 +561,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Piana z pyska
+##### Umiejętność: Piana z Pyska
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -573,7 +573,7 @@ ZAYIN
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Wystrzał ze starej skorupy
+##### Umiejętność: Wystrzał ze Starej Skorupy
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -587,10 +587,10 @@ ZAYIN
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+- **Krab Krabowi Wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
 Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
 Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
-- **Pocisk ze starej skorupy** — Na początku etapu zyskuje 1 Pocisk ze Starej Skorupy
+- **Pocisk ze Starej Skorupy** — Na początku etapu zyskuje 1 Pocisk ze Starej Skorupy
 
 #### Kolczasty śmieciokrab (wariant 2)
 
@@ -641,13 +641,13 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Piana z pyska
+##### Umiejętność: Piana z Pyska
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Krabi unik
+##### Umiejętność: Krabi Unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -655,7 +655,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Krab krabowi wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
+- **Krab Krabowi Wilkiem** — Gdy HP spadnie poniżej 70%, obiera za cel sojusznika (prócz siebie) z najniższym obecnym HP
 Atakując sojusznika, odzyskuje HP równe zadanym obrażeniom.
 Zabijając sojusznika, odzyskuje HP równe podwojonym obrażeniom.
 
@@ -701,7 +701,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Bezładne walenie
+##### Umiejętność: Bezładne Walenie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -713,7 +713,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +7 |      1 |    3 |
 
-##### Umiejętność: Piana z pyska
+##### Umiejętność: Piana z Pyska
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -725,19 +725,19 @@ ZAYIN
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |        +10 |      1 |    5 |
 
-##### Umiejętność: Krabowa zadyma
+##### Umiejętność: Krabowa Zadyma
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |        +11 |      1 |    5 |
 
-##### Umiejętność: Pancerz z piany
+##### Umiejętność: Pancerz z Piany
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Pancerz z piany
+##### Umiejętność: Pancerz z Piany
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -745,9 +745,9 @@ ZAYIN
 
 **Pasywki:**
 
-- **Awaryjne uzupełnienie składników** — Po zabiciu sojusznika własnym atakiem odzyskuje 5% maks. HP
+- **Awaryjne Uzupełnienie Składników** — Po zabiciu sojusznika własnym atakiem odzyskuje 5% maks. HP
 Jeśli na koniec tury odzyskał tak 15% maks. HP, w następnej turze odtwarza muszlę.
-- **Krab krabowi wilkiem** — Przy HP poniżej 70% ‘Bezładne walenie’, ‘Mocno! Walnąć’ i ‘Piana z pyska’ celują w sojusznika o najniższym HP (poza sobą)
+- **Krab Krabowi Wilkiem** — Przy HP poniżej 70% ‘Bezładne Walenie’, ‘Mocno! Walnąć’ i ‘Piana z Pyska’ celują w sojusznika o najniższym HP (poza sobą)
 Po ataku na sojusznika odzyskuje HP równe obrażeniom.
 Po zabiciu sojusznika odzyskuje HP równe 2x obrażeń.
 

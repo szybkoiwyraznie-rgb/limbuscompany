@@ -99,7 +99,7 @@ Monety z orłem są jasne, a z reszką ciemne.
 
 Ostateczna moc umiejętności widnieje tutaj.  
   
-‘Mocny cios’ jest silniejszy, więc niszczy 1 monetę wroga.
+‘Mocny Cios’ jest silniejszy, więc niszczy 1 monetę wroga.
 
 I tak \<starcie> trwa, aż jedna strona straci wszystkie monety, a strona, której zostały monety, wygrywa \<starcie>.  
   

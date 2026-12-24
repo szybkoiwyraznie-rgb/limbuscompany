@@ -60,19 +60,19 @@ LU-14-37
 
 *Opis:* Część
 
-##### Umiejętność: Zaciskanie powrozu (×2)
+##### Umiejętność: Zaciskanie Powrozu (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie ścięgien (×2)
+##### Umiejętność: Cięcie Ścięgien (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie rozrywające
+##### Umiejętność: Cięcie Rozrywające
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -84,7 +84,7 @@ LU-14-37
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odcięcie ucieczki
+##### Umiejętność: Odcięcie Ucieczki
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -92,7 +92,7 @@ LU-14-37
 
 **Pasywki:**
 
-- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Eskorty Więźnia]
+- **Wykonanie Rozkazów** — Na czas tej walki zyskuje: [Rozkaz Eskorty Więźnia]
 
 #### Łowca zbiegów - Pojmanie
 
@@ -158,7 +158,7 @@ LU-14-37
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Obława łowcy
+##### Umiejętność: Obława Łowcy
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -170,7 +170,7 @@ LU-14-37
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odcięcie odwrotu
+##### Umiejętność: Odcięcie Odwrotu
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -178,7 +178,7 @@ LU-14-37
 
 **Pasywki:**
 
-- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Eskorty Więźnia]
+- **Wykonanie Rozkazów** — Na czas tej walki zyskuje: [Rozkaz Eskorty Więźnia]
 
 ### Etap 5 · Film
 
@@ -237,25 +237,25 @@ LU-14-37
 
 *Opis:* Część
 
-##### Umiejętność: Cios rogiem teczki (×2)
+##### Umiejętność: Cios Rogiem Teczki (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cios z całym ciężarem (×2)
+##### Umiejętność: Cios z Całym Ciężarem (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ujęcie obiektu
+##### Umiejętność: Ujęcie Obiektu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Uchwycenie chwili
+##### Umiejętność: Uchwycenie Chwili
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -263,7 +263,7 @@ LU-14-37
 
 **Pasywki:**
 
-- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Śledztwa]
+- **Wykonanie Rozkazów** — Na czas tej walki zyskuje: [Rozkaz Śledztwa]
 
 #### Milczący pracownik 2. klasy N Corp.
 
@@ -300,25 +300,25 @@ LU-14-37
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenie stalową płytą (×2)
+##### Umiejętność: Uderzenie Stalową Płytą (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cios w łeb gwoździa (×2)
+##### Umiejętność: Cios w Łeb Gwoździa (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Korekta ostrości
+##### Umiejętność: Korekta Ostrości
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Uchwycenie chwili
+##### Umiejętność: Uchwycenie Chwili
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -326,7 +326,7 @@ LU-14-37
 
 **Pasywki:**
 
-- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Śledztwa]
+- **Wykonanie Rozkazów** — Na czas tej walki zyskuje: [Rozkaz Śledztwa]
 
 ### Etap 9 · Pościg
 
@@ -390,37 +390,37 @@ ZAYIN · LU-14-37
 
 *Opis:* Część
 
-##### Umiejętność: Rozpłatanie wołu
+##### Umiejętność: Rozpłatanie Wołu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          7 |         +3 |      1 |    1 |
 
-##### Umiejętność: Rozpłatanie niedźwiedzia
+##### Umiejętność: Rozpłatanie Niedźwiedzia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          7 |         +4 |      1 |    1 |
 
-##### Umiejętność: Łamanie niedźwiedziego grzbietu
+##### Umiejętność: Łamanie Niedźwiedziego Grzbietu
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |         11 |         +4 |      1 |    1 |
 
-##### Umiejętność: Ojczysta forma miecza - Cięcie Sala
+##### Umiejętność: Ojczysta Forma Miecza - Cięcie Sala
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Polowanie na tygrysa
+##### Umiejętność: Polowanie na Tygrysa
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Rozpłatanie tygrysa
+##### Umiejętność: Rozpłatanie Tygrysa
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -482,12 +482,12 @@ Po spełnieniu poniższych warunków używa układu z umiejętnością ‘Ojczys
 - Po przegraniu wszystkich starć przez 2 tury z rzędu (bez ataków jednostronnych)
 - W turze po przełamaniu
 - Przy niskim morale i Panice
-- **Rozbieżne wspomnienia** — Na początku tury działają poniższe efekty
+- **Rozbieżne Wspomnienia** — Na początku tury działają poniższe efekty
 - Jeśli to [Ojczysta Postawa - Polowanie na Niedźwiedzia] i wartość [Ojczysta Szermierka [Sal]] jest mniejsza niż 5,
 zyskuje: **[Podatność]** w wartości (5 - wartość [Ojczysta Szermierka [Sal]])
 - Jeśli to [Ojczysta Postawa - Polowanie na Tygrysa] i wartość [Ojczysta Szermierka [Sal]] jest większa niż 5,
 zyskuje: **[Podatność]** w wartości nadwyżki
-- **Szlifowanie sztuk walki** — Po wygranym starciu [Oddech]: licznik +2 (2 razy na turę)
+- **Szlifowanie Sztuk Walki** — Po wygranym starciu [Oddech]: licznik +2 (2 razy na turę)
 
 Jeśli [Krwawienie] celu trafionego umiejętnością tej jednostki wynosi poniżej 5, po ataku nakłada na cel: [Krwawienie] 1, [Krwawienie] (licznik +2) (1 raz na umiejętność, 2 razy na turę, najpierw główny cel)
 - **Rozsadzające Głowę Wspomnienie** — Po przegranym starciu zyskuje: [Rozsadzające Głowę Wspomnienie] 1 (1 raz na turę)
@@ -525,19 +525,19 @@ Jeśli [Krwawienie] celu trafionego umiejętnością tej jednostki wynosi poniż
 
 *Opis:* Część
 
-##### Umiejętność: Zaciskanie powrozu (×2)
+##### Umiejętność: Zaciskanie Powrozu (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie ścięgien (×2)
+##### Umiejętność: Cięcie Ścięgien (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie rozrywające
+##### Umiejętność: Cięcie Rozrywające
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -549,7 +549,7 @@ Jeśli [Krwawienie] celu trafionego umiejętnością tej jednostki wynosi poniż
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odcięcie ucieczki
+##### Umiejętność: Odcięcie Ucieczki
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -557,8 +557,8 @@ Jeśli [Krwawienie] celu trafionego umiejętnością tej jednostki wynosi poniż
 
 **Pasywki:**
 
-- **Rozwiewające się wspomnienia** — Po śmierci: +1 do najmniej licznych zasobów E.G.O
-- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Eskorty Więźnia]
+- **Rozwiewające się Wspomnienia** — Po śmierci: +1 do najmniej licznych zasobów E.G.O
+- **Wykonanie Rozkazów** — Na czas tej walki zyskuje: [Rozkaz Eskorty Więźnia]
 
 #### Łowca zbiegów - Pojmanie (wariant 2)
 
@@ -605,7 +605,7 @@ Jeśli [Krwawienie] celu trafionego umiejętnością tej jednostki wynosi poniż
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Obława łowcy
+##### Umiejętność: Obława Łowcy
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -617,7 +617,7 @@ Jeśli [Krwawienie] celu trafionego umiejętnością tej jednostki wynosi poniż
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odcięcie odwrotu
+##### Umiejętność: Odcięcie Odwrotu
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -625,8 +625,8 @@ Jeśli [Krwawienie] celu trafionego umiejętnością tej jednostki wynosi poniż
 
 **Pasywki:**
 
-- **Rozwiewające się wspomnienia** — Po śmierci: +1 do najmniej licznych zasobów E.G.O
-- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Eskorty Więźnia]
+- **Rozwiewające się Wspomnienia** — Po śmierci: +1 do najmniej licznych zasobów E.G.O
+- **Wykonanie Rozkazów** — Na czas tej walki zyskuje: [Rozkaz Eskorty Więźnia]
 
 #### jednostka 1460
 
@@ -677,7 +677,7 @@ ZAYIN · LU-14-37
 
 **Pasywki:**
 
-- **Od wspomnienia do zapisu** — Jeśli w tej turze walka wróciła z S Corp. do N Corp., na początku walki wszyscy Grzesznicy odzyskują 15 pkt Poczytalności
+- **Od Wspomnienia do Zapisu** — Jeśli w tej turze walka wróciła z S Corp. do N Corp., na początku walki wszyscy Grzesznicy odzyskują 15 pkt Poczytalności
 
 #### Lodowaty pracownik 2. klasy N Corp. (wariant 2)
 
@@ -714,25 +714,25 @@ ZAYIN · LU-14-37
 
 *Opis:* Część
 
-##### Umiejętność: Cios rogiem teczki (×2)
+##### Umiejętność: Cios Rogiem Teczki (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cios z całym ciężarem (×2)
+##### Umiejętność: Cios z Całym Ciężarem (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ujęcie obiektu
+##### Umiejętność: Ujęcie Obiektu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Uchwycenie chwili
+##### Umiejętność: Uchwycenie Chwili
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -740,8 +740,8 @@ ZAYIN · LU-14-37
 
 **Pasywki:**
 
-- **Rozwiewające się wspomnienia** — Po śmierci: +1 do najmniej licznych zasobów E.G.O
-- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Śledztwa]
+- **Rozwiewające się Wspomnienia** — Po śmierci: +1 do najmniej licznych zasobów E.G.O
+- **Wykonanie Rozkazów** — Na czas tej walki zyskuje: [Rozkaz Śledztwa]
 
 #### Milczący pracownik 2. klasy N Corp. (wariant 2)
 
@@ -778,25 +778,25 @@ ZAYIN · LU-14-37
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenie stalową płytą (×2)
+##### Umiejętność: Uderzenie Stalową Płytą (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cios w łeb gwoździa (×2)
+##### Umiejętność: Cios w Łeb Gwoździa (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Korekta ostrości
+##### Umiejętność: Korekta Ostrości
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Uchwycenie chwili
+##### Umiejętność: Uchwycenie Chwili
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -804,8 +804,8 @@ ZAYIN · LU-14-37
 
 **Pasywki:**
 
-- **Rozwiewające się wspomnienia** — Po śmierci: +1 do najmniej licznych zasobów E.G.O
-- **Wykonanie rozkazów** — Na czas tej walki zyskuje: [Rozkaz Śledztwa]
+- **Rozwiewające się Wspomnienia** — Po śmierci: +1 do najmniej licznych zasobów E.G.O
+- **Wykonanie Rozkazów** — Na czas tej walki zyskuje: [Rozkaz Śledztwa]
 
 ### Etap 11 · Wyobrażenia ???
 
@@ -897,7 +897,7 @@ Leżało na nim coś jakby czerwona ozdoba, chyba do zawieszania u dołu rękoje
 
 *Opis:* Korpus
 
-##### Umiejętność: Postawa do ciosu (×3)
+##### Umiejętność: Postawa do Ciosu (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -909,7 +909,7 @@ Leżało na nim coś jakby czerwona ozdoba, chyba do zawieszania u dołu rękoje
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |         12 |         −3 |      2 |    1 |
 
-##### Umiejętność: Ciąg cięć
+##### Umiejętność: Ciąg Cięć
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -923,13 +923,13 @@ Leżało na nim coś jakby czerwona ozdoba, chyba do zawieszania u dołu rękoje
 
 **Pasywki:**
 
-- **Ostatni oddech** — Po śmierci na początku następnej tury nakłada na wszystkich sojuszników z Rodu Ostrza: [Oddech] 5 (licznik +2)
+- **Ostatni Oddech** — Po śmierci na początku następnej tury nakłada na wszystkich sojuszników z Rodu Ostrza: [Oddech] 5 (licznik +2)
 
-Jeśli na początku tury [Oddech] ma moc co najmniej 20, w skrajnym lewym slocie umieszcza ‘Ciąg cięć’
-- **Postawa zabójcy** — Jeśli [Oddech] na sobie ma licznik 1, zamiast zmniejszać licznik traci 10 pkt HP (ten efekt nie przełamuje i nie zbija HP poniżej 1)
+Jeśli na początku tury [Oddech] ma moc co najmniej 20, w skrajnym lewym slocie umieszcza ‘Ciąg Cięć’
+- **Postawa Zabójcy** — Jeśli [Oddech] na sobie ma licznik 1, zamiast zmniejszać licznik traci 10 pkt HP (ten efekt nie przełamuje i nie zbija HP poniżej 1)
 
 Obrażenia krytyczne umiejętności podstawowych rosną o połowę procentu utraconego HP (maks. 50%)
-- **Wspólnie zaczerpnięty oddech** — Gdy zyskuje [Oddech] (moc) z własnych umiejętności i monet, nakłada na 1 sojusznika bez efektu [Oddech] lub z najniższą jego mocą: [Oddech] 1 (maks. 5 razy na turę)
+- **Wspólnie Zaczerpnięty Oddech** — Gdy zyskuje [Oddech] (moc) z własnych umiejętności i monet, nakłada na 1 sojusznika bez efektu [Oddech] lub z najniższą jego mocą: [Oddech] 1 (maks. 5 razy na turę)
 
 Jeśli na początku tury na polu walki jest Kim w Kapeluszu, zyskuje: [Wzrost Obrażeń od Cięcia] 1, [Krwawienie] (licznik +2)
 - **Rozsadzające Głowę Wspomnienie** — Po przegranym starciu zyskuje: [Rozsadzające Głowę Wspomnienie] 1
@@ -1501,49 +1501,49 @@ ZAYIN · LU-14-37
 
 *Opis:* Część
 
-##### Umiejętność: Rozpłatanie wołu
+##### Umiejętność: Rozpłatanie Wołu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          7 |         +3 |      1 |    1 |
 
-##### Umiejętność: Rozpłatanie niedźwiedzia
+##### Umiejętność: Rozpłatanie Niedźwiedzia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          7 |         +4 |      1 |    1 |
 
-##### Umiejętność: Łamanie niedźwiedziego grzbietu
+##### Umiejętność: Łamanie Niedźwiedziego Grzbietu
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |         11 |         +4 |      1 |    1 |
 
-##### Umiejętność: Nawet Pan Gór padnie rozpłatany pod tym ostrzem
+##### Umiejętność: Nawet Pan Gór Padnie Rozpłatany pod Tym Ostrzem
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |         12 |         +4 |      1 |    1 |
 
-##### Umiejętność: Ojczysta forma miecza - Cięcie Sala
+##### Umiejętność: Ojczysta Forma Miecza - Cięcie Sala
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Polowanie na tygrysa
+##### Umiejętność: Polowanie na Tygrysa
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Rozpłatanie tygrysa
+##### Umiejętność: Rozpłatanie Tygrysa
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +3 |      4 |    1 |
 
-##### Umiejętność: Rozetnę ciało każdego górskiego tygrysa
+##### Umiejętność: Rozetnę Ciało Każdego Górskiego Tygrysa
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1611,8 +1611,8 @@ Po spełnieniu poniższych warunków używa układu z umiejętnością ‘Ojczys
 Jeśli na początku tury [Ojczysta Szermierka [Sal]] ma wartość minimalną lub maksymalną, używa potężnej umiejętności
 Po użyciu ‘Ojczysty łuk - Wypuszczenie strzały’ w poprzedniej turze używa potężnej umiejętności bez względu na [Ojczysta Szermierka [Sal]]
 Przy HP 55% lub mniej używa potężnej umiejętności bez względu na [Ojczysta Szermierka [Sal]] (1 raz na walkę)
-- **Szlifowanie sztuk walki** — Po wygranym starciu [Oddech]: licznik +2 (2 razy na turę)
+- **Szlifowanie Sztuk Walki** — Po wygranym starciu [Oddech]: licznik +2 (2 razy na turę)
 
 Jeśli [Krwawienie] celu trafionego umiejętnością tej jednostki wynosi poniżej 5, po ataku nakłada na cel: [Krwawienie] 1, [Krwawienie] (licznik +2) (1 raz na umiejętność, 2 razy na turę, najpierw główny cel)
 - **Rozsadzające Głowę Wspomnienie** — Po przegranym starciu zyskuje: [Rozsadzające Głowę Wspomnienie] 1 (1 raz na turę)
-- **Poświęcić ciało** — Obrażenia krytyczne zadawane Kimowi w Kapeluszu +20%, otrzymywane od niego +20%
+- **Poświęcić Ciało** — Obrażenia krytyczne zadawane Kimowi w Kapeluszu +20%, otrzymywane od niego +20%

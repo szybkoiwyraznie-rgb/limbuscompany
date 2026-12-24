@@ -30,25 +30,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Cięcie hakiem (×3)
+##### Umiejętność: Cięcie Hakiem (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Seria cięć hakiem (×2)
+##### Umiejętność: Seria Cięć Hakiem (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Bojowy wrzask
+##### Umiejętność: Bojowy Wrzask
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
 
-##### Umiejętność: Cios w lukę
+##### Umiejętność: Cios w Lukę
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -56,8 +56,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Swobodny oddech** — Jeśli ma efekt Oddech, po wygranym starciu zyskuje Oddech 5.
-- **Dwie strony monety** — Co turę, jeśli pierwsza moneta trafia orłem, zyskuje na następną turę: Wzrost Obrażeń 1.
+- **Swobodny Oddech** — Jeśli ma efekt Oddech, po wygranym starciu zyskuje Oddech 5.
+- **Dwie Strony Monety** — Co turę, jeśli pierwsza moneta trafia orłem, zyskuje na następną turę: Wzrost Obrażeń 1.
 Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obrażeń 1
 
 #### Pirat Dwóch Haków w Bandanie
@@ -87,19 +87,19 @@ Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obra�
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Cios hakiem (×2)
+##### Umiejętność: Cios Hakiem (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Bojowy wrzask
+##### Umiejętność: Bojowy Wrzask
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          8 |        +10 |      1 |    1 |
 
-##### Umiejętność: Cios w lukę
+##### Umiejętność: Cios w Lukę
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -107,8 +107,8 @@ Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obra�
 
 **Pasywki:**
 
-- **Swobodny oddech** — Jeśli ma efekt Oddech, po wygranym starciu zyskuje Oddech 5.
-- **Dwie strony monety** — Co turę, jeśli pierwsza moneta trafia orłem, zyskuje na następną turę: Wzrost Obrażeń 1.
+- **Swobodny Oddech** — Jeśli ma efekt Oddech, po wygranym starciu zyskuje Oddech 5.
+- **Dwie Strony Monety** — Co turę, jeśli pierwsza moneta trafia orłem, zyskuje na następną turę: Wzrost Obrażeń 1.
 Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obrażeń 1
 
 ### Etap 5-5 · Niesubordynacja
@@ -145,7 +145,7 @@ Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obra�
 
 *Opis:* Korpus
 
-##### Umiejętność: Rozdarcie skóry (×5)
+##### Umiejętność: Rozdarcie Skóry (×5)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -163,7 +163,7 @@ Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obra�
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Bojowy wrzask
+##### Umiejętność: Bojowy Wrzask
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -177,8 +177,8 @@ Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obra�
 
 **Pasywki:**
 
-- **Swobodny oddech** — Jeśli ma efekt Oddech, po wygranym starciu zyskuje Oddech 5.
-- **Dwie strony monety** — Co turę, jeśli pierwsza moneta trafia orłem, zyskuje na następną turę: Wzrost Obrażeń 1.
+- **Swobodny Oddech** — Jeśli ma efekt Oddech, po wygranym starciu zyskuje Oddech 5.
+- **Dwie Strony Monety** — Co turę, jeśli pierwsza moneta trafia orłem, zyskuje na następną turę: Wzrost Obrażeń 1.
 Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obrażeń 1
 - **Szczypie, co?** — Jeśli przy trafieniu cel ma efekt Krwawienie, odzyskuje Poczytalność równą wartości Krwawienia celu
 
@@ -210,19 +210,19 @@ Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obra�
 
 *Opis:* Korpus
 
-##### Umiejętność: Bij mocniej (×5)
+##### Umiejętność: Bij Mocniej (×5)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Tutaj bij (×2)
+##### Umiejętność: Tutaj Bij (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Jeszcze twardszy
+##### Umiejętność: Jeszcze Twardszy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -242,8 +242,8 @@ Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obra�
 
 **Pasywki:**
 
-- **Swobodny oddech** — Jeśli ma efekt Oddech, po wygranym starciu zyskuje Oddech 5.
-- **Dwie strony monety** — Co turę, jeśli pierwsza moneta trafia orłem, zyskuje na następną turę: Wzrost Obrażeń 1.
+- **Swobodny Oddech** — Jeśli ma efekt Oddech, po wygranym starciu zyskuje Oddech 5.
+- **Dwie Strony Monety** — Co turę, jeśli pierwsza moneta trafia orłem, zyskuje na następną turę: Wzrost Obrażeń 1.
 Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obrażeń 1
 - **Na pierwszą linię!!** — Gdy przy szybkości 1 zyskuje Ochronę, zyskuje o 1 więcej.
 - **Szczypie, co?** — Jeśli przy trafieniu cel ma efekt Krwawienie, odzyskuje Poczytalność równą wartości Krwawienia celu
@@ -301,7 +301,7 @@ Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obra�
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dowodzenie w boju
+##### Umiejętność: Dowodzenie w Boju
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -327,8 +327,8 @@ Jeśli pierwsza moneta trafia reszką, zyskuje na następną turę: Spadek Obra�
 
 **Pasywki:**
 
-- **Swobodny oddech** — Jeśli ma efekt Oddech, po wygranym starciu zyskuje Oddech 5.
-- **Dwie strony monety** — Co turę, jeśli pierwsza moneta wypadnie orłem, zyskuje na następną turę: Wzrost Obrażeń 2, Wzrost Mocy Ataku 1.
+- **Swobodny Oddech** — Jeśli ma efekt Oddech, po wygranym starciu zyskuje Oddech 5.
+- **Dwie Strony Monety** — Co turę, jeśli pierwsza moneta wypadnie orłem, zyskuje na następną turę: Wzrost Obrażeń 2, Wzrost Mocy Ataku 1.
 Jeśli pierwsza moneta wypadnie reszką, zyskuje na następną turę: Spadek Obrażeń 2, Spadek Mocy Ataku 1
 - **Czekaj… nie podchodź!** — Po przegranym starciu: Oddech 4, licznik Oddechu +3.
 - **Wiwat!** — Po trafieniu krytycznym zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
@@ -384,7 +384,7 @@ Wszyscy sojusznicy poza tą jednostką odzyskują 10 pkt Poczytalności
 
 *Opis:* Korpus
 
-##### Umiejętność: Wymiotowanie pianą (×3)
+##### Umiejętność: Wymiotowanie Pianą (×3)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -396,13 +396,13 @@ Wszyscy sojusznicy poza tą jednostką odzyskują 10 pkt Poczytalności
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Strumień wody
+##### Umiejętność: Strumień Wody
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          8 |         +5 |      1 |    1 |
 
-##### Umiejętność: Śliska skóra
+##### Umiejętność: Śliska Skóra
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -410,8 +410,8 @@ Wszyscy sojusznicy poza tą jednostką odzyskują 10 pkt Poczytalności
 
 **Pasywki:**
 
-- **Więź z wielorybem** — Gdy ta postać zginie, Wieloryb Dziurawej Dłoni otrzymuje obrażenia.
-- **Wspólny ból** — Po śmierci zadaje 10 obrażeń HP połączonym syrenom i nakłada na następną turę: Wzrost Obrażeń 2.
+- **Więź z Wielorybem** — Gdy ta postać zginie, Wieloryb Dziurawej Dłoni otrzymuje obrażenia.
+- **Wspólny Ból** — Po śmierci zadaje 10 obrażeń HP połączonym syrenom i nakłada na następną turę: Wzrost Obrażeń 2.
 Od tych obrażeń HP połączonych syren nie spada do 1 lub niżej.
 
 #### Syrena-Żołnierz Wieloryba Dziurawej Dłoni
@@ -431,31 +431,31 @@ Od tych obrażeń HP połączonych syren nie spada do 1 lub niżej.
 
 *Opis:* Korpus
 
-##### Umiejętność: Strumień wody (×3)
+##### Umiejętność: Strumień Wody (×3)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wilgotny cios (×2)
+##### Umiejętność: Wilgotny Cios (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          6 |         +9 |      1 |    1 |
 
-##### Umiejętność: Uścisk fal
+##### Umiejętność: Uścisk Fal
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +3 |      4 |    1 |
 
-##### Umiejętność: Wyjące fale
+##### Umiejętność: Wyjące Fale
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |         12 |         +4 |      1 |    1 |
 
-##### Umiejętność: Śliska skóra
+##### Umiejętność: Śliska Skóra
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -463,8 +463,8 @@ Od tych obrażeń HP połączonych syren nie spada do 1 lub niżej.
 
 **Pasywki:**
 
-- **Więź z wielorybem** — Gdy ta postać zginie, Wieloryb Dziurawej Dłoni otrzymuje obrażenia.
-- **Wspólny ból** — Po śmierci zadaje 10 obrażeń HP połączonym syrenom i nakłada na następną turę: Wzrost Obrażeń 2.
+- **Więź z Wielorybem** — Gdy ta postać zginie, Wieloryb Dziurawej Dłoni otrzymuje obrażenia.
+- **Wspólny Ból** — Po śmierci zadaje 10 obrażeń HP połączonym syrenom i nakłada na następną turę: Wzrost Obrażeń 2.
 Od tych obrażeń HP połączonych syren nie spada do 1 lub niżej.
 
 ### Etap 5-19 · Fale 2
@@ -634,7 +634,7 @@ HE
 
 **Pasywki:**
 
-- **Ostatnie podrygi** — Przy HP na poziomie 15% szybkość to zawsze 1. Zyskuje co turę Spadek Mocy Ataku 1
+- **Ostatnie Podrygi** — Przy HP na poziomie 15% szybkość to zawsze 1. Zyskuje co turę Spadek Mocy Ataku 1
 Nowo przywołane Stare Parasole mają +30% HP. Co turę używa ‘Płaczu, który czegoś szuka’
 
 #### Stary Parasol
@@ -676,7 +676,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Porzucony stary parasol** — Po śmierci Grzesznik, który dokonał zabicia, zyskuje w następnej turze Przyspieszenie 2.
+- **Porzucony Stary Parasol** — Po śmierci Grzesznik, który dokonał zabicia, zyskuje w następnej turze Przyspieszenie 2.
 Nakłada na następną turę na wszystkie części Włóczęgi Lisa Spętanie 2 i Odłamki Parasola 1.
 
 #### Wróżkowy Dżentelmen
@@ -893,8 +893,8 @@ TETH
 
 **Pasywki:**
 
-- **Utracone narzędzie** — Po zniszczeniu ramienia co turę zyskuje Spadek Mocy Ataku 2
-- **Zniszczony cień** — Po zniszczeniu głowy co turę zyskuje Spadek Poziomu Obrony 4 i Podatność 1
+- **Utracone Narzędzie** — Po zniszczeniu ramienia co turę zyskuje Spadek Mocy Ataku 2
+- **Zniszczony Cień** — Po zniszczeniu głowy co turę zyskuje Spadek Poziomu Obrony 4 i Podatność 1
 
 #### Olbrzymi Liść
 
@@ -932,7 +932,7 @@ TETH
 
 **Pasywki:**
 
-- **Skażający liść** — Na początku każdej tury nakłada na Wróżkę-Długonóżkę wzrost leczenia 1 i Wzrost Mocy Ataku 1.
+- **Skażający Liść** — Na początku każdej tury nakłada na Wróżkę-Długonóżkę wzrost leczenia 1 i Wzrost Mocy Ataku 1.
 
 #### Spiżowy Byk - Łzawiący
 
@@ -1003,7 +1003,7 @@ TETH
 
 **Pasywki:**
 
-- **Całkowite obezwładnienie** — Po zniszczeniu głowy w następnej turze przełamane są wszystkie części. Potem do końca walki wszystkie części mają Spadek Mocy Ataku 3.
+- **Całkowite Obezwładnienie** — Po zniszczeniu głowy w następnej turze przełamane są wszystkie części. Potem do końca walki wszystkie części mają Spadek Mocy Ataku 3.
 
 #### kqe-1j-23
 
@@ -1091,7 +1091,7 @@ HE
 
 **Pasywki:**
 
-- **Start zwiedzania miasteczka** — Jeśli na początku tury Ładunek wynosi co najmniej 10, zmienia się schemat.
+- **Start Zwiedzania Miasteczka** — Jeśli na początku tury Ładunek wynosi co najmniej 10, zmienia się schemat.
 
 #### Serce Mieszkańców Miasteczka
 
@@ -1274,7 +1274,7 @@ ZAYIN
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Urządzenie grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
+- **Urządzenie Grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
 
 #### Skamieniały ochroniarz punktu kontrolnego K Corp.
 
@@ -1319,7 +1319,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Urządzenie grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
+- **Urządzenie Grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
 
 #### Zastraszony pracownik 1. klasy K Corp.
 
@@ -1370,7 +1370,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Urządzenie grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
+- **Urządzenie Grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
 
 #### Zaniepokojony pracownik 1. klasy K Corp.
 
@@ -1421,7 +1421,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Urządzenie grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
+- **Urządzenie Grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
 
 #### Zhakowany dron regeneracyjny K Corp.
 
@@ -1484,9 +1484,9 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Mechaniczny umysł** — Poczytalność stale wynosi 0.
-- **Uwaga: chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
-- **Uwaga: kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
+- **Mechaniczny Umysł** — Poczytalność stale wynosi 0.
+- **Uwaga: Chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
+- **Uwaga: Kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
 
 #### Wskrzeszony ochroniarz K Corp.
 
@@ -1531,8 +1531,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 #### Wskrzeszony ochroniarz K Corp.
 
@@ -1577,8 +1577,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 #### Wskrzeszony pracownik 1. klasy K Corp.
 
@@ -1629,8 +1629,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 #### Wskrzeszony pracownik 1. klasy K Corp.
 
@@ -1681,8 +1681,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 #### Wskrzeszony wzmocniony pracownik 3. klasy K Corp.
 
@@ -1724,11 +1724,11 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Przeciążony pocisk HP** — Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 2.
-- **Wstrzyknięcie ampułki regenerującej** — Na początku tury odzyskuje 20 pkt HP
-- **Awaryjne podanie ampułki** — Gdy HP spadnie poniżej 25%, leczy się do 40% maks. HP (maks. 1 raz)
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Przeciążony Pocisk HP** — Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 2.
+- **Wstrzyknięcie Ampułki Regenerującej** — Na początku tury odzyskuje 20 pkt HP
+- **Awaryjne Podanie Ampułki** — Gdy HP spadnie poniżej 25%, leczy się do 40% maks. HP (maks. 1 raz)
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 ## Część: Canto V · część 2 (`a1c5p2`)
 
@@ -1754,25 +1754,25 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Korpus
 
-##### Umiejętność: Zasianie strachu (×3)
+##### Umiejętność: Zasianie Strachu (×3)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          8 |         −3 |      2 |    1 |
 
-##### Umiejętność: Wyrycie grozy (×2)
+##### Umiejętność: Wyrycie Grozy (×2)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |         10 |         −6 |      1 |    1 |
 
-##### Umiejętność: Żniwa grozy
+##### Umiejętność: Żniwa Grozy
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |         12 |         −4 |      2 |    1 |
 
-##### Umiejętność: Paraliż umysłu
+##### Umiejętność: Paraliż Umysłu
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1780,7 +1780,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Nieopisany kształt** — Po śmierci w walce zadaje 10 pkt obrażeń Poczytalności Tożsamości, która ostatnia zaatakowała tę jednostkę
+- **Nieopisany Kształt** — Po śmierci w walce zadaje 10 pkt obrażeń Poczytalności Tożsamości, która ostatnia zaatakowała tę jednostkę
 
 ### Etap 5-23 · Rejs wycieczkowy 4
 
@@ -1841,8 +1841,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Organiczny oddech** — Po zabiciu wroga własnym atakiem nakłada na następną turę na wszystkich sojuszników z efektem Zblaknięcie: Oddech 5 (licznik +1)
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Organiczny Oddech** — Po zabiciu wroga własnym atakiem nakłada na następną turę na wszystkich sojuszników z efektem Zblaknięcie: Oddech 5 (licznik +1)
 
 #### Zblakły Stwór-Hak
 
@@ -1892,8 +1892,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Organiczne stwardnienie** — Po zabiciu wroga własnym atakiem nakłada na następną turę na wszystkich sojuszników: Ochrona 1, Wzrost Poziomu Obrony 2
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Organiczne Stwardnienie** — Po zabiciu wroga własnym atakiem nakłada na następną turę na wszystkich sojuszników: Ochrona 1, Wzrost Poziomu Obrony 2
 
 #### Blada Biała Syrena
 
@@ -1933,8 +1933,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Szerzący się brud** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, Poczytalność wszystkich wrogów z co najmniej 20 Poczytalności maleje o liczbę innych sojuszników z efektem Zblaknięcie
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Szerzący się Brud** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, Poczytalność wszystkich wrogów z co najmniej 20 Poczytalności maleje o liczbę innych sojuszników z efektem Zblaknięcie
 
 ### Etap 5-26 · Jezioro i motyl
 
@@ -1990,9 +1990,9 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Nawarstwiająca się materia organiczna** — Poziom obrony +1 za każdego innego żywego sojusznika
-- **Rozpadająca się materia nieorganiczna** — Gdy zginie sojusznik, zyskuje na następną turę: Podatność 1
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Nawarstwiająca się Materia Organiczna** — Poziom obrony +1 za każdego innego żywego sojusznika
+- **Rozpadająca się Materia Nieorganiczna** — Gdy zginie sojusznik, zyskuje na następną turę: Podatność 1
 
 #### Zblakły Stwór-Pałka
 
@@ -2036,9 +2036,9 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Splątana materia organiczna** — Poziom ataku +1 za każdego innego żywego sojusznika
-- **Rozproszona materia nieorganiczna** — Gdy zginie sojusznik, zyskuje na następną turę: Spadek Mocy Ataku 1
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Splątana Materia Organiczna** — Poziom ataku +1 za każdego innego żywego sojusznika
+- **Rozproszona Materia Nieorganiczna** — Gdy zginie sojusznik, zyskuje na następną turę: Spadek Mocy Ataku 1
 
 ### Etap 5-27 · Jezioro i motyl 2
 
@@ -2084,8 +2084,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Ukojenie zadry** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, wszyscy inni sojusznicy z efektem Zblaknięcie odzyskują HP równe (liczba innych sojuszników z efektem Zblaknięcie x 3)
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Ukojenie Zadry** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, wszyscy inni sojusznicy z efektem Zblaknięcie odzyskują HP równe (liczba innych sojuszników z efektem Zblaknięcie x 3)
 
 ### Etap 5-29 · Jezioro i motyl 3
 
@@ -2172,8 +2172,8 @@ ALEPH
 **Pasywki:**
 
 - **Tatuaż Zemsty** — Za każdym razem, gdy w tej walce ginie sojusznik Środkowego Palca, zyskuje Wzrost Poziomu Ataku 1 (maks. 5)
-- **Drobna uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
-- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
+- **Drobna Uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
+- **Łańcuch Lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
 
 #### Surowy Młodszy Brat Środkowego Palca
 
@@ -2242,8 +2242,8 @@ ALEPH
 **Pasywki:**
 
 - **Tatuaż Zemsty** — Za każdym razem, gdy w tej walce ginie sojusznik Środkowego Palca, zyskuje Wzrost Poziomu Ataku 1 (maks. 5)
-- **Drobna uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
-- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
+- **Drobna Uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
+- **Łańcuch Lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
 
 #### Ricardo
 
@@ -2281,7 +2281,7 @@ ALEPH
 
 *Opis:* Część
 
-##### Umiejętność: Okładanie pięściami
+##### Umiejętność: Okładanie Pięściami
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2305,7 +2305,7 @@ ALEPH
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Spróbuj coś na mnie wyryć
+##### Umiejętność: Spróbuj Coś na Mnie Wyryć
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2317,13 +2317,13 @@ ALEPH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |         10 |         +6 |      2 |    1 |
 
-##### Umiejętność: Wszyscy na zbiórkę
+##### Umiejętność: Wszyscy na Zbiórkę
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Przeżuwanie urazy
+##### Umiejętność: Przeżuwanie Urazy
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2339,10 +2339,10 @@ ALEPH
 
 - **Tatuaż Zemsty** — Za każdym razem, gdy w tej walce ginie sojusznik Środkowego Palca, zyskuje Wzrost Poziomu Ataku 1 (maks. 5)
 - **Starszy Brat** — Na początku tury wszyscy sojusznicy (wliczając siebie) odzyskują 10 pkt Poczytalności
-- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1. (maks. 2)
+- **Łańcuch Lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1. (maks. 2)
 - **Zastraszenie** — Jeśli atakujący nie zada tej jednostce co najmniej 12 obrażeń HP obrażeniami umiejętności, jego Poczytalność -10
 - **Otrząsnąć się** — Gdy wpadnie w panikę, na początku następnej tury panika ustaje, a Poczytalność wraca do 0.
-- **Spierzchnięta czupryna** — Po 3 przegranych starciach zyskuje na następną turę: Spadek Poziomu Obrony 6
+- **Spierzchnięta Czupryna** — Po 3 przegranych starciach zyskuje na następną turę: Spadek Poziomu Obrony 6
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 5-35 · Skały
@@ -2387,8 +2387,8 @@ ALEPH
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Szerzący się brud** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, Poczytalność wszystkich wrogów z co najmniej 20 Poczytalności maleje o liczbę innych sojuszników z efektem Zblaknięcie
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Szerzący się Brud** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, Poczytalność wszystkich wrogów z co najmniej 20 Poczytalności maleje o liczbę innych sojuszników z efektem Zblaknięcie
 
 #### Blada i Niebieska Syrena
 
@@ -2428,8 +2428,8 @@ ALEPH
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Szerzący się brud** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, Poczytalność wszystkich wrogów z co najmniej 20 Poczytalności maleje o liczbę innych sojuszników z efektem Zblaknięcie
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Szerzący się Brud** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, Poczytalność wszystkich wrogów z co najmniej 20 Poczytalności maleje o liczbę innych sojuszników z efektem Zblaknięcie
 
 ### Etap 5-37 · Blady Wieloryb
 
@@ -2460,7 +2460,7 @@ ALEPH
 
 *Opis:* Korpus
 
-##### Umiejętność: Prosto w splot słoneczny
+##### Umiejętność: Prosto w Splot Słoneczny
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2472,13 +2472,13 @@ ALEPH
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Miażdżenie czaszki
+##### Umiejętność: Miażdżenie Czaszki
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          5 |         +6 |      2 |    1 |
 
-##### Umiejętność: Gotowi do wyrycia
+##### Umiejętność: Gotowi do Wyrycia
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2490,7 +2490,7 @@ ALEPH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |         15 |         −3 |      2 |    1 |
 
-##### Umiejętność: Oddać z nawiązką
+##### Umiejętność: Oddać z Nawiązką
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -2499,8 +2499,8 @@ ALEPH
 **Pasywki:**
 
 - **Tatuaż Zemsty** — Za każdym razem, gdy w tej walce ginie sojusznik Środkowego Palca, zyskuje Wzrost Poziomu Ataku 1 (maks. 5)
-- **Drobna uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
-- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
+- **Drobna Uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
+- **Łańcuch Lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
 
 #### Surowy Młodszy Brat Środkowego Palca
 
@@ -2523,7 +2523,7 @@ ALEPH
 
 *Opis:* Korpus
 
-##### Umiejętność: Prosto w splot słoneczny
+##### Umiejętność: Prosto w Splot Słoneczny
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2535,13 +2535,13 @@ ALEPH
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozsadzenie czaszki
+##### Umiejętność: Rozsadzenie Czaszki
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          3 |         +7 |      2 |    1 |
 
-##### Umiejętność: Gotowi do wyrycia
+##### Umiejętność: Gotowi do Wyrycia
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2553,7 +2553,7 @@ ALEPH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |         14 |         −2 |      2 |    1 |
 
-##### Umiejętność: Oddać z nawiązką
+##### Umiejętność: Oddać z Nawiązką
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -2562,8 +2562,8 @@ ALEPH
 **Pasywki:**
 
 - **Tatuaż Zemsty** — Za każdym razem, gdy w tej walce ginie sojusznik Środkowego Palca, zyskuje Wzrost Poziomu Ataku 1 (maks. 5)
-- **Drobna uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
-- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
+- **Drobna Uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
+- **Łańcuch Lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
 
 #### Zblakły Stwór-Pałka
 
@@ -2607,9 +2607,9 @@ ALEPH
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Splątana materia organiczna** — Poziom ataku +1 za każdego innego żywego sojusznika
-- **Rozproszona materia nieorganiczna** — Gdy zginie sojusznik, zyskuje na następną turę: Spadek Mocy Ataku 1
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Splątana Materia Organiczna** — Poziom ataku +1 za każdego innego żywego sojusznika
+- **Rozproszona Materia Nieorganiczna** — Gdy zginie sojusznik, zyskuje na następną turę: Spadek Mocy Ataku 1
 
 #### Zblakły Stwór-Tarcza
 
@@ -2659,9 +2659,9 @@ ALEPH
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Nawarstwiająca się materia organiczna** — Poziom obrony +1 za każdego innego żywego sojusznika
-- **Rozpadająca się materia nieorganiczna** — Gdy zginie sojusznik, zyskuje na następną turę: Podatność 1
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Nawarstwiająca się Materia Organiczna** — Poziom obrony +1 za każdego innego żywego sojusznika
+- **Rozpadająca się Materia Nieorganiczna** — Gdy zginie sojusznik, zyskuje na następną turę: Podatność 1
 
 #### Zblakły Stwór-Hak
 
@@ -2711,8 +2711,8 @@ ALEPH
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Organiczny oddech** — Po zabiciu wroga własnym atakiem nakłada na następną turę na wszystkich sojuszników z efektem Zblaknięcie: Oddech 5 (licznik +1)
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Organiczny Oddech** — Po zabiciu wroga własnym atakiem nakłada na następną turę na wszystkich sojuszników z efektem Zblaknięcie: Oddech 5 (licznik +1)
 
 #### Zblakły Stwór-Pirat
 
@@ -2762,8 +2762,8 @@ ALEPH
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Organiczne stwardnienie** — Po zabiciu wroga własnym atakiem nakłada na następną turę na wszystkich sojuszników: Ochrona 1, Wzrost Poziomu Obrony 2
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Organiczne Stwardnienie** — Po zabiciu wroga własnym atakiem nakłada na następną turę na wszystkich sojuszników: Ochrona 1, Wzrost Poziomu Obrony 2
 
 #### Blada Biała Syrena
 
@@ -2803,8 +2803,8 @@ ALEPH
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Szerzący się brud** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, Poczytalność wszystkich wrogów z co najmniej 20 Poczytalności maleje o liczbę innych sojuszników z efektem Zblaknięcie
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Szerzący się Brud** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, Poczytalność wszystkich wrogów z co najmniej 20 Poczytalności maleje o liczbę innych sojuszników z efektem Zblaknięcie
 
 #### Blada Niebieska Syrena
 
@@ -2844,8 +2844,8 @@ ALEPH
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Szerzący się brud** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, Poczytalność wszystkich wrogów z co najmniej 20 Poczytalności maleje o liczbę innych sojuszników z efektem Zblaknięcie
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Szerzący się Brud** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, Poczytalność wszystkich wrogów z co najmniej 20 Poczytalności maleje o liczbę innych sojuszników z efektem Zblaknięcie
 
 #### Blada Splątana Syrena
 
@@ -2885,8 +2885,8 @@ ALEPH
 **Pasywki:**
 
 - **Zblaknięcie** — Co turę za każdego innego żywego sojusznika z efektem Zblaknięcie własny poziom ataku i poziom obrony rosną o 2.
-- **Nadciągająca nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
-- **Ukojenie zadry** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, wszyscy inni sojusznicy z efektem Zblaknięcie odzyskują HP równe (liczba innych sojuszników z efektem Zblaknięcie x 3)
+- **Nadciągająca Nieczystość** — Gdy zostanie 10% HP, przy trafieniu zadaje 20 pkt obrażeń Poczytalności, nakłada na następną turę: Blady Szum 1, po czym ginie.
+- **Ukojenie Zadry** — Na koniec tury, jeśli są sojusznicy z efektem Zblaknięcie, wszyscy inni sojusznicy z efektem Zblaknięcie odzyskują HP równe (liczba innych sojuszników z efektem Zblaknięcie x 3)
 
 ## Część: Canto V · część 3 (`a1c5p3`)
 
@@ -2946,7 +2946,7 @@ Jej monety: zawsze reszka.
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozdrapanie rany
+##### Umiejętność: Rozdrapanie Rany
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2972,10 +2972,10 @@ Jej monety: zawsze reszka.
 
 **Pasywki:**
 
-- **Stłumione zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
-- **Rozkazy pani kapitan** — Na początku tury odzyskuje (liczba innych żywych sojuszników x 3) Poczytalności.
-- **Wstrzyknięta nienawiść i wrogość** — Jeśli na koniec tury HP jest poniżej 50%, zyskuje na następną turę Wzrost Mocy Ataku 1. (1 raz na walkę)
-- **Nadciągające zblaknięcie** — Jeśli na koniec tury Poczytalność jest poniżej 0, z 50% szans zmienia się schemat umiejętności.
+- **Stłumione Zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
+- **Rozkazy Pani Kapitan** — Na początku tury odzyskuje (liczba innych żywych sojuszników x 3) Poczytalności.
+- **Wstrzyknięta Nienawiść i Wrogość** — Jeśli na koniec tury HP jest poniżej 50%, zyskuje na następną turę Wzrost Mocy Ataku 1. (1 raz na walkę)
+- **Nadciągające Zblaknięcie** — Jeśli na koniec tury Poczytalność jest poniżej 0, z 50% szans zmienia się schemat umiejętności.
 
 #### Zakneblowany mieszkaniec Pequod Town
 
@@ -2999,13 +2999,13 @@ Jej monety: zawsze reszka.
 
 *Opis:* Korpus
 
-##### Umiejętność: Szybkie dźgnięcia (×2)
+##### Umiejętność: Szybkie Dźgnięcia (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wwiercanie się w ranę
+##### Umiejętność: Wwiercanie się w Ranę
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3031,10 +3031,10 @@ Jej monety: zawsze reszka.
 
 **Pasywki:**
 
-- **Stłumione zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
-- **Rozkazy pani kapitan** — Na początku tury odzyskuje (liczba innych żywych sojuszników x 3) Poczytalności.
-- **Wstrzyknięta nienawiść i wrogość** — Jeśli na koniec tury HP jest poniżej 50%, zyskuje na następną turę Wzrost Mocy Ataku 1. (1 raz na walkę)
-- **Nadciągające zblaknięcie** — Jeśli na koniec tury Poczytalność jest poniżej 0, z 50% szans zmienia się schemat umiejętności.
+- **Stłumione Zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
+- **Rozkazy Pani Kapitan** — Na początku tury odzyskuje (liczba innych żywych sojuszników x 3) Poczytalności.
+- **Wstrzyknięta Nienawiść i Wrogość** — Jeśli na koniec tury HP jest poniżej 50%, zyskuje na następną turę Wzrost Mocy Ataku 1. (1 raz na walkę)
+- **Nadciągające Zblaknięcie** — Jeśli na koniec tury Poczytalność jest poniżej 0, z 50% szans zmienia się schemat umiejętności.
 
 **Spotkanie 5 · Walka** (piętro 1, sektor 1) — *Pequod Town 2*
 
@@ -3080,7 +3080,7 @@ Jej monety: zawsze reszka.
 
 *Opis:* Część
 
-##### Umiejętność: Początek polowania
+##### Umiejętność: Początek Polowania
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3092,13 +3092,13 @@ Jej monety: zawsze reszka.
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przebijający harpun
+##### Umiejętność: Przebijający Harpun
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Głęboki wdech
+##### Umiejętność: Głęboki Wdech
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3110,13 +3110,13 @@ Jej monety: zawsze reszka.
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Tropienie zwierzyny
+##### Umiejętność: Tropienie Zwierzyny
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +5 |      3 |    1 |
 
-##### Umiejętność: Odcięcie tchu
+##### Umiejętność: Odcięcie Tchu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3124,12 +3124,12 @@ Jej monety: zawsze reszka.
 
 **Pasywki:**
 
-- **Stłumione zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
-- **Rozkazy kapitana** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje (liczba innych żywych sojuszników x 5) Poczytalności.
+- **Stłumione Zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
+- **Rozkazy Kapitana** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje (liczba innych żywych sojuszników x 5) Poczytalności.
 Jeśli na początku tury wynosi -45, na koniec tury panika ustaje, a Poczytalność wraca do 0.
-- **Okaleczone tatuaże** — Za każdym razem, gdy ginie sojusznik z Pequod Town: licznik Oddechu -1, Poczytalność -10
-- **Niezłomny harpunnik** — Im niższe własne HP, tym większe obrażenia umiejętności zadawane wrogom.
-- **Wstrzyknięta nienawiść i wrogość** — Jeśli na koniec tury HP jest poniżej 50% maks. HP, przechodzi do 2. fazy.
+- **Okaleczone Tatuaże** — Za każdym razem, gdy ginie sojusznik z Pequod Town: licznik Oddechu -1, Poczytalność -10
+- **Niezłomny Harpunnik** — Im niższe własne HP, tym większe obrażenia umiejętności zadawane wrogom.
+- **Wstrzyknięta Nienawiść i Wrogość** — Jeśli na koniec tury HP jest poniżej 50% maks. HP, przechodzi do 2. fazy.
 Przed 2. fazą HP nie spada poniżej 1.
 Na początku 2. fazy odzyskuje HP do 50% maks. HP i przywołuje 4 sojuszników. Następnie na początku każdej tury nakłada na 1 wroga z najniższym obecnym procentem HP: [Piętno Zwierzyny].
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
@@ -3174,7 +3174,7 @@ Jej monety: zawsze reszka.
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozdrapanie rany
+##### Umiejętność: Rozdrapanie Rany
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3186,7 +3186,7 @@ Jej monety: zawsze reszka.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         −1 |      4 |    1 |
 
-##### Umiejętność: Oszczep do pętania
+##### Umiejętność: Oszczep do Pętania
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3200,10 +3200,10 @@ Jej monety: zawsze reszka.
 
 **Pasywki:**
 
-- **Stłumione zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
-- **Rozkazy pani kapitan** — Na początku tury odzyskuje (liczba innych żywych sojuszników x 3) Poczytalności.
-- **Wstrzyknięta nienawiść i wrogość** — Jeśli na koniec tury HP jest poniżej 50%, zyskuje na następną turę Wzrost Mocy Ataku 1. (1 raz na walkę)
-- **Nadciągające zblaknięcie** — Jeśli na koniec tury Poczytalność jest poniżej 0, z 50% szans zmienia się schemat umiejętności.
+- **Stłumione Zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
+- **Rozkazy Pani Kapitan** — Na początku tury odzyskuje (liczba innych żywych sojuszników x 3) Poczytalności.
+- **Wstrzyknięta Nienawiść i Wrogość** — Jeśli na koniec tury HP jest poniżej 50%, zyskuje na następną turę Wzrost Mocy Ataku 1. (1 raz na walkę)
+- **Nadciągające Zblaknięcie** — Jeśli na koniec tury Poczytalność jest poniżej 0, z 50% szans zmienia się schemat umiejętności.
 
 #### Zakneblowany mieszkaniec Pequod Town (wariant 2)
 
@@ -3239,13 +3239,13 @@ Jej monety: zawsze reszka.
 
 *Opis:* Część
 
-##### Umiejętność: Szybkie dźgnięcia (×2)
+##### Umiejętność: Szybkie Dźgnięcia (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wwiercanie się w ranę
+##### Umiejętność: Wwiercanie się w Ranę
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3257,7 +3257,7 @@ Jej monety: zawsze reszka.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         −1 |      4 |    1 |
 
-##### Umiejętność: Oszczep do chwytania
+##### Umiejętność: Oszczep do Chwytania
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3271,10 +3271,10 @@ Jej monety: zawsze reszka.
 
 **Pasywki:**
 
-- **Stłumione zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
-- **Rozkazy pani kapitan** — Na początku tury odzyskuje (liczba innych żywych sojuszników x 3) Poczytalności.
-- **Wstrzyknięta nienawiść i wrogość** — Jeśli na koniec tury HP jest poniżej 50%, zyskuje na następną turę Wzrost Mocy Ataku 1. (1 raz na walkę)
-- **Nadciągające zblaknięcie** — Jeśli na koniec tury Poczytalność jest poniżej 0, z 50% szans zmienia się schemat umiejętności.
+- **Stłumione Zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
+- **Rozkazy Pani Kapitan** — Na początku tury odzyskuje (liczba innych żywych sojuszników x 3) Poczytalności.
+- **Wstrzyknięta Nienawiść i Wrogość** — Jeśli na koniec tury HP jest poniżej 50%, zyskuje na następną turę Wzrost Mocy Ataku 1. (1 raz na walkę)
+- **Nadciągające Zblaknięcie** — Jeśli na koniec tury Poczytalność jest poniżej 0, z 50% szans zmienia się schemat umiejętności.
 
 **Spotkanie 7 · Walka** (piętro 2, sektor 1) — *Queequeg*
 
@@ -3709,31 +3709,31 @@ Tamtemu czemuś i Grzesznikowi zostają tylko rany.
 
 *Opis:* Część
 
-##### Umiejętność: Toksyczny śluz
+##### Umiejętność: Toksyczny Śluz
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Żrący śluz
+##### Umiejętność: Żrący Śluz
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Paraliżujący płyn
+##### Umiejętność: Paraliżujący Płyn
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Pochłaniający płyn
+##### Umiejętność: Pochłaniający Płyn
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Kipiący zielony śluz
+##### Umiejętność: Kipiący Zielony Śluz
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3745,7 +3745,7 @@ Tamtemu czemuś i Grzesznikowi zostają tylko rany.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |         50 |         +1 |      1 |    1 |
 
-##### Umiejętność: Przelewająca się trucizna
+##### Umiejętność: Przelewająca się Trucizna
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3753,9 +3753,9 @@ Tamtemu czemuś i Grzesznikowi zostają tylko rany.
 
 **Pasywki:**
 
-- **Odsłonięta perła** — Jeśli na początku tury Zielony Śluz na sobie wynosi 0, zostaje przełamana. Wszystkie odporności na typy Perły maleją o 0,5.
+- **Odsłonięta Perła** — Jeśli na początku tury Zielony Śluz na sobie wynosi 0, zostaje przełamana. Wszystkie odporności na typy Perły maleją o 0,5.
 Po wyjściu z przełamania zyskuje: Zielony Śluz 10.
-- **Gromadzący się śluz** — W turze, w której używa pochłaniającego płynu, ma szybkość 1.
+- **Gromadzący się Śluz** — W turze, w której używa pochłaniającego płynu, ma szybkość 1.
 
 #### Zielony Śluz
 
@@ -3792,7 +3792,7 @@ ZAYIN
 **Pasywki:**
 
 - **Zielony Śluz** — Gdy zabije ją Wędrowna Perła, Zielony Śluz Wędrownej Perły rośnie o 3.
-- **Skażający śluz** — Na koniec tury nakłada na wszystkich wrogów: Trucizna (2 + żywe Zielone Śluzy).
+- **Skażający Śluz** — Na koniec tury nakłada na wszystkich wrogów: Trucizna (2 + żywe Zielone Śluzy).
 
 **Wydarzenie · Ku tętnicy** (piętro 2, sektor 1) — *Prawy przedsionek 3*
 
@@ -3913,13 +3913,13 @@ To chyba naprawdę upiorne stworzenia.
 
 *Opis:* Część
 
-##### Umiejętność: Rozszarpanie zębami (×3)
+##### Umiejętność: Rozszarpanie Zębami (×3)
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zachłanny posiłek
+##### Umiejętność: Zachłanny Posiłek
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3978,7 +3978,7 @@ ZAYIN · S-08-10-01
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wybuch przygnębienia
+##### Umiejętność: Wybuch Przygnębienia
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4037,7 +4037,7 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy gniew
+##### Umiejętność: Wybuchowy Gniew
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4173,7 +4173,7 @@ a wszyscy Grzesznicy przeżywają na widok tych słów wstrząs nie do opisania.
 
 *Opis:* Część
 
-##### Umiejętność: Wszystko się rozproszy
+##### Umiejętność: Wszystko się Rozproszy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4197,19 +4197,19 @@ a wszyscy Grzesznicy przeżywają na widok tych słów wstrząs nie do opisania.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |         20 |         −4 |      2 |    1 |
 
-##### Umiejętność: Wszystko zostanie objawione
+##### Umiejętność: Wszystko Zostanie Objawione
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +3 |      1 |    1 |
 
-##### Umiejętność: Wszystko spłonie
+##### Umiejętność: Wszystko Spłonie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +3 |      1 |    1 |
 
-##### Umiejętność: Nie gardź proroctwem
+##### Umiejętność: Nie Gardź Proroctwem
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4217,7 +4217,7 @@ a wszyscy Grzesznicy przeżywają na widok tych słów wstrząs nie do opisania.
 
 **Pasywki:**
 
-- **Odegnana ciemność** — Jeśli co 4 tury od zgaśnięcia któraś świeca jest zgaszona, sama zapala wszystkie świece. HP wszystkich świec wynosi wtedy 1.
+- **Odegnana Ciemność** — Jeśli co 4 tury od zgaśnięcia któraś świeca jest zgaszona, sama zapala wszystkie świece. HP wszystkich świec wynosi wtedy 1.
 
 #### Świeca
 
@@ -4247,13 +4247,13 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rozniecona iskra
+##### Umiejętność: Rozniecona Iskra
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: By nie zgasła
+##### Umiejętność: By nie Zgasła
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4261,9 +4261,9 @@ ZAYIN
 
 **Pasywki:**
 
-- **Rozżarzające się iskry** — HP nie spada do 1 lub niżej.
+- **Rozżarzające się Iskry** — HP nie spada do 1 lub niżej.
 Przy 1 HP zapala się i używa umiejętności ataku.
-- **Opadająca ciemność** — Gdy wszystkie świece płoną, używa umiejętności obronnej.
+- **Opadająca Ciemność** — Gdy wszystkie świece płoną, używa umiejętności obronnej.
 Gdy cała tarcza się wyczerpie, w następnej turze ogień gaśnie.
 
 **Wydarzenie · Tętnica** (piętro 2, sektor 1) — *Tam, skąd dobiega bicie serca*
@@ -4374,7 +4374,7 @@ I ja zapewne również.
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gnuśny uścisk
+##### Umiejętność: Gnuśny Uścisk
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4431,7 +4431,7 @@ A reszta toczyć się nie potrafi.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Pyszne zmiażdżenie
+##### Umiejętność: Pyszne Zmiażdżenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4682,7 +4682,7 @@ Anomalia, zwabiona tym dźwiękiem, zwraca się ku Grzesznikowi i rzuca się na 
 
 *Opis:* Część
 
-##### Umiejętność: Uderzenie głową
+##### Umiejętność: Uderzenie Głową
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4706,7 +4706,7 @@ Anomalia, zwabiona tym dźwiękiem, zwraca się ku Grzesznikowi i rzuca się na 
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |         15 |         +2 |      4 |    1 |
 
-##### Umiejętność: Nadciągający mętny nurt
+##### Umiejętność: Nadciągający Mętny Nurt
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4732,11 +4732,11 @@ Anomalia, zwabiona tym dźwiękiem, zwraca się ku Grzesznikowi i rzuca się na 
 
 **Pasywki:**
 
-- **Rozprzestrzeniający się tlen** — Gdy część Jarzeniówka zostanie zniszczona, nakłada na wszystkich wrogów: [Odłamek Świetlówki].
+- **Rozprzestrzeniający się Tlen** — Gdy część Jarzeniówka zostanie zniszczona, nakłada na wszystkich wrogów: [Odłamek Świetlówki].
 Część Jarzeniówka odradza się po 2 turach.
-- **Oddychanie pod wodą** — Od 2. tury, co turę, jeśli część Jarzeniówka nie jest zniszczona, zyskuje w tej turze Oddech 8.
+- **Oddychanie pod Wodą** — Od 2. tury, co turę, jeśli część Jarzeniówka nie jest zniszczona, zyskuje w tej turze Oddech 8.
 Licznik Oddechu +3.Od 2. tury, co turę, jeśli część Jarzeniówka jest zniszczona, w tej turze zyskuje: Paraliż 2, Spadek Obrażeń 2.
-- **Mętny nurt** — Od 2. tury co turę nakłada na Tożsamości bez efektu [Odłamek Świetlówki]: Spętanie 1, Paraliż 1. Ich Poczytalność -3.
+- **Mętny Nurt** — Od 2. tury co turę nakłada na Tożsamości bez efektu [Odłamek Świetlówki]: Spętanie 1, Paraliż 1. Ich Poczytalność -3.
 
 #### Rozbitek
 
@@ -4774,8 +4774,8 @@ ZAYIN
 
 - **Twardość** — Otrzymuje obrażenia tylko wtedy, gdy wynoszą co najmniej 12.
 Mniejsze obrażenia liczą się jako 0.
-- **Porwane przez nurt szczątki** — Jeśli Mętny Nurt Pożerający Sny użyje Ślepej Obsesji i na koniec tury nie zostanie zniszczony, zadaje losowej Tożsamości 20 obrażeń HP.
-- **Zniszczone szczątki** — W chwili śmierci HP nie spada do 1 lub niżej.
+- **Porwane Przez Nurt Szczątki** — Jeśli Mętny Nurt Pożerający Sny użyje Ślepej Obsesji i na koniec tury nie zostanie zniszczony, zadaje losowej Tożsamości 20 obrażeń HP.
+- **Zniszczone Szczątki** — W chwili śmierci HP nie spada do 1 lub niżej.
 Zmienia się w Zniszczone szczątki.
 
 **Spotkanie 15 · Walka z bossem** (piętro 3, sektor 1) — *Serce wieloryba*
@@ -4815,7 +4815,7 @@ Zmienia się w Zniszczone szczątki.
 
 *Opis:* Część
 
-##### Umiejętność: Słuchaj moich rozkazów
+##### Umiejętność: Słuchaj Moich Rozkazów
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -4833,13 +4833,13 @@ Zmienia się w Zniszczone szczątki.
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Harpun weterana
+##### Umiejętność: Harpun Weterana
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ognisty harpun
+##### Umiejętność: Ognisty Harpun
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4857,7 +4857,7 @@ Zmienia się w Zniszczone szczątki.
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Hartowanie śmiercią
+##### Umiejętność: Hartowanie Śmiercią
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4865,10 +4865,10 @@ Zmienia się w Zniszczone szczątki.
 
 **Pasywki:**
 
-- **Stłumione zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
+- **Stłumione Zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
 - **Kapitan Pequoda** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje 15 pkt Poczytalności.
 Jeśli na koniec tury trwa panika, na koniec tury ustaje, a Poczytalność wraca do 0.
-- **Niejasne rozkazy** — Gdy ta postać zostanie przełamana, na koniec tury Poczytalność wszystkich innych sojuszników poniżej 0 wraca do 0.
+- **Niejasne Rozkazy** — Gdy ta postać zostanie przełamana, na koniec tury Poczytalność wszystkich innych sojuszników poniżej 0 wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Queequeg
@@ -4911,25 +4911,25 @@ Jej monety: zawsze reszka.
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przebijający harpun
+##### Umiejętność: Przebijający Harpun
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Tropienie zwierzyny
+##### Umiejętność: Tropienie Zwierzyny
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +5 |      3 |    1 |
 
-##### Umiejętność: Odcięcie tchu
+##### Umiejętność: Odcięcie Tchu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |         13 |         +8 |      1 |    3 |
 
-##### Umiejętność: Głębokie oddychanie
+##### Umiejętność: Głębokie Oddychanie
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -4941,7 +4941,7 @@ Jej monety: zawsze reszka.
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: Wytrwały harpun
+##### Umiejętność: Wytrwały Harpun
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4955,13 +4955,13 @@ Jej monety: zawsze reszka.
 
 **Pasywki:**
 
-- **Stłumione zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
-- **Rozkazy kapitana** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje (liczba innych żywych sojuszników x 5) Poczytalności.
+- **Stłumione Zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
+- **Rozkazy Kapitana** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje (liczba innych żywych sojuszników x 5) Poczytalności.
 Jeśli na początku tury wynosi -45, na koniec tury panika ustaje, a Poczytalność wraca do 0.
-- **Okaleczone tatuaże** — Za każdym razem, gdy ginie sojusznik z Pequod Town: licznik Oddechu -1, Poczytalność -10
-- **Niezłomny harpunnik** — Im niższe własne HP, tym większe obrażenia umiejętności zadawane wrogom.
-- **Zmącony umysł** — Po przełamaniu, jeśli na koniec tury Poczytalność jest poniżej 0, wraca do 0.
-- **Wyryta nienawiść i wrogość** — Gdy HP spadnie do 1, odzyskuje HP do 50% maks. HP i zyskuje na następną turę Wzrost Mocy Ataku 2. (1 raz na walkę)
+- **Okaleczone Tatuaże** — Za każdym razem, gdy ginie sojusznik z Pequod Town: licznik Oddechu -1, Poczytalność -10
+- **Niezłomny Harpunnik** — Im niższe własne HP, tym większe obrażenia umiejętności zadawane wrogom.
+- **Zmącony Umysł** — Po przełamaniu, jeśli na koniec tury Poczytalność jest poniżej 0, wraca do 0.
+- **Wyryta Nienawiść i Wrogość** — Gdy HP spadnie do 1, odzyskuje HP do 50% maks. HP i zyskuje na następną turę Wzrost Mocy Ataku 2. (1 raz na walkę)
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Starbuck
@@ -5004,7 +5004,7 @@ Jej monety: zawsze reszka.
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Przebijające pchnięcie
+##### Umiejętność: Przebijające Pchnięcie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -5022,13 +5022,13 @@ Jej monety: zawsze reszka.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          6 |         +9 |      1 |    1 |
 
-##### Umiejętność: Lękliwe westchnienie
+##### Umiejętność: Lękliwe Westchnienie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |         12 |         −3 |      3 |    1 |
 
-##### Umiejętność: Zawzięty harpun
+##### Umiejętność: Zawzięty Harpun
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -5048,12 +5048,12 @@ Jej monety: zawsze reszka.
 
 **Pasywki:**
 
-- **Stłumione zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
-- **Rozkazy kapitana** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje (liczba innych żywych sojuszników x 5) Poczytalności.
+- **Stłumione Zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
+- **Rozkazy Kapitana** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje (liczba innych żywych sojuszników x 5) Poczytalności.
 Jeśli na początku tury wynosi -45, na koniec tury panika ustaje, a Poczytalność wraca do 0.
-- **Przebicie harpunem** — Przy trafieniu krytycznym wartość negatywnych efektów nakładanych umiejętnościami rośnie o 1.
-- **Zmącony umysł** — Po przełamaniu, jeśli na koniec tury Poczytalność jest poniżej 0, wraca do 0.
-- **Wyryta nienawiść i wrogość** — Jeśli na koniec tury HP jest poniżej 50%, zyskuje na następną turę: Przyspieszenie 2, Wzrost Mocy Ataku 2. (1 raz na walkę)
+- **Przebicie Harpunem** — Przy trafieniu krytycznym wartość negatywnych efektów nakładanych umiejętnościami rośnie o 1.
+- **Zmącony Umysł** — Po przełamaniu, jeśli na koniec tury Poczytalność jest poniżej 0, wraca do 0.
+- **Wyryta Nienawiść i Wrogość** — Jeśli na koniec tury HP jest poniżej 50%, zyskuje na następną turę: Przyspieszenie 2, Wzrost Mocy Ataku 2. (1 raz na walkę)
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 **Spotkanie 16 · Walka z bossem** (piętro 3, sektor 1) — *Serce wieloryba 3*
@@ -5232,25 +5232,25 @@ Wniosku chyba nie znalazła… ale czasem gniew na chwilę zastępuje myślenie,
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zakłuć na śmierć
+##### Umiejętność: Zakłuć na Śmierć
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Nieśmiertelna dusza
+##### Umiejętność: Nieśmiertelna Dusza
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: unik |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Mętna niewinność
+##### Umiejętność: Mętna Niewinność
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ciężar winy
+##### Umiejętność: Ciężar Winy
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -5258,11 +5258,11 @@ Wniosku chyba nie znalazła… ale czasem gniew na chwilę zastępuje myślenie,
 
 **Pasywki:**
 
-- **Cena szlachetności** — Za każdym razem, gdy zyskuje jaźń innej postaci, rosną poziom ataku i poziom obrony
+- **Cena Szlachetności** — Za każdym razem, gdy zyskuje jaźń innej postaci, rosną poziom ataku i poziom obrony
 Po przegraniu starcia określoną umiejętnością spada Poczytalność
 - **Ahab** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje 15 pkt Poczytalności.
 Jeśli na koniec tury trwa panika, panika ustaje, Poczytalność wraca do 0, a następnie zyskuje na następną turę Wzrost Mocy Ataku, Wzrost Mocy Obrony 2.
-- **Grzech i niewinność Pipa** — Na początku fazy zyskuje Jaźń Pipa 20. 
+- **Grzech i Niewinność Pipa** — Na początku fazy zyskuje Jaźń Pipa 20. 
 Na koniec tury odzyskuje 3 pkt Poczytalności za każdy punkt efektu Jaźń Pipa.
 Jeśli na koniec tury [Jaźń Pipa] wynosi 0, w następnej turze zostaje przełamana.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
@@ -5309,7 +5309,7 @@ Jej monety: zawsze reszka.
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przebijający harpun
+##### Umiejętność: Przebijający Harpun
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -5321,19 +5321,19 @@ Jej monety: zawsze reszka.
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Tropienie zwierzyny
+##### Umiejętność: Tropienie Zwierzyny
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +5 |      3 |    1 |
 
-##### Umiejętność: Odcięcie tchu
+##### Umiejętność: Odcięcie Tchu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |         13 |         +8 |      1 |    3 |
 
-##### Umiejętność: Głębokie oddychanie
+##### Umiejętność: Głębokie Oddychanie
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5347,12 +5347,12 @@ Jej monety: zawsze reszka.
 
 **Pasywki:**
 
-- **Stłumione zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
-- **Rozkazy kapitana** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje (liczba innych żywych sojuszników x 5) Poczytalności.
+- **Stłumione Zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
+- **Rozkazy Kapitana** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje (liczba innych żywych sojuszników x 5) Poczytalności.
 Jeśli na początku tury wynosi -45, na koniec tury panika ustaje, a Poczytalność wraca do 0.
-- **Okaleczone tatuaże** — Za każdym razem, gdy ginie sojusznik z Pequod Town: licznik Oddechu -1, Poczytalność -10
-- **Niezłomny harpunnik** — Im niższe własne HP, tym większe obrażenia umiejętności zadawane wrogom.
-- **Wstrzyknięta nienawiść i wrogość** — Jeśli na koniec tury HP jest poniżej 50% maks. HP, przechodzi do 2. fazy.
+- **Okaleczone Tatuaże** — Za każdym razem, gdy ginie sojusznik z Pequod Town: licznik Oddechu -1, Poczytalność -10
+- **Niezłomny Harpunnik** — Im niższe własne HP, tym większe obrażenia umiejętności zadawane wrogom.
+- **Wstrzyknięta Nienawiść i Wrogość** — Jeśli na koniec tury HP jest poniżej 50% maks. HP, przechodzi do 2. fazy.
 Przed 2. fazą HP nie spada poniżej 1.
 Na początku 2. fazy odzyskuje HP do 50% maks. HP i przywołuje 4 sojuszników. Następnie na początku każdej tury nakłada na 1 wroga z najniższym obecnym procentem HP: [Piętno Zwierzyny].
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
@@ -5402,13 +5402,13 @@ Na początku 2. fazy odzyskuje HP do 50% maks. HP i przywołuje 4 sojuszników. 
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Harpun weterana
+##### Umiejętność: Harpun Weterana
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ognisty harpun
+##### Umiejętność: Ognisty Harpun
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -5432,7 +5432,7 @@ Na początku 2. fazy odzyskuje HP do 50% maks. HP i przywołuje 4 sojuszników. 
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Hartowanie śmiercią
+##### Umiejętność: Hartowanie Śmiercią
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -5440,11 +5440,11 @@ Na początku 2. fazy odzyskuje HP do 50% maks. HP i przywołuje 4 sojuszników. 
 
 **Pasywki:**
 
-- **Stłumione zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
+- **Stłumione Zblaknięcie** — Na początku tury własny poziom ataku i poziom obrony rosną o (liczba innych żywych sojuszników)
 - **Kapitan Pequoda** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje 15 pkt Poczytalności.
 Jeśli na koniec tury trwa panika, na koniec tury ustaje, a Poczytalność wraca do 0.
-- **Niejasne rozkazy** — Gdy ta postać zostanie przełamana, na koniec tury Poczytalność wszystkich innych sojuszników poniżej 0 wraca do 0.
-- **Bezwzględna decyzja** — Po przejściu do 2. fazy w pełni odzyskuje HP, a Queequeg i Starbuck nie aktywują posiadanej pasywki [Rozkazy kapitana]. Ponadto Queequeg nie zostaje przełamana, nawet gdy na koniec tury jej Tarcza Osłaniania wynosi 0.
+- **Niejasne Rozkazy** — Gdy ta postać zostanie przełamana, na koniec tury Poczytalność wszystkich innych sojuszników poniżej 0 wraca do 0.
+- **Bezwzględna Decyzja** — Po przejściu do 2. fazy w pełni odzyskuje HP, a Queequeg i Starbuck nie aktywują posiadanej pasywki [Rozkazy kapitana]. Ponadto Queequeg nie zostaje przełamana, nawet gdy na koniec tury jej Tarcza Osłaniania wynosi 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Rozkwitłe E.G.O::Harpun Gazowy
@@ -5507,25 +5507,25 @@ Bo nawet w tej chwili do szaleństwa wypełnia mnie wyłącznie myśl o tym, że
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zakłuć na śmierć
+##### Umiejętność: Zakłuć na Śmierć
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Spowijający strach
+##### Umiejętność: Spowijający Strach
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Przebita słabość
+##### Umiejętność: Przebita Słabość
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Echo lamentu
+##### Umiejętność: Echo Lamentu
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -5533,7 +5533,7 @@ Bo nawet w tej chwili do szaleństwa wypełnia mnie wyłącznie myśl o tym, że
 
 **Pasywki:**
 
-- **Cena szlachetności** — Za każdym razem, gdy zyskuje jaźń innej postaci, rosną poziom ataku i poziom obrony
+- **Cena Szlachetności** — Za każdym razem, gdy zyskuje jaźń innej postaci, rosną poziom ataku i poziom obrony
 Po przegraniu starcia określoną umiejętnością spada Poczytalność
 - **Ahab** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje 15 pkt Poczytalności.
 Jeśli na koniec tury trwa panika, panika ustaje, Poczytalność wraca do 0, a następnie zyskuje na następną turę Wzrost Mocy Ataku, Wzrost Mocy Obrony 2.
@@ -5541,7 +5541,7 @@ Jeśli na koniec tury trwa panika, panika ustaje, Poczytalność wraca do 0, a n
 Po przegranym starciu z celem z efektem [Piętno Zwierzyny]: [Jaźń Starbucka] maleje o liczbę monet zniszczonych w starciu.
 Na początku tury za każde 5 punktów efektu Jaźń Starbucka zyskuje Ochronę 1.
 Jeśli na koniec tury [Jaźń Starbucka] wynosi 0, w następnej turze zostaje przełamana.
-- **Przebicie harpunem** — W tej fazie przy trafieniu krytycznym wartość negatywnych efektów nakładanych umiejętnościami rośnie o 1.
+- **Przebicie Harpunem** — W tej fazie przy trafieniu krytycznym wartość negatywnych efektów nakładanych umiejętnościami rośnie o 1.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Rozkwitłe E.G.O::Harpun Gazowy
@@ -5604,25 +5604,25 @@ Bo nawet w tej chwili do szaleństwa wypełnia mnie wyłącznie myśl o tym, że
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zakłuć na śmierć
+##### Umiejętność: Zakłuć na Śmierć
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Mętny szlak
+##### Umiejętność: Mętny Szlak
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wyblakła skrucha
+##### Umiejętność: Wyblakła Skrucha
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Szerzące się zblaknięcie
+##### Umiejętność: Szerzące się Zblaknięcie
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -5630,14 +5630,14 @@ Bo nawet w tej chwili do szaleństwa wypełnia mnie wyłącznie myśl o tym, że
 
 **Pasywki:**
 
-- **Cena szlachetności** — Za każdym razem, gdy zyskuje jaźń innej postaci, rosną poziom ataku i poziom obrony
+- **Cena Szlachetności** — Za każdym razem, gdy zyskuje jaźń innej postaci, rosną poziom ataku i poziom obrony
 Po przegraniu starcia określoną umiejętnością spada Poczytalność
 - **Ahab** — Jeśli na początku tury Poczytalność nie wynosi -45, odzyskuje 15 pkt Poczytalności.
 Jeśli na koniec tury trwa panika, panika ustaje, Poczytalność wraca do 0, a następnie zyskuje na następną turę Wzrost Mocy Ataku, Wzrost Mocy Obrony 2.
 - **Pokuta Queequeg** — Na początku fazy zyskuje Jaźń Queequeg 30. 
 Jeśli na koniec tury została tarcza, Jaźń Queequeg rośnie o 5, a bez tarczy [Jaźń Queequeg] maleje o 10.
 Jeśli na koniec tury [Jaźń Queequeg] wynosi 0, w następnej turze zostaje przełamana.
-- **Niezłomny harpunnik** — W tej fazie im niższe własne HP, tym większe obrażenia umiejętności zadawane wrogom.
+- **Niezłomny Harpunnik** — W tej fazie im niższe własne HP, tym większe obrażenia umiejętności zadawane wrogom.
 Obrażenia +1% za każde 0,75% utraconego własnego HP 
 (maks. 100%; maksimum przy HP równym 25% maks. HP)
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności

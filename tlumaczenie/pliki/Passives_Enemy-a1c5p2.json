@@ -16,7 +16,7 @@
       "en_sha256": "e4862d5995ad02bd775c5cbbe5ba1ee03c45560d9b00b44e0597bad9d79d30aa"
     },
     "dataList[id=809902].name": {
-      "pl": "Łańcuch lojalności",
+      "pl": "Łańcuch Lojalności",
       "kr_sha256": "c324370f062507516b3e6c195921832ee18a90570c8d4d9031873a4984b1c785",
       "en_sha256": "4de0dbedb4f265e7900cc70da5d64bef67559ee56aa2d82edd7bb8f1a61d3ecd"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "b52578b98961af7f3c6e4cad63329412753a0c4fd85e8c65a8acb07f5404e138"
     },
     "dataList[id=809905].name": {
-      "pl": "Spierzchnięta czupryna",
+      "pl": "Spierzchnięta Czupryna",
       "kr_sha256": "e7e03c8959d6caee6c3bb0b8ef7daaf70e4477407a01e209d256211679e34cdb",
       "en_sha256": "46115ae63a054d59f74e64ce9c20a994d7b47f4ebc381094ebc7df6f00f6cfb3"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "29a9f29fcddc577e3873946474acc5bfc29f9c14856f6cf4b79a7ba82ffc901f"
     },
     "dataList[id=9008801].name": {
-      "pl": "Nieopisany kształt",
+      "pl": "Nieopisany Kształt",
       "kr_sha256": "05f1f4ded0737ba57b0f019a5c4cd774a9bd636514424f0ca62a5d5445908669",
       "en_sha256": "84ab7efc919b4ca1643e51408c0248293a7315fc96bc1890ebe61fc065e04ad0"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "21c26292fd339927d5a783f6fc81299c72b81805580c5da9c362a25944e772df"
     },
     "dataList[id=9008902].name": {
-      "pl": "Nadciągająca nieczystość",
+      "pl": "Nadciągająca Nieczystość",
       "kr_sha256": "bcc07a8414f40bb58677ea848dd4d496ebe8f8074dae8299a0f5972d08a82dfb",
       "en_sha256": "c8293d5bc16e57d8b4b2a4955588c890bd2d53d4209da9c0d186f03e806cdfbf"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "347269537538ae79a926102bd606a6b7eeafca1baa7180b2622964aa4e1a90d9"
     },
     "dataList[id=9008903].name": {
-      "pl": "Szerzący się brud",
+      "pl": "Szerzący się Brud",
       "kr_sha256": "bf7d13a16ec835382eac7ef2bf1a36d1c07eaedc3a9e70c6cae4a34aefe98365",
       "en_sha256": "9e5ba0d17b66c982c46b56aca05408872e0f78c740160e74f1e02f85fedefb83"
     },
@@ -101,7 +101,7 @@
       "en_sha256": "347269537538ae79a926102bd606a6b7eeafca1baa7180b2622964aa4e1a90d9"
     },
     "dataList[id=9009001].name": {
-      "pl": "Szerzący się brud",
+      "pl": "Szerzący się Brud",
       "kr_sha256": "bf7d13a16ec835382eac7ef2bf1a36d1c07eaedc3a9e70c6cae4a34aefe98365",
       "en_sha256": "9e5ba0d17b66c982c46b56aca05408872e0f78c740160e74f1e02f85fedefb83"
     },
@@ -111,7 +111,7 @@
       "en_sha256": "ede3dd8f690e63c44aa9faa984b1ea4a41bb137ac1ad3b00d792555135573eca"
     },
     "dataList[id=9009101].name": {
-      "pl": "Ukojenie zadry",
+      "pl": "Ukojenie Zadry",
       "kr_sha256": "34c4d75a7cc407610d8cdbd44c18485312ad709275d906a60168f528cd67ce6f",
       "en_sha256": "a426e1fb54380ee24449b57bf2b8d78ee245491c15bc0d7809f69b704f89b4a4"
     },
@@ -121,7 +121,7 @@
       "en_sha256": "dbbc07cdcd824c247cfb77a068c0d5515e534e70a6f8430fe706cb9bd9507490"
     },
     "dataList[id=9009201].name": {
-      "pl": "Nawarstwiająca się materia organiczna",
+      "pl": "Nawarstwiająca się Materia Organiczna",
       "kr_sha256": "2612237bdb2b50bc988dca29355b22c01d9dfc334271aa0efa253ad6b25afb16",
       "en_sha256": "86d4fa3d41084434e6031a4aa492f9496e6c742522b158d9f139243eb91a22df"
     },
@@ -131,7 +131,7 @@
       "en_sha256": "0efa5ee1c5571a501cd9f5f619f2338425bf12d0a89d5081553c65af93bd6491"
     },
     "dataList[id=9009202].name": {
-      "pl": "Rozpadająca się materia nieorganiczna",
+      "pl": "Rozpadająca się Materia Nieorganiczna",
       "kr_sha256": "369d7ba1fb0b100a954312cf8a28bd4af905aa4da0c6e27a8576b71a9603598a",
       "en_sha256": "d4a9b5323d59e1b4c19bc988f87ababcc63a5d4986a82fcc75e3bba95b3cb0ee"
     },
@@ -141,7 +141,7 @@
       "en_sha256": "7c6c8427caf03854236049e812c10e0ab93f80ee16a16b78d996c66dfb582405"
     },
     "dataList[id=9009301].name": {
-      "pl": "Splątana materia organiczna",
+      "pl": "Splątana Materia Organiczna",
       "kr_sha256": "6b9fde6aa430461b66122799c1eb273222d67437f471886e873f2dd86dd26ca6",
       "en_sha256": "0a9af593ab224fe7a7d05605af39d3febcdbc7655b6f0c935b224e2a93f51311"
     },
@@ -151,7 +151,7 @@
       "en_sha256": "042fc6e04bffd52ed3b0c52b1afd11239d0771e69d5fe6752cf1ad4acd95c299"
     },
     "dataList[id=9009302].name": {
-      "pl": "Rozproszona materia nieorganiczna",
+      "pl": "Rozproszona Materia Nieorganiczna",
       "kr_sha256": "cbcfd0b414190d7b3cc6be8ccf7221b9e4cac2cc6fafe1670424555004cfbd8f",
       "en_sha256": "c28b51f9a533b398c6c71a5214610c381b79a7d61bb1789b5110b670ab7ab367"
     },
@@ -161,7 +161,7 @@
       "en_sha256": "049efba0885e13ddd02d35e1624e642cbbbbb1c955b5ec5513de764109f0c239"
     },
     "dataList[id=9009401].name": {
-      "pl": "Organiczny oddech",
+      "pl": "Organiczny Oddech",
       "kr_sha256": "bb825ab56f496f57b01cdcca2976e328f069befaf82a4b3d1993cf3738a913b8",
       "en_sha256": "d77bf92c7d31b8075a0a4f1691c4a72134a7d4071b8a2b07749fc6d00989a612"
     },
@@ -171,7 +171,7 @@
       "en_sha256": "f36d837a00416a35d422d30631416acaba410af1b8a4dd2301b6baaacca9fb89"
     },
     "dataList[id=9009501].name": {
-      "pl": "Organiczne stwardnienie",
+      "pl": "Organiczne Stwardnienie",
       "kr_sha256": "0b63057c759254a3f1af66f261f382dcbe4a3c592b59dfec4f2257249e55051e",
       "en_sha256": "03d8627b2ddd3e41757af0e4d3b380e1423fcecb4e390a060b1f0f63e074be14"
     },
@@ -191,17 +191,17 @@
       "en_sha256": "84e10223d97ce93e2758e444bae86495a2c228d2316004f608c9b1d8663f901c"
     },
     "dataList[id=9009602].name": {
-      "pl": "Drobna uraza",
+      "pl": "Drobna Uraza",
       "kr_sha256": "5443d4752dd0f4f545bcd4e605ba754331849c84afc8270abab1c25898c7dc03",
       "en_sha256": "03d93def196c479631b15086dbdad52f2061b50f56efba52c2ff331392b98136"
     },
     "dataList[id=9009603].desc": {
-      "pl": "Przy HP 20% lub mniej używa ‘Oddać z nawiązką’. (raz na falę)",
+      "pl": "Przy HP 20% lub mniej używa ‘Oddać z Nawiązką’. (raz na falę)",
       "kr_sha256": "ae1b9382022c72f2b875bda0ef6e87460457f51128a55e542fcf4c2e223b2e6c",
       "en_sha256": "bbefb7952f8722ee660cf3551775ccdce2f2bfc9b5672ebbd3d1c37817fb0284"
     },
     "dataList[id=9009603].name": {
-      "pl": "Oddać z nawiązką",
+      "pl": "Oddać z Nawiązką",
       "kr_sha256": "7403d4a9fc1db23096cf3091775d3c8e9c32f22decc803933cc8bae01c1ddcb6",
       "en_sha256": "cb25a2398d7d56e0cc3329858a2ce3722244d21b7037eb94f437a9c1f666a6de"
     },
@@ -211,7 +211,7 @@
       "en_sha256": "b4197e2b622055cfcb7d23ffa034799fb8eb97b8e3fbb196ab4bc20cd757fd65"
     },
     "dataList[id=9009604].name": {
-      "pl": "Łańcuch lojalności",
+      "pl": "Łańcuch Lojalności",
       "kr_sha256": "c324370f062507516b3e6c195921832ee18a90570c8d4d9031873a4984b1c785",
       "en_sha256": "4de0dbedb4f265e7900cc70da5d64bef67559ee56aa2d82edd7bb8f1a61d3ecd"
     }

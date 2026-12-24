@@ -108,7 +108,7 @@ Moneta 1: [Przy trafieniu] Zadaje celowi 20 pkt obrażeń Poczytalności
 Moneta 1: [Przy trafieniu reszką] Zadaje celowi 10 pkt obrażeń Poczytalności  
 Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spadek Mocy Ataku 2
 
-#### Pasywka: Otulający płyn
+#### Pasywka: Otulający Płyn
 
 Na początku tury nakłada na 1 sojusznika z najniższym HP (wliczając siebie): Ochrona 2
 
@@ -225,7 +225,7 @@ Moneta 1: [Przy trafieniu] Nakłada: Paraliż 5
 Moneta 1: [Po ataku] Licznik Ładunku na sobie +10  
 Moneta 1: [Po ataku reszką] Nakłada na następną turę na 2 losowe postacie: Paraliż 2, Spętanie 2; ich licznik Ładunku +3
 
-#### Pasywka: Adaptacyjne wyładowanie
+#### Pasywka: Adaptacyjne Wyładowanie
 
 Jeśli ma efekt [Ładunek]: obrażenia +2% za każdy punkt licznika Ładunku  
 Licznik Ładunku zużywany przez efekty umiejętności -2
@@ -308,11 +308,11 @@ Moneta 1: [Przy trafieniu] Nakłada: [Spadek Poziomu Obrony] 5
 Moneta 1: [Przy trafieniu] Zamienia każde 2 punkty efektu [Oparzenie] celu na: [Spadek Poziomu Obrony] 1 (maks. 5. Moc efektu [Oparzenie] celu nie spadnie przez to poniżej 1  
 - jeśli celowi brakuje efektu [Oparzenie], można zamiast niego zamienić nadwyżkę ponad 30 punktów własnego efektu [Oparzenie])
 
-#### Pasywka: Płomienny miecz
+#### Pasywka: Płomienny Miecz
 
 Przy trafieniu orłem umiejętnością typu Żądza nakłada na cel: Oparzenie 1 (maks. 6 razy na turę)
 
-#### Pasywka: Płomienny miecz
+#### Pasywka: Płomienny Miecz
 
 Gniew lub (typ umiejętności) Żądza: przy trafieniu orłem nakłada na cel: [Oparzenie] 1 (maks. 6 razy na turę)  
 - jeśli moc efektu [Oparzenie] celu jest maksymalna, nakłada zamiast tego: [Spadek Poziomu Obrony] 1  
@@ -407,7 +407,7 @@ Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: liczni
 Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
 Moneta 1: [Przy trafieniu] W następnej turze maks. szybkość celu maleje o połowę
 
-#### Pasywka: Upływający czas
+#### Pasywka: Upływający Czas
 
 Gdy własna umiejętność wywoła u wroga efekt [Wybuch Drżenia], zyskuje na następną turę: [Przyspieszenie] 1 (maks. 4 razy na turę, także umiejętności E.G.O)
 
@@ -485,7 +485,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 4
 Moneta 3: [Przy trafieniu] Nakłada: [Pętla] 2  
 Moneta 3: [Przy trafieniu] Obrażenia +2% za każdy punkt efektu [Rozerwanie] celu (maks. 60%)
 
-#### Pasywka: Rozrastająca się pętla
+#### Pasywka: Rozrastająca się Pętla
 
 Po ataku, jeśli cel został przełamany lub zginął: [Rozerwanie] 2 losowych wrogów: licznik +1 (1 raz na turę, bez kumulacji; w skupionej walce liczone dla części)
 
@@ -747,7 +747,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 2
 Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] (rezonans Gniewu / 2) (maks. 3, w dół)  
 Moneta 3: [Po ataku tą monetą] Rozdziela losowo między cele ataku: [Żarzące się Zgliszcza] 6 (1 raz na turę; pomija cele z maksymalną wartością; w skupionej walce liczy się część)
 
-#### Pasywka: Nieugaszone iskry
+#### Pasywka: Nieugaszone Iskry
 
 Ten efekt działa od razu po zakończeniu umiejętności E.G.O  
   

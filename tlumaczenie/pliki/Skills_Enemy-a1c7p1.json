@@ -61,7 +61,7 @@
       "en_sha256": "2d2930b123382da48b11e21bd058c9dd0bc4f06e7a878f4d46131e3274762e29"
     },
     "dataList[id=9015203].levelList[level=1].name": {
-      "pl": "Wzmocnione cięcie Twardej Krwi",
+      "pl": "Wzmocnione Cięcie Twardej Krwi",
       "kr_sha256": "185872c2c8a8c84de18429fc396752984fbf489dfc8740755bf9fcdd8d92141a",
       "en_sha256": "a6f6835423dbc75c0c067bef4c9d7327c55ecc78b787a251c18540ad224f6074"
     },
@@ -141,7 +141,7 @@
       "en_sha256": "35035b8a54f5b60faeb13648ba6cbad0b85f419d3776c45bd6f226093dd18b6b"
     },
     "dataList[id=9015303].levelList[level=1].name": {
-      "pl": "Wzmocnione rozpłatanie Twardej Krwi",
+      "pl": "Wzmocnione Rozpłatanie Twardej Krwi",
       "kr_sha256": "9302c91694142dec63d730eca0c4410bc407795b47e8e194cb16344d76a1d2a1",
       "en_sha256": "f59e7d0d93910dec0b082be60e628fed06c660608b1787e56df6fd253e484d0d"
     },
@@ -191,7 +191,7 @@
       "en_sha256": "415457f05d5282286e4f223e115a84c66e0106047d337246d7e11995ddeb963b"
     },
     "dataList[id=9015402].levelList[level=1].name": {
-      "pl": "Przebierzemy cię",
+      "pl": "Przebierzemy Cię",
       "kr_sha256": "9b87bf561517c47eb165a594b1c08cce3c8bb43f39171e3e7e731649941173ee",
       "en_sha256": "5d6581c041a8c19505cf4037556754bce923fe9a0402fffdb6d228e0e2c8db33"
     },
@@ -241,7 +241,7 @@
       "en_sha256": "f4e1ccf074fbf0b94df41b4e8a0cd28e13171f03a6fe7aaea2398b84ea4bdb7b"
     },
     "dataList[id=9015404].levelList[level=1].name": {
-      "pl": "Nie poganiaj mnie",
+      "pl": "Nie Poganiaj Mnie",
       "kr_sha256": "9b3f3486f9f9d85eed79d3e68b1a7766f3d890beb58554f16dac03c5512a5ff5",
       "en_sha256": "afb1896f6e63986a86c63872f118309db3fb940b7dfdef5063a752cd86897a34"
     },
@@ -291,7 +291,7 @@
       "en_sha256": "c8f3367150637878f5db3b92d08df430b7783f4a6f2c8bb5ed862aa7e42fb27f"
     },
     "dataList[id=9015502].levelList[level=1].name": {
-      "pl": "Zjem jeszcze trochę",
+      "pl": "Zjem Jeszcze Trochę",
       "kr_sha256": "4905e841263fff52577e137a5183cec2f1f2dd1c5044e8a981ea287344c1afff",
       "en_sha256": "2fd965c4090dfd16344d1599556597c3172c7ccbd92c9f6b04ab78b8d6a82ea5"
     },
@@ -401,7 +401,7 @@
       "en_sha256": "9c6472ae960e6d59c6abc84b832d0bc61b50002e2f5f12f426615502f715d649"
     },
     "dataList[id=9015602].levelList[level=1].name": {
-      "pl": "Miażdżenie ran",
+      "pl": "Miażdżenie Ran",
       "kr_sha256": "36dfb8c9a7741a70faee7925a1d8b77627ced52101fd22ca47d956162465c26a",
       "en_sha256": "ee4e9c659e7b315b7cce5ed59e28b788e4769de9af3765947b4cfc5abb7427f0"
     },
@@ -431,7 +431,7 @@
       "en_sha256": "eca7152844c805a5f06a566f4023cd88be44dcfb5b2a9c009404bc1f5ddbed55"
     },
     "dataList[id=9015603].levelList[level=1].name": {
-      "pl": "Dzikie uderzenie z góry",
+      "pl": "Dzikie Uderzenie z Góry",
       "kr_sha256": "1b1628664e7a5a309aaa7946d459d31d53a634e2a78cea219b123ba1c236e545",
       "en_sha256": "a3d19b1f0ee448e57b502ea46b53863ade7fbc3aba0fa685d6288dc811fffca4"
     },
@@ -441,7 +441,7 @@
       "en_sha256": "aa04c330047b0ec124cd43d9c7563528d8c204669f6161708117557207f61be4"
     },
     "dataList[id=9015604].levelList[level=1].name": {
-      "pl": "Tamowanie krwi",
+      "pl": "Tamowanie Krwi",
       "kr_sha256": "1a4aa4eea6455fafee7505a17a574eff467bfe196ae7d7692fe0de6d44905923",
       "en_sha256": "93e5f8bbceb929c0b231841bbed1e086497f24c58753328efb3f8ed9a9809b2c"
     },
@@ -486,7 +486,7 @@
       "en_sha256": "24720eb8fa7471069105c29dcca20be00b475ee3c01aef671e4b5c60f0d2b857"
     },
     "dataList[id=9015702].levelList[level=1].name": {
-      "pl": "Miażdżenie ran",
+      "pl": "Miażdżenie Ran",
       "kr_sha256": "36dfb8c9a7741a70faee7925a1d8b77627ced52101fd22ca47d956162465c26a",
       "en_sha256": "ee4e9c659e7b315b7cce5ed59e28b788e4769de9af3765947b4cfc5abb7427f0"
     },
@@ -516,7 +516,7 @@
       "en_sha256": "eca7152844c805a5f06a566f4023cd88be44dcfb5b2a9c009404bc1f5ddbed55"
     },
     "dataList[id=9015703].levelList[level=1].name": {
-      "pl": "Dzikie uderzenie z góry",
+      "pl": "Dzikie Uderzenie z Góry",
       "kr_sha256": "1b1628664e7a5a309aaa7946d459d31d53a634e2a78cea219b123ba1c236e545",
       "en_sha256": "a3d19b1f0ee448e57b502ea46b53863ade7fbc3aba0fa685d6288dc811fffca4"
     },
@@ -526,7 +526,7 @@
       "en_sha256": "aa04c330047b0ec124cd43d9c7563528d8c204669f6161708117557207f61be4"
     },
     "dataList[id=9015704].levelList[level=1].name": {
-      "pl": "Tamowanie krwi",
+      "pl": "Tamowanie Krwi",
       "kr_sha256": "1a4aa4eea6455fafee7505a17a574eff467bfe196ae7d7692fe0de6d44905923",
       "en_sha256": "93e5f8bbceb929c0b231841bbed1e086497f24c58753328efb3f8ed9a9809b2c"
     },
@@ -551,7 +551,7 @@
       "en_sha256": "2e8d8ed6111a0ccb1bbf36f7a460bd2582604ee0840885c1cd016b4df60f7641"
     },
     "dataList[id=9016001].levelList[level=1].name": {
-      "pl": "Zwykłe łajdactwo",
+      "pl": "Zwykłe Łajdactwo",
       "kr_sha256": "0820bccc8b9abd6b105ff93d28577aa20684606699c29e10e90b408ce4c1de8c",
       "en_sha256": "aed5662364cd506267185f14f69a6eead177417cdec231edd2cabf3a103f22ce"
     },

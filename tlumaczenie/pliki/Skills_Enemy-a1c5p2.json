@@ -11,7 +11,7 @@
       "en_sha256": "ffad0b66de5768c944492a28c2041f907a3c5656913d863ec6fde11a41f6a0ae"
     },
     "dataList[id=9008801].levelList[level=1].name": {
-      "pl": "Zasianie strachu",
+      "pl": "Zasianie Strachu",
       "kr_sha256": "864b1079f644759261ceac128c1120a287fb3c2c3be776962c9469c04a3348ad",
       "en_sha256": "3fca92ce74bb32b0615cc5ecc30490abe4710420cd0b30dd736d7084c1c32e10"
     },
@@ -26,7 +26,7 @@
       "en_sha256": "507ed9cc980faa68bbf107e8e935e2579eca2366c863177663591a4f7a60dc29"
     },
     "dataList[id=9008802].levelList[level=1].name": {
-      "pl": "Wyrycie grozy",
+      "pl": "Wyrycie Grozy",
       "kr_sha256": "7fde5208ba9f3fe5d44993975379f3fcc30578643255c995e37ab8ae53ff0b26",
       "en_sha256": "07b22349949b90ab37c2cfbc3447646ae2e2b2f1f066c32f93dcae9032f20f05"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "22517ca0af643f677645412a732a0d22cab3bbbc003ae3cebf3372a86c6bd152"
     },
     "dataList[id=9008803].levelList[level=1].name": {
-      "pl": "Żniwa grozy",
+      "pl": "Żniwa Grozy",
       "kr_sha256": "402d7bd6fa78e31616e1c35c5bb848d0d61d16c22f2b4df786a549762bfa8926",
       "en_sha256": "883f170d58c63553c733e15b22485396b83eb1b4e98c6920166e042d61c5e2c1"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "652b8be7ec544623c3b253f9a8228279f2d0d7a549c322fe8680d2e28f4b0067"
     },
     "dataList[id=9008804].levelList[level=1].name": {
-      "pl": "Paraliż umysłu",
+      "pl": "Paraliż Umysłu",
       "kr_sha256": "fa56db4cbb4748dca13ae2ecd05dc42344fd0c058aad79b471e994d54192bb08",
       "en_sha256": "d13f663d6f4a911b8ab178973dc4494a10571b48dc0a629632a6139fc49729cd"
     },
@@ -546,7 +546,7 @@
       "en_sha256": "bbf95bd96887994457aa31839caaaefd0aef6d48386fc69dd5431c6f0d449e24"
     },
     "dataList[id=9009601].levelList[level=1].name": {
-      "pl": "Prosto w splot słoneczny",
+      "pl": "Prosto w Splot Słoneczny",
       "kr_sha256": "2ae4a27b4748b77f365e4b8715c4307126179c48382aafe412e38a2dc9cabcb7",
       "en_sha256": "e0da64f9a66e2673e3945ad9a5d1047ab1bf2ce357303f962909400a0e320450"
     },
@@ -581,7 +581,7 @@
       "en_sha256": "f64fe38e06ca2dfba3908e1145828efbe8ccbb2bddeb4d8c9b54dd6734e5b6d0"
     },
     "dataList[id=9009603].levelList[level=1].name": {
-      "pl": "Miażdżenie czaszki",
+      "pl": "Miażdżenie Czaszki",
       "kr_sha256": "0f6d000fabc0ece068a96afaf54f67831b47e0765b7d28ea1bf42030838b3169",
       "en_sha256": "8efedbd30460ccc826ca29fc65ac146da1cea9f58ab0ca50a6bd93582740515d"
     },
@@ -591,7 +591,7 @@
       "en_sha256": "654ee67dacfbd9d2f1bfb2dd5c97e794eaf6f8bbcc66c8b5724f84fdf8e9588d"
     },
     "dataList[id=9009604].levelList[level=1].name": {
-      "pl": "Gotowi do wyrycia",
+      "pl": "Gotowi do Wyrycia",
       "kr_sha256": "7a1045f3316997bb52d0dfba742783cff02b969ecf3e7cc3640ceaa8309bcaf3",
       "en_sha256": "fd532da5ad674be42a959c47c0165ed5497d1b3439f9a380e5f64c78052845c1"
     },
@@ -631,7 +631,7 @@
       "en_sha256": "7019e1baf1e0d0a147e6c6896bb1013c08c2c8302b83a8eef1585bed07d32c25"
     },
     "dataList[id=9009606].levelList[level=1].name": {
-      "pl": "Oddać z nawiązką",
+      "pl": "Oddać z Nawiązką",
       "kr_sha256": "7403d4a9fc1db23096cf3091775d3c8e9c32f22decc803933cc8bae01c1ddcb6",
       "en_sha256": "cb25a2398d7d56e0cc3329858a2ce3722244d21b7037eb94f437a9c1f666a6de"
     },
@@ -641,7 +641,7 @@
       "en_sha256": "bbf95bd96887994457aa31839caaaefd0aef6d48386fc69dd5431c6f0d449e24"
     },
     "dataList[id=9009701].levelList[level=1].name": {
-      "pl": "Prosto w splot słoneczny",
+      "pl": "Prosto w Splot Słoneczny",
       "kr_sha256": "2ae4a27b4748b77f365e4b8715c4307126179c48382aafe412e38a2dc9cabcb7",
       "en_sha256": "e0da64f9a66e2673e3945ad9a5d1047ab1bf2ce357303f962909400a0e320450"
     },
@@ -676,7 +676,7 @@
       "en_sha256": "6be2abe86ee10e1295865afba8349fef4568b15cbb0546d5a9b0a4dbfa180233"
     },
     "dataList[id=9009703].levelList[level=1].name": {
-      "pl": "Rozsadzenie czaszki",
+      "pl": "Rozsadzenie Czaszki",
       "kr_sha256": "776a8ebc2179f1fcffcf344b73031d81ab5e248d85e8c983ab389211f982907a",
       "en_sha256": "b7e9521ae8bb3dfefc96d295faa7429cad221629185a83726d2f9f52cb4e3420"
     },
@@ -686,7 +686,7 @@
       "en_sha256": "fa2ddc99d461810fa5aba0e218284751d2fc6fb088f0d2fcb3d8536271d45cf4"
     },
     "dataList[id=9009704].levelList[level=1].name": {
-      "pl": "Gotowi do wyrycia",
+      "pl": "Gotowi do Wyrycia",
       "kr_sha256": "7a1045f3316997bb52d0dfba742783cff02b969ecf3e7cc3640ceaa8309bcaf3",
       "en_sha256": "fd532da5ad674be42a959c47c0165ed5497d1b3439f9a380e5f64c78052845c1"
     },
@@ -726,7 +726,7 @@
       "en_sha256": "71cefbd62411c8deb6d72bfd4b5503893204c60cd18baf9ff117f7b9138c6117"
     },
     "dataList[id=9009706].levelList[level=1].name": {
-      "pl": "Oddać z nawiązką",
+      "pl": "Oddać z Nawiązką",
       "kr_sha256": "7403d4a9fc1db23096cf3091775d3c8e9c32f22decc803933cc8bae01c1ddcb6",
       "en_sha256": "cb25a2398d7d56e0cc3329858a2ce3722244d21b7037eb94f437a9c1f666a6de"
     }

@@ -6,7 +6,7 @@
       "en_sha256": "b14b53a7d3c9ca7567e7ad58d730134ab13f6ed3daef42306d732b6111c5a1b0"
     },
     "dataList[id=955002].name": {
-      "pl": "Nałożone powidoki",
+      "pl": "Nałożone Powidoki",
       "kr_sha256": "4b8f6a1c05ec6bd18c3613363f0369aab14d9418b7004fa3550401774134d9f0",
       "en_sha256": "8600f431bb39c872b0c9f6e264da90cfb121c68a800b316ee24003c6fec0389e"
     },
@@ -191,7 +191,7 @@
       "en_sha256": "b64399d128b1a483e31ed208df8bb9cb2a2f5335eb682e2e0be4f5795aa36813"
     },
     "dataList[id=955303].name": {
-      "pl": "Mechanizm obronny",
+      "pl": "Mechanizm Obronny",
       "kr_sha256": "10e672df4df49f6b171673f2f4c8adbec5e53c637f77d91dff76772d4c4bb5bf",
       "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08"
     },
@@ -201,7 +201,7 @@
       "en_sha256": "69cda2a13dd625ee4d2a9cd57795f29ec112b2575e342047ffba1cbc4b81d38c"
     },
     "dataList[id=955304].name": {
-      "pl": "Efekt potwierdzenia",
+      "pl": "Efekt Potwierdzenia",
       "kr_sha256": "e09382acf1e03eaf873d17af08d44db0a9b33a5f4846697d5c7e7239e3a373a3",
       "en_sha256": "0dc6e46745b9e1522c4a5e53869fac14e7b890db2986ca309d8ed8533459e114"
     },
@@ -211,7 +211,7 @@
       "en_sha256": "e4590acb8f351e9167fdef24890d3c66585ac2e94feac5dfbdfbcf98ef9670bd"
     },
     "dataList[id=955305].name": {
-      "pl": "Postawienie hipotezy",
+      "pl": "Postawienie Hipotezy",
       "kr_sha256": "d6140443d295aa2a13c64b0c86832f1bfe63aa739763f0e01a62a27005cc5e79",
       "en_sha256": "d0beebb8c52578d632fa87ed4eb764ea5add9bb8c9460bd576177e138e5990e3"
     },
@@ -226,22 +226,22 @@
       "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da"
     },
     "dataList[id=955307].desc": {
-      "pl": "Przy osłabieniu przez wybór pasywka ‘Mechanizm obronny’ działa w zmienionej postaci:\n\nNa początku tury zyskuje Tarczę równą 15% utraconego HP (nie więcej niż 5% maks. HP)\n- Przy efekcie [Combustion] wartość Tarczy mocno spada: o (licznik efektu [Combustion] x 2)%\n- Tarcza otrzymuje dodatkowe 150% obrażeń od efektu [Burst]\n\nJeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [DefenseDown] 2, proporcjonalnie do liczby zniszczeń (maks. 10)",
+      "pl": "Przy osłabieniu przez wybór pasywka ‘Mechanizm Obronny’ działa w zmienionej postaci:\n\nNa początku tury zyskuje Tarczę równą 15% utraconego HP (nie więcej niż 5% maks. HP)\n- Przy efekcie [Combustion] wartość Tarczy mocno spada: o (licznik efektu [Combustion] x 2)%\n- Tarcza otrzymuje dodatkowe 150% obrażeń od efektu [Burst]\n\nJeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [DefenseDown] 2, proporcjonalnie do liczby zniszczeń (maks. 10)",
       "kr_sha256": "4417e4f0434e4cb820df0ee0cccc07bc723b3e3d7f37d69fbe9d03a00f9e35d4",
       "en_sha256": "1b3846945b55be1aff8b0c8bf8214671142f7b6ef56cdec958e28aee41c5b6c6"
     },
     "dataList[id=955307].name": {
-      "pl": "Nieudolny mechanizm obronny",
+      "pl": "Nieudolny Mechanizm Obronny",
       "kr_sha256": "d20cde2ef034511108aeb17c5a41d9439a49c3513f64e358dc8b18988c3fa2cc",
       "en_sha256": "2b79e18b5cacd480a4d4d629b585587a03a279d023546dfafed90a25a338faa6"
     },
     "dataList[id=955308].desc": {
-      "pl": "Przy osłabieniu przez wybór pasywka ‘Efekt potwierdzenia’ działa inaczej:\n\nNa początku tury <color=#ff9000><mark=#ff000040><b><u>zyskuje: [Vulnerable] 3</u></b></mark></color>, a własna Poczytalność -15\nNa koniec tury odbiera po 5 pkt Poczytalności celom o Poczytalności wyższej niż własna (maks. 3; od najwyższej; bez kumulacji na tym samym celu)\n(nie działa, gdy Hohenheim jest w panice)",
+      "pl": "Przy osłabieniu przez wybór pasywka ‘Efekt Potwierdzenia’ działa inaczej:\n\nNa początku tury <color=#ff9000><mark=#ff000040><b><u>zyskuje: [Vulnerable] 3</u></b></mark></color>, a własna Poczytalność -15\nNa koniec tury odbiera po 5 pkt Poczytalności celom o Poczytalności wyższej niż własna (maks. 3; od najwyższej; bez kumulacji na tym samym celu)\n(nie działa, gdy Hohenheim jest w panice)",
       "kr_sha256": "e3c94b534e34c66464923fb02aeea85cd36a426ac3464c6c7ce80a652054b1c7",
       "en_sha256": "fcfec5f46c105312c3e1a51f6683af27173f3639d7eb6dc3c1751fc668be9dbc"
     },
     "dataList[id=955308].name": {
-      "pl": "Zwątpienie w siebie",
+      "pl": "Zwątpienie w Siebie",
       "kr_sha256": "219e5318b2ca07443f21dd8a79d4fa5753b6da0fe4c909b7879cd84d08f14b3b",
       "en_sha256": "4e8454d28ad9000f135350641ce93bc5fc96c2b8bfd9cdddf1c08093373049d1"
     },
@@ -261,7 +261,7 @@
       "en_sha256": "b64399d128b1a483e31ed208df8bb9cb2a2f5335eb682e2e0be4f5795aa36813"
     },
     "dataList[id=955310].name": {
-      "pl": "Mechanizm obronny",
+      "pl": "Mechanizm Obronny",
       "kr_sha256": "10e672df4df49f6b171673f2f4c8adbec5e53c637f77d91dff76772d4c4bb5bf",
       "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08"
     },
@@ -291,7 +291,7 @@
       "en_sha256": "c72bc4d0968ef0e85b8347df2f641810ce1ca1a3b177676c14f3554ee7041226"
     },
     "dataList[id=955401].name": {
-      "pl": "Całe moje ciało należy już do Tibii",
+      "pl": "Całe Moje Ciało Należy Już do Tibii",
       "kr_sha256": "f906850f61410194e3c7666bd94b55131e6731ab20c101e63cf68c17159b93fa",
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f"
     },
@@ -321,7 +321,7 @@
       "en_sha256": "fd15a2eee1230be78b09277737f03d09f0970768c35fbca458698e9ea11df8de"
     },
     "dataList[id=955603].name": {
-      "pl": "Koniec zabawy",
+      "pl": "Koniec Zabawy",
       "kr_sha256": "e306d130bcd815e3136ec140860fda67cc31126a5b0ed1345e7dc5219d034133",
       "en_sha256": "c93d42074a5b06f09263f36f171c5c919af1b9e713cf1476c65a61ae96acd09b"
     },
@@ -331,7 +331,7 @@
       "en_sha256": "02228d8575bb478adf67e7846d2a45d70ae66bbdf133e51657526713d1f3ce4d"
     },
     "dataList[id=955604].name": {
-      "pl": "Ukochana przytulanka",
+      "pl": "Ukochana Przytulanka",
       "kr_sha256": "bfff809f712add0261ac3f8133ba8717c9f4d57878967e91c4efe7c665a2d084",
       "en_sha256": "77ab7ae21fa13d42225e440fe3f8d7e8733f5ce9514ef5c639021686d35ad500"
     },
@@ -346,12 +346,12 @@
       "en_sha256": "a354c7d8b6f96c7655c5dce7f5995809113bf64803a4eca8819ef0b68511366a"
     },
     "dataList[id=956301].desc": {
-      "pl": "Na początku etapu zyskuje Tarczę równą 1,3% maks. HP\nHP nie spada poniżej 90%\n\nJeśli Tarcza pęknie przed końcem trzeciej tury,\ntura natychmiast się kończy, a w następnej uruchamia się <color=#ff6000><mark=#ff000040><b><u>specjalny wzorzec</u></b></mark></color>\n\nPo ataku umiejętności ‘Pierwsze poruszenia’ walka na etapie się kończy",
+      "pl": "Na początku etapu zyskuje Tarczę równą 1,3% maks. HP\nHP nie spada poniżej 90%\n\nJeśli Tarcza pęknie przed końcem trzeciej tury,\ntura natychmiast się kończy, a w następnej uruchamia się <color=#ff6000><mark=#ff000040><b><u>specjalny wzorzec</u></b></mark></color>\n\nPo ataku umiejętności ‘Pierwsze Poruszenia’ walka na etapie się kończy",
       "kr_sha256": "c33d90aac070c3dab81cad7e9969c895c38b89826ce7a71a65a41add39db8f05",
       "en_sha256": "21a4b93ce1935cb3557cce30205c5c5c365a32afecc5eddbf79ff59a670dab97"
     },
     "dataList[id=956301].name": {
-      "pl": "Pierwsze poruszenia nienarodzonego",
+      "pl": "Pierwsze Poruszenia Nienarodzonego",
       "kr_sha256": "128b28d51dac10b5d5e47ef9387c9c15b27f61c700fa58b4d3852090e5ccc355",
       "en_sha256": "a8fde7ab678eb89a3d84c734f171963bc8039108b9f5276a62ce63daff8a0b7f"
     },
@@ -361,7 +361,7 @@
       "en_sha256": "5aedb6645021901e8c1fae0bc0fa4d95b688485b800856bcd3018f082e391673"
     },
     "dataList[id=956401].name": {
-      "pl": "Przepoczwarzenie - Poprzednie życie",
+      "pl": "Przepoczwarzenie - Poprzednie Życie",
       "kr_sha256": "57d6d7b083952f6220d6a4370d2133f9f9c8efcc1b288aa5972c79e06e38f2a3",
       "en_sha256": "76da34961470a9b7b10f05641733717e0d50b78c6375fd3ded275f6d82cfc951"
     },
@@ -371,7 +371,7 @@
       "en_sha256": "c6126c06ef1754193f084b2b28127514f00f50c1102d63b5738f7c1a42a0392b"
     },
     "dataList[id=956402].name": {
-      "pl": "Lata kucia",
+      "pl": "Lata Kucia",
       "kr_sha256": "3363a8c6078e4796479c94c9faf6201597f672d25ad8380d1db58d98b564ca93",
       "en_sha256": "52a2528c22d224baebda9ce515eccf521b150eb17e05deaa01bede8e7fcdb5db"
     },
@@ -381,7 +381,7 @@
       "en_sha256": "5aedb6645021901e8c1fae0bc0fa4d95b688485b800856bcd3018f082e391673"
     },
     "dataList[id=956501].name": {
-      "pl": "Przepoczwarzenie - Obecne życie",
+      "pl": "Przepoczwarzenie - Obecne Życie",
       "kr_sha256": "ff854a5021d2a094f1d7e0da5cb22b296b896ab3ec3c9eb18c495d3450e16f0b",
       "en_sha256": "14d1d9c55a5e52892bca5e108ec8f60d0e0a211c31abf4f816c17798fbc7b3f1"
     },
@@ -391,7 +391,7 @@
       "en_sha256": "a11204436c2d141829445a69f85d9bab413deecca3129308b8417dc604f2531f"
     },
     "dataList[id=956502].name": {
-      "pl": "Mgnienie obrotu",
+      "pl": "Mgnienie Obrotu",
       "kr_sha256": "e6d3cd2f31248792074e610a990d6839764ea26b25e21a8fc2cc66e0b04a8430",
       "en_sha256": "0561be397d7f3e42100719c720e8a8c6c6a7a18598257b10297bd35d465f0b12"
     },
@@ -401,7 +401,7 @@
       "en_sha256": "5aedb6645021901e8c1fae0bc0fa4d95b688485b800856bcd3018f082e391673"
     },
     "dataList[id=956601].name": {
-      "pl": "Przepoczwarzenie - Przyszłe życie",
+      "pl": "Przepoczwarzenie - Przyszłe Życie",
       "kr_sha256": "282c9fed6d0262378465cff5aabc64b09e3f3ec0ac66aaf9009eeb3516466166",
       "en_sha256": "041414f24808767936bb2964e8d42403b902873b3cf5010223a541a49818a455"
     },
@@ -411,12 +411,12 @@
       "en_sha256": "f4b5a6407987ee6aab1d64d0dd5a336ecaa2280467b7f387d380e5f1068b48dc"
     },
     "dataList[id=956602].name": {
-      "pl": "Rdza niezliczonych kalp",
+      "pl": "Rdza Niezliczonych Kalp",
       "kr_sha256": "e86b86186d5ac4897e08ee0f9afd9ff80db8b99efd1fa0bbbce2f54269c5d1b2",
       "en_sha256": "b53991d673241b0a7de692aaef8ae8e1c3cf6b5edb0068b244bf412fe81904e2"
     },
     "dataList[id=9567010].desc": {
-      "pl": "Jeśli jednostka ma efekt [StackPastActivate]:\n- Po każdym ciosie od Grzesznika nakłada na niego: [Combustion] 1 (licznik +1)\n- Umiejętność ‘Ogień kalpy’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia Poczytalności równe ([StackPastActivate]/2) (w dół)’\n- Na początku tury nakłada na wszystkich Grzeszników z sumą mocy i licznika efektu [Combustion] co najmniej 10: [TakeHpHealReduce] 5, [CrimsonTakeDamageUp] 3",
+      "pl": "Jeśli jednostka ma efekt [StackPastActivate]:\n- Po każdym ciosie od Grzesznika nakłada na niego: [Combustion] 1 (licznik +1)\n- Umiejętność ‘Ogień Kalpy’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia Poczytalności równe ([StackPastActivate]/2) (w dół)’\n- Na początku tury nakłada na wszystkich Grzeszników z sumą mocy i licznika efektu [Combustion] co najmniej 10: [TakeHpHealReduce] 5, [CrimsonTakeDamageUp] 3",
       "kr_sha256": "08c26114037a5cd08163bb3228d5cb19998913225e1b1cf5e21350ed56716127",
       "en_sha256": "0f5c25828abbc4da9d54977baa5165c8c8b3a1b2567dc406b5b2f9b5fa324188"
     },
@@ -426,7 +426,7 @@
       "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04"
     },
     "dataList[id=9567011].desc": {
-      "pl": "Jeśli jednostka ma efekt [StackPastActivate]:\n<mark=#000000AA>- <color=#ff9000><s></color>Po każdym ciosie od Grzesznika nakłada na niego: [Combustion] 1 (licznik +1)<color=#ff0000></s></color></mark>\n- Umiejętność ‘Ogień kalpy’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia Poczytalności równe ([StackPastActivate]/2) (w dół)’\n- Na początku tury nakłada na wszystkich Grzeszników z sumą mocy i licznika efektu [Combustion] co najmniej 10: [TakeHpHealReduce] 5, [CrimsonTakeDamageUp] 3",
+      "pl": "Jeśli jednostka ma efekt [StackPastActivate]:\n<mark=#000000AA>- <color=#ff9000><s></color>Po każdym ciosie od Grzesznika nakłada na niego: [Combustion] 1 (licznik +1)<color=#ff0000></s></color></mark>\n- Umiejętność ‘Ogień Kalpy’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia Poczytalności równe ([StackPastActivate]/2) (w dół)’\n- Na początku tury nakłada na wszystkich Grzeszników z sumą mocy i licznika efektu [Combustion] co najmniej 10: [TakeHpHealReduce] 5, [CrimsonTakeDamageUp] 3",
       "kr_sha256": "6f371a84be70e1613d3e3360aa47474c8a4673fdbd7b1de23ad97c6bdf954802",
       "en_sha256": "6cc0782d70668c1539ae5bdb4893bee7e4f8d6614a9cfd9702966d4496026034"
     },
@@ -436,7 +436,7 @@
       "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04"
     },
     "dataList[id=9567012].desc": {
-      "pl": "Jeśli jednostka ma efekt [StackPastActivate]:\n- Po każdym ciosie od Grzesznika nakłada na niego: [Combustion] 1 (licznik +1)\n<mark=#000000AA>- <color=#ff9000><s></color>Umiejętność ‘Ogień kalpy’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia Poczytalności równe ([StackPastActivate]/2) (w dół)’<color=#ff0000></s></color></mark>\n- Na początku tury nakłada na wszystkich Grzeszników z sumą mocy i licznika efektu [Combustion] co najmniej 10: [TakeHpHealReduce] 5, [CrimsonTakeDamageUp] 3",
+      "pl": "Jeśli jednostka ma efekt [StackPastActivate]:\n- Po każdym ciosie od Grzesznika nakłada na niego: [Combustion] 1 (licznik +1)\n<mark=#000000AA>- <color=#ff9000><s></color>Umiejętność ‘Ogień Kalpy’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia Poczytalności równe ([StackPastActivate]/2) (w dół)’<color=#ff0000></s></color></mark>\n- Na początku tury nakłada na wszystkich Grzeszników z sumą mocy i licznika efektu [Combustion] co najmniej 10: [TakeHpHealReduce] 5, [CrimsonTakeDamageUp] 3",
       "kr_sha256": "574d0ae5b184267bea2125d89068a05d315557a45434d9137489389f68f6a93a",
       "en_sha256": "b8482c8fb45610cb4c549bbbad441e94921606be5723960d207f46b1fd52f440"
     },
@@ -446,7 +446,7 @@
       "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04"
     },
     "dataList[id=9567013].desc": {
-      "pl": "Jeśli jednostka ma efekt [StackPastActivate]:\n- Po każdym ciosie od Grzesznika nakłada na niego: [Combustion] 1 (licznik +1)\n- Umiejętność ‘Ogień kalpy’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia Poczytalności równe ([StackPastActivate]/2) (w dół)’\n<mark=#000000AA>- <color=#ff9000><s></color>Na początku tury nakłada na wszystkich Grzeszników z sumą mocy i licznika efektu [Combustion] co najmniej 10: [TakeHpHealReduce] 5, [CrimsonTakeDamageUp] 3<color=#ff0000></s></color></mark>",
+      "pl": "Jeśli jednostka ma efekt [StackPastActivate]:\n- Po każdym ciosie od Grzesznika nakłada na niego: [Combustion] 1 (licznik +1)\n- Umiejętność ‘Ogień Kalpy’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia Poczytalności równe ([StackPastActivate]/2) (w dół)’\n<mark=#000000AA>- <color=#ff9000><s></color>Na początku tury nakłada na wszystkich Grzeszników z sumą mocy i licznika efektu [Combustion] co najmniej 10: [TakeHpHealReduce] 5, [CrimsonTakeDamageUp] 3<color=#ff0000></s></color></mark>",
       "kr_sha256": "cf50ffcad836e3e2c118432fd3c89824de7d7c64f14a459e9c1dd2e3a0140324",
       "en_sha256": "dd48edf7c101f63f30884cd0473fa020bfe8dced19f7b19fe250159637b4f450"
     },
@@ -456,7 +456,7 @@
       "en_sha256": "9ade8c86d8b7cbf75091e96c3f7733bb6e2c60a9329cbb8f0f69b6ded1a58f04"
     },
     "dataList[id=9567020].desc": {
-      "pl": "Jeśli jednostka ma efekt [StackPresentActivate]:\n- Trafienie krytyczne nie zmniejsza licznika efektu [Breath]; na początku tury zyskuje: [Breath] (2 + liczba Grzeszników) i zwiększa licznik efektu [Breath]\n- Umiejętność ‘Pogromienie zła’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia przełamania równe ([StackPresentActivate]/2) (w dół)’\n- Przy trafieniu obrażenia krytyczne +(suma mocy i licznika efektu [Breath] na sobie x 2)% (maks. 120%; po przegranym starciu wartość spada do 1/3)",
+      "pl": "Jeśli jednostka ma efekt [StackPresentActivate]:\n- Trafienie krytyczne nie zmniejsza licznika efektu [Breath]; na początku tury zyskuje: [Breath] (2 + liczba Grzeszników) i zwiększa licznik efektu [Breath]\n- Umiejętność ‘Pogromienie Zła’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia przełamania równe ([StackPresentActivate]/2) (w dół)’\n- Przy trafieniu obrażenia krytyczne +(suma mocy i licznika efektu [Breath] na sobie x 2)% (maks. 120%; po przegranym starciu wartość spada do 1/3)",
       "kr_sha256": "ba419061db4a4b8e48ff2851831c54787f6e8121d2a8b252b2f7d3fade512670",
       "en_sha256": "f66828b9cd19b39ae55a44ddf881ed170390d33712d4b589b950ea4787d37c53"
     },
@@ -466,7 +466,7 @@
       "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e"
     },
     "dataList[id=9567021].desc": {
-      "pl": "Jeśli jednostka ma efekt [StackPresentActivate]:\n<mark=#000000AA>- <color=#e5e5e5><s></color>Trafienie krytyczne nie zmniejsza licznika efektu [Breath]; na początku tury zyskuje: [Breath] (2 + liczba Grzeszników) i zwiększa licznik efektu [Breath]<color=#ff0000></s></color></mark>\n- Umiejętność ‘Pogromienie zła’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia przełamania równe ([StackPresentActivate]/2) (w dół)’\n- Przy trafieniu obrażenia krytyczne +(suma mocy i licznika efektu [Breath] na sobie x 2)% (maks. 120%; po przegranym starciu wartość spada do 1/3)",
+      "pl": "Jeśli jednostka ma efekt [StackPresentActivate]:\n<mark=#000000AA>- <color=#e5e5e5><s></color>Trafienie krytyczne nie zmniejsza licznika efektu [Breath]; na początku tury zyskuje: [Breath] (2 + liczba Grzeszników) i zwiększa licznik efektu [Breath]<color=#ff0000></s></color></mark>\n- Umiejętność ‘Pogromienie Zła’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia przełamania równe ([StackPresentActivate]/2) (w dół)’\n- Przy trafieniu obrażenia krytyczne +(suma mocy i licznika efektu [Breath] na sobie x 2)% (maks. 120%; po przegranym starciu wartość spada do 1/3)",
       "kr_sha256": "ac4eda99064da5c654d5b4daedea3b3c39a1c42619950e085d27b17015e6b2b3",
       "en_sha256": "673d077a67fd313a67e8475cda9dcb6a0463f6c9ffefe69b75a8d03c4929ca24"
     },
@@ -476,7 +476,7 @@
       "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e"
     },
     "dataList[id=9567022].desc": {
-      "pl": "Jeśli jednostka ma efekt [StackPresentActivate]:\n- Trafienie krytyczne nie zmniejsza licznika efektu [Breath]; na początku tury zyskuje: [Breath] (2 + liczba Grzeszników) i zwiększa licznik efektu [Breath]\n<mark=#000000AA>- <color=#e5e5e5><s></color>Umiejętność ‘Pogromienie zła’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia przełamania równe ([StackPresentActivate]/2) (w dół)’<color=#ff0000></s></color></mark>\n- Przy trafieniu obrażenia krytyczne +(suma mocy i licznika efektu [Breath] na sobie x 2)% (maks. 120%; po przegranym starciu wartość spada do 1/3)",
+      "pl": "Jeśli jednostka ma efekt [StackPresentActivate]:\n- Trafienie krytyczne nie zmniejsza licznika efektu [Breath]; na początku tury zyskuje: [Breath] (2 + liczba Grzeszników) i zwiększa licznik efektu [Breath]\n<mark=#000000AA>- <color=#e5e5e5><s></color>Umiejętność ‘Pogromienie Zła’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia przełamania równe ([StackPresentActivate]/2) (w dół)’<color=#ff0000></s></color></mark>\n- Przy trafieniu obrażenia krytyczne +(suma mocy i licznika efektu [Breath] na sobie x 2)% (maks. 120%; po przegranym starciu wartość spada do 1/3)",
       "kr_sha256": "8eff6bb149029357c85839c62935ecdb80c88b471c34c69e1c7d7627daef1f03",
       "en_sha256": "e75ffb8bc7da82f0998f4ebf35a81716096a22386528f9f3c769afc2f8164a51"
     },
@@ -486,7 +486,7 @@
       "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e"
     },
     "dataList[id=9567023].desc": {
-      "pl": "Jeśli jednostka ma efekt [StackPresentActivate]:\n- Trafienie krytyczne nie zmniejsza licznika efektu [Breath]; na początku tury zyskuje: [Breath] (2 + liczba Grzeszników) i zwiększa licznik efektu [Breath]\n- Umiejętność ‘Pogromienie zła’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia przełamania równe ([StackPresentActivate]/2) (w dół)’\n<mark=#000000AA>- <color=#e5e5e5><s></color>Przy trafieniu obrażenia krytyczne +(suma mocy i licznika efektu [Breath] na sobie x 2)% (maks. 120%; po przegranym starciu wartość spada do 1/3)<color=#ff0000></s></color></mark>",
+      "pl": "Jeśli jednostka ma efekt [StackPresentActivate]:\n- Trafienie krytyczne nie zmniejsza licznika efektu [Breath]; na początku tury zyskuje: [Breath] (2 + liczba Grzeszników) i zwiększa licznik efektu [Breath]\n- Umiejętność ‘Pogromienie Zła’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: obrażenia przełamania równe ([StackPresentActivate]/2) (w dół)’\n<mark=#000000AA>- <color=#e5e5e5><s></color>Przy trafieniu obrażenia krytyczne +(suma mocy i licznika efektu [Breath] na sobie x 2)% (maks. 120%; po przegranym starciu wartość spada do 1/3)<color=#ff0000></s></color></mark>",
       "kr_sha256": "71dd9bc3e07ed38919ee97ed1b345130864650c9523d0d76c27984eaa3947d3b",
       "en_sha256": "e2a8dd61b09357ee38e439cdf5f313f4c27ef92504c0306b2a07d2df7e16c397"
     },
@@ -496,7 +496,7 @@
       "en_sha256": "6c050f05884257fd5806b1ffbe382a16037e1ade6e635b309fee8a245d61713e"
     },
     "dataList[id=9567030].desc": {
-      "pl": "Jeśli jednostka ma efekt [StackFutureActivate]:\n- Na początku tury licznik efektu [Laceration] wszystkich Grzeszników rośnie o (3 + numer tury/2) (w górę)\n- Umiejętność ‘Krwawy kwiat’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: odzyskuje HP równe ([StackFutureActivate] x 3)’\n- Gdy na sobie lub na Grzeszniku działa [Laceration], odzyskuje HP równe obrażeniom tego efektu [Laceration] (w dół)",
+      "pl": "Jeśli jednostka ma efekt [StackFutureActivate]:\n- Na początku tury licznik efektu [Laceration] wszystkich Grzeszników rośnie o (3 + numer tury/2) (w górę)\n- Umiejętność ‘Krwawy Kwiat’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: odzyskuje HP równe ([StackFutureActivate] x 3)’\n- Gdy na sobie lub na Grzeszniku działa [Laceration], odzyskuje HP równe obrażeniom tego efektu [Laceration] (w dół)",
       "kr_sha256": "d9d17c4fb890f4ee460dd9376f459357e019a6bb440252167762f5a8848c8a91",
       "en_sha256": "2178b5cd6d1d4bf368332935ea81980266f9149ada3d2749911aa371873fcaa5"
     },
@@ -506,7 +506,7 @@
       "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb"
     },
     "dataList[id=9567031].desc": {
-      "pl": "Jeśli jednostka ma efekt [StackFutureActivate]:\n<mark=#000000AA>- <color=#d93737><s></color>Na początku tury licznik efektu [Laceration] wszystkich Grzeszników rośnie o (3 + numer tury/2) (w górę)<color=#ff0000></s></color></mark>\n- Umiejętność ‘Krwawy kwiat’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: odzyskuje HP równe ([StackFutureActivate] x 3)’\n- Gdy na sobie lub na Grzeszniku działa [Laceration], odzyskuje HP równe obrażeniom tego efektu [Laceration] (w dół)",
+      "pl": "Jeśli jednostka ma efekt [StackFutureActivate]:\n<mark=#000000AA>- <color=#d93737><s></color>Na początku tury licznik efektu [Laceration] wszystkich Grzeszników rośnie o (3 + numer tury/2) (w górę)<color=#ff0000></s></color></mark>\n- Umiejętność ‘Krwawy Kwiat’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: odzyskuje HP równe ([StackFutureActivate] x 3)’\n- Gdy na sobie lub na Grzeszniku działa [Laceration], odzyskuje HP równe obrażeniom tego efektu [Laceration] (w dół)",
       "kr_sha256": "318de7bff1cf499ac8b0958adcb0e0bc0e09afdafc173751aed5d36855de300f",
       "en_sha256": "fc585d80bff05f3caaefdb6b0400bcbca1dc4e6796f4ff993c60a2e59ef7b01e"
     },
@@ -516,7 +516,7 @@
       "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb"
     },
     "dataList[id=9567032].desc": {
-      "pl": "Jeśli jednostka ma efekt [StackFutureActivate]:\n- Na początku tury licznik efektu [Laceration] wszystkich Grzeszników rośnie o (3 + numer tury/2) (w górę)\n<mark=#000000AA>- <color=#d93737><s></color>Umiejętność ‘Krwawy kwiat’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: odzyskuje HP równe ([StackFutureActivate] x 3)’<color=#ff0000></s></color></mark>\n- Gdy na sobie lub na Grzeszniku działa [Laceration], odzyskuje HP równe obrażeniom tego efektu [Laceration] (w dół)",
+      "pl": "Jeśli jednostka ma efekt [StackFutureActivate]:\n- Na początku tury licznik efektu [Laceration] wszystkich Grzeszników rośnie o (3 + numer tury/2) (w górę)\n<mark=#000000AA>- <color=#d93737><s></color>Umiejętność ‘Krwawy Kwiat’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: odzyskuje HP równe ([StackFutureActivate] x 3)’<color=#ff0000></s></color></mark>\n- Gdy na sobie lub na Grzeszniku działa [Laceration], odzyskuje HP równe obrażeniom tego efektu [Laceration] (w dół)",
       "kr_sha256": "d000e4679cbc03501b5d9ed0079d6d97e8b3c898a73f623274a5e04b4d1715e8",
       "en_sha256": "080d27c0945ff2b141b733242c4e6a873e64e93607a71fc5b3c1eb8f050cb0d5"
     },
@@ -526,7 +526,7 @@
       "en_sha256": "fa71a7c42fc03a65a8ff0eebcca255d9c2e5796130fb6f8b6f80eec04f8dc5bb"
     },
     "dataList[id=9567033].desc": {
-      "pl": "Jeśli jednostka ma efekt [StackFutureActivate]:\n- Na początku tury licznik efektu [Laceration] wszystkich Grzeszników rośnie o (3 + numer tury/2) (w górę)\n- Umiejętność ‘Krwawy kwiat’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: odzyskuje HP równe ([StackFutureActivate] x 3)’\n<mark=#000000AA>- <color=#d93737><s></color>Gdy na sobie lub na Grzeszniku działa [Laceration], odzyskuje HP równe obrażeniom tego efektu [Laceration] (w dół)<color=#ff0000></s></color></mark>",
+      "pl": "Jeśli jednostka ma efekt [StackFutureActivate]:\n- Na początku tury licznik efektu [Laceration] wszystkich Grzeszników rośnie o (3 + numer tury/2) (w górę)\n- Umiejętność ‘Krwawy Kwiat’: moc końcowa +2, a ostatnia moneta zyskuje efekt ‘Przy trafieniu: odzyskuje HP równe ([StackFutureActivate] x 3)’\n<mark=#000000AA>- <color=#d93737><s></color>Gdy na sobie lub na Grzeszniku działa [Laceration], odzyskuje HP równe obrażeniom tego efektu [Laceration] (w dół)<color=#ff0000></s></color></mark>",
       "kr_sha256": "cdff6c3b4ac6c439a74e17b2f95c33e92a598237961ea37d0af3db7a7f0fa3b9",
       "en_sha256": "c51f6d84b189b0be466369a4887c0e700c1b268523471e71fe1d05371efacc10"
     },
@@ -541,7 +541,7 @@
       "en_sha256": "a524bcbbd26aebaba6daebf09e1690291789bbc3cf13f849115dd216955a7946"
     },
     "dataList[id=956704].name": {
-      "pl": "Przyczynowość trzech czasów",
+      "pl": "Przyczynowość Trzech Czasów",
       "kr_sha256": "3768167e3ff2b8e31804320359721d1762d22ae48eb20fcc1e750fc475b1be46",
       "en_sha256": "6170bd6426e4b3dd1befc5e68adeec22fdd8287165b4982d20864d65d7f55d8e"
     },
@@ -551,17 +551,17 @@
       "en_sha256": "4b88f89b06e90be7647c56fbbf9c6ba49524b42156725d40b0e300ce04c65188"
     },
     "dataList[id=956705].name": {
-      "pl": "Czas splątanych żywotów",
+      "pl": "Czas Splątanych Żywotów",
       "kr_sha256": "05898259217c216cf86420d8b6919c36d7b63de044ab23cc5910523630745e2c",
       "en_sha256": "a79a4ee57147999ccfeb9023aeb7c3fa7c9aa2a1c88e88e6720def752737d8f0"
     },
     "dataList[id=956801].desc": {
-      "pl": "Na początku etapu zyskuje: [YesdragonSelfRefraction] 3\nNa koniec tury zyskuje na następną turę: [YesdragonSelfRefraction] 1\nKażda aktywacja pasywki ‘Grzmiący gniew’ zwiększa zyskiwaną tak wartość efektu [YesdragonSelfRefraction] o 1",
+      "pl": "Na początku etapu zyskuje: [YesdragonSelfRefraction] 3\nNa koniec tury zyskuje na następną turę: [YesdragonSelfRefraction] 1\nKażda aktywacja pasywki ‘Grzmiący Gniew’ zwiększa zyskiwaną tak wartość efektu [YesdragonSelfRefraction] o 1",
       "kr_sha256": "09a5a11d07f2be82cbceb0d49fb00f0ba3d5700564310c1ba27c7e6d6cfc36f1",
       "en_sha256": "125203069243b2990da6eb2320e11041076dbbb1d3438a0e3ed89096c0970bf7"
     },
     "dataList[id=956801].name": {
-      "pl": "Życie zawieszone na klinie",
+      "pl": "Życie Zawieszone na Klinie",
       "kr_sha256": "198d90f093df10f76f11989773cd6585ed846fe92516019b1b2036d18c1a63d1",
       "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847"
     },
@@ -571,7 +571,7 @@
       "en_sha256": "5b22a74864d7403795375ce63bc9ea9c652eee2e244f3c1761acf544117ca81a"
     },
     "dataList[id=956802].name": {
-      "pl": "Grzmiący gniew",
+      "pl": "Grzmiący Gniew",
       "kr_sha256": "f5039c89cec21930d600e1c966e1a0b408a79bb45ed4120e04e6e644038d09db",
       "en_sha256": "4ac28d9fd1ce5287af695b991382337a6b72316cef39f4c6476240d3cafd5aa9"
     },
@@ -581,7 +581,7 @@
       "en_sha256": "e917a4ad5bece66153ed5af0cb371d544c8adecc19376046088dd1ed27f78125"
     },
     "dataList[id=956804].name": {
-      "pl": "Smocza łuska",
+      "pl": "Smocza Łuska",
       "kr_sha256": "e909e0eac9d2196a18bcc827dcbb32a887d752f65cd555995fee2a6a000548ba",
       "en_sha256": "e87cb140325578cb268d1ecc21062eef448ea4542283c22c71c87a19b874494b"
     },
@@ -591,7 +591,7 @@
       "en_sha256": "46ca2a8b7d6409a3bf1af162f3b300500e0143dbbb8b3346c3173e56f2515632"
     },
     "dataList[id=956805].name": {
-      "pl": "Nieosiągalne niebiosa",
+      "pl": "Nieosiągalne Niebiosa",
       "kr_sha256": "ced7964b2a070b6145737b829158564e8080113c88844f0e7560596eee7d17ad",
       "en_sha256": "ba1e86f8eb439bb42166dfc94338ed3b0e0a76b5db301a75dfc28e50b0b30a03"
     },
@@ -601,7 +601,7 @@
       "en_sha256": "5460cfb9a4bb8501843e923e817f8cad1d94ecc9fc7fa3e02d801a71879fbb02"
     },
     "dataList[id=956901].name": {
-      "pl": "Splugawione ciało",
+      "pl": "Splugawione Ciało",
       "kr_sha256": "b68834a0b4f169d97c8d52810fd9a49131da76112a1368c53a476cf5045f2267",
       "en_sha256": "7a9e37efdaa5eee43189986bd8223daf79ce1f4a51749c915ff8ffacdd4090b8"
     },
@@ -611,17 +611,17 @@
       "en_sha256": "1f585bf923362304a337c63173abc9804391196bc529f38feb7ad3881077615f"
     },
     "dataList[id=956902].name": {
-      "pl": "Życie zawieszone na klinie",
+      "pl": "Życie Zawieszone na Klinie",
       "kr_sha256": "198d90f093df10f76f11989773cd6585ed846fe92516019b1b2036d18c1a63d1",
       "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847"
     },
     "dataList[id=956903].desc": {
-      "pl": "Po zniszczeniu części Odwrócona Łuska pasywka ‘Grzmiący gniew’ nie działa, a wszystkie części zyskują: [DefenseDown] 6\nDopóki część Odwrócona Łuska jest zniszczona, na początku tury wszystkie części zyskują: [AttackUp] 3, [DefenseDown] 6",
+      "pl": "Po zniszczeniu części Odwrócona Łuska pasywka ‘Grzmiący Gniew’ nie działa, a wszystkie części zyskują: [DefenseDown] 6\nDopóki część Odwrócona Łuska jest zniszczona, na początku tury wszystkie części zyskują: [AttackUp] 3, [DefenseDown] 6",
       "kr_sha256": "f4d33e32fa311fafe6ad5de71b545d4e880f16a0584d5f01ecc03a3c59e27b3b",
       "en_sha256": "a8c10df6605b2a80c64b5a9bc0793ac4bf072cec054468082203a6b545bb813a"
     },
     "dataList[id=956903].name": {
-      "pl": "Pęknięta łuska",
+      "pl": "Pęknięta Łuska",
       "kr_sha256": "48aebf1a0edaac619cbcccc3ebdf5d2958b99a61d1f28bacf6f42ea60b7e0dcf",
       "en_sha256": "9b6b003c9d0d2084c7a9860c4003be1f7ad4748d36bf5688bcc7f0584e9e04f1"
     },
@@ -631,17 +631,17 @@
       "en_sha256": "5807ad7ec9790287de9996e92a483b40e150ec0bae87732a3858ebaa3ec983a1"
     },
     "dataList[id=956904].name": {
-      "pl": "Strzaskana głowa",
+      "pl": "Strzaskana Głowa",
       "kr_sha256": "fde16c1961f99980cd3a53e45062d39e8b433d4d446310fd0a82826af7462d32",
       "en_sha256": "41f0ff775425386a6e4f5950432c32d559dd021c94a050e78a44ef0959aa79dd"
     },
     "dataList[id=956907].desc": {
-      "pl": "Na początku etapu zyskuje: [YesdragonSelfRefraction] 3\nNa koniec tury zyskuje na następną turę: [YesdragonSelfRefraction] 1\nKażda aktywacja pasywki ‘Grzmiący gniew’ zwiększa zyskiwaną tak wartość efektu [YesdragonSelfRefraction] o 1\n- Odrodzenie części Odwrócona Łuska zeruje ten przyrost",
+      "pl": "Na początku etapu zyskuje: [YesdragonSelfRefraction] 3\nNa koniec tury zyskuje na następną turę: [YesdragonSelfRefraction] 1\nKażda aktywacja pasywki ‘Grzmiący Gniew’ zwiększa zyskiwaną tak wartość efektu [YesdragonSelfRefraction] o 1\n- Odrodzenie części Odwrócona Łuska zeruje ten przyrost",
       "kr_sha256": "09e35fcc06644a841ba41e2668703073bf4b2684434a87cc1edf83629d26a651",
       "en_sha256": "943bf8db0248429d03e9410252b65bd8997fb596f9a9f6d66d8c05e0b08c35a1"
     },
     "dataList[id=956907].name": {
-      "pl": "Pełny rozkwit śliwy",
+      "pl": "Pełny Rozkwit Śliwy",
       "kr_sha256": "8b4c8cec6b3956e70667926b6360407044c1b74c7e753ac845bb5fefd2be529d",
       "en_sha256": "e0cde0df06e9652c1fd49c334249be0529d29d5c2b90a9753290a634c448c326"
     },
@@ -651,7 +651,7 @@
       "en_sha256": "5b22a74864d7403795375ce63bc9ea9c652eee2e244f3c1761acf544117ca81a"
     },
     "dataList[id=956908].name": {
-      "pl": "Grzmiący gniew",
+      "pl": "Grzmiący Gniew",
       "kr_sha256": "f5039c89cec21930d600e1c966e1a0b408a79bb45ed4120e04e6e644038d09db",
       "en_sha256": "4ac28d9fd1ce5287af695b991382337a6b72316cef39f4c6476240d3cafd5aa9"
     },
@@ -661,7 +661,7 @@
       "en_sha256": "0955704d74a012fd701a78a49195fec7c5de9d02825df985eed58264857a3035"
     },
     "dataList[id=957001].name": {
-      "pl": "Smocza żyła",
+      "pl": "Smocza Żyła",
       "kr_sha256": "7d66a0ed7f29f9ebdc21f1bd2d26da9179482aeb1b4b56cab4a650a832193e5d",
       "en_sha256": "b61fa89633293f96d378ae704c8408dcb903d1a20ea240747ebea06b0e19de49"
     },
@@ -671,7 +671,7 @@
       "en_sha256": "aee1d94725c2be4ab60281b8241b1c607e95f74592e3065806f1c646883efc1e"
     },
     "dataList[id=957002].name": {
-      "pl": "Krwawiąca smocza żyła",
+      "pl": "Krwawiąca Smocza Żyła",
       "kr_sha256": "9bd91ab14dae2695bab7dc12d6091b822ea5e23197d183a4c6a2815f58024106",
       "en_sha256": "8d446c7d7ef2da4c95f587f84e76754183b34b3493277875ee931ad0963ab20f"
     },
@@ -681,7 +681,7 @@
       "en_sha256": "5b3b5cb3d28e3b4cb0ff32a609c1084ebfa788aca13a4ddfdf45522cc3d71226"
     },
     "dataList[id=957003].name": {
-      "pl": "Ostatni blask",
+      "pl": "Ostatni Blask",
       "kr_sha256": "cd1b7bfb0a088d81f79ebc1674f5e8127fc731bc9f11be0b8a8e228a91b4b618",
       "en_sha256": "d0e8f74d387731f1b417030a2d4cadf1eee8f8b4c5deb16c9354886c02cc7757"
     },
@@ -691,7 +691,7 @@
       "en_sha256": "7008a37dea8ff82c7f5b76bab74eddcbda8769c73c43281afb282f873fc46882"
     },
     "dataList[id=957004].name": {
-      "pl": "Wyniosła energia",
+      "pl": "Wyniosła Energia",
       "kr_sha256": "f78afef270f1856f8d8f324c1f2686de4c5516fa8f3c6196d828f93c3a3b4a95",
       "en_sha256": "00affa6d1bd117b88685e35b901bdd07b81035fc5a1c1f10b3861eac1d527581"
     },
@@ -701,17 +701,17 @@
       "en_sha256": "3b84215656f8b15aa293082eb5be7dbcdc72a37abd56f4a28438346bc0b50b49"
     },
     "dataList[id=957006].name": {
-      "pl": "Załamane wyjście",
+      "pl": "Załamane Wyjście",
       "kr_sha256": "173d2edcc9c05a00aadd722c8e06dfda730982c3dd0f1ed145c211d5dafb3aa7",
       "en_sha256": "73e8fb8bba6b33188d284ce166ee33b15cd422bb4ff2be3314615727318eb0b4"
     },
     "dataList[id=957101].desc": {
-      "pl": "Cios umiejętności ‘Uderzenie pioruna’ Yinglonga zabija od razu i nakłada na Yinglonga: [YesdragonSelfRefraction] 1",
+      "pl": "Cios umiejętności ‘Uderzenie Pioruna’ Yinglonga zabija od razu i nakłada na Yinglonga: [YesdragonSelfRefraction] 1",
       "kr_sha256": "2d9a922e7af83a9dc6501178c036a79e0b798b7356c862bd10d6e77970a3a50c",
       "en_sha256": "1eaf88cfef9fafb289b8bf55a3f094c01fd48cd5ec0e3e6d4eb8f56ea17023fd"
     },
     "dataList[id=957101].name": {
-      "pl": "Powrót do prawowitego właściciela",
+      "pl": "Powrót do Prawowitego Właściciela",
       "kr_sha256": "c466e989322179b84eebf6411decfba7baefeb4b83aa42b035f4eac05bec4b77",
       "en_sha256": "1097eae5c5b4756308336f11c8cbd42c35ed10562e0dfaeab5c601761fbb7d93"
     },
@@ -731,7 +731,7 @@
       "en_sha256": "7d69fd85d875e74050b2b26229ff4788697a2ab873e31d959269a424a3729dbf"
     },
     "dataList[id=957202].name": {
-      "pl": "Przeszłość - Współzależne powstawanie",
+      "pl": "Przeszłość - Współzależne Powstawanie",
       "kr_sha256": "59ff21bc8a48bb98b1d9fe0e237fa42b1bba26d51f3200e490703a3b7e22cb34",
       "en_sha256": "2d3defbe13923e4be39c39b9b1f253738fa0fefe51be2afc48bd1f060f043b52"
     },
@@ -751,7 +751,7 @@
       "en_sha256": "7d69fd85d875e74050b2b26229ff4788697a2ab873e31d959269a424a3729dbf"
     },
     "dataList[id=957302].name": {
-      "pl": "Teraźniejszość - Współzależne powstawanie",
+      "pl": "Teraźniejszość - Współzależne Powstawanie",
       "kr_sha256": "d1d866cb31e007d2bee27ee4b78df0ca8eb844e5d0513ddcdc89dfedfbf2e8ef",
       "en_sha256": "011d79332fc090f7a362dec17ab7c09bd5d6d6af8b293feab6cbc16d86cf765a"
     },
@@ -771,7 +771,7 @@
       "en_sha256": "7d69fd85d875e74050b2b26229ff4788697a2ab873e31d959269a424a3729dbf"
     },
     "dataList[id=957402].name": {
-      "pl": "Przyszłość - Współzależne powstawanie",
+      "pl": "Przyszłość - Współzależne Powstawanie",
       "kr_sha256": "4ce82e5ad13933cf1e7c80eea5509fa7f901124ba2ec868f5c006a71c42b2d12",
       "en_sha256": "b0dcbec1e061a09345ae6c60d4c3b38fac3bcc6b537377425fae5cf819ca407a"
     }

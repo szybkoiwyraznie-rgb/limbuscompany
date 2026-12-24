@@ -11,7 +11,7 @@
       "en_sha256": "aa9f3570f5f5caddc11ad79fc43b98e6e8bc97ea12599adde84aff74c16b2800"
     },
     "dataList[id=851001].levelList[level=1].name": {
-      "pl": "Płaczliwy klaps",
+      "pl": "Płaczliwy Klaps",
       "kr_sha256": "d66e9022063a35a61e699dad38e7b48f0423f20a15782c22e3464d920081fe28",
       "en_sha256": "7de4bf2bf82166d70ac5b4312818bce89a114ab659a7dd626dee6eafb2d53374"
     },
@@ -31,7 +31,7 @@
       "en_sha256": "6dce112ca4256ab12eb38b2df01a08deab43dccd652328d43aebbb698c8448fe"
     },
     "dataList[id=851002].levelList[level=1].name": {
-      "pl": "Ponury chlast",
+      "pl": "Ponury Chlast",
       "kr_sha256": "6f43340b092c58a876c542a8f915a9c8641693f665ae47fed8b33e721e53c97b",
       "en_sha256": "4fcd9baf4ca526dbab7669971ea6500e596e0abdf42ef4b1c90a64cae4b9d819"
     },
@@ -51,7 +51,7 @@
       "en_sha256": "97a47c707f771e52e66f12bc4e96e9a8506ac386aceb1dda52e875e7ea5dc872"
     },
     "dataList[id=851003].levelList[level=1].name": {
-      "pl": "Rozpływająca się gałka oczna",
+      "pl": "Rozpływająca się Gałka Oczna",
       "kr_sha256": "484f4b89259ab231cfa893b9fc60809869735933d554ea7d64da0fbf6d17b3a9",
       "en_sha256": "181505fdc3c4818d8399d87fb73a0a3dbb29d9376359ba8c8c48428c49cfc83c"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "056e99170e53f2eab39f83b76b84a5db5a74a2cf7c24c20581675374f235531f"
     },
     "dataList[id=851004].levelList[level=1].name": {
-      "pl": "Napór przygnębienia",
+      "pl": "Napór Przygnębienia",
       "kr_sha256": "76bd82c58ab23277bc45ec321f9597360e361176f5cb21b86a167aacbd5b796f",
       "en_sha256": "a8890096ad704c3848bcd0d5dd387a5509a5ad515468bb4a5100c466546c5e87"
     },
@@ -91,7 +91,7 @@
       "en_sha256": "13055c76e00d51b22d34f81ead5a7bf7b378702cf084d29263e3f43babe8bda1"
     },
     "dataList[id=851005].levelList[level=1].name": {
-      "pl": "Ciężarek z gałki ocznej",
+      "pl": "Ciężarek z Gałki Ocznej",
       "kr_sha256": "3bd07f7c9c1bc9198bdd5dbd611827e9906cf1b25c52d5a21efb8f1a9e203c73",
       "en_sha256": "af25df2331376ad761cf84b69302db362124bf6fdacbab26156a30725827dc2a"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "97a47c707f771e52e66f12bc4e96e9a8506ac386aceb1dda52e875e7ea5dc872"
     },
     "dataList[id=851006].levelList[level=1].name": {
-      "pl": "Roztopiona gałka oczna",
+      "pl": "Roztopiona Gałka Oczna",
       "kr_sha256": "24f7f9b41eec564fbd43c63746c221b85714409d77c5a68fdc9d17139e758028",
       "en_sha256": "a29741de211c308504c23388a71927a5bdd6f209eb5c1a9183e8475b823a098c"
     },
@@ -121,7 +121,7 @@
       "en_sha256": "97a47c707f771e52e66f12bc4e96e9a8506ac386aceb1dda52e875e7ea5dc872"
     },
     "dataList[id=851007].levelList[level=1].name": {
-      "pl": "Roztopiona gałka oczna",
+      "pl": "Roztopiona Gałka Oczna",
       "kr_sha256": "24f7f9b41eec564fbd43c63746c221b85714409d77c5a68fdc9d17139e758028",
       "en_sha256": "a29741de211c308504c23388a71927a5bdd6f209eb5c1a9183e8475b823a098c"
     },
@@ -141,7 +141,7 @@
       "en_sha256": "6cf01b19f49b3747f66e32b70c87d4c17d1ad967fe3b3aff00d5fbec4f4064a8"
     },
     "dataList[id=851901].levelList[level=1].name": {
-      "pl": "Przygotowanie zwiedzania miasteczka",
+      "pl": "Przygotowanie Zwiedzania Miasteczka",
       "kr_sha256": "9c3d03d04c01a9ff94e8a25f452134d382463747df81cac11e10914e3ed6e210",
       "en_sha256": "2cac27ec8867f294ea9972e6dcad0f2a7ccdedde5921b0c990701bf1c64b0e7e"
     },
@@ -151,7 +151,7 @@
       "en_sha256": "7d12d257dafd29415ea559a5291a9d3bb46aea26d4b46f41dbee3df79b233b87"
     },
     "dataList[id=851902].levelList[level=1].name": {
-      "pl": "Powitanie zwiedzających",
+      "pl": "Powitanie Zwiedzających",
       "kr_sha256": "219d867648d08184cee11425418535b33c7d7cb8880ea540e7efaf73f6d82a89",
       "en_sha256": "22c8cfb7550fcf7b866de412ec502be1975e8d23ba5becf8f9c204a53b43ba0a"
     },
@@ -176,7 +176,7 @@
       "en_sha256": "ab7771e5b58e5c65caa5056be77231bfa3ad189454f974485e615d5c891998dc"
     },
     "dataList[id=851904].levelList[level=1].name": {
-      "pl": "Rozpatrzenie zgłoszenia meldunkowego",
+      "pl": "Rozpatrzenie Zgłoszenia Meldunkowego",
       "kr_sha256": "be88ef9244af3d07bcef9a0a175d8afc5e81e1400773bc75ef51ba546d48ca57",
       "en_sha256": "6447eefc86b4f7ab2c1fd2cf2e9f620f6be25143fc2097e3fe313fa58476dda0"
     },
@@ -211,7 +211,7 @@
       "en_sha256": "75638053c8445709cfceb641f6a1c65b6394db890a7b43e63c960ef1555ed235"
     },
     "dataList[id=851906].levelList[level=1].name": {
-      "pl": "Wykryto błąd systemu",
+      "pl": "Wykryto Błąd Systemu",
       "kr_sha256": "406c49afd0aa2dfa2851fa0a3ee14842226a19e18d8311a796f2078dbc1646cd",
       "en_sha256": "30c05224adfbd32da58a0f3ccbbe158f79fe84cf807a1f0d1ad1bd0510be9367"
     },
@@ -221,7 +221,7 @@
       "en_sha256": "7fff6e833a09f091ea139cc00feb151eec170b29e78d28ef947dba0e77fb7149"
     },
     "dataList[id=851907].levelList[level=1].name": {
-      "pl": "Trwa przetwarzanie danych",
+      "pl": "Trwa Przetwarzanie Danych",
       "kr_sha256": "ca2640be33647f6176444ab3709ffd6e5a5271fd40eb1a61e0fba13e8608caf9",
       "en_sha256": "3eb9d754d368fa315957af3b488dbfc44872d879ead0719ef0379da90b30ce6f"
     },
@@ -241,7 +241,7 @@
       "en_sha256": "9cfeddc725e96f1e4baf1814da0c70231150978097a5fd9156bdadb335666e97"
     },
     "dataList[id=851909].levelList[level=1].name": {
-      "pl": "Rejestracja nowego zameldowania",
+      "pl": "Rejestracja Nowego Zameldowania",
       "kr_sha256": "1583ab9cba9a275fa410952f21fac81e7d974b8707430fe0196cf6bc8838b4da",
       "en_sha256": "6447eefc86b4f7ab2c1fd2cf2e9f620f6be25143fc2097e3fe313fa58476dda0"
     },
@@ -251,7 +251,7 @@
       "en_sha256": "99daaee53c6363421bb79cb700ec5aebb11c8400e9a42af531edd5dae13cc2ea"
     },
     "dataList[id=852101].levelList[level=1].name": {
-      "pl": "Wstęp wzbroniony",
+      "pl": "Wstęp Wzbroniony",
       "kr_sha256": "f8849d58f6aa475a22daa3eaf195bb0eac3688f79b97255adc1060d4df578d76",
       "en_sha256": "9349619170d1fc6ac19acf4486d7c073825d2e8f595d33803c8dc6b1f8a98c3b"
     },
@@ -286,7 +286,7 @@
       "en_sha256": "8d688022977bf7292ab8ddd74d549aba9845381fa01eb7956a176319357a2690"
     },
     "dataList[id=852103].levelList[level=1].name": {
-      "pl": "Odcięcie wejścia",
+      "pl": "Odcięcie Wejścia",
       "kr_sha256": "9a1c17324ae7647bfbdd42f43186bc7be2ade1edf9132efe48188f2f790280ec",
       "en_sha256": "208528a9841f9f658ea55928edbcf921ea71461600e19a9caefa172e73faab88"
     },
@@ -411,7 +411,7 @@
       "en_sha256": "30b67cfeff3281b414eeb427befccca4c52e97b878bd55219aa12f2e6d326a2d"
     },
     "dataList[id=852706].levelList[level=1].name": {
-      "pl": "Medytacja zen",
+      "pl": "Medytacja Zen",
       "kr_sha256": "2c7acf59af704efb1cb39009e065a97d62b6d6ed9741e14e51dc32022648f1d5",
       "en_sha256": "fe8059512243fd7cd6ae039d50038a6859ca35e01bbf1de3cd2f5c6da8697be4"
     },
@@ -426,7 +426,7 @@
       "en_sha256": "29a91741b6b06c5427c780dc4ffaf60f7c4f48eb9c92dab9bc306c0dd17ae5ad"
     },
     "dataList[id=852707].levelList[level=1].name": {
-      "pl": "Przymusowa ofiara",
+      "pl": "Przymusowa Ofiara",
       "kr_sha256": "71ff9483a8fdb1f4318a2ac2daa09c5efe0880176838cb708d7a63fde71d5db3",
       "en_sha256": "66b55074e0ab6bbed47ee01f4e7cf809ac02c496b3d938e061c07138c96c7666"
     },
@@ -446,7 +446,7 @@
       "en_sha256": "29a91741b6b06c5427c780dc4ffaf60f7c4f48eb9c92dab9bc306c0dd17ae5ad"
     },
     "dataList[id=852708].levelList[level=1].name": {
-      "pl": "Chłosta kołatką",
+      "pl": "Chłosta Kołatką",
       "kr_sha256": "ec6a7705ebbf0ed10af3b3023cb6c2d793103559baa647018885a799b7a0d9bf",
       "en_sha256": "b130fb52019d1867db167ab210830a41325d112129e1a6ba2e009cd53d4fdeb9"
     },
@@ -486,7 +486,7 @@
       "en_sha256": "b4cc8c5846b518cd993537778084a2b05aa580bf10afc31bd85bf8ab09231b47"
     },
     "dataList[id=852710].levelList[level=1].name": {
-      "pl": "Chłosta kołatką",
+      "pl": "Chłosta Kołatką",
       "kr_sha256": "ec6a7705ebbf0ed10af3b3023cb6c2d793103559baa647018885a799b7a0d9bf",
       "en_sha256": "b130fb52019d1867db167ab210830a41325d112129e1a6ba2e009cd53d4fdeb9"
     },
@@ -526,7 +526,7 @@
       "en_sha256": "71cefbd62411c8deb6d72bfd4b5503893204c60cd18baf9ff117f7b9138c6117"
     },
     "dataList[id=852803].levelList[level=1].name": {
-      "pl": "Potępienie herezji",
+      "pl": "Potępienie Herezji",
       "kr_sha256": "fdc88ff5fdac50e703a395837f6ea0ee421ee92be4b492c8cb5f3b229a12ec29",
       "en_sha256": "f7e02696cd5d9520099ed84ac7505920c65608279ebfcb8a46265bcea83d5529"
     },
@@ -561,7 +561,7 @@
       "en_sha256": "6c8781483360cdbed33c1e276df4c83a9448ca5a919e388aba4bff7cee3bf585"
     },
     "dataList[id=853001].levelList[level=1].name": {
-      "pl": "Fala ciała",
+      "pl": "Fala Ciała",
       "kr_sha256": "9bf1d48ac3d5c0b0c22195aee96a97a0f7e75c387bf310ef1f9fc213cc3d51e6",
       "en_sha256": "a2bdf97a60c9d10a95f5e6e8185f740e3d729bb47f01bdd3ec8d0aa3a160ba32"
     },
@@ -571,7 +571,7 @@
       "en_sha256": "a66345eef3007d6a4df0f008544838a55fd56c4040cacdad1befeca1be98350b"
     },
     "dataList[id=853002].levelList[level=1].name": {
-      "pl": "Zawładnięcie umysłem",
+      "pl": "Zawładnięcie Umysłem",
       "kr_sha256": "20fc4368b7b6c01c933b0d190f89f5ef98342a6d83e6678fa6ae2957e4e4b027",
       "en_sha256": "a45ab4312caf128e0164e604301475273a241e54fb55e3c70548b15f903f6bc0"
     }

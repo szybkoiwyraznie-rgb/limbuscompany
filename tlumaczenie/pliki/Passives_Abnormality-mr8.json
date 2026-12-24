@@ -41,7 +41,7 @@
       "en_sha256": "451e22f536b73c295ac4908b6006c0544d7100496cacb070815335a37feff959"
     },
     "dataList[id=156301].name": {
-      "pl": "Le Noir: gabardyna",
+      "pl": "Le Noir: Gabardyna",
       "kr_sha256": "89055c7f49804cf56f956f4f1e95db52889fd28eeb33a0ad52d45117c4a7ff31",
       "en_sha256": "32e99135dc38466ce02b1aa60cb99629d5ae47ef0c14edfc7d0f87bacf861f62"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "ebaa8de15ef3397287303a4be802adc23c35e465dfecb384b94eeccf0e2282b2"
     },
     "dataList[id=156403].name": {
-      "pl": "Zachowanie szyku",
+      "pl": "Zachowanie Szyku",
       "kr_sha256": "0ec33ab5c274a24737e700f8d3e6f3e76beb04d7e9048ea29483bec9d1866fca",
       "en_sha256": "454add2cc5bd9ba75d7c512a5263795710137db53867259c52197cde525ca854"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "5180a56fbca4c9c91fb66b34d47d0d0d35a67b00042447eeac09371b7e6b49f2"
     },
     "dataList[id=156404].name": {
-      "pl": "Walka trwa dalej",
+      "pl": "Walka Trwa Dalej",
       "kr_sha256": "96a971aed2ec52a975a74a09b03ec3cc2fa277fb9c061e6814c931f7b9f9f410",
       "en_sha256": "7aade3c684dd2ebdeff1ba4cd0f913427a4ca253c4e3047d3e8a3bbde738c817"
     },
@@ -131,7 +131,7 @@
       "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da"
     },
     "dataList[id=160307].desc": {
-      "pl": "Przy osłabieniu przez wybór pasywka ‘Mechanizm obronny’ działa w zmienionej postaci:\n\nNa początku tury zyskuje Tarczę równą 15% utraconego HP (nie więcej niż 5% maks. HP)\n- Przy efekcie [Combustion] wartość Tarczy mocno spada: o (licznik efektu [Combustion] x 2)%\n- Tarcza otrzymuje dodatkowe 150% obrażeń od efektu [Burst]\n\nJeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [DefenseDown] 2, proporcjonalnie do liczby zniszczeń (maks. 10)",
+      "pl": "Przy osłabieniu przez wybór pasywka ‘Mechanizm Obronny’ działa w zmienionej postaci:\n\nNa początku tury zyskuje Tarczę równą 15% utraconego HP (nie więcej niż 5% maks. HP)\n- Przy efekcie [Combustion] wartość Tarczy mocno spada: o (licznik efektu [Combustion] x 2)%\n- Tarcza otrzymuje dodatkowe 150% obrażeń od efektu [Burst]\n\nJeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [DefenseDown] 2, proporcjonalnie do liczby zniszczeń (maks. 10)",
       "kr_sha256": "4417e4f0434e4cb820df0ee0cccc07bc723b3e3d7f37d69fbe9d03a00f9e35d4",
       "en_sha256": "1b3846945b55be1aff8b0c8bf8214671142f7b6ef56cdec958e28aee41c5b6c6"
     },
@@ -141,7 +141,7 @@
       "en_sha256": "2b79e18b5cacd480a4d4d629b585587a03a279d023546dfafed90a25a338faa6"
     },
     "dataList[id=160308].desc": {
-      "pl": "Przy osłabieniu przez wybór pasywka ‘Efekt potwierdzenia’ działa inaczej:\n\nNa początku tury <color=#ff9000><mark=#ff000040><b><u>zyskuje: [Vulnerable] 3</u></b></mark></color>, a własna Poczytalność -15\nNa koniec tury odbiera po 5 pkt Poczytalności celom o Poczytalności wyższej niż własna (maks. 3; od najwyższej; bez kumulacji na tym samym celu)\n(nie działa, gdy Hohenheim jest w panice)",
+      "pl": "Przy osłabieniu przez wybór pasywka ‘Efekt Potwierdzenia’ działa inaczej:\n\nNa początku tury <color=#ff9000><mark=#ff000040><b><u>zyskuje: [Vulnerable] 3</u></b></mark></color>, a własna Poczytalność -15\nNa koniec tury odbiera po 5 pkt Poczytalności celom o Poczytalności wyższej niż własna (maks. 3; od najwyższej; bez kumulacji na tym samym celu)\n(nie działa, gdy Hohenheim jest w panice)",
       "kr_sha256": "e3c94b534e34c66464923fb02aeea85cd36a426ac3464c6c7ce80a652054b1c7",
       "en_sha256": "fcfec5f46c105312c3e1a51f6683af27173f3639d7eb6dc3c1751fc668be9dbc"
     },
@@ -241,7 +241,7 @@
       "en_sha256": "a354c7d8b6f96c7655c5dce7f5995809113bf64803a4eca8819ef0b68511366a"
     },
     "dataList[id=162101].desc": {
-      "pl": "Na początku etapu zyskuje: [YesdragonSelfRefraction] 3\nNa koniec tury zyskuje na następną turę: [YesdragonSelfRefraction] 1\nKażda aktywacja pasywki ‘Grzmiący gniew’ zwiększa zyskiwaną tak wartość efektu [YesdragonSelfRefraction] o 1",
+      "pl": "Na początku etapu zyskuje: [YesdragonSelfRefraction] 3\nNa koniec tury zyskuje na następną turę: [YesdragonSelfRefraction] 1\nKażda aktywacja pasywki ‘Grzmiący Gniew’ zwiększa zyskiwaną tak wartość efektu [YesdragonSelfRefraction] o 1",
       "kr_sha256": "09a5a11d07f2be82cbceb0d49fb00f0ba3d5700564310c1ba27c7e6d6cfc36f1",
       "en_sha256": "125203069243b2990da6eb2320e11041076dbbb1d3438a0e3ed89096c0970bf7"
     },
@@ -301,7 +301,7 @@
       "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847"
     },
     "dataList[id=162203].desc": {
-      "pl": "Po zniszczeniu części Odwrócona Łuska pasywka ‘Grzmiący gniew’ nie działa, a wszystkie części zyskują: [DefenseDown] 6\nDopóki część Odwrócona Łuska jest zniszczona, na początku tury wszystkie części zyskują: [AttackUp] 3, [DefenseDown] 6",
+      "pl": "Po zniszczeniu części Odwrócona Łuska pasywka ‘Grzmiący Gniew’ nie działa, a wszystkie części zyskują: [DefenseDown] 6\nDopóki część Odwrócona Łuska jest zniszczona, na początku tury wszystkie części zyskują: [AttackUp] 3, [DefenseDown] 6",
       "kr_sha256": "f4d33e32fa311fafe6ad5de71b545d4e880f16a0584d5f01ecc03a3c59e27b3b",
       "en_sha256": "a8c10df6605b2a80c64b5a9bc0793ac4bf072cec054468082203a6b545bb813a"
     },
@@ -321,7 +321,7 @@
       "en_sha256": "41f0ff775425386a6e4f5950432c32d559dd021c94a050e78a44ef0959aa79dd"
     },
     "dataList[id=162207].desc": {
-      "pl": "Na początku etapu zyskuje: [YesdragonSelfRefraction] 3\nNa koniec tury zyskuje na następną turę: [YesdragonSelfRefraction] 1\nKażda aktywacja pasywki ‘Grzmiący gniew’ zwiększa zyskiwaną tak wartość efektu [YesdragonSelfRefraction] o 1\n- Odrodzenie części Odwrócona Łuska zeruje ten przyrost",
+      "pl": "Na początku etapu zyskuje: [YesdragonSelfRefraction] 3\nNa koniec tury zyskuje na następną turę: [YesdragonSelfRefraction] 1\nKażda aktywacja pasywki ‘Grzmiący Gniew’ zwiększa zyskiwaną tak wartość efektu [YesdragonSelfRefraction] o 1\n- Odrodzenie części Odwrócona Łuska zeruje ten przyrost",
       "kr_sha256": "09e35fcc06644a841ba41e2668703073bf4b2684434a87cc1edf83629d26a651",
       "en_sha256": "943bf8db0248429d03e9410252b65bd8997fb596f9a9f6d66d8c05e0b08c35a1"
     },
@@ -391,7 +391,7 @@
       "en_sha256": "73e8fb8bba6b33188d284ce166ee33b15cd422bb4ff2be3314615727318eb0b4"
     },
     "dataList[id=162401].desc": {
-      "pl": "Cios umiejętności ‘Uderzenie pioruna’ Yinglonga zabija od razu i nakłada na Yinglonga: [YesdragonSelfRefraction] 1",
+      "pl": "Cios umiejętności ‘Uderzenie Pioruna’ Yinglonga zabija od razu i nakłada na Yinglonga: [YesdragonSelfRefraction] 1",
       "kr_sha256": "2d9a922e7af83a9dc6501178c036a79e0b798b7356c862bd10d6e77970a3a50c",
       "en_sha256": "1eaf88cfef9fafb289b8bf55a3f094c01fd48cd5ec0e3e6d4eb8f56ea17023fd"
     },
@@ -416,7 +416,7 @@
       "en_sha256": "4732cda512d708fa44c23be23b34e54b32e66b0bd9b2a25c8d13d253847d22c4"
     },
     "dataList[id=163502].desc": {
-      "pl": "Na początku walki zyskuje: [AlriunePetal] 1\n\nGdy wpadnie w przełamanie:\n- Zyskuje na następną turę: [Vulnerable] 2\n- Grzesznicy i jednostki wsparcia odzyskują 20 pkt Poczytalności\n- Na początku tury, w której otrząśnie się z przełamania, [AlriunePetal] wraca do 1\n\nJeśli na początku tury żaden wróg nie ma efektu [FlowerLaurelWreathMirror], <color=#ff6000><mark color=#ff000040><b><u>zakłada umiejętność ‘Wonny wieniec laurowy’</color></mark></b></u>\n- Jeśli założona jest ‘W nadziei powrotu do prochu…’, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>Obrażenia od umiejętności otrzymywane od wrogów bez efektu [FlowerLaurelWreathMirror] -50%</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>Obrażenia od umiejętności otrzymywane od wrogów z efektem [FlowerLaurelWreathMirror] +150%</color></mark></b></u>",
+      "pl": "Na początku walki zyskuje: [AlriunePetal] 1\n\nGdy wpadnie w przełamanie:\n- Zyskuje na następną turę: [Vulnerable] 2\n- Grzesznicy i jednostki wsparcia odzyskują 20 pkt Poczytalności\n- Na początku tury, w której otrząśnie się z przełamania, [AlriunePetal] wraca do 1\n\nJeśli na początku tury żaden wróg nie ma efektu [FlowerLaurelWreathMirror], <color=#ff6000><mark color=#ff000040><b><u>zakłada umiejętność ‘Wonny Wieniec Laurowy’</color></mark></b></u>\n- Jeśli założona jest ‘W nadziei powrotu do prochu…’, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>Obrażenia od umiejętności otrzymywane od wrogów bez efektu [FlowerLaurelWreathMirror] -50%</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>Obrażenia od umiejętności otrzymywane od wrogów z efektem [FlowerLaurelWreathMirror] +150%</color></mark></b></u>",
       "kr_sha256": "51af580b61d0b7e96411d01ac33e56df1433bbc6ce778d85b5d02d0a033a1675",
       "en_sha256": "9c63aa1f691faecadee41add419943ac9a9e750e630d57b0aee1e717ad6beeaf"
     },
@@ -706,7 +706,7 @@
       "en_sha256": "696de1f67e90c7c5508d70785b802345a7d976a68a9610904f1634a0852b5579"
     },
     "dataList[id=164802].desc": {
-      "pl": "Gdy na początku tury ma efekt [SpreadingVoiceSecondPhase],\nzmienia schemat i używa <color=#ff6000><mark=#ff000040><b><u>mocnej umiejętności ‘Sąd…! Wyrok…! Potępienie…!’</u></b></mark></color>\n- W tej turze minimalna i maksymalna szybkość +20\n- <color=#ff6000><mark=#ff000040><b><u>Gdy w tym schemacie Strażnik Więzienny przegra starcie</u></b></mark></color>,\nw kolejnej turze znów zmienia schemat i używa <color=#ff6000><mark=#ff000040><b><u>mocnej umiejętności ‘Wykonanie wyroku’</u></b></mark></color>\n\nZa każdą zmianę [SpreadingVoiceSecondPhase]/[EncompassingVoiceSecondPhase]\n<color=#ff6000><mark=#ff000040><b><u>odzyskuje 45 pkt Poczytalności</u></b></mark></color> i <color=#ff6000><mark=#ff000040><b><u>zyskuje: [LeaderVoiceSecondPhase] 1</u></b></mark></color>\n\nHP 1 lub mniej: zmiana fazy",
+      "pl": "Gdy na początku tury ma efekt [SpreadingVoiceSecondPhase],\nzmienia schemat i używa <color=#ff6000><mark=#ff000040><b><u>mocnej umiejętności ‘Sąd…! Wyrok…! Potępienie…!’</u></b></mark></color>\n- W tej turze minimalna i maksymalna szybkość +20\n- <color=#ff6000><mark=#ff000040><b><u>Gdy w tym schemacie Strażnik Więzienny przegra starcie</u></b></mark></color>,\nw kolejnej turze znów zmienia schemat i używa <color=#ff6000><mark=#ff000040><b><u>mocnej umiejętności ‘Wykonanie Wyroku’</u></b></mark></color>\n\nZa każdą zmianę [SpreadingVoiceSecondPhase]/[EncompassingVoiceSecondPhase]\n<color=#ff6000><mark=#ff000040><b><u>odzyskuje 45 pkt Poczytalności</u></b></mark></color> i <color=#ff6000><mark=#ff000040><b><u>zyskuje: [LeaderVoiceSecondPhase] 1</u></b></mark></color>\n\nHP 1 lub mniej: zmiana fazy",
       "kr_sha256": "be103273ad61057152ae8e388a4b8837514628140185bf5ea025995e679ff8c3",
       "en_sha256": "f5aa843f704d7a5dfe85f839ef06ba78f7a310e05ed3ebcdf4087ab18971ca18"
     },
@@ -721,7 +721,7 @@
       "en_sha256": "b8d36270d4ad358e44adcc64a900b7f7938d8cc7fac30035105384b8806b8617"
     },
     "dataList[id=164802].summary": {
-      "pl": "Z efektem [SpreadingVoiceSecondPhase] używa potężnej umiejętności\nPo przegranym wtedy starciu w następnej turze używa ‘Wykonanie wyroku’",
+      "pl": "Z efektem [SpreadingVoiceSecondPhase] używa potężnej umiejętności\nPo przegranym wtedy starciu w następnej turze używa ‘Wykonanie Wyroku’",
       "kr_sha256": "fef8dd6746fe71172a5b2dd19639f602def30726210581c48b74c9e3fe213ff6",
       "en_sha256": "d33dc00b1ccf1bd5206856208f71bcc025dc10699b61b87ba581f9591be3312c"
     },
@@ -761,7 +761,7 @@
       "en_sha256": "32ea8bcbcfd858a2d928daeb85b234a7135e0887f78a5c2d5272b32434edf420"
     },
     "dataList[id=164902].desc": {
-      "pl": "Jeśli na początku tury ma efekt [SpreadingVoiceThirdPhase], zmienia się schemat\ni używa <color=#ff6000><mark=#ff000040><b><u>potężnej umiejętności ‘Naprawdę chcesz zepsuć System Sisyphe?’</u></b></mark></color>\n- W tej turze minimalna i maksymalna szybkość +20\n- Jeśli <color=#ff6000><mark=#ff000040><b><u>w tym schemacie Kapelan przegra starcie</u></b></mark></color>,\nw następnej turze schemat zmienia się ponownie i używa <color=#ff6000><mark=#ff000040><b><u>potężnej umiejętności ‘Przymusowe usunięcie’</u></b></mark></color>\n\nPrzy każdej zamianie efektu [SpreadingVoiceThirdPhase]/[EncompassingVoiceThirdPhase]\n<color=#ff6000><mark=#ff000040><b><u>odzyskuje 45 pkt Poczytalności</u></b></mark></color> i <color=#ff6000><mark=#ff000040><b><u>zyskuje: [LeaderVoiceThirdPhase] 1</u></b></mark></color>",
+      "pl": "Jeśli na początku tury ma efekt [SpreadingVoiceThirdPhase], zmienia się schemat\ni używa <color=#ff6000><mark=#ff000040><b><u>potężnej umiejętności ‘Naprawdę chcesz zepsuć System Sisyphe?’</u></b></mark></color>\n- W tej turze minimalna i maksymalna szybkość +20\n- Jeśli <color=#ff6000><mark=#ff000040><b><u>w tym schemacie Kapelan przegra starcie</u></b></mark></color>,\nw następnej turze schemat zmienia się ponownie i używa <color=#ff6000><mark=#ff000040><b><u>potężnej umiejętności ‘Przymusowe Usunięcie’</u></b></mark></color>\n\nPrzy każdej zamianie efektu [SpreadingVoiceThirdPhase]/[EncompassingVoiceThirdPhase]\n<color=#ff6000><mark=#ff000040><b><u>odzyskuje 45 pkt Poczytalności</u></b></mark></color> i <color=#ff6000><mark=#ff000040><b><u>zyskuje: [LeaderVoiceThirdPhase] 1</u></b></mark></color>",
       "kr_sha256": "2e404545dbf49315be2842787c022887a5c74630af9d11308b45cd40862ad847",
       "en_sha256": "e5fac50e9f09c1c874ff2f9d1412796cfd54acc58626c117fa7e2b559c91d4b5"
     },

@@ -226,7 +226,7 @@
       "en_sha256": "a2f3db50aed4ac78d3f0fdfcb97c1ce177ca41490181ca022c4a134babdaf52a"
     },
     "dataList[id=108001].levelList[level=1].name": {
-      "pl": "Deszcz głazów",
+      "pl": "Deszcz Głazów",
       "kr_sha256": "d73233e0b95fffea221d1b813c4201914588745434eec2b7c16953d0d076ad32",
       "en_sha256": "cdad90a9f09a792914af4accb57bb3fbc0e6888cb3db3abe5c151a92e56fc9a3"
     },
@@ -246,7 +246,7 @@
       "en_sha256": "adf5a32e801715e6735d40ef7d8b7202375528b5584f471d9833e3025714d6af"
     },
     "dataList[id=108002].levelList[level=1].name": {
-      "pl": "Zbieranie kamieni",
+      "pl": "Zbieranie Kamieni",
       "kr_sha256": "5d8cc07d69c0dd68e8616a508687be0af762a05bf9ad944f7a8a0f9c3755b34f",
       "en_sha256": "18af03de5989106ba7f36674a87d82ec91d74992ac3aded864c3a621b0d339c2"
     },
@@ -271,7 +271,7 @@
       "en_sha256": "19b5a3828b6dcc79a6eb89b439e9a123dc78015459bc515a06173f6eef3aec63"
     },
     "dataList[id=108003].levelList[level=1].name": {
-      "pl": "Wzbierające lenistwo",
+      "pl": "Wzbierające Lenistwo",
       "kr_sha256": "057b75b39eb6c14119f13ba6c2a8027c504bbafb0c507100338fad929226112f",
       "en_sha256": "ab88deaee33c808eb2182251cf58c56e80376555ae607d431e0411167138e691"
     },
@@ -301,7 +301,7 @@
       "en_sha256": "6f6fad58c6e7732f46f18b2a5425bfc25942bfa6227a498a4fe5f81d9d7e3d43"
     },
     "dataList[id=108101].levelList[level=1].name": {
-      "pl": "Pochłaniające zderzenie",
+      "pl": "Pochłaniające Zderzenie",
       "kr_sha256": "cc2e5b1041f793342ec123909d69455e5e13c2aba77bc7cde981c5870e8d0935",
       "en_sha256": "fcbbf106e9e92836b9345fd574aba47c407e9f65776609085218b6446fa58077"
     },
@@ -351,7 +351,7 @@
       "en_sha256": "8b3889a80d74d40aff88aef3ed2967cb3f15e8d6813239c51dc14e1109938bb4"
     },
     "dataList[id=108103].levelList[level=1].name": {
-      "pl": "Lawina przygnębienia",
+      "pl": "Lawina Przygnębienia",
       "kr_sha256": "210273d0acd70c233401b09482e60d6f2f9bbc0fc3f6bb159ec176985ca54d1b",
       "en_sha256": "e9ade5320130e3050080621db655aa73cd7d088e5e2723caad4067487a8d3a85"
     },
@@ -436,7 +436,7 @@
       "en_sha256": "508523a7fccbb79978ba759031daf0dcce559e66a954479f4999f06b28244ef3"
     },
     "dataList[id=108203].levelList[level=1].name": {
-      "pl": "Przeprowadzenie analizy",
+      "pl": "Przeprowadzenie Analizy",
       "kr_sha256": "2a0d4a57ce61518a50b71a8e94ed6c8b94e0655094e96f07d1366e2150ec80c5",
       "en_sha256": "2d590da10304a2081299f8131b89edb79c163d515b56ce27b0d9b8e72c3b5e72"
     },
@@ -466,7 +466,7 @@
       "en_sha256": "1a19b6b63997b2329c1aa95848c5eb3159b9b554b46db303623f7a2660364e65"
     },
     "dataList[id=108204].levelList[level=1].name": {
-      "pl": "Uruchomienie sekwencji anihilacji",
+      "pl": "Uruchomienie Sekwencji Anihilacji",
       "kr_sha256": "2e7900fadb563138d9927974b2e643d178e09e29b70b50604b4cde6a8bef2074",
       "en_sha256": "aba2924edda48c2d245b8875e655ccb836921e6c779daca68645946f95d31608"
     },
@@ -551,7 +551,7 @@
       "en_sha256": "ace00d0a0cf9de408ffbe0bdb7d38f6e6db3eda798f524d8036a9b0b8fa0659e"
     },
     "dataList[id=137803].levelList[level=1].name": {
-      "pl": "Przeprowadzenie analizy",
+      "pl": "Przeprowadzenie Analizy",
       "kr_sha256": "2a0d4a57ce61518a50b71a8e94ed6c8b94e0655094e96f07d1366e2150ec80c5",
       "en_sha256": "2d590da10304a2081299f8131b89edb79c163d515b56ce27b0d9b8e72c3b5e72"
     },
@@ -581,7 +581,7 @@
       "en_sha256": "1a19b6b63997b2329c1aa95848c5eb3159b9b554b46db303623f7a2660364e65"
     },
     "dataList[id=137804].levelList[level=1].name": {
-      "pl": "Uruchomienie sekwencji anihilacji",
+      "pl": "Uruchomienie Sekwencji Anihilacji",
       "kr_sha256": "2e7900fadb563138d9927974b2e643d178e09e29b70b50604b4cde6a8bef2074",
       "en_sha256": "aba2924edda48c2d245b8875e655ccb836921e6c779daca68645946f95d31608"
     },

@@ -31,13 +31,13 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Dokąd prowadzi Zębatka
+##### Umiejętność: Dokąd Prowadzi Zębatka
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Mięsna zębatka: Zatrzymanie
+##### Umiejętność: Mięsna Zębatka: Zatrzymanie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -49,7 +49,7 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +6 |      2 |    1 |
 
-##### Umiejętność: Rozkaz uniku
+##### Umiejętność: Rozkaz Uniku
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -57,11 +57,11 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 
 **Pasywki:**
 
-- **Kłęby dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
-- **Silnik spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
-- **Mięsna zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
-- **Myślowa zębatka** — Przy użyciu umiejętności uniku: moc bazowa +1
-- **Awaria silnika spalinowego** — Po popadnięciu w przełamanie zużywa cały efekt [Dym] na sobie
+- **Kłęby Dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
+- **Silnik Spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
+- **Mięsna Zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
+- **Myślowa Zębatka** — Przy użyciu umiejętności uniku: moc bazowa +1
+- **Awaria Silnika Spalinowego** — Po popadnięciu w przełamanie zużywa cały efekt [Dym] na sobie
 
 #### Czujny wyznawca Zębatki
 
@@ -92,19 +92,19 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Mięsna zębatka: Pochwycenie
+##### Umiejętność: Mięsna Zębatka: Pochwycenie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozkaz zasadzki
+##### Umiejętność: Rozkaz Zasadzki
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozkaz uniku
+##### Umiejętność: Rozkaz Uniku
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -112,11 +112,11 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 
 **Pasywki:**
 
-- **Kłęby dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
-- **Silnik spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
-- **Mięsna zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
-- **Myślowa zębatka** — Przy użyciu umiejętności uniku: moc bazowa +1
-- **Awaria silnika spalinowego** — Po popadnięciu w przełamanie zużywa cały efekt [Dym] na sobie
+- **Kłęby Dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
+- **Silnik Spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
+- **Mięsna Zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
+- **Myślowa Zębatka** — Przy użyciu umiejętności uniku: moc bazowa +1
+- **Awaria Silnika Spalinowego** — Po popadnięciu w przełamanie zużywa cały efekt [Dym] na sobie
 
 #### Szarżujący fanatyk Zębatki
 
@@ -141,31 +141,31 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Mięsna zębatka: Rozkaz
+##### Umiejętność: Mięsna Zębatka: Rozkaz
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Myślowa zębatka: Pobór
+##### Umiejętność: Myślowa Zębatka: Pobór
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Mięsna zębatka: Ograniczenie
+##### Umiejętność: Mięsna Zębatka: Ograniczenie
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Myślowa zębatka: Zwolnienie
+##### Umiejętność: Myślowa Zębatka: Zwolnienie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Myślowa zębatka: Para
+##### Umiejętność: Myślowa Zębatka: Para
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -173,11 +173,11 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 
 **Pasywki:**
 
-- **Kłęby dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
-- **Silnik spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
-- **Mięsna zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
-- **Myślowa zębatka: Ryzyko** — Przy użyciu umiejętności obronnej: moc bazowa tej umiejętności +1
-- **Myślowa zębatka: Opóźnienie** — Dopóki ta postać żyje, na koniec tury nie pojawiają się nowi wrogowie.
+- **Kłęby Dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
+- **Silnik Spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
+- **Mięsna Zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
+- **Myślowa Zębatka: Ryzyko** — Przy użyciu umiejętności obronnej: moc bazowa tej umiejętności +1
+- **Myślowa Zębatka: Opóźnienie** — Dopóki ta postać żyje, na koniec tury nie pojawiają się nowi wrogowie.
 
 ### Etap 5-63
 
@@ -222,13 +222,13 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Dokąd prowadzi Zębatka
+##### Umiejętność: Dokąd Prowadzi Zębatka
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Mięsna zębatka: Zatrzymanie
+##### Umiejętność: Mięsna Zębatka: Zatrzymanie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -240,7 +240,7 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +6 |      2 |    1 |
 
-##### Umiejętność: Rozkaz uniku
+##### Umiejętność: Rozkaz Uniku
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -248,11 +248,11 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 
 **Pasywki:**
 
-- **Kłęby dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
-- **Silnik spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
-- **Mięsna zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
-- **Myślowa zębatka** — Przy użyciu umiejętności uniku: moc bazowa +1
-- **Awaria silnika spalinowego** — Po popadnięciu w przełamanie zużywa cały efekt [Dym] na sobie
+- **Kłęby Dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
+- **Silnik Spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
+- **Mięsna Zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
+- **Myślowa Zębatka** — Przy użyciu umiejętności uniku: moc bazowa +1
+- **Awaria Silnika Spalinowego** — Po popadnięciu w przełamanie zużywa cały efekt [Dym] na sobie
 
 #### Czujny wyznawca Zębatki
 
@@ -283,19 +283,19 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Mięsna zębatka: Pochwycenie
+##### Umiejętność: Mięsna Zębatka: Pochwycenie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozkaz zasadzki
+##### Umiejętność: Rozkaz Zasadzki
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozkaz uniku
+##### Umiejętność: Rozkaz Uniku
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -303,11 +303,11 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 
 **Pasywki:**
 
-- **Kłęby dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
-- **Silnik spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
-- **Mięsna zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
-- **Myślowa zębatka** — Przy użyciu umiejętności uniku: moc bazowa +1
-- **Awaria silnika spalinowego** — Po popadnięciu w przełamanie zużywa cały efekt [Dym] na sobie
+- **Kłęby Dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
+- **Silnik Spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
+- **Mięsna Zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
+- **Myślowa Zębatka** — Przy użyciu umiejętności uniku: moc bazowa +1
+- **Awaria Silnika Spalinowego** — Po popadnięciu w przełamanie zużywa cały efekt [Dym] na sobie
 
 #### Szarżujący fanatyk Zębatki
 
@@ -332,31 +332,31 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Mięsna zębatka: Rozkaz
+##### Umiejętność: Mięsna Zębatka: Rozkaz
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Myślowa zębatka: Pobór
+##### Umiejętność: Myślowa Zębatka: Pobór
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Mięsna zębatka: Ograniczenie
+##### Umiejętność: Mięsna Zębatka: Ograniczenie
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Myślowa zębatka: Zwolnienie
+##### Umiejętność: Myślowa Zębatka: Zwolnienie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Myślowa zębatka: Para
+##### Umiejętność: Myślowa Zębatka: Para
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -364,7 +364,7 @@ Na początku tury zyskuje: [Podatność] 3, [Wzrost Obrażeń] 4, [Wzrost Mocy O
 
 **Pasywki:**
 
-- **Kłęby dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
-- **Silnik spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
-- **Mięsna zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
-- **Myślowa zębatka: Ryzyko** — Przy użyciu umiejętności obronnej: moc bazowa tej umiejętności +1
+- **Kłęby Dymu** — Efekt [Dym] na sobie nie zwiększa otrzymywanych obrażeń, lecz zadawane.
+- **Silnik Spalinowy** — Przy zyskiwaniu efektu [Dym] zyskuje dodatkowo 1
+- **Mięsna Zębatka** — Obrażenia pierwszej monety trafiającej w walce +10%
+- **Myślowa Zębatka: Ryzyko** — Przy użyciu umiejętności obronnej: moc bazowa tej umiejętności +1

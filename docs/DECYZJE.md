@@ -392,6 +392,24 @@ Python 3.11/3.12, przy pushu i PR — 8 przebiegów) dublował kontrole z
 `release.yml` — usunięty. Zostaje tylko `zbieracz.yml`: jedyny unikalny test
 (PowerShell na Windows), uruchamiany po zmianie zbieracza.
 
+### D-24 · 2026-12-24 · Piosenki zostają w przekładzie z `LC_PL12` (inny tłumacz)
+
+Wyjaśnienie właściciela po E-151: teksty piosenek zostały przetłumaczone
+przez innego tłumacza i pozostają dokładnie w wersji przekazanej
+w poprzedniej paczce (`LC_PL12`, plik `05_muzyka_i_piosenki.md`).
+Nie będzie już nowych tłumaczeń piosenek; w magazynie i paczce zostają
+tak, jak trafiły tam z `LC_PL12`.
+
+- Brak pliku piosenek w bazie `PL/` paczki zbiorczej Tłumacza
+  (`LC_PL_2026-12-24.zip`, `CZYTAJ_MNIE.md`: „celowo nieprzetłumaczone”)
+  **nie usuwa** ich z magazynu — importy addytywne (`LC_PL14` itd.)
+  zostawiają wpisy z `LC_PL12` nietknięte. Weryfikacja E-152: katalog
+  `tlumaczenie/pliki/BgmLyrics/` bajt w bajt identyczny przed i po
+  imporcie `LC_PL14` (17 plików, 662 wpisy, wszystkie ludzkie).
+- Wyjątek od zasady „nowa paczka zbiorcza zastępuje poprzednie pliki”
+  z `CZYTAJ_MNIE.md` Tłumacza; przyszłe paczki bez pliku piosenek
+  również ich nie ruszają.
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa

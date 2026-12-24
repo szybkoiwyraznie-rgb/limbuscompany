@@ -3791,7 +3791,7 @@
       "en_sha256": "c91367a5bea86b66fcb20be0e20511b497213d0b2eb69ca2032a4e5343380f77"
     },
     "dataList[id=9034].desc": {
-      "pl": "Przy trafieniu wroga umiejętnością nakładającą moc efektu [Combustion] lub specjalne Oparzenie albo typu Zazdrość nakłada na cel dodatkową moc efektu [Combustion] równą połowie liczby monet umiejętności (zaokrąglenie w górę).\n- [Bez kumulacji] Gdy działa pasywka ‘Okablowanie obwodu’ E.G.O Zameldowanie Heathcliffa, ten efekt nie działa\n\nJeśli przy trafieniu moc efektu [Combustion] celu wynosi 99, nakłada: [IDMicroChip] 1 (1 raz na wroga, 3 razy na turę)",
+      "pl": "Przy trafieniu wroga umiejętnością nakładającą moc efektu [Combustion] lub specjalne Oparzenie albo typu Zazdrość nakłada na cel dodatkową moc efektu [Combustion] równą połowie liczby monet umiejętności (zaokrąglenie w górę).\n- [Bez kumulacji] Gdy działa pasywka ‘Okablowanie Obwodu’ E.G.O Zameldowanie Heathcliffa, ten efekt nie działa\n\nJeśli przy trafieniu moc efektu [Combustion] celu wynosi 99, nakłada: [IDMicroChip] 1 (1 raz na wroga, 3 razy na turę)",
       "kr_sha256": "1898fb9325c5d7c3f75db67cf4599f17f736ffc2f9ce3bc8875f3b06637f85d3",
       "en_sha256": "bb1b4c33e419d30c174cc3d10ca7ccd205d1be978294b3016cb6a2314b68ac60"
     },

@@ -29,7 +29,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Nieporadne cięcie
+##### Umiejętność: Nieporadne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -56,7 +56,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Niezgrabne dźgnięcie
+##### Umiejętność: Niezgrabne Dźgnięcie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -89,7 +89,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Ciężkie uderzenie
+##### Umiejętność: Ciężkie Uderzenie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -132,13 +132,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Podłe uderzenie (×2)
+##### Umiejętność: Podłe Uderzenie (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Małe życzenie
+##### Umiejętność: Małe Życzenie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -165,19 +165,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Cięcie w dół (×3)
+##### Umiejętność: Cięcie w Dół (×3)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ciężkie cięcie (×2)
+##### Umiejętność: Ciężkie Cięcie (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +1 |      3 |    1 |
 
-##### Umiejętność: Małe życzenie
+##### Umiejętność: Małe Życzenie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -216,13 +216,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Niecne pchnięcie (×2)
+##### Umiejętność: Niecne Pchnięcie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Małe życzenie
+##### Umiejętność: Małe Życzenie
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -261,7 +261,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrogi boss
 
-##### Umiejętność: Podcięcie gardła (×3)
+##### Umiejętność: Podcięcie Gardła (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -285,7 +285,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          1 |         +3 |      3 |    1 |
 
-##### Umiejętność: Błyskające życzenie
+##### Umiejętność: Błyskające Życzenie
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -444,25 +444,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Namierzono intruza (×2)
+##### Umiejętność: Namierzono Intruza (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Nie ma mowy (×2)
+##### Umiejętność: Nie Ma Mowy (×2)
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: kontra |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ostrożne powstrzymanie
+##### Umiejętność: Ostrożne Powstrzymanie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Bezwzględne obezwładnienie
+##### Umiejętność: Bezwzględne Obezwładnienie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -502,7 +502,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Taniec pokoju (×2)
+##### Umiejętność: Taniec Pokoju (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -514,7 +514,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Pojedynek taneczny
+##### Umiejętność: Pojedynek Taneczny
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -554,19 +554,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Taniec namiętności (×2)
+##### Umiejętność: Taniec Namiętności (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pojedynek taneczny (×2)
+##### Umiejętność: Pojedynek Taneczny (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wesołe dźgnięcia
+##### Umiejętność: Wesołe Dźgnięcia
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -606,7 +606,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Taniec pokoju (×2)
+##### Umiejętność: Taniec Pokoju (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -618,7 +618,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Pojedynek taneczny
+##### Umiejętność: Pojedynek Taneczny
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -651,7 +651,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Grad wyzwisk (×2)
+##### Umiejętność: Grad Wyzwisk (×2)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -702,7 +702,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Krwawe powitanie (×2)
+##### Umiejętność: Krwawe Powitanie (×2)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -759,7 +759,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrogi boss
 
-##### Umiejętność: Porywający taniec namiętności (×2)
+##### Umiejętność: Porywający Taniec Namiętności (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -797,9 +797,9 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Czas na imprezę** — Co turę wszyscy sojusznicy (z sobą) odzyskują 10 pkt Poczytalności
+- **Czas na Imprezę** — Co turę wszyscy sojusznicy (z sobą) odzyskują 10 pkt Poczytalności
 Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Mocy Obrony 1
-- **Koniec imprezy** — Po śmierci tej postaci Poczytalność wszystkich sojuszników -45
+- **Koniec Imprezy** — Po śmierci tej postaci Poczytalność wszystkich sojuszników -45
 
 ### Etap 2-19 · Filia J-03
 
@@ -864,7 +864,7 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy gniew
+##### Umiejętność: Wybuchowy Gniew
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -897,13 +897,13 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Rąbnięcie z góry (×4)
+##### Umiejętność: Rąbnięcie z Góry (×4)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Ukośna linia śmierci (×2)
+##### Umiejętność: Ukośna Linia Śmierci (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -994,7 +994,7 @@ I ja zapewne również.
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         −1 |      1 |    1 |
 
-##### Umiejętność: Gnuśny uścisk
+##### Umiejętność: Gnuśny Uścisk
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1105,7 +1105,7 @@ Jak naprawia się ‘człowiek’ w środku?
 
 **Pasywki:**
 
-- **Musisz stać się silny** — Co turę zyskuje Ochronę 1.
+- **Musisz Stać się Silny** — Co turę zyskuje Ochronę 1.
 
 **Spotkanie 9 · Walka z Anomalią** (piętro 2, sektor 1; ścieżka 2 z 3) — *Linia produkcyjna 2*
 
@@ -1212,7 +1212,7 @@ Jak naprawia się ‘człowiek’ w środku?
 
 **Pasywki:**
 
-- **Musisz stać się silny** — Co turę zyskuje Ochronę 1.
+- **Musisz Stać się Silny** — Co turę zyskuje Ochronę 1.
 
 **Spotkanie 10 · Walka z Anomalią** (piętro 2, sektor 1; ścieżka 3 z 3) — *Linia produkcyjna 3*
 
@@ -1601,7 +1601,7 @@ Wyjdziemy z powrotem z fabryki?
 
 **Pasywki:**
 
-- **Musisz stać się silny** — Co turę zyskuje Ochronę 2.
+- **Musisz Stać się Silny** — Co turę zyskuje Ochronę 2.
 
 **Wydarzenie · Wesoła gierka, w której uczysz się przez bęcki!** (piętro 2, sektor 5) — *Sala wesołej ruletki*
 
@@ -1788,7 +1788,7 @@ Jeśli umrzemy, mając je na sobie, to czy staniemy się tym samym?
 
 *Opis:* Część
 
-##### Umiejętność: Stłamszony gest
+##### Umiejętność: Stłamszony Gest
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1800,7 +1800,7 @@ Jeśli umrzemy, mając je na sobie, to czy staniemy się tym samym?
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          2 |        +10 |      1 |    1 |
 
-##### Umiejętność: Różany taniec
+##### Umiejętność: Różany Taniec
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1808,8 +1808,8 @@ Jeśli umrzemy, mając je na sobie, to czy staniemy się tym samym?
 
 **Pasywki:**
 
-- **Chwiejne pragnienia** — W stanie Chciwości zyskuje Podatność 2 i Spętanie 10, zyskuje 1 slot umiejętności i zmienia układ umiejętności.
-- **Pętające pragnienia** — Po każdej utracie 30% HP wpada w stan Chciwości.
+- **Chwiejne Pragnienia** — W stanie Chciwości zyskuje Podatność 2 i Spętanie 10, zyskuje 1 slot umiejętności i zmienia układ umiejętności.
+- **Pętające Pragnienia** — Po każdej utracie 30% HP wpada w stan Chciwości.
 
 **Spotkanie 15 · Walka z Anomalią** (piętro 2, sektor 6; ścieżka 2 z 2) — *Kontrola jakości*
 
@@ -1874,7 +1874,7 @@ Jeśli umrzemy, mając je na sobie, to czy staniemy się tym samym?
 
 *Opis:* Część
 
-##### Umiejętność: Stłamszony gest
+##### Umiejętność: Stłamszony Gest
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1886,7 +1886,7 @@ Jeśli umrzemy, mając je na sobie, to czy staniemy się tym samym?
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          2 |        +10 |      1 |    1 |
 
-##### Umiejętność: Różany taniec
+##### Umiejętność: Różany Taniec
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1894,8 +1894,8 @@ Jeśli umrzemy, mając je na sobie, to czy staniemy się tym samym?
 
 **Pasywki:**
 
-- **Chwiejne pragnienia** — W stanie Chciwości zyskuje Podatność 2 i Spętanie 10, zyskuje 1 slot umiejętności i zmienia układ umiejętności.
-- **Pętające pragnienia** — Po każdej utracie 30% HP wpada w stan Chciwości.
+- **Chwiejne Pragnienia** — W stanie Chciwości zyskuje Podatność 2 i Spętanie 10, zyskuje 1 slot umiejętności i zmienia układ umiejętności.
+- **Pętające Pragnienia** — Po każdej utracie 30% HP wpada w stan Chciwości.
 
 **Spotkanie 16 · Walka z Anomalią** (piętro 2, sektor 7; ścieżka 1 z 2) — *Obróbka końcowa*
 
@@ -1956,7 +1956,7 @@ ZAYIN · S-08-10-01
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuch przygnębienia
+##### Umiejętność: Wybuch Przygnębienia
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2130,9 +2130,9 @@ nie uda się z nich wyrwać już nigdy.
 
 **Pasywki:**
 
-- **Musisz stać się silny** — Co turę zyskuje Ochronę 2.
-- **Chwiejne pragnienia** — W stanie Chciwości zyskuje Podatność 2 i Spętanie 10, zyskuje 1 slot umiejętności i zmienia układ umiejętności.
-- **Pętające pragnienia** — Po każdej utracie 30% HP wpada w stan Chciwości.
+- **Musisz Stać się Silny** — Co turę zyskuje Ochronę 2.
+- **Chwiejne Pragnienia** — W stanie Chciwości zyskuje Podatność 2 i Spętanie 10, zyskuje 1 slot umiejętności i zmienia układ umiejętności.
+- **Pętające Pragnienia** — Po każdej utracie 30% HP wpada w stan Chciwości.
 
 **Spotkanie 19 · Walka z Anomalią** (piętro 3, sektor 1; ścieżka 1 z 2) — *Pola zamieci*
 
@@ -2214,13 +2214,13 @@ C-chwila. Młodemu znowu rozwaliło głowę!
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Plucie lodem
+##### Umiejętność: Plucie Lodem
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          2 |        +10 |      1 |    1 |
 
-##### Umiejętność: Miażdżący dziób
+##### Umiejętność: Miażdżący Dziób
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2228,7 +2228,7 @@ C-chwila. Młodemu znowu rozwaliło głowę!
 
 **Pasywki:**
 
-- **Strach przenikający do kości** — Zyskuje Ochronę równą liczbie sojuszników poległych w tej fali. (maks. 5)
+- **Strach Przenikający do Kości** — Zyskuje Ochronę równą liczbie sojuszników poległych w tej fali. (maks. 5)
 
 **Spotkanie 22 · Walka z Anomalią** (piętro 3, sektor 2; ścieżka 2 z 2) — *Zasypana kryjówka*
 
@@ -2318,7 +2318,7 @@ C-chwila. Młodemu znowu rozwaliło głowę!
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Tnące smagnięcie
+##### Umiejętność: Tnące Smagnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2332,7 +2332,7 @@ C-chwila. Młodemu znowu rozwaliło głowę!
 
 **Pasywki:**
 
-- **Strach przenikający do kości** — Zyskuje Ochronę równą liczbie sojuszników poległych w tej fali. (maks. 5)
+- **Strach Przenikający do Kości** — Zyskuje Ochronę równą liczbie sojuszników poległych w tej fali. (maks. 5)
 
 ## Spotkania z Anomalią — Canto II
 

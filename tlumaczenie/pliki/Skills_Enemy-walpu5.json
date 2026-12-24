@@ -11,7 +11,7 @@
       "en_sha256": "7bf619e0cd224178e2fba2644346a78cdaf9b00e6ac5f29721077b6d8c746920"
     },
     "dataList[id=9017801].levelList[level=1].name": {
-      "pl": "Dokąd prowadzi Zębatka",
+      "pl": "Dokąd Prowadzi Zębatka",
       "kr_sha256": "34bb837d0aaa8c3e3656f5c96c7e84b63ccf1e714054e31b1e786fdc7c895e0f",
       "en_sha256": "47a3fa46f29120d28cd614807ae1fa78ab76f7b26fb886ce130bb6a09079273e"
     },
@@ -41,7 +41,7 @@
       "en_sha256": "a4b45e2f21b6ec4b520a0ba93fd3f5494976546b4f5425ab9eb2a388929109d9"
     },
     "dataList[id=9017802].levelList[level=1].name": {
-      "pl": "Mięsna zębatka: Zatrzymanie",
+      "pl": "Mięsna Zębatka: Zatrzymanie",
       "kr_sha256": "50862bac9a1e24cd006c948502eb0d90e9cb27fe0d4577ac0867608857fb5f00",
       "en_sha256": "dd1722550c8f1a01c69f313639a92bfa3ba42acbb2dbcacefa819a0a21ecb435"
     },
@@ -71,7 +71,7 @@
       "en_sha256": "917c8b52807899f4bf43088b2cba57514d1589cdb72c3f36b30ce21d4c4098ae"
     },
     "dataList[id=9017804].levelList[level=1].name": {
-      "pl": "Rozkaz uniku",
+      "pl": "Rozkaz Uniku",
       "kr_sha256": "1d7df095b275f35ea5c2d4901086f9cc8767d7612a4e1000a93a53b32d982d12",
       "en_sha256": "79515fdc5ead516c8a7e87d79b739a089f3a873a685fabf9b930f0ba7c58793d"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "a4b45e2f21b6ec4b520a0ba93fd3f5494976546b4f5425ab9eb2a388929109d9"
     },
     "dataList[id=9017902].levelList[level=1].name": {
-      "pl": "Mięsna zębatka: Pochwycenie",
+      "pl": "Mięsna Zębatka: Pochwycenie",
       "kr_sha256": "c6c6f94122d23715854faf086c2706cb32d9e4840c1f1e5860eb86ee4cf36ea9",
       "en_sha256": "62084713d6f27047639855a01d6776eb945638a2fb1748f43da717a145716682"
     },
@@ -136,7 +136,7 @@
       "en_sha256": "409f0d3ee5868127e8dacce79037a41ff10b0a9aa27833d7d9126a0238cbfbb4"
     },
     "dataList[id=9017903].levelList[level=1].name": {
-      "pl": "Rozkaz zasadzki",
+      "pl": "Rozkaz Zasadzki",
       "kr_sha256": "a61a15ec28c787906eb6e107259eee09d9eaef67cf3e001071d9fd28e9229ccf",
       "en_sha256": "7f1b81d3d25ee04256949cef288025c719f59f65d79ba2fdfe7c2c41613babb8"
     },
@@ -146,7 +146,7 @@
       "en_sha256": "917c8b52807899f4bf43088b2cba57514d1589cdb72c3f36b30ce21d4c4098ae"
     },
     "dataList[id=9017904].levelList[level=1].name": {
-      "pl": "Rozkaz uniku",
+      "pl": "Rozkaz Uniku",
       "kr_sha256": "1d7df095b275f35ea5c2d4901086f9cc8767d7612a4e1000a93a53b32d982d12",
       "en_sha256": "79515fdc5ead516c8a7e87d79b739a089f3a873a685fabf9b930f0ba7c58793d"
     },
@@ -161,7 +161,7 @@
       "en_sha256": "cc727e07713125af24726b39f8d8b2725ddfb7d84b7906e4d8a252044d318695"
     },
     "dataList[id=9018001].levelList[level=1].name": {
-      "pl": "Mięsna zębatka: Rozkaz",
+      "pl": "Mięsna Zębatka: Rozkaz",
       "kr_sha256": "0dc462a87ee35d6ddb2e7c11d8b3ed1c0025f4761cafc74441bba8784bbd1cff",
       "en_sha256": "8727cd0154517b77163f207558d1034b1756755b343aa3dc54f1125d75c6b598"
     },
@@ -181,7 +181,7 @@
       "en_sha256": "a4b45e2f21b6ec4b520a0ba93fd3f5494976546b4f5425ab9eb2a388929109d9"
     },
     "dataList[id=9018002].levelList[level=1].name": {
-      "pl": "Myślowa zębatka: Pobór",
+      "pl": "Myślowa Zębatka: Pobór",
       "kr_sha256": "8437ce38e2f4d060072e8850df7e46b3dfe7689330df3022d3f67b374bca6a12",
       "en_sha256": "f3df1825efeb681e0bb4b71f393aec89f79ef1316d5d3f5ad2ed9d101040346a"
     },
@@ -201,7 +201,7 @@
       "en_sha256": "d0cc839ab107cb3ebf122b8d842d48ae597e4ec4b7bada387e008b1f330c4e89"
     },
     "dataList[id=9018003].levelList[level=1].name": {
-      "pl": "Mięsna zębatka: Ograniczenie",
+      "pl": "Mięsna Zębatka: Ograniczenie",
       "kr_sha256": "9cdccfe281a8b8d863cc988e62406adcfa3b192f9a643bb6ef88afdfd0fdacc0",
       "en_sha256": "0d6f683196dba0b5f8fb314afe48f56268d3585154e7e6206354ca43c02b4882"
     },
@@ -226,7 +226,7 @@
       "en_sha256": "e5715f29b97534c17d57e6c5e3a76b3a32d06c80559a996a538427f9d27d2552"
     },
     "dataList[id=9018004].levelList[level=1].name": {
-      "pl": "Myślowa zębatka: Zwolnienie",
+      "pl": "Myślowa Zębatka: Zwolnienie",
       "kr_sha256": "0d4829441f0a7e9c119914040011f02f583dc479a35de367ca8e42db9d218ffb",
       "en_sha256": "5ecc028de685cc3c202076d0966d98a4d2e606ede10dcab028680d29f749eb2e"
     },
@@ -236,7 +236,7 @@
       "en_sha256": "4c9160b468eff107bf0761bc96b8b8181b2080e371d02a73e4629b4819fba1c6"
     },
     "dataList[id=9018005].levelList[level=1].name": {
-      "pl": "Myślowa zębatka: Para",
+      "pl": "Myślowa Zębatka: Para",
       "kr_sha256": "d0e998f9fcbdf86b48fb9a2fd89518dae1424c89368dfd527274c948be584f69",
       "en_sha256": "2c2b2bc987ef4636da20b1154448a681d7249832a14ebc3471f804cde0db64ed"
     }
