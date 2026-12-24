@@ -42,10 +42,10 @@ zrobienia. Pytania tylko o otwarte decyzje z [DECYZJE.md](DECYZJE.md).
 2. Brak PR → mały checkpoint, push, roboczy PR do `main` **przed** większą
    pracą.
 3. Każdy spójny fragment: przegląd indeksu i diffu, kontrole z
-   [ENVIRONMENT.md](../ENVIRONMENT.md), commit, push, sprawdzenie CI
+   [ENVIRONMENT.md](../ENVIRONMENT.md), commit, push; po pushu do otwartego PR sprawdzenie CI
    (`gh run list --branch <gałąź>`; błędy testów w adnotacjach:
    `gh api repos/<repo>/check-runs/<job>/annotations`).
-4. W opisie PR: zakres, wyniki testów (Linux/Windows CI), ograniczenia, stan
+4. W opisie PR: zakres, wyniki testów, ograniczenia, stan
    testów w grze. Bez scalania i zamykania bez prośby; bez force-push.
 5. Po istotnej zmianie: [STATUS.md](STATUS.md); wyniki badań:
    [EXPERIMENT_LOG.md](EXPERIMENT_LOG.md).
@@ -58,7 +58,7 @@ tabeli.
 
 | Etap | Narzędzie | Stan |
 |---|---|---|
-| Zestaw zbieracza | `tools/build_collector_kit.py` (+ `collector/`) | gotowe, testy Linux + Windows CI |
+| Zestaw zbieracza | `tools/build_collector_kit.py` (+ `collector/`) | gotowe, testy lokalne + Windows CI przy zmianie zbieracza |
 | Kontrola ZIP-a od właściciela | `tools/validate_collector_return.py` | gotowe, testy syntetyczne |
 | Rozpoznanie korpusu | `tools/inspect_localize.py` (czyta `tools/localize.py`) | gotowe, testy syntetyczne |
 | Teksty gry → `index/` | `tools/import_data.py` | gotowe; Localize = build Steam `27436545` (zbieracz, E-132), StaticData = OpenLethe `281f0bf9` (E-086) ([INDEX_FORMAT.md](INDEX_FORMAT.md)) |
@@ -143,20 +143,10 @@ Tłumacza przed starszą zwrotką Tłumacza (`keep_fresher_existing`).
 | Gra | paczka → test właściciela | zgłoszenie z gry, wpis w dzienniku |
 | Aktualizacja | stary + nowy `index/` → pakiet uzupełniający | nowe/zmienione/usunięte policzone, nic cicho nie przepada |
 
-## CI
+## CI (D-23)
 
-`.github/workflows/ci.yml`: kontrola indeksu, testy i zgodność magazynu z
-rejestrem zwrotek (`rebuild_store.py --check`), Ubuntu i Windows ×
-Python 3.11/3.12, dla PR do `main`, push na `main`/`arena/**` i ręcznie.
-Uprawnienia tylko `contents: read`; CI **nie publikuje** wydań.
+- `release.yml`: kontrola indeksu, testy i `rebuild_store.py --check` na Linuksie
+  przy PR do `main` (bez publikacji) i przed publikacją wydania.
+- `zbieracz.yml`: test zbieracza na Windows, tylko gdy PR zmienia zbieracz.
 
-`.github/workflows/release.yml` (D-17, E-124): zadanie `build` (Ubuntu,
-Python 3.12, `contents: read`) powtarza kontrole, uruchamia
-`build_release.py --sprawdz-czytanki` (przerywa, gdy zatwierdzone `czytanki/`
-różnią się od przebudowanych), sprawdza `SHA256SUMS.txt` i zapisuje artefakt
-`limbus-pl-<wersja>` (30 dni). Zadanie `publish` — tylko `main` po push lub
-ręcznym uruchomieniu, `contents: write` — najpierw `checkout`, potem pobranie
-artefaktu (odwrotna kolejność kasuje pobrane pliki, lekcja mtgcrawler),
-ponowna kontrola sum, szkic `pl-build-<wersja>`, upload plików, publikacja;
-„Latest” tylko, gdy `main` nadal wskazuje budowany commit. Wersja =
-`<numer przebiegu>-<pierwsze 8 znaków SHA>`.
+Zwykły push na gałąź roboczą niczego nie uruchamia — kontrole robimy lokalnie.

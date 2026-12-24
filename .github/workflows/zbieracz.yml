@@ -1,0 +1,30 @@
+name: Zbieracz (Windows)
+
+# Jedyna kontrola, której nie robi release.yml: zbieracz w prawdziwym PowerShell.
+# Rusza tylko, gdy PR zmienia zbieracz (D-23).
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'collector/**'
+      - 'tools/build_collector_kit.py'
+      - 'tests/test_collector*.py'
+      - '.github/workflows/zbieracz.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    name: Test zbieracza
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest -v tests.test_collector_windows

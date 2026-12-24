@@ -89,5 +89,5 @@ python tools/build_release.py --version lokalna --out dist/wydanie   # to, co pu
 ```
 
 Testy używają wyłącznie danych wymyślonych; testy zbieracza z prawdziwym
-PowerShell działają w Windows CI. Teksty gry są w Git jako JSON/MD (`index/`, `czytanki/`); pliki binarne gry nigdy nie trafiają do Git
+PowerShell działają w Windows CI (tylko przy zmianie zbieracza). Teksty gry są w Git jako JSON/MD (`index/`, `czytanki/`); pliki binarne gry nigdy nie trafiają do Git
 ([docs/DATA_POLICY.md](docs/DATA_POLICY.md)).

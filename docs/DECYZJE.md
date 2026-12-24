@@ -385,6 +385,13 @@ i `czytanki/plik_ID_{EN,KR}` zostają i są przebudowywane
 (`build_czytanki.py --jezyki en kr`) przy zmianach `index/` lub generatorów;
 nie są częścią wydań ani bramki `release.yml`.
 
+### D-23 · 2026-12-24 · Bez osobnych kontroli przy każdym pushu
+
+Właściciel: jeśli testy nic nie wnoszą, usunąć. `ci.yml` (Ubuntu i Windows ×
+Python 3.11/3.12, przy pushu i PR — 8 przebiegów) dublował kontrole z
+`release.yml` — usunięty. Zostaje tylko `zbieracz.yml`: jedyny unikalny test
+(PowerShell na Windows), uruchamiany po zmianie zbieracza.
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa
