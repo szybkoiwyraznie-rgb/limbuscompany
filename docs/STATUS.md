@@ -1,15 +1,18 @@
 # Status
 
-Stan na **2026-12-24** (E-133…E-151).
+Stan na **2026-12-24** (E-133…E-152).
 
 ## Gdzie jesteśmy
 
+- **E-152 (2026-12-24): piosenki zamrożone** — decyzja właściciela D-24:
+  przekład piosenek z `LC_PL12` (inny tłumacz) zostaje bez zmian, bez
+  nowych tłumaczeń; zweryfikowano bajt w bajt (import `LC_PL14` ich
+  nie ruszył). Bez zmian w magazynie i paczce v62.
 - **E-151 (2026-12-24): zwrotka zbiorcza Tłumacza `LC_PL14`–`LC_PL14.5`**
   (zmienione formatowanie: wielkie litery w nazwach) zaimportowana;
   **patch v62** (`196 573 / 196 573`), Czytanki PL **v67**. Magazyn:
   4 679 wpisów zmienionych wyłącznie wielkością liter. **Następny krok:**
-  test v62 w grze. Do decyzji właściciela: piosenki (brak pliku w nowej
-  paczce Tłumacza, dotychczasowy przekład z `LC_PL12` zostaje).
+  test v62 w grze. Piosenki zostają w przekładzie z `LC_PL12` (D-24, E-152).
 - **E-150 (2026-12-24): audyt PR #7** (scalony jako `8ac219b`) — kontrole
   czyste (158/158, magazyn bajt w bajt), patch v61 i Czytanki PL v66
   odtworzone z repozytorium bajt w bajt, Czytanki EN/KR bez różnic po
@@ -525,9 +528,7 @@ Stan na **2026-12-24** (E-133…E-151).
      E.G.O i statusów, 4 679 wpisów wyłącznie wielkością liter); fabuła
      w 100% po Tłumaczu, etykiety D-21 działają nadal) i przeczytać
      Czytanki v67 (Czytanki EN/KR są tylko pobocznie w repo — D-22);
-     zdecydować, co z piosenkami: w nowej paczce Tłumacza nie ma pliku
-     `05_muzyka_i_piosenki.md`, więc w paczce nadal jest dotychczasowy
-     przekład piosenek z `LC_PL12` (E-151);
+     piosenki zostają w przekładzie z `LC_PL12` innego tłumacza (D-24);
    - przekazywać kolejne zwrotki Tłumacza (`LC_PL15`…); pakiet przyrostowy
      `27436545 → 27565855` Tłumacz już zwrócił jako `LC_PL13` (E-149).
      Do ewentualnej poprawki Tłumacza: 3 teksty z `LC_PL13` nieznacznie

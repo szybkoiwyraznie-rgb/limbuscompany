@@ -461,7 +461,7 @@
     "zwrotki/tlumacz/LC_PL14"
    ],
    "starszy_pakiet": true,
-   "opis": "Baza zbiorcza Tłumacza z 2026-12-24 (E-151; `LC_PL_2026-12-24.zip`, 16 701 302 B, SHA-256 5a281a6e…c0c8eb, katalog `PL/`): 66 plików scen i 102 widoki — pełny przekład gry bez `05_muzyka_i_piosenki.md` (wg Tłumacza piosenki celowo nieprzetłumaczone; dotychczasowy przekład piosenek z LC_PL12 zostaje w magazynie). Wobec LC_PL12: ujednolicenie wielkich liter w nazwach umiejętności, pasywek, E.G.O i statusów (70 plików zmienionych, 56 identycznych; 42 pliki scen to te same, które w E-142 pominięto jako identyczne z wcześniejszymi zwrotkami). Poprawki techniczne znaczników TMP jak w E-142 (2 elementy: `02_tozsamosc_02_Faust_a` 384 i `04_wrogowie_dymki_i_umiejetnosci_t` 8 — kolejność zamknięć `</link></u></color>` bez zmiany treści)."
+   "opis": "Baza zbiorcza Tłumacza z 2026-12-24 (E-151; `LC_PL_2026-12-24.zip`, 16 701 302 B, SHA-256 5a281a6e…c0c8eb, katalog `PL/`): 66 plików scen i 102 widoki — pełny przekład gry bez `05_muzyka_i_piosenki.md` (przekład piosenek z LC_PL12 innego tłumacza zostaje zamrożony w magazynie wg D-24/E-152). Wobec LC_PL12: ujednolicenie wielkich liter w nazwach umiejętności, pasywek, E.G.O i statusów (70 plików zmienionych, 56 identycznych; 42 pliki scen to te same, które w E-142 pominięto jako identyczne z wcześniejszymi zwrotkami). Poprawki techniczne znaczników TMP jak w E-142 (2 elementy: `02_tozsamosc_02_Faust_a` 384 i `04_wrogowie_dymki_i_umiejetnosci_t` 8 — kolejność zamknięć `</link></u></color>` bez zmiany treści)."
   },
   {
    "id": "LC_PL14.1",

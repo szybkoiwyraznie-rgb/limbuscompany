@@ -4249,3 +4249,19 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Testy:** `run_tests.py` 158/158, `check_repository.py` OK. Testu
   w grze nie było — patch v61 nie został przetestowany przed
   zastąpieniem go przez v62; do testu jest v62.
+
+## E-152 · 2026-12-24 · Piosenki: decyzja właściciela (D-24) i weryfikacja
+
+- **Decyzja właściciela:** piosenki przetłumaczył inny tłumacz i zostają
+  dokładnie w wersji z poprzedniej paczki (`LC_PL12`); nie będzie nowych
+  tłumaczeń piosenek. Zapisane jako **D-24** — rozstrzyga rozbieżność
+  z E-151 (brak `05_muzyka_i_piosenki.md` w bazie `LC_PL14`).
+- **Weryfikacja (bez zmian w magazynie i paczce):** `git diff` katalogu
+  `tlumaczenie/pliki/BgmLyrics/` oraz plików `LobbyBGM*` między stanem
+  sprzed `LC_PL14` (`db6819a`) a obecnym (`048d354`) jest pusty —
+  17 plików, 662 wpisy, wszystkie ludzkie (`origin` brak), 0 AI.
+  Patch v62 zawiera przekład piosenek z `LC_PL12` bez zmian
+  (kontrola: `BgmLyrics_10948` id=0 „Araya wcale nie czeka.”).
+- Import addytywny `LC_PL14`–`.5` z E-151 już spełnia D-24; przyszłe
+  paczki zbiorcze bez pliku piosenek również ich nie usuwają.
+  Opis `LC_PL14` w `zwrotki/REJESTR.json` doprecyzowany do D-24.
