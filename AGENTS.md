@@ -43,6 +43,14 @@ własnych tłumaczeń** ([FEASIBILITY.md](docs/FEASIBILITY.md)).
   zakresie `AI-tymczasowe` (otwarte: `O-08`), uruchamia zbieracz u siebie,
   przekazuje pliki przez Dysk Google i testuje w grze.
 
+## Wgrywanie na Dysk — zawsze (właściciel, 2026-12-24)
+
+**Każdy zbudowany dla właściciela plik wynikowy wgraj na Dysk Google (folder
+„Limbus Company”) w tej samej turze, bez pytania:** patch
+`LCB_PL_Polski_*.zip`, Czytanki `LCB_Czytanki_PL_*.zip` i pakiety dla
+Tłumacza. Po wgraniu sprawdź sumę SHA-256 i podaj linki w odpowiedzi. Zadanie
+nie jest skończone, dopóki pliki nie są na Dysku.
+
 ## Początek każdej sesji
 
 1. Przeczytaj `README.md`, `ENVIRONMENT.md`, `LESSONS.md`, `docs/CEL.md`,
