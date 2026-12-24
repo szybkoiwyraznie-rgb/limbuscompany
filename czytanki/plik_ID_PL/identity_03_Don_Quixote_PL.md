@@ -61,7 +61,7 @@ Standard · Limbus Company, LCB
 | Słowa kluczowe            | Krwawienie                                                                 |
 | Data aktualizacji         | 20230227                                                                   |
 
-#### Umiejętność 1 (×3): Pchnięcie kopią
+#### Umiejętność 1 (×3): Pchnięcie Kopią
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -73,7 +73,7 @@ Standard · Limbus Company, LCB
 
 *Od ulepszenia 2:* [Po wygranym starciu] Zyskuje na następną turę: Przyspieszenie 2
 
-#### Umiejętność 2 (×2): Szarża w galopie
+#### Umiejętność 2 (×2): Szarża w Galopie
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -108,7 +108,7 @@ Moneta 3: [Przy trafieniu] Nakłada: Krwawienie (licznik +2)
 |          1 | Neutral | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 |          4 | Żądza   | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 
-#### Pasywka bojowa: Sprawiedliwa kara
+#### Pasywka bojowa: Sprawiedliwa Kara
 
 *od ulepszenia 1; rezonans 3× Żądza*
 
@@ -194,7 +194,7 @@ Moneta 1: [Przy trafieniu] Zyskuje: Ładunek (licznik +4)
 Moneta 2: [Przy trafieniu] Zyskuje: Ładunek (licznik +4)  
 Moneta 3: [Przy trafieniu orłem] Nakłada: Podatność 2
 
-#### Umiejętność 3 (×1): Rozdarcie przestrzeni
+#### Umiejętność 3 (×1): Rozdarcie Przestrzeni
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -211,13 +211,13 @@ Moneta 5: [Przy trafieniu orłem] Nakłada: Rozerwanie 5
 |          1 | Neutral       | obrona: unik |          4 |        +10 |      1 |           +0 |    1 |
 |          4 | Przygnębienie | obrona: unik |          4 |        +10 |      1 |           +0 |    1 |
 
-#### Pasywka bojowa: Szybkie doładowanie
+#### Pasywka bojowa: Szybkie Doładowanie
 
 *od ulepszenia 2; rezonans 3× Przygnębienie*
 
 Na początku walki licznik Ładunku w tej turze rośnie o (rezonans Przygnębienia / 3)
 
-#### Pasywka wsparcia: Złamany duch
+#### Pasywka wsparcia: Złamany Duch
 
 *od ulepszenia 3; rezonans 3× Przygnębienie*
 
@@ -266,7 +266,7 @@ Standard · Fikserzy, Stowarzyszenie Shi
 | Słowa kluczowe            | Oddech                                                                     |
 | Data aktualizacji         | 20230227                                                                   |
 
-#### Umiejętność 1 (×3): Złapanie oddechu
+#### Umiejętność 1 (×3): Złapanie Oddechu
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -281,7 +281,7 @@ Standard · Fikserzy, Stowarzyszenie Shi
 *Od ulepszenia 4:* [Przy użyciu] Zyskuje na następną turę: Przyspieszenie 2  
 Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Oddech 3
 
-#### Umiejętność 2 (×2): Podwójny cios
+#### Umiejętność 2 (×2): Podwójny Cios
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -322,7 +322,7 @@ Moneta 2: [Przy trafieniu] Zyskuje na następną turę: Przyspieszenie 3
 
 Zyskuje na następną turę efekt [Przyspieszenie] o wartości (rezonans Gniewu / 3)
 
-#### Pasywka wsparcia: Rozpłatanie na dwoje
+#### Pasywka wsparcia: Rozpłatanie na Dwoje
 
 *od ulepszenia 3; posiadane 5× Gniew*
 
@@ -371,7 +371,7 @@ Season 1: Orientation · N Corp., Fanatyk N Corp.
 | Słowa kluczowe            | Drżenie, Krwawienie                                                        |
 | Data aktualizacji         | 20230504                                                                   |
 
-#### Umiejętność 1 (×3): Słuszne oczyszczenie
+#### Umiejętność 1 (×3): Słuszne Oczyszczenie
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -405,7 +405,7 @@ Moneta 1: Jeśli Gwoździe celu wynoszą co najmniej 5: obrażenia +20%
 *Od ulepszenia 4:* Moneta 1: [Przy trafieniu] Wywołuje: Wybuch Drżenia  
 Moneta 1: Jeśli Gwoździe celu wynoszą co najmniej 5: obrażenia +30%
 
-#### Umiejętność 3 (×1): Fanatyczny sąd
+#### Umiejętność 3 (×1): Fanatyczny Sąd
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -440,7 +440,7 @@ Moneta 3: [Przy trafieniu] Nakłada: Drżenie (licznik +1)
 Licznik Drżenia nakładanego na cele z Gwoździami +1  
 Mając Fanatyzm, nakłada o 1 więcej Gwoździ
 
-#### Pasywka wsparcia: Młot zaślepienia
+#### Pasywka wsparcia: Młot Zaślepienia
 
 *od ulepszenia 3; posiadane 4× Żądza*
 
@@ -550,13 +550,13 @@ Moneta 2: [Po zabiciu wroga] Odzyskuje 15 pkt Poczytalności
 
 *Od ulepszenia 4:* [Po udanym uniku] Poczytalność celu -3
 
-#### Pasywka bojowa: Szlachetny pojedynek
+#### Pasywka bojowa: Szlachetny Pojedynek
 
 *od ulepszenia 2; rezonans 3× Pycha*
 
 Jeśli wszyscy sojusznicy są szybsi od wszystkich wrogów, własne obrażenia rosną z różnicą szybkości względem najwolniejszego wroga (6% za każdy punkt, maks. 30%)
 
-#### Pasywka wsparcia: Wyzwanie na pojedynek
+#### Pasywka wsparcia: Wyzwanie na Pojedynek
 
 *od ulepszenia 3; rezonans 3× Pycha*
 
@@ -605,7 +605,7 @@ Season 3: Bon Voyage · Palce, Środkowy Palec
 | Słowa kluczowe            | Krwawienie                                                                 |
 | Data aktualizacji         | 20231123                                                                   |
 
-#### Umiejętność 1 (×3): Sprawdzanie księgi
+#### Umiejętność 1 (×3): Sprawdzanie Księgi
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -623,7 +623,7 @@ Moneta 2: [Przy trafieniu] Nakłada: Krwawienie 2
 Moneta 1: [Przy trafieniu] Nakłada: Krwawienie 1  
 Moneta 2: [Przy trafieniu] Nakłada: Krwawienie 2
 
-#### Umiejętność 2 (×2): Dowód lojalności
+#### Umiejętność 2 (×2): Dowód Lojalności
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -645,7 +645,7 @@ W walkach skupionych z limitem maks. 7 uczestników przyrost poziomu ataku jest 
 Moneta 2: [Przy trafieniu] Nakłada: Krwawienie 3  
 Moneta 2: [Przy trafieniu] Nakłada: Spadek Obrażeń 1
 
-#### Umiejętność 3 (×1): Sprawiedliwa zemsta
+#### Umiejętność 3 (×1): Sprawiedliwa Zemsta
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -676,13 +676,13 @@ Moneta 4: [Po ataku] Jeśli cel zginie, 1 sojusznik z najniższą Poczytalności
 *Od ulepszenia 1:* Moneta 1: [Przy trafieniu] Obniża własny próg przełamania o 3  
 Moneta 2: [Przy trafieniu] Obniża własny próg przełamania o 3
 
-*Od ulepszenia 4:* [Na początku walki] Przy sumie pełnych rezonansów Zazdrości co najmniej 6 kontruje umiejętnością ‘Sprawiedliwa zemsta’.  
+*Od ulepszenia 4:* [Na początku walki] Przy sumie pełnych rezonansów Zazdrości co najmniej 6 kontruje umiejętnością ‘Sprawiedliwa Zemsta’.  
 Typ tej umiejętności zmienia się wtedy na Zazdrość.  
 (Najpierw od lewych slotów panelu sterowania. Maks. 2 razy na turę)  
 Moneta 1: [Przy trafieniu] Obniża własny próg przełamania o 5  
 Moneta 2: [Przy trafieniu] Obniża własny próg przełamania o 5
 
-#### Obrona: Sprawiedliwa zemsta
+#### Obrona: Sprawiedliwa Zemsta
 
 | Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -703,7 +703,7 @@ Moneta 2: [Przy trafieniu orłem] Nakłada: Krwawienie 1
 Moneta 3: [Przy trafieniu orłem] Nakłada: Krwawienie 1  
 Moneta 4: [Po ataku] Jeśli cel zginie, 1 sojusznik z najniższą Poczytalnością odzyskuje 6 pkt Poczytalności
 
-#### Pasywka bojowa: Tatuaż zemsty
+#### Pasywka bojowa: Tatuaż Zemsty
 
 *od ulepszenia 2; posiadane 4× Zazdrość*
 
@@ -711,7 +711,7 @@ Moneta 4: [Po ataku] Jeśli cel zginie, 1 sojusznik z najniższą Poczytalności
 - Na koniec tury nakłada Cel Zemsty na 1 wroga, z największymi obrażeniami od umiejętności wobec sojuszników w tej turze.  
 - Główny cel to Cel Zemsty: moc końcowa +1
 
-#### Pasywka bojowa: Tatuaż zemsty
+#### Pasywka bojowa: Tatuaż Zemsty
 
 *od ulepszenia 4; posiadane 4× Zazdrość*
 
@@ -784,7 +784,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +2)
 *Od ulepszenia 4:* [Przy użyciu] W następnej turze [Prowokacja] tego slotu +3  
 Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +2)
 
-#### Umiejętność 2 (×2): Błyskająca przynęta
+#### Umiejętność 2 (×2): Błyskająca Przynęta
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -853,13 +853,13 @@ Za każde trafienie wroga, który w fazie rozkazów wybrał tę jednostkę na ce
 Gdy własny slot umiejętności ma efekt [Prowokacja]: siła starcia +1  
 Za każde trafienie wroga, który w fazie rozkazów wybrał tę jednostkę na cel umiejętności ataku, odzyskuje 6 pkt HP (u Anomalii liczy się część)
 
-#### Pasywka wsparcia: Lśni latarenka
+#### Pasywka wsparcia: Lśni Latarenka
 
 *od ulepszenia 3; posiadane 5× Obżarstwo*
 
 1 sojusznik ze slotem o najwyższej wartości efektu [Prowokacja] za każde trafienie wroga, który wybrał go na cel, odzyskuje 2 pkt HP (nie działa bez efektu [Prowokacja].)
 
-#### Pasywka wsparcia: Lśni latarenka
+#### Pasywka wsparcia: Lśni Latarenka
 
 *od ulepszenia 4; posiadane 5× Obżarstwo*
 
@@ -908,7 +908,7 @@ Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości] · Syndykaty,
 | Słowa kluczowe            | Oddech                                                                     |
 | Data aktualizacji         | 20240222                                                                   |
 
-#### Umiejętność 1 (×3): Dobycie miecza
+#### Umiejętność 1 (×3): Dobycie Miecza
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -928,7 +928,7 @@ Moneta 2: [Przy trafieniu orłem] Zyskuje: [Oddech] 1
 Moneta 1: [Przy trafieniu] Zyskuje: [Oddech] 1  
 Moneta 2: [Przy trafieniu] Zyskuje: [Oddech] 1
 
-#### Umiejętność 2 (×2): Łuk ostrza
+#### Umiejętność 2 (×2): Łuk Ostrza
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -977,25 +977,25 @@ Moneta 3: [Po ataku] Gdy cel zginie, nakłada na następną turę na siebie i 1 
 |          1 | Neutral | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 |          4 | Pycha   | obrona: unik |          3 |        +10 |      1 |           −2 |    1 |
 
-#### Pasywka bojowa: Wspólny oddech
+#### Pasywka bojowa: Wspólny Oddech
 
 *od ulepszenia 2; rezonans 2× Pycha*
 
 Gdy własne umiejętności lub monety dają moc efektu [Oddech], nakłada na 1 sojusznika bez efektu [Oddech] lub z najniższą mocą efektu [Oddech]: [Oddech] 1 (maks. 3 razy)
 
-#### Pasywka bojowa: Wspólny oddech
+#### Pasywka bojowa: Wspólny Oddech
 
 *od ulepszenia 4; rezonans 2× Pycha*
 
 Gdy własne umiejętności lub monety dają moc efektu [Oddech], nakłada na 1 sojusznika bez efektu [Oddech] lub z najniższą mocą efektu [Oddech]: [Oddech] 1 (maks. 5 razy)
 
-#### Pasywka wsparcia: Nocny spacer
+#### Pasywka wsparcia: Nocny Spacer
 
 *od ulepszenia 3; posiadane 3× Pycha*
 
 Gdy 1 sojusznik z najniższym efektem [Oddech] zyskuje moc efektu [Oddech] z własnych umiejętności lub monet, zyskana moc efektu [Oddech] +1 (maks. 2 razy. Nie działa na cele bez efektu [Oddech])
 
-#### Pasywka wsparcia: Nocny spacer
+#### Pasywka wsparcia: Nocny Spacer
 
 *od ulepszenia 4; posiadane 3× Pycha*
 
@@ -1044,7 +1044,7 @@ Standard · T Corp.
 | Słowa kluczowe            | Drżenie                                                                    |
 | Data aktualizacji         | 20240627                                                                   |
 
-#### Umiejętność 1 (×3): Przygotujmyż się do poboru
+#### Umiejętność 1 (×3): Przygotujmyż się do Poboru
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1129,7 +1129,7 @@ Moneta 4: [Przy trafieniu] Jeśli cel jest wolniejszy, wywołuje: [Przekształce
 *Od ulepszenia 4:* [Na początku walki] Bez efektu [Pożyczony Czas] na koniec tury zyskuje: [Pożyczony Czas] 4 (1 raz na turę)  
 [Przy użyciu] Po przyjęciu ciosu od wroga w tej turze nakłada na niego na następną turę: [Drżenie] 3 (6 razy na turę)
 
-#### Pasywka bojowa: Złoty czas - pobór
+#### Pasywka bojowa: Złoty Czas - Pobór
 
 *od ulepszenia 2; posiadane 5× Lenistwo*
 
@@ -1186,7 +1186,7 @@ Season 5: Oblivion · Krwiopijcy, Drudzy krewniacy, La Manchaland
 | Słowa kluczowe            | Krwawienie                                                                 |
 | Data aktualizacji         | 20241212                                                                   |
 
-#### Umiejętność 1 (×3): Dość tego
+#### Umiejętność 1 (×3): Dość Tego
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1211,7 +1211,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 2
 Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
 Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 2
 
-#### Umiejętność 2 (×2): Niech wszystko rozkwitnie
+#### Umiejętność 2 (×2): Niech Wszystko Rozkwitnie
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1344,7 +1344,7 @@ Moneta 3: [Niezniszczalna Moneta]
 Moneta 3: Obrażenia +2,5% za każdy punkt efektu [Krwawienie] celu (maks. 25%)  
 Moneta 3: Obrażenia +15% za każde 100 punktów efektu [Wspólnie Zużyta Krwawa Uczta] (maks. 75%)
 
-#### Umiejętność 6 (×0): Sekretna technika Twardej Krwi Sancho - La Sangre
+#### Umiejętność 6 (×0): Sekretna Technika Twardej Krwi Sancho - La Sangre
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1415,7 +1415,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +3)
 Moneta 2: [Niezniszczalna Moneta]  
 Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +3)
 
-#### Pasywka bojowa: Krwawa uczta
+#### Pasywka bojowa: Krwawa Uczta
 
 *od ulepszenia 1*
 
@@ -1446,7 +1446,7 @@ Jeśli w trakcie walki zginie sojusznik (inny niż ta jednostka) należący do \
 - zyskując [Twarda Krew] z własnych bazowych umiejętności ataku, zyskuje dodatkowo: [Twarda Krew] 1  
 - jeśli zginie co najmniej 3 sojuszników (innych niż ta jednostka) należących do \<La Manchaland>, zamiast tego zyskuje dodatkowo: [Twarda Krew] 3, a na początku tury: [Poczucie Odpowiedzialności] 1
 
-#### Pasywka bojowa: Krwawa uczta
+#### Pasywka bojowa: Krwawa Uczta
 
 *od ulepszenia 2*
 
@@ -1558,7 +1558,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1
 Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1  
 Moneta 2: [Przy trafieniu krytycznym] Nakłada: [Oparzenie] (licznik +1)
 
-#### Umiejętność 2 (×2): Dłoń zielonego płomienia
+#### Umiejętność 2 (×2): Dłoń Zielonego Płomienia
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1588,7 +1588,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 2
 Moneta 3: [Przy trafieniu] Za każde 6 punktów efektu [Oparzenie] celu nakłada: [Spadek Poziomu Obrony] 1 (maks. 5, 1 raz na turę)  
 - Nakłada dodatkowo efekt [Spadek Poziomu Obrony] o wartości efektu [Cios w Punkt Witalny - Don Quixote] celu
 
-#### Umiejętność 3 (×1): Racz mnie oświecić w tym starciu
+#### Umiejętność 3 (×1): Racz Mnie Oświecić w Tym Starciu
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1623,7 +1623,7 @@ Moneta 4: [Przy trafieniu] Jeśli cel ma efekt [Cios w Punkt Witalny - Don Quixo
 
 *Od ulepszenia 4:* Jeśli szybkość jest wyższa niż u atakującego: moc monety +1 za każde 2 różnicy (maks. 2)
 
-#### Pasywka bojowa: Zielonopłomienny nefryt
+#### Pasywka bojowa: Zielonopłomienny Nefryt
 
 *od ulepszenia 2; posiadane 2× Gniew, posiadane 2× Pycha*
 
@@ -1639,7 +1639,7 @@ Obrażenia krytyczne +(moc efektu [Oparzenie] celu)% (maks. 15%)
 
 
 
-#### Pasywka bojowa: Zielonopłomienny nefryt
+#### Pasywka bojowa: Zielonopłomienny Nefryt
 
 *od ulepszenia 4; posiadane 2× Gniew, posiadane 2× Pycha*
 
@@ -1656,13 +1656,13 @@ Obrażenia krytyczne +(moc efektu [Oparzenie] celu)% (maks. 15%)
 
 
 
-#### Pasywka wsparcia: Technika lekkiego kroku
+#### Pasywka wsparcia: Technika Lekkiego Kroku
 
 *od ulepszenia 3; rezonans 3× Gniew*
 
 Gdy 1 najszybszy sojusznik wygra starcie z wrogiem z efektem [Oparzenie] lub specjalnym Oparzeniem, zyskuje na następną turę: [Przyspieszenie] 1 (1 raz na turę)
 
-#### Pasywka wsparcia: Technika lekkiego kroku
+#### Pasywka wsparcia: Technika Lekkiego Kroku
 
 *od ulepszenia 4; rezonans 3× Gniew*
 
@@ -1942,7 +1942,7 @@ Na początku tury:
   
 Zużycie Poczytalności przez własne podstawowe umiejętności ataku nie obniża jej poniżej -40
 
-#### Pasywka bojowa: Magiczna dziewczyna miłości / Królowa Nienawiści
+#### Pasywka bojowa: Magiczna Dziewczyna Miłości / Królowa Nienawiści
 
 *od ulepszenia 2; rezonans 4× Zazdrość*
 
@@ -1964,7 +1964,7 @@ Na początku tury:
   
 Zużycie Poczytalności przez własne podstawowe umiejętności ataku nie obniża jej poniżej -40
 
-#### Pasywka bojowa: Magiczna dziewczyna miłości / Królowa Nienawiści
+#### Pasywka bojowa: Magiczna Dziewczyna Miłości / Królowa Nienawiści
 
 *od ulepszenia 3; rezonans 4× Zazdrość*
 
@@ -2053,7 +2053,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +1)
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
 Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 1
 
-#### Umiejętność 2 (×2): Niepowstrzymany impet
+#### Umiejętność 2 (×2): Niepowstrzymany Impet
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2081,7 +2081,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 2
 Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 2  
 Moneta 3: [Przy trafieniu] Jeśli ma efekt [Wyrzynające się Rogi]: obrażenia od Cięcia równe 10% końcowych obrażeń tej monety za każdy punkt wartości (maks. 30%)
 
-#### Umiejętność 3 (×1): Kruszące rogi
+#### Umiejętność 3 (×1): Kruszące Rogi
 
 | Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2130,7 +2130,7 @@ Za każde 3 pkt sumy efektów [Rozerwanie] i [Zatonięcie] celu: moc końcowa +1
 Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
 Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 1
 
-#### Pasywka bojowa: Lament nad zagubioną owcą
+#### Pasywka bojowa: Lament nad Zagubioną Owcą
 
 *od ulepszenia 1*
 
@@ -2139,7 +2139,7 @@ Gdy [Wedle Rozkazu] aktywuje się z Władcą Hongyuan Hong Lu, ten zyskuje poni�
   
 W turze, w której pojawia się po zakończeniu oczekiwania lub po powrocie, zyskuje: [Wyrzynające się Rogi] 3
 
-#### Pasywka bojowa: Lament nad zagubioną owcą
+#### Pasywka bojowa: Lament nad Zagubioną Owcą
 
 *od ulepszenia 2*
 
@@ -2148,7 +2148,7 @@ Gdy [Wedle Rozkazu] aktywuje się z Władcą Hongyuan Hong Lu, ten zyskuje poni�
   
 W turze, w której pojawia się po zakończeniu oczekiwania lub po powrocie, zyskuje: [Wyrzynające się Rogi] 3
 
-#### Pasywka bojowa: Wybuchowy taran
+#### Pasywka bojowa: Wybuchowy Taran
 
 *od ulepszenia 2; posiadane 3× Obżarstwo, posiadane 3× Przygnębienie*
 
@@ -2159,7 +2159,7 @@ Jeśli ma efekt [Wyrzynające się Rogi], przy ataku na wroga obrażenia ostatni
 - Przy ataku na slot z założoną umiejętnością obronną: zamiast tego obrażenia ostatniej monety +20%  
 - W starciu z umiejętnością obronną zdolną podjąć starcie: dodatkowo siła starcia +1
 
-#### Pasywka bojowa: Lament nad zagubioną owcą
+#### Pasywka bojowa: Lament nad Zagubioną Owcą
 
 *od ulepszenia 4*
 
@@ -2168,7 +2168,7 @@ Gdy [Wedle Rozkazu] aktywuje się z Władcą Hongyuan Hong Lu, ten zyskuje poni�
   
 W turze, w której pojawia się po zakończeniu oczekiwania lub po powrocie, zyskuje: [Wyrzynające się Rogi] 3
 
-#### Pasywka bojowa: Wybuchowy taran
+#### Pasywka bojowa: Wybuchowy Taran
 
 *od ulepszenia 4; posiadane 3× Obżarstwo, posiadane 3× Przygnębienie*
 
@@ -2181,7 +2181,7 @@ Jeśli ma efekt [Wyrzynające się Rogi], przy ataku na wroga obrażenia ostatni
 - Przy ataku na slot z założoną umiejętnością obronną: zamiast tego obrażenia ostatniej monety +30%  
 - W starciu z umiejętnością obronną zdolną podjąć starcie: dodatkowo siła starcia +3
 
-#### Pasywka wsparcia: Róg rozdzierający ciało
+#### Pasywka wsparcia: Róg Rozdzierający Ciało
 
 *od ulepszenia 3; posiadane 3× Obżarstwo, posiadane 3× Przygnębienie*
 
@@ -2230,7 +2230,7 @@ Season 7: Kumo no ito · oti on akA · Palce, Wskaziciel, Dom Pająków
 | Słowa kluczowe            | Oddech, Zatonięcie                                                         |
 | Data aktualizacji         | 20260108                                                                   |
 
-#### Umiejętność 1 (×3): Miażdżenie czaszki
+#### Umiejętność 1 (×3): Miażdżenie Czaszki
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2458,7 +2458,7 @@ Za każde stadium efektu [Odblokowanie]: moc końcowa +1 (maks. 3)
 Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
 Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 1
 
-#### Pasywka bojowa: Nakaz przesłany na urządzenie
+#### Pasywka bojowa: Nakaz Przesłany na Urządzenie
 
 *od ulepszenia 1*
 
@@ -2503,7 +2503,7 @@ Przy wejściu w stan Rozkwitłe E.G.O::Pełnomocnictwo:
   
 Jeśli na początku tury Poczytalność wynosi 0 lub mniej, stan ustaje
 
-#### Pasywka bojowa: Nakaz przesłany na urządzenie
+#### Pasywka bojowa: Nakaz Przesłany na Urządzenie
 
 *od ulepszenia 2*
 
@@ -2827,7 +2827,7 @@ Gdy efektem umiejętności nakłada [Obiecany Gwóźdź], przy liczniku efektu [
   
 Za każde łącznie 10 pkt licznika efektu [Zachowanie] zużyte w walce zyskuje: [Zachowanie] (moc +1)
 
-#### Pasywka bojowa: Misja zachowania
+#### Pasywka bojowa: Misja Zachowania
 
 *od ulepszenia 1*
 
@@ -2864,7 +2864,7 @@ Gdy efektem umiejętności nakłada [Obiecany Gwóźdź], przy liczniku efektu [
   
 Za każde łącznie 10 pkt licznika efektu [Zachowanie] zużyte w walce zyskuje: [Zachowanie] (moc +1)
 
-#### Pasywka bojowa: Misja zachowania
+#### Pasywka bojowa: Misja Zachowania
 
 *od ulepszenia 2*
 
@@ -2887,7 +2887,7 @@ Jeśli ma efekt [Święta Domena Zachowania], siła starcia Umiejętności 1/2/3
   
 Gdy na celu z efektem [Obiecany Gwóźdź] następuje [Wybuch Drżenia], ta jednostka i 1 inna sojusznicza [Tożsamość Ładunku] z najniższym licznikiem efektu [Ładunek]: [Ładunek] (licznik +2) (2 razy na turę)
 
-#### Pasywka bojowa: Czarne przymierze
+#### Pasywka bojowa: Czarne Przymierze
 
 *od ulepszenia 2; posiadane 1× Pycha, posiadane 1× Zazdrość, posiadane 1× Lenistwo*
 
@@ -2909,7 +2909,7 @@ Gdy efektem umiejętności nakłada [Obiecany Gwóźdź], przy liczniku efektu [
   
 Za każde łącznie 10 pkt licznika efektu [Zachowanie] zużyte w walce zyskuje: [Zachowanie] (moc +1)
 
-#### Pasywka bojowa: Misja zachowania
+#### Pasywka bojowa: Misja Zachowania
 
 *od ulepszenia 4*
 
@@ -2932,7 +2932,7 @@ Jeśli ma efekt [Święta Domena Zachowania], siła starcia Umiejętności 1/2/3
   
 Gdy na celu z efektem [Obiecany Gwóźdź] następuje [Wybuch Drżenia], ta jednostka i 1 inna sojusznicza [Tożsamość Ładunku] z najniższym licznikiem efektu [Ładunek]: [Ładunek] (licznik +2) (2 razy na turę)
 
-#### Pasywka bojowa: Czarne przymierze
+#### Pasywka bojowa: Czarne Przymierze
 
 *od ulepszenia 4; posiadane 1× Pycha, posiadane 1× Zazdrość, posiadane 1× Lenistwo*
 
@@ -2940,7 +2940,7 @@ Jeśli na koniec walki ma efekt [Święta Domena Zachowania], zyskuje na następ
   
 Obrażenia zadawane głównemu celowi własnymi podstawowymi umiejętnościami ataku +(moc [Zachowanie] na sobie x 6)% (maks. 30%)
 
-#### Pasywka wsparcia: Zachowanie szyku
+#### Pasywka wsparcia: Zachowanie Szyku
 
 *od ulepszenia 3; posiadane 2× Zazdrość, posiadane 2× Lenistwo*
 
@@ -3025,7 +3025,7 @@ Moneta 1: [Ponowne użycie: trafienie] Nakłada: [Klin - Sinclair] 1
 Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 2  
 Moneta 1: [Ponowne użycie: trafienie] Nakłada: [Klin - Sinclair] 1
 
-#### Umiejętność 2 (×2): Cios w lukę
+#### Umiejętność 2 (×2): Cios w Lukę
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -3051,7 +3051,7 @@ Moneta 1: [Przy trafieniu] Zyskuje: [Oddech] 2
 Moneta 2: [Przy rzucie monetą] Za każdy punkt efektu [Rozeznanie w Polu Walki] na sobie: moc końcowa tej monety +1 (maks. 4)  
 Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)
 
-#### Umiejętność 3 (×1): Zamach włócznią
+#### Umiejętność 3 (×1): Zamach Włócznią
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -3173,7 +3173,7 @@ W oknie składu
   
 Od początku tury do początku walki: jeśli własna szybkość jest niższa niż szybkość sojuszniczej Tożsamości Sinclaira, Fiksera Biura Klin, rośnie tak, by się z nią zrównać (efekt nie działa, gdy któraś z dwóch ma -45 pkt Poczytalności lub efekt blokujący szybkość)
 
-#### Pasywka bojowa: Wbicie klina
+#### Pasywka bojowa: Wbicie Klina
 
 *od ulepszenia 1*
 
@@ -3183,7 +3183,7 @@ Po spełnieniu choć jednego z warunków nakłada na główny cel: [Klin - Don Q
 - Trafienie głównego celu ostatnią monetą umiejętności ataku  
 - Udany unik własną umiejętnością przed wszystkimi monetami umiejętności atakującego
 
-#### Pasywka bojowa: Plecami do siebie w blasku świtu
+#### Pasywka bojowa: Plecami do Siebie w Blasku Świtu
 
 *od ulepszenia 1*
 
@@ -3204,7 +3204,7 @@ W oknie składu
   
 Od początku tury do początku walki: jeśli własna szybkość jest niższa niż szybkość sojuszniczej Tożsamości Sinclaira, Fiksera Biura Klin, rośnie tak, by się z nią zrównać (efekt nie działa, gdy któraś z dwóch ma -45 pkt Poczytalności lub efekt blokujący szybkość)
 
-#### Pasywka bojowa: Wbicie klina
+#### Pasywka bojowa: Wbicie Klina
 
 *od ulepszenia 2*
 
@@ -3214,7 +3214,7 @@ Po spełnieniu choć jednego z warunków nakłada na główny cel: [Klin - Don Q
 - Trafienie głównego celu ostatnią monetą umiejętności ataku  
 - Udany unik własną umiejętnością przed wszystkimi monetami umiejętności atakującego
 
-#### Pasywka bojowa: Plecami do siebie w blasku świtu
+#### Pasywka bojowa: Plecami do Siebie w Blasku Świtu
 
 *od ulepszenia 2*
 
@@ -3243,7 +3243,7 @@ W oknie składu
   
 Od początku tury do początku walki: jeśli własna szybkość jest niższa niż szybkość sojuszniczej Tożsamości Sinclaira, Fiksera Biura Klin, rośnie tak, by się z nią zrównać (efekt nie działa, gdy któraś z dwóch ma -45 pkt Poczytalności lub efekt blokujący szybkość)
 
-#### Pasywka bojowa: Wbicie klina
+#### Pasywka bojowa: Wbicie Klina
 
 *od ulepszenia 4*
 
@@ -3253,7 +3253,7 @@ Po spełnieniu choć jednego z warunków nakłada na główny cel: [Klin - Don Q
 - Trafienie głównego celu ostatnią monetą umiejętności ataku  
 - Udany unik własną umiejętnością przed wszystkimi monetami umiejętności atakującego
 
-#### Pasywka bojowa: Plecami do siebie w blasku świtu
+#### Pasywka bojowa: Plecami do Siebie w Blasku Świtu
 
 *od ulepszenia 4*
 

@@ -6,7 +6,7 @@
       "en_sha256": "21e31f82de0547e03d289743385cb48289039b12f35937d5409d74fb2a188f86"
     },
     "dataList[id=132001].name": {
-      "pl": "Ostatnia iskra",
+      "pl": "Ostatnia Iskra",
       "kr_sha256": "220dfc22d21f1d5035430b98f6d4e7b537bd05c40b1ddf818dac2abdd61a4e13",
       "en_sha256": "11a747dc5b2a8f7b1ab91eb442a4d5b7a36c8e3c4552068abf6d1397b0ab77e9"
     },
@@ -16,7 +16,7 @@
       "en_sha256": "7ab8f2e54f89c4d950c831b45e9a9a15d24cadecf71fde9103983fc0989e3bf4"
     },
     "dataList[id=132002].name": {
-      "pl": "Podsycanie ognia",
+      "pl": "Podsycanie Ognia",
       "kr_sha256": "8dd46e15f1afaea7fba8f2306c8f12c8a6c879c24671c89a62aef7f14f9104da",
       "en_sha256": "efbd16f9756b85a56ac00b47f18887da836742d9a78d122ad370fae6dc91f514"
     },
@@ -26,7 +26,7 @@
       "en_sha256": "2f2165b73f3958e56355bfd50eb791b249d5d14fd7713239a77e554a2a02a095"
     },
     "dataList[id=132003].name": {
-      "pl": "Płonąca iskra",
+      "pl": "Płonąca Iskra",
       "kr_sha256": "7c57284dc078decf86e14ddf1ff808a9ad3461357dfdd70b2ecfc6cda5f0c356",
       "en_sha256": "16793ca13d9020683f8311924dce4b3506547518a03be158dec89fffcd46c795"
     },
@@ -36,7 +36,7 @@
       "en_sha256": "08725f5d7ab95d6aa17e1458010e884bf55ee9b136357ff64b227b802ac190ec"
     },
     "dataList[id=132004].name": {
-      "pl": "Zazębiające się płomienie kwiatu",
+      "pl": "Zazębiające się Płomienie Kwiatu",
       "kr_sha256": "9e23feb0959075b0dd95d643631ec5de7f3b8b3594374e19774952434eaace4e",
       "en_sha256": "6636abae6b7dd0315e8cd06fd6fbc7205c057283608b0ff5a3b2ebf3a78d3a16"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "057c940074615445175558d330366e4245084afcec23ef7a18d4bc7defc28872"
     },
     "dataList[id=132005].name": {
-      "pl": "Dostawa zasobów",
+      "pl": "Dostawa Zasobów",
       "kr_sha256": "15bd2eade5c2613cb6187491b4ba6341616615ac01986031c011ff5f31e08a78",
       "en_sha256": "a897289a3068bc84a85e2cfab553784fc63414073fad9530617c6cd48dc67caa"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "18d65119d01bd0458e53f2cccb8d0d9128a6d4c51dde2b0d6fcb26c6f6b45495"
     },
     "dataList[id=132006].name": {
-      "pl": "Płonące skrzydła - Częściowe zdjęcie blokady",
+      "pl": "Płonące Skrzydła - Częściowe Zdjęcie Blokady",
       "kr_sha256": "f574ebcdfda2654ff1859b42c357fa85c2e261334def33440f1bd5093aba7e47",
       "en_sha256": "0faa5ddd557aea4eb27b0e7f36b10b95efdb5352af7d7227344e6ae9a6b287ea"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "9fcb5e42235307f1d3da4692ae60083dec58773588cf77cac03df101f046f99d"
     },
     "dataList[id=132101].name": {
-      "pl": "Żywe nerwy - Częściowe zdjęcie blokady",
+      "pl": "Żywe Nerwy - Częściowe Zdjęcie Blokady",
       "kr_sha256": "cf09ff95617c31f28b0f6554c9059080ed58f1318bb6dd667902773cdef7446e",
       "en_sha256": "11352d45f7da13d328109b1667b142c7a09019f2ccc436737f475641bd057cf0"
     },
@@ -76,17 +76,17 @@
       "en_sha256": "f4d11614e203b9d9624c7c6f9074c737dfa6c8731babdfaecd28bba3355d786a"
     },
     "dataList[id=132102].name": {
-      "pl": "Niezłomna żywotność",
+      "pl": "Niezłomna Żywotność",
       "kr_sha256": "0ac7700c1f1d3b4715609db2aa2b5ffc22e03c9960e7baa3253a96db3e9bc471",
       "en_sha256": "506454f12edff6c2714bda5755c0e1fa356a8fe8f9ec9f1e9f900d9d8c187ee5"
     },
     "dataList[id=132103].desc": {
-      "pl": "Jeśli po użyciu ‘Zwinięcie się w kłębek’ cała Tarcza zostanie zużyta, zużywa cały efekt [SelfCharge]\nW następnej turze przełamanie wszystkich części",
+      "pl": "Jeśli po użyciu ‘Zwinięcie się w Kłębek’ cała Tarcza zostanie zużyta, zużywa cały efekt [SelfCharge]\nW następnej turze przełamanie wszystkich części",
       "kr_sha256": "9b8e6749a40cfdfec006f45d661dd060e5b1609ab26263dac78c72599f075524",
       "en_sha256": "02e950a2c2afc2183685ea3ac1b87c844ad7632c6a96050626744f4a69b0b0af"
     },
     "dataList[id=132103].name": {
-      "pl": "Przerwana żywotność",
+      "pl": "Przerwana Żywotność",
       "kr_sha256": "4b45675d04944a9d3807a9b1c7bc1893d5761277ffc65118b138011e7f0a8e97",
       "en_sha256": "45500ac76a163fb6bbb257a7618a1b06f9dfb6427ca163aceda4e48832394121"
     },
@@ -96,7 +96,7 @@
       "en_sha256": "c859d84966c8e77ce0337591a26494f76623292771df8b51498cb8d95c677d92"
     },
     "dataList[id=132203].name": {
-      "pl": "Nałożone powidoki",
+      "pl": "Nałożone Powidoki",
       "kr_sha256": "4b8f6a1c05ec6bd18c3613363f0369aab14d9418b7004fa3550401774134d9f0",
       "en_sha256": "8600f431bb39c872b0c9f6e264da90cfb121c68a800b316ee24003c6fec0389e"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "2e30e0c13779207d1fd127394cfd9cb7bb013078d588751f3122486cf11388af"
     },
     "dataList[id=132204].name": {
-      "pl": "Echo powidoku",
+      "pl": "Echo Powidoku",
       "kr_sha256": "6b762c1ea607820eb62a6c7534bfd765f16eac05b0a043873226fa3709f7d195",
       "en_sha256": "c788695904f9a00aefe8c18b567aa16d402c60922b1953354c3a401cbe7ce1de"
     },
@@ -121,7 +121,7 @@
       "en_sha256": "d0719a8b89c7cc001e4ec1df1c33d8c435f9317b276caa5c78457bb3b5a1fe1c"
     },
     "dataList[id=132205].name": {
-      "pl": "Powidoki tnące z wielu chwil",
+      "pl": "Powidoki Tnące z Wielu Chwil",
       "kr_sha256": "9db93cbf658e407d8ff102235e6d203e31b9c7f2d61fe623c7bb75a6205f8903",
       "en_sha256": "ac10faac8b0728fb02d2f6648bb31692640ba5669b1a57965ea7c49cd4141853"
     },
@@ -156,7 +156,7 @@
       "en_sha256": "bc5252e586516b26080916f215f1d6bcb67055fbf0243dbaa9bf8774c66a9682"
     },
     "dataList[id=132230].name": {
-      "pl": "Wyjście z paniki",
+      "pl": "Wyjście z Paniki",
       "kr_sha256": "e3eea3f6529e6ea9565259f8e85095edeb4be438bbfe369a0fada18fd86a7598",
       "en_sha256": "a1848737a6c2cddb3006496555ff7af839eee9d501150244fb99855fcccf2d14"
     },
@@ -166,7 +166,7 @@
       "en_sha256": "c8c1a2b1c05d690eaf9164a2625c099f53411ad90cca74d11f6733abdc996f0c"
     },
     "dataList[id=132501].name": {
-      "pl": "Nakaz przesłany na urządzenie",
+      "pl": "Nakaz Przesłany na Urządzenie",
       "kr_sha256": "295c73f7289f81cbfdb2b8b095efc137f0e0e6d88c3ae0f1d02e99ff0fb7eb97",
       "en_sha256": "4a8d8865a9a715d06dbb1aa9075c3c5c96615cd8dd3944de4fba3175c8bf33d7"
     },
@@ -216,7 +216,7 @@
       "en_sha256": "63fe79a242dfc4495dee85df03d4f73e3e51e2db2b25a07098964e058fe8d4f3"
     },
     "dataList[id=132505].name": {
-      "pl": "Postawa zgładzenia",
+      "pl": "Postawa Zgładzenia",
       "kr_sha256": "e1d6849f36e0451294beea281f3da27b72cbf4e06bf6116682e074896fc1ec8d",
       "en_sha256": "006392315cf4da8fdfd835c070d843fed902a7a7d1e97bc5129d75229364f2cf"
     }

@@ -121,7 +121,7 @@ Moneta 1: [Przy trafieniu] Nakłada: Spadek Poziomu Ataku 10
 Moneta 1: [Przy trafieniu] Nakłada: Paraliż 5  
 Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spętanie 5
 
-#### Pasywka: Różowe wstążki
+#### Pasywka: Różowe Wstążki
 
 Po wygranym starciu nakłada: Różowe Wstążki 1
 
@@ -182,7 +182,7 @@ Atakuje losowy cel
 Moneta 1: [Po ataku] Nakłada na wszystkie postacie: Oparzenie o wartości (rezonans Gniewu x 2)  
 Moneta 1: [Przy trafieniu] Zadaje obrażenia przełamania równe 60% zadanych obrażeń
 
-#### Pasywka: Deszcz iskier
+#### Pasywka: Deszcz Iskier
 
 Po trafieniu wroga z efektem [Oparzenie] nakłada na 3 losowych wrogów: Oparzenie 1
 
@@ -234,7 +234,7 @@ Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 5
 Moneta 1: [Przy trafieniu] Zadaje celowi 15 pkt obrażeń Poczytalności  
 Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. Gdy następuje [Wybuch Drżenia]: licznik Drżenia -2. Jeśli [Wybuch Drżenia] doprowadził do przełamania celu, nakłada na 3 losowe postacie: Oparzenie 2
 
-#### Pasywka: Dobicie wśród wiwatów
+#### Pasywka: Dobicie Wśród Wiwatów
 
 Gdy HP atakowanego celu jest poniżej 30%: obrażenia umiejętności typu Gniew +20%
 
@@ -295,7 +295,7 @@ Moneta 1: [Przy trafieniu] Zyskuje: Oddech 1 (licznik +1)
 Moneta 1: [Przy trafieniu] Nakłada w tej i następnej turze: Podatność na Pychę 3  
 Moneta 1: [Po ataku] Nakłada na 4 sojuszników z najniższą Poczytalnością w tej i następnej turze: Wzrost Obrażeń 2
 
-#### Pasywka: Zuchwały rejs
+#### Pasywka: Zuchwały Rejs
 
 Na koniec tury nakłada na 1 sojusznika z najniższym HP (bez tej jednostki): Zatonięcie 5, a na następną turę: Przyspieszenie 1, Wzrost Poziomu Ataku 3
 
@@ -458,7 +458,7 @@ Moneta 1: [Przy trafieniu] Co 3 rez. Przygnębienia: [Podatność na Przygnębie
 Moneta 1: [Przy trafieniu] Nakłada: [Nieproszony Gość] 2  
 Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Echo Dworu] 2
 
-#### Pasywka: Powitanie intruza
+#### Pasywka: Powitanie Intruza
 
 Jeśli cel ma efekt [Nieproszony Gość] lub efekt zmieniający typ paniki: siła starcia +1.  
 Po trafieniu takiego celu 1 sojusznik z najniższą Poczytalnością odzyskuje 5 pkt Poczytalności. (1 raz na turę)
@@ -539,7 +539,7 @@ Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: liczni
 Moneta 3: [Przy trafieniu] Bez przełamania, Niskiego morale i Paniki celu, wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
 Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-#### Pasywka: Spojrzenie z mroku
+#### Pasywka: Spojrzenie z Mroku
 
 Licznik efektu [Drżenie] zyskiwany przez sojuszników z efektów umiejętności i monet +1 (2 razy na turę)  
 - Jeśli cel ataku sojusznika jest przełamany, ma Niskie morale lub Panikę: zamiast tego +2  
@@ -603,7 +603,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 2
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
 Moneta 2: [Przy trafieniu] Rezonans Obżarstwa/Przygnębienia od 4: [Jad Skolopendry] o jego wartości (maks. 5)
 
-#### Pasywka: Odwrócona śmierć od trucizny gu
+#### Pasywka: Odwrócona Śmierć od Trucizny Gu
 
 Za każdym razem, gdy umiejętność ataku tej jednostki nakłada moc lub licznik efektu [Zatonięcie] albo specjalne Zatonięcie, zyskuje na następną turę: [Wzrost Poziomu Ataku] 1 (maks. 2)  
 - Przy pełnym rezonansie 3 lub wyższym zamiast powyższego zyskuje na następną turę: [Wzrost Poziomu Ataku] 1 (maks. 3)
@@ -718,7 +718,7 @@ Moneta 4: [Przy trafieniu] Nakłada: [Drżenie] 2
 Moneta 4: [Przy trafieniu] Jeśli któryś z celów ataku został przełamany, stracił część lub zginął, nakłada na następną turę na 1 losowego wroga spoza celów ataku: [Podatność na Przygnębienie] 1 (1 raz na turę; w skupionej walce część liczy się jako 1 cel)  
 Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-#### Pasywka: Taniec otchłani
+#### Pasywka: Taniec Otchłani
 
 - Jeśli na początku walki jest tylko 1 wróg: umiejętność ataku tej jednostki najdalej po lewej na panelu sterowania: siła starcia +1, po wygranym starciu obrażenia przy trafieniu +11,5% (także umiejętności E.G.O)  
 - W turze powrotu lub wyjścia z rezerwy: minimalna i maksymalna szybkość +1, siła starcia +1

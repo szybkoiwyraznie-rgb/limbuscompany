@@ -2036,7 +2036,7 @@
       "en_sha256": "b4ef1f58c346f7142a21b2a6ae837f7286a68d5f5a054c995c5fe6ffcd30c812"
     },
     "dataList[id=ContemptRyoshu].desc": {
-      "pl": "- Maks. wartość: 1\n- Obrażenia otrzymywane od Ryōshū i zadawane Ryōshū -50%\n- Cel z Pogardą nie może zyskać Spojrzenia\n- Po śmierci przechodzi na sojusznika tej jednostki, który nie ma Spojrzenia ani Pogardy lub ma ich najmniej (w skupionej walce liczone według części) (nie działa, gdy śmierć następuje w trakcie ataku ‘Spojrzenie bojaźni spływające spod pogardy’)\n- Na koniec tury znika, a w następnej turze zyskuje Spojrzenie 7",
+      "pl": "- Maks. wartość: 1\n- Obrażenia otrzymywane od Ryōshū i zadawane Ryōshū -50%\n- Cel z Pogardą nie może zyskać Spojrzenia\n- Po śmierci przechodzi na sojusznika tej jednostki, który nie ma Spojrzenia ani Pogardy lub ma ich najmniej (w skupionej walce liczone według części) (nie działa, gdy śmierć następuje w trakcie ataku ‘Spojrzenie Bojaźni Spływające Spod Pogardy’)\n- Na koniec tury znika, a w następnej turze zyskuje Spojrzenie 7",
       "kr_sha256": "f240c7acbf6fe7eb99fbe38e9a4ddc7bddb567826a729daa65914ff635203b84",
       "en_sha256": "ad975abadc062b247fc10ed6244713ba1fd5f362bb12b4f511612cc477ab68da"
     },
@@ -2551,7 +2551,7 @@
       "en_sha256": "c2bca954a39312bff503d72651e41b3279bf7107bc7b197155c7293c278fb691"
     },
     "dataList[id=DawnFaustDying].desc": {
-      "pl": "- Minimalna szybkość +2\n- Przy użyciu podstawowej umiejętności ataku moc bazowa +3, obrażenia +(90/liczba monet)%\n\n- ‘Ostrze barwy zachodu’ zyskuje efekt:\n· Po trafieniu ostatnią monetą, jeśli Oparzenie celu wynosi co najmniej 15, wywołuje efekt Oparzenia celu. Licznik Oparzenia celu -1\n\n- ‘Płonący cios’ zyskuje efekty:\n· Obrażenia +150%\n· Przy użyciu wszystkie monety zmieniają się w Niezniszczalne Monety\n· Po trafieniu wroga wywołuje efekt Oparzenia celu. Licznik Oparzenia celu -1\n· Przy użyciu zużywa maks. 100 wartości Strefy Żaru; obrażenia +1,5% za każdy zużyty punkt (maks. 150%)\n\n- Po otrzymaniu w tej turze obrażeń sprowadzających HP do 0 wychodzi ze spowodowanego nimi przełamania i przez całą tę turę HP nie spada poniżej 1 (1 raz na walkę)\n\n※ Efekt Strefy Żaru\n- Gromadzi obrażenia od Oparzenia zadane w tym miejscu\n- Zeruje się po zmianie miejsca walki\n- Wartość jest wspólna dla wszystkich postaci",
+      "pl": "- Minimalna szybkość +2\n- Przy użyciu podstawowej umiejętności ataku moc bazowa +3, obrażenia +(90/liczba monet)%\n\n- ‘Ostrze Barwy Zachodu’ zyskuje efekt:\n· Po trafieniu ostatnią monetą, jeśli Oparzenie celu wynosi co najmniej 15, wywołuje efekt Oparzenia celu. Licznik Oparzenia celu -1\n\n- ‘Płonący Cios’ zyskuje efekty:\n· Obrażenia +150%\n· Przy użyciu wszystkie monety zmieniają się w Niezniszczalne Monety\n· Po trafieniu wroga wywołuje efekt Oparzenia celu. Licznik Oparzenia celu -1\n· Przy użyciu zużywa maks. 100 wartości Strefy Żaru; obrażenia +1,5% za każdy zużyty punkt (maks. 150%)\n\n- Po otrzymaniu w tej turze obrażeń sprowadzających HP do 0 wychodzi ze spowodowanego nimi przełamania i przez całą tę turę HP nie spada poniżej 1 (1 raz na walkę)\n\n※ Efekt Strefy Żaru\n- Gromadzi obrażenia od Oparzenia zadane w tym miejscu\n- Zeruje się po zmianie miejsca walki\n- Wartość jest wspólna dla wszystkich postaci",
       "kr_sha256": "7f334dd9a8ae732bd013656599f16e5ea1bccdcff852bf283455ae62f13c815b",
       "en_sha256": "1007c9072255b48aafa20254657696f90e791b898ff7bbcc1a37a03a801c59fa"
     },
@@ -2571,7 +2571,7 @@
       "en_sha256": "485c3f8248772f9bed55ad2373ca4eac0df401e270c4664cc7e25fb164d21ff6"
     },
     "dataList[id=DawnFaust].desc": {
-      "pl": "- Minimalna szybkość +2\n- Przy użyciu podstawowej umiejętności ataku moc bazowa +2, obrażenia +(45/liczba monet)%\n\n- ‘Ostrze barwy zachodu’ zyskuje efekt:\n· Po trafieniu ostatnią monetą, jeśli Oparzenie celu wynosi co najmniej 15, wywołuje efekt Oparzenia celu. Licznik Oparzenia celu -1\n\n- ‘Płonący cios’ zyskuje efekty:\n· Obrażenia +100%\n· Przy użyciu wszystkie monety zmieniają się w Niezniszczalne Monety\n· Po trafieniu wroga wywołuje efekt Oparzenia celu. Licznik Oparzenia celu -1\n· Przy Niestabilnej Namiętności co najmniej 3 przy użyciu zużywa maks. 100 wartości Strefy Żaru\n· Obrażenia +1% za każdy zużyty punkt (maks. 100%)\n\n※ Efekt Strefy Żaru\n- Gromadzi obrażenia od Oparzenia zadane w tym miejscu\n- Zeruje się po zmianie miejsca walki\n- Wartość jest wspólna dla wszystkich postaci",
+      "pl": "- Minimalna szybkość +2\n- Przy użyciu podstawowej umiejętności ataku moc bazowa +2, obrażenia +(45/liczba monet)%\n\n- ‘Ostrze Barwy Zachodu’ zyskuje efekt:\n· Po trafieniu ostatnią monetą, jeśli Oparzenie celu wynosi co najmniej 15, wywołuje efekt Oparzenia celu. Licznik Oparzenia celu -1\n\n- ‘Płonący Cios’ zyskuje efekty:\n· Obrażenia +100%\n· Przy użyciu wszystkie monety zmieniają się w Niezniszczalne Monety\n· Po trafieniu wroga wywołuje efekt Oparzenia celu. Licznik Oparzenia celu -1\n· Przy Niestabilnej Namiętności co najmniej 3 przy użyciu zużywa maks. 100 wartości Strefy Żaru\n· Obrażenia +1% za każdy zużyty punkt (maks. 100%)\n\n※ Efekt Strefy Żaru\n- Gromadzi obrażenia od Oparzenia zadane w tym miejscu\n- Zeruje się po zmianie miejsca walki\n- Wartość jest wspólna dla wszystkich postaci",
       "kr_sha256": "cd0263644e3268f3d668b37c6be5f16e129e984d1ea5a71ac0cacdc1d874c839",
       "en_sha256": "8baa528e474ea2e6560d9ad931df92e2005c15945e560ecc4972124e1bbc0e17"
     },
@@ -2591,7 +2591,7 @@
       "en_sha256": "485c3f8248772f9bed55ad2373ca4eac0df401e270c4664cc7e25fb164d21ff6"
     },
     "dataList[id=DawnGregorDying].desc": {
-      "pl": "- Jeśli są co najmniej 3 progi przełamania, usuwa pierwszy z nich\n- Na koniec tury w stanie przełamania wychodzi z niego, a przy stopniu synchronizacji Tożsamości co najmniej 3 zmienia 1 podstawową umiejętność w Umiejętność 3\n(nie dotyczy przełamania wymuszonego, 1 raz na walkę, najpierw umiejętność najniższej rangi)\n\n- Na początku tury odzyskuje 8 pkt Poczytalności\n- Dzięki pasywce ‘Niestabilna skorupa ego’, efektom podstawowych umiejętności ataku i efektowi Niestabilna Namiętność Poczytalność nie spada poniżej 45\n\n- Na początku tury wchodzi w stan niestabilnego E.G.O::Woskowe Skrzydła, odzyskuje HP równe 50% maks. HP, a Poczytalność do maksimum (1 raz na walkę)\n- Stan niestabilnego E.G.O::Woskowe Skrzydła utrzymuje się, nawet jeśli na początku tury Poczytalność wynosi 0 lub mniej\n\n- W stanie niestabilnego E.G.O::Woskowe Skrzydła dodatkowo:\n· Na początku tury zyskuje Tarczę równą 20% maks. HP\n· Po przyjęciu ciosu, dopóki trwa Tarcza, nakłada na atakującego Oparzenie 2 (2 razy na turę)\n· Aktywuje w tym miejscu Strefę Żaru\n\n※ Efekt Strefy Żaru\n- Gromadzi obrażenia od Oparzenia zadane w tym miejscu\n- Zeruje się po zmianie miejsca walki\n- Wartość jest wspólna dla wszystkich postaci",
+      "pl": "- Jeśli są co najmniej 3 progi przełamania, usuwa pierwszy z nich\n- Na koniec tury w stanie przełamania wychodzi z niego, a przy stopniu synchronizacji Tożsamości co najmniej 3 zmienia 1 podstawową umiejętność w Umiejętność 3\n(nie dotyczy przełamania wymuszonego, 1 raz na walkę, najpierw umiejętność najniższej rangi)\n\n- Na początku tury odzyskuje 8 pkt Poczytalności\n- Dzięki pasywce ‘Niestabilna Skorupa Ego’, efektom podstawowych umiejętności ataku i efektowi Niestabilna Namiętność Poczytalność nie spada poniżej 45\n\n- Na początku tury wchodzi w stan niestabilnego E.G.O::Woskowe Skrzydła, odzyskuje HP równe 50% maks. HP, a Poczytalność do maksimum (1 raz na walkę)\n- Stan niestabilnego E.G.O::Woskowe Skrzydła utrzymuje się, nawet jeśli na początku tury Poczytalność wynosi 0 lub mniej\n\n- W stanie niestabilnego E.G.O::Woskowe Skrzydła dodatkowo:\n· Na początku tury zyskuje Tarczę równą 20% maks. HP\n· Po przyjęciu ciosu, dopóki trwa Tarcza, nakłada na atakującego Oparzenie 2 (2 razy na turę)\n· Aktywuje w tym miejscu Strefę Żaru\n\n※ Efekt Strefy Żaru\n- Gromadzi obrażenia od Oparzenia zadane w tym miejscu\n- Zeruje się po zmianie miejsca walki\n- Wartość jest wspólna dla wszystkich postaci",
       "kr_sha256": "fe9f8156214f8be53672b8b4cee857898373a39504f4288a3eb3391270886d96",
       "en_sha256": "0cb9633f8039b032e98558ff04ba9c27b5d0489d7eddd1be554cc596703a2a37"
     },
@@ -2606,7 +2606,7 @@
       "en_sha256": "f5bc5965ef63c556b10cc4fbbc7c7f7d044598f6cad6a3af98587880883c88ed"
     },
     "dataList[id=DawnGregor].desc": {
-      "pl": "- Jeśli są co najmniej 3 progi przełamania, usuwa pierwszy z nich\n- Na koniec tury w stanie przełamania wychodzi z niego, a przy stopniu synchronizacji Tożsamości co najmniej 3 zmienia 1 podstawową umiejętność w Umiejętność 3\n(nie dotyczy przełamania wymuszonego, 1 raz na walkę, najpierw umiejętność najniższej rangi)\n\n- Na początku tury odzyskuje 5 pkt Poczytalności\n- Dzięki pasywce ‘Niestabilna skorupa ego’, efektom podstawowych umiejętności ataku i efektowi Niestabilna Namiętność Poczytalność nie spada poniżej 25\n\n- W stanie niestabilnego E.G.O::Woskowe Skrzydła dodatkowo:\n· Na początku tury zyskuje Tarczę równą 15% maks. HP\n· Po przyjęciu ciosu, dopóki trwa Tarcza, nakłada na atakującego Oparzenie 1 (2 razy na turę)\n· Aktywuje w tym miejscu Strefę Żaru\n\n※ Efekt Strefy Żaru\n- Gromadzi obrażenia od Oparzenia zadane w tym miejscu\n- Zeruje się po zmianie miejsca walki\n- Wartość jest wspólna dla wszystkich postaci",
+      "pl": "- Jeśli są co najmniej 3 progi przełamania, usuwa pierwszy z nich\n- Na koniec tury w stanie przełamania wychodzi z niego, a przy stopniu synchronizacji Tożsamości co najmniej 3 zmienia 1 podstawową umiejętność w Umiejętność 3\n(nie dotyczy przełamania wymuszonego, 1 raz na walkę, najpierw umiejętność najniższej rangi)\n\n- Na początku tury odzyskuje 5 pkt Poczytalności\n- Dzięki pasywce ‘Niestabilna Skorupa Ego’, efektom podstawowych umiejętności ataku i efektowi Niestabilna Namiętność Poczytalność nie spada poniżej 25\n\n- W stanie niestabilnego E.G.O::Woskowe Skrzydła dodatkowo:\n· Na początku tury zyskuje Tarczę równą 15% maks. HP\n· Po przyjęciu ciosu, dopóki trwa Tarcza, nakłada na atakującego Oparzenie 1 (2 razy na turę)\n· Aktywuje w tym miejscu Strefę Żaru\n\n※ Efekt Strefy Żaru\n- Gromadzi obrażenia od Oparzenia zadane w tym miejscu\n- Zeruje się po zmianie miejsca walki\n- Wartość jest wspólna dla wszystkich postaci",
       "kr_sha256": "308af63cbd79685d58149ab65dd904035251c66ce172d561559b351e72b87d05",
       "en_sha256": "885b43074c5bc10de27fc1c72a97d8a885ee5c99715cd6db6317929f76889a2f"
     },
@@ -3896,7 +3896,7 @@
       "en_sha256": "0b04ed4f86acdaaac20b3633ab023f5747c0c0696760939582bae35c8978f870"
     },
     "dataList[id=GazeRyoshu].desc": {
-      "pl": "- Maks. wartość: 7\n- Za każdy punkt Spojrzenia obrażenia otrzymywane od Ryōshū i zadawane Ryōshū +10%\n- Po śmierci przechodzi na sojusznika tej jednostki, który nie ma Spojrzenia ani Pogardy lub ma ich najmniej (w skupionej walce liczone według części) (nie działa, gdy śmierć następuje w trakcie ataku ‘Spojrzenie bojaźni spływające spod pogardy’)\n- Jeśli na koniec tury wartość wynosi 7, w następnej turze zmienia się w Pogardę",
+      "pl": "- Maks. wartość: 7\n- Za każdy punkt Spojrzenia obrażenia otrzymywane od Ryōshū i zadawane Ryōshū +10%\n- Po śmierci przechodzi na sojusznika tej jednostki, który nie ma Spojrzenia ani Pogardy lub ma ich najmniej (w skupionej walce liczone według części) (nie działa, gdy śmierć następuje w trakcie ataku ‘Spojrzenie Bojaźni Spływające Spod Pogardy’)\n- Jeśli na koniec tury wartość wynosi 7, w następnej turze zmienia się w Pogardę",
       "kr_sha256": "28a156f1eb010171e6dcb15e47197b3ffec1033492a69106e9801058b488f343",
       "en_sha256": "1dcf26e23c42c0c1968af854e6af68f163dd511dde697bbb8b14deb553b06a35"
     },
@@ -4051,7 +4051,7 @@
       "en_sha256": "e0143a179fb10d411e5f3200ce8a533b603e76b2fb8e83c3213a6947b1368f34"
     },
     "dataList[id=GrudgePersonal].desc": {
-      "pl": "- Maks. wartość: 999\n- Moc końcowa ‘Zmiażdżyć kości’ rośnie o (wartość / 100) (maks. 6, z zaokrągleniem w dół)\n- Przy trafieniu ostatnią monetą ‘Poświęcić ciało’ i ‘Zmiażdżyć kości’ obrażenia rosną o (wartość / 10)%, a ten efekt znika",
+      "pl": "- Maks. wartość: 999\n- Moc końcowa ‘Zmiażdżyć Kości’ rośnie o (wartość / 100) (maks. 6, z zaokrągleniem w dół)\n- Przy trafieniu ostatnią monetą ‘Poświęcić Ciało’ i ‘Zmiażdżyć Kości’ obrażenia rosną o (wartość / 10)%, a ten efekt znika",
       "kr_sha256": "36a1f36353b7223a576985f6ff3af233ba27423d5fb26573368b47d49ba93b45",
       "en_sha256": "775dcc303da2fbbc7b5d2e651c19280735f1e3cab355e043c27c4941ffc087f2"
     },
@@ -4936,7 +4936,7 @@
       "en_sha256": "c9daf121fc3c07e800f484af970dc9d950ff266665e98ab505dcadccb5e35fed"
     },
     "dataList[id=MeleeCover].desc": {
-      "pl": "- Na koniec umiejętności celu, któremu nadano ten efekt, atakuje jednostronnie umiejętnością ‘Wsparcie w zwarciu’ wroga, który zaatakował tego sojusznika.\n- Wsparcie w zwarciu nie wpływa na listę umiejętności do użycia danej postaci",
+      "pl": "- Na koniec umiejętności celu, któremu nadano ten efekt, atakuje jednostronnie umiejętnością ‘Wsparcie w Zwarciu’ wroga, który zaatakował tego sojusznika.\n- Wsparcie w zwarciu nie wpływa na listę umiejętności do użycia danej postaci",
       "kr_sha256": "14cafb10a2baee60b4124faa07d96427c98a2eb1ce05b21eecd42346fc641ebc",
       "en_sha256": "05b3a51988245dfe32668b205e4d18efc42add74c65e3465702870c5c774144c"
     },
@@ -6426,7 +6426,7 @@
       "en_sha256": "a66009cd3665b3ebf4cb1c1c1f11e50ae9e570bbe284be2e4a2c68cd8bd1ac8c"
     },
     "dataList[id=RootSoupKimPersonal].desc": {
-      "pl": "- Gdy jednostka lub sojusznik otrzyma obrażenia HP, zyskuje Narastającą Urazę równą tym obrażeniom\n- Pasywka ‘Ku pamięci’ aktywuje się z maksymalnym efektem, ignorując warunki\n- Przy rezonansie Pychy nakłada na wszystkich innych sojuszników z Rodu Ostrza efekt Ojczysta szermierka - Przekaz: Natarcie\n- Przy użyciu ‘Poświęcić ciało’ do końca tej umiejętności\n· Własne HP nie spada poniżej 10 (1 raz na turę)\n· Siła starcia maleje o (własna moc Oddechu / 2) (z zaokrągleniem w dół)\n- Przy użyciu ‘Zmiażdżyć kości’ zyskuje Oddech 4\n\n※ Efekt Ojczysta szermierka - Przekaz: Natarcie\n- Moc końcowa podstawowych umiejętności ataku rośnie o (liczba sojuszników z Rodu Ostrza na polu walki / 3) (maks. 2, z zaokrągleniem w dół)\n- Jeśli jednostka to Salsu Rodu Ostrza, moc końcowa podstawowych umiejętności +1, obrażenia +(120 / liczba monet)%\n- Na koniec tury zyskuje na następną turę Przyspieszenie 1, po czym ten efekt znika",
+      "pl": "- Gdy jednostka lub sojusznik otrzyma obrażenia HP, zyskuje Narastającą Urazę równą tym obrażeniom\n- Pasywka ‘Ku Pamięci’ aktywuje się z maksymalnym efektem, ignorując warunki\n- Przy rezonansie Pychy nakłada na wszystkich innych sojuszników z Rodu Ostrza efekt Ojczysta szermierka - Przekaz: Natarcie\n- Przy użyciu ‘Poświęcić Ciało’ do końca tej umiejętności\n· Własne HP nie spada poniżej 10 (1 raz na turę)\n· Siła starcia maleje o (własna moc Oddechu / 2) (z zaokrągleniem w dół)\n- Przy użyciu ‘Zmiażdżyć Kości’ zyskuje Oddech 4\n\n※ Efekt Ojczysta szermierka - Przekaz: Natarcie\n- Moc końcowa podstawowych umiejętności ataku rośnie o (liczba sojuszników z Rodu Ostrza na polu walki / 3) (maks. 2, z zaokrągleniem w dół)\n- Jeśli jednostka to Salsu Rodu Ostrza, moc końcowa podstawowych umiejętności +1, obrażenia +(120 / liczba monet)%\n- Na koniec tury zyskuje na następną turę Przyspieszenie 1, po czym ten efekt znika",
       "kr_sha256": "eac4772cbc3f11a28b7c34aa2f5e91e005f20719c85dc71a84edfa9fb6cda76d",
       "en_sha256": "82d0b087a204711c79700d976259648bcda34b80dce3c7a00ba8ecf19aae1b14"
     },
@@ -7431,7 +7431,7 @@
       "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=SnipingArrowMode].desc": {
-      "pl": "- Z tym efektem działa, co następuje\n· Pierwsza od lewej wyposażona podstawowa umiejętność ataku zmienia się w ‘Lśnienie łuku’ i zostaje użyta na początku walki.\n· Obrażenia przełamania od obrażeń i efektów przełamania nie wprawiają w stan przełamania\n· Nie używa Ataku Wspierającego\n- Znika, jeśli walkę rozpoczęto z wyposażoną umiejętnością E.G.O",
+      "pl": "- Z tym efektem działa, co następuje\n· Pierwsza od lewej wyposażona podstawowa umiejętność ataku zmienia się w ‘Lśnienie Łuku’ i zostaje użyta na początku walki.\n· Obrażenia przełamania od obrażeń i efektów przełamania nie wprawiają w stan przełamania\n· Nie używa Ataku Wspierającego\n- Znika, jeśli walkę rozpoczęto z wyposażoną umiejętnością E.G.O",
       "kr_sha256": "15f39785497d8785645e1e66b7c914e3673b5a9deebbdd4215cc115f7f5d79a2",
       "en_sha256": "b205aa78977cc92056b86d1d5b0654541b9f5c85d6d486693edcda457d7f3de5"
     },
@@ -8136,7 +8136,7 @@
       "en_sha256": "36dc68eb41f319104abc87437a7aed7f12dec63b554c4c96131e0a7c50a0f64b"
     },
     "dataList[id=Unjust_Enrichment].desc": {
-      "pl": "- Zyskiwany przy trafieniu orłem celu z Krwawieniem (maks. 4)\n- Przy aktywacji pasywki ‘Kule są drogie’ zużywa cały ten efekt, by zadać dodatkowe obrażenia",
+      "pl": "- Zyskiwany przy trafieniu orłem celu z Krwawieniem (maks. 4)\n- Przy aktywacji pasywki ‘Kule Są Drogie’ zużywa cały ten efekt, by zadać dodatkowe obrażenia",
       "kr_sha256": "6e241d6773ade037b351e689d9dfaccef36a6d720ef6ff5dbddd00f5ba07b0c1",
       "en_sha256": "911d34fbec038bb28a1ba8459c415af68aae7c095ecedc52c18eb18057655112"
     },

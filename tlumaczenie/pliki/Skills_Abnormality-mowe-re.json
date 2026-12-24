@@ -31,7 +31,7 @@
       "en_sha256": "aa5e8923dca255287255511da620747acf31bfe86836ce327f9c217da057a631"
     },
     "dataList[id=123804].levelList[level=1].name": {
-      "pl": "Książę parady",
+      "pl": "Książę Parady",
       "kr_sha256": "2cb5bcca87f8f0509b3a1a66c0b4ea45b94165e5e54da3779a20b0616bfca15b",
       "en_sha256": "327bdab91778cc2e86a12a5ced1b65c4b594ed3edb4eae8da171ff4a31c85367"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "c367624cf329f56b1000a07a40e3ec66e4840a9e2337367b5a21e0bc6566ae7e"
     },
     "dataList[id=130501].levelList[level=1].name": {
-      "pl": "Aktywacja protezy",
+      "pl": "Aktywacja Protezy",
       "kr_sha256": "8880dd5c0273538ab97f5d6b04b614ca649145f23634ba6be963a2839bf8a11a",
       "en_sha256": "0de3b78959a0acb71a406962a8a58e9a3da72be0c9b349d7ce91ac11a5fa6767"
     },
@@ -156,7 +156,7 @@
       "en_sha256": "c367624cf329f56b1000a07a40e3ec66e4840a9e2337367b5a21e0bc6566ae7e"
     },
     "dataList[id=130502].levelList[level=1].name": {
-      "pl": "Cofnięcie krwi Twardej Krwi",
+      "pl": "Cofnięcie Krwi Twardej Krwi",
       "kr_sha256": "12fd00b4f86ee4b4cb236d5db3a0207cad6d76d1ece86873229659d68c822e88",
       "en_sha256": "0839a677d1c9ddefb4d093afff14f5e69f9f26286a0dccf63f9ae367db2b0a7d"
     },
@@ -201,7 +201,7 @@
       "en_sha256": "85bc3f6395c863958b2f71d397a2d09e3adb5d181910d92b7664bdd526eab038"
     },
     "dataList[id=130503].levelList[level=1].name": {
-      "pl": "Ładowanie z konwersji bioenergii",
+      "pl": "Ładowanie z Konwersji Bioenergii",
       "kr_sha256": "fd20901430893528f91817b5a17d346a44e807e3f09908fc54929a9439e3d60c",
       "en_sha256": "ed867b8f2a12cc1150874b81c8094c3721efa80f0b157d22df6cae7d38edde26"
     },
@@ -296,7 +296,7 @@
       "en_sha256": "85bc3f6395c863958b2f71d397a2d09e3adb5d181910d92b7664bdd526eab038"
     },
     "dataList[id=130506].levelList[level=1].name": {
-      "pl": "Doładowanie z konwersji bioenergii",
+      "pl": "Doładowanie z Konwersji Bioenergii",
       "kr_sha256": "b389bd56874fb599a92d02144f6fe1e752f34a595644b3a866041776d6b40c49",
       "en_sha256": "2ac805becf779b4c1db3a15c1fabb4cf607bcc9c79d599b30e2443411e5f9d7b"
     }

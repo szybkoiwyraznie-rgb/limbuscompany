@@ -87,7 +87,7 @@ Moneta 2: Obrażenia +10% przeciw celowi z obrażeniami otrzymanymi w tej turze
 *Od ulepszenia 2:* Moneta 1: Obrażenia +30% przeciw celowi z obrażeniami otrzymanymi w tej turze  
 Moneta 2: Obrażenia +30% przeciw celowi z obrażeniami otrzymanymi w tej turze
 
-#### Umiejętność 3 (×1): Pociągnięcie pędzla
+#### Umiejętność 3 (×1): Pociągnięcie Pędzla
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -106,7 +106,7 @@ Moneta 2: [Przy trafieniu] Zyskuje na następną turę: Oddech 2
 |          1 | Neutral   | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 |          4 | Obżarstwo | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 
-#### Pasywka bojowa: Bezkrytyczna sztuka
+#### Pasywka bojowa: Bezkrytyczna Sztuka
 
 *od ulepszenia 1; rezonans 3× Obżarstwo*
 
@@ -208,7 +208,7 @@ Moneta 1: [Przy trafieniu] Nakłada na następną turę: Podatność na Cięcie 
 
 W tej turze obrażenia od Cięcia +10%
 
-#### Pasywka wsparcia: Przełamywanie lodów
+#### Pasywka wsparcia: Przełamywanie Lodów
 
 *od ulepszenia 3; posiadane 4× Obżarstwo*
 
@@ -290,7 +290,7 @@ Moneta 1: [Przy trafieniu] Nakłada: Krwawienie 2
 Moneta 2: [Przy trafieniu] Nakłada: Krwawienie (licznik +3)  
 Moneta 2: [Przy trafieniu orłem] Nakłada: Spadek Obrażeń 2
 
-#### Umiejętność 3 (×1): Wir chmur
+#### Umiejętność 3 (×1): Wir Chmur
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -318,7 +318,7 @@ Moneta 2: [Przy trafieniu] Nakłada: Spadek Poziomu Ataku 5
 
 Obrażenia zadawane wrogom z efektem [Krwawienie] +10%
 
-#### Pasywka wsparcia: Główny osiłek
+#### Pasywka wsparcia: Główny Osiłek
 
 *od ulepszenia 3; posiadane 4× Żądza*
 
@@ -403,7 +403,7 @@ Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spętanie 1
 Moneta 2: [Przy trafieniu orłem] Nakłada: Krwawienie 3  
 Moneta 3: [Przy trafieniu] Jeśli cel ma efekt Krwawienia lub Paraliżu, nakłada na następną turę: Osłabienie Leczenia HP 4
 
-#### Umiejętność 3 (×1): Ugotuję wszystko
+#### Umiejętność 3 (×1): Ugotuję Wszystko
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -423,14 +423,14 @@ Moneta 3: [Przy trafieniu orłem] Obrażenia ostatniej monety +5%
 
 [Po udanym uniku] Zyskuje na następną turę: Przyspieszenie 1
 
-#### Pasywka bojowa: Improwizacja w kuchni
+#### Pasywka bojowa: Improwizacja w Kuchni
 
 *od ulepszenia 2; posiadane 5× Żądza*
 
 Po zabiciu wroga 1 sojusznik z najniższym HP odzyskuje 15 pkt HP (1 raz na turę).  
 Jeśli ma efekt Pragnienia, zużywa go w całości i odzyskuje tym więcej HP, im więcej Pragnienia zużyto.
 
-#### Pasywka wsparcia: Artystyczny smak
+#### Pasywka wsparcia: Artystyczny Smak
 
 *od ulepszenia 3; posiadane 5× Żądza*
 
@@ -557,25 +557,25 @@ Moneta 4: [Po zabiciu wroga] Jeśli przy użyciu umiejętności zużyto 15 liczn
 
 *Od ulepszenia 4:* Moc bazowa +1 za każde 5 licznika Ładunku (maks. 3)
 
-#### Pasywka bojowa: Wymiarowy demoniczny miecz
+#### Pasywka bojowa: Wymiarowy Demoniczny Miecz
 
 *od ulepszenia 2; posiadane 5× Pycha*
 
 Po zabiciu wroga: Ładunek (licznik +2) (maks. 3 razy na turę)
 
-#### Pasywka bojowa: Wymiarowy demoniczny miecz
+#### Pasywka bojowa: Wymiarowy Demoniczny Miecz
 
 *od ulepszenia 4; posiadane 5× Pycha*
 
 Po zabiciu wroga licznik Ładunku +3 (maks. 3 razy na turę)
 
-#### Pasywka wsparcia: Ostrze załamania wymiarów - Type: Blade Mk7
+#### Pasywka wsparcia: Ostrze Załamania Wymiarów - Type: Blade Mk7
 
 *od ulepszenia 3; posiadane 5× Pycha*
 
 Gdy 1 sojusznik z najniższym maks. HP zabije wroga: Ładunek (licznik +2) (maks. 1 raz na turę)
 
-#### Pasywka wsparcia: Ostrze załamania wymiarów - Type: Blade Mk7
+#### Pasywka wsparcia: Ostrze Załamania Wymiarów - Type: Blade Mk7
 
 *od ulepszenia 4; posiadane 5× Pycha*
 
@@ -716,13 +716,13 @@ Jeśli na koniec tury Oddech na sobie wynosi co najmniej 7, odzyskuje 8 pkt Pocz
 - Jeśli na koniec tury Oddech na sobie wynosi co najmniej 7, odzyskuje 8 pkt Poczytalności.  
 - Jeśli przed odzyskaniem Poczytalność jest maksymalna, zyskuje na następną turę: Oddech 1
 
-#### Pasywka wsparcia: Ostatnia fajka
+#### Pasywka wsparcia: Ostatnia Fajka
 
 *od ulepszenia 3; posiadane 4× Pycha*
 
 Gdy 1 sojusznik z najmniejszą ilością efektu [Amunicja] zużyje na monecie ostatni [Amunicja], po ataku tą monetą zadaje każdemu celowi dodatkowe obrażenia równe 50% obrażeń od ataku tą monetą. (z zaokrągleniem)
 
-#### Pasywka wsparcia: Ostatnia fajka
+#### Pasywka wsparcia: Ostatnia Fajka
 
 *od ulepszenia 4; posiadane 4× Pycha*
 
@@ -772,7 +772,7 @@ Standard · Fikserzy, Stowarzyszenie Liu
 | Słowa kluczowe            | Oparzenie                                                                  |
 | Data aktualizacji         | 20240307                                                                   |
 
-#### Umiejętność 1 (×3): Wojna totalna
+#### Umiejętność 1 (×3): Wojna Totalna
 
 | Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -792,7 +792,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1
 Moneta 2: [Przy trafieniu orłem] Nakłada: [Oparzenie] 1  
 Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1
 
-#### Umiejętność 2 (×2): Ognisty cios kantem dłoni
+#### Umiejętność 2 (×2): Ognisty Cios Kantem Dłoni
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -811,7 +811,7 @@ Jeśli [Oparzenie] celu wynosi co najmniej 6: moc monety +1
 Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
 Moneta 2: [Przy trafieniu] Jeśli [Oparzenie] celu wynosi co najmniej 6: obrażenia +50%
 
-#### Umiejętność 3 (×1): Płomienne rozpłatanie
+#### Umiejętność 3 (×1): Płomienne Rozpłatanie
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -837,28 +837,28 @@ Moneta 4: [Przy trafieniu] Jeśli [Oparzenie] celu wynosi co najmniej 10: obraż
 |          1 | Neutral | obrona: blok |          8 |         +5 |      1 |           −1 |    1 |
 |          4 | Gniew   | obrona: blok |          8 |         +8 |      1 |           −1 |    1 |
 
-#### Pasywka bojowa: Szerzenie ognia
+#### Pasywka bojowa: Szerzenie Ognia
 
 *od ulepszenia 2; posiadane 4× Gniew*
 
 Gdy ta jednostka zabije wroga z efektem [Oparzenie], nakłada na 1 losowego wroga bez efektu [Oparzenie] lub z najniższą mocą efektu [Oparzenie]: [Oparzenie] 4 (1 raz na turę)  
 - W skupionej walce nakładane na część
 
-#### Pasywka bojowa: Szerzenie ognia
+#### Pasywka bojowa: Szerzenie Ognia
 
 *od ulepszenia 4; posiadane 4× Gniew*
 
 Gdy ta jednostka zabije wroga z efektem [Oparzenie], nakłada na 2 losowych wrogów bez efektu [Oparzenie] lub z najniższą mocą efektu [Oparzenie]: [Oparzenie] 4 (2 razy na turę)  
 - W skupionej walce nakładane na część
 
-#### Pasywka wsparcia: Ogień się szerzy
+#### Pasywka wsparcia: Ogień się Szerzy
 
 *od ulepszenia 3; posiadane 4× Gniew*
 
 Gdy 1 sojusznik z najniższą szybkością zabije wroga z efektem [Oparzenie], nakłada na 1 losowego wroga: [Oparzenie] 3 (1 raz na turę)  
 - W skupionej walce nakładane na część
 
-#### Pasywka wsparcia: Ogień się szerzy
+#### Pasywka wsparcia: Ogień się Szerzy
 
 *od ulepszenia 4; posiadane 4× Gniew*
 
@@ -988,27 +988,27 @@ Moneta 2: [Po zabiciu wroga] Ponownie używa umiejętności (1 raz) na losowym c
 *Od ulepszenia 4:* [Po udanym uniku] Odzyskuje 3 pkt Poczytalności (5 razy na turę)  
 [Po udanym uniku] Zyskuje: [Oddech] (licznik +1) (5 razy na turę)
 
-#### Pasywka bojowa: Kończenie obowiązków domowych
+#### Pasywka bojowa: Kończenie Obowiązków Domowych
 
 *od ulepszenia 2; posiadane 3× Pycha*
 
 Po trafieniu atakiem celu z efektem [Z.Kam.] zyskuje na następną turę: [Przyspieszenie] 1 (maks. 3 razy na turę)  
 Po trafieniu krytycznym celu z efektem [Z.Kam.] usuwa z niego [Z.Kam.], a jeśli cel jest wolniejszy: obrażenia krytyczne +5% za każdy 1 różnicy szybkości (maks. 30%)
 
-#### Pasywka bojowa: Kończenie obowiązków domowych
+#### Pasywka bojowa: Kończenie Obowiązków Domowych
 
 *od ulepszenia 4; posiadane 3× Pycha*
 
 Po trafieniu atakiem celu z efektem [Z.Kam.] zyskuje: [Oddech] (licznik +1), a na następną turę: [Przyspieszenie] 1 (maks. 3 razy na turę)  
 Po trafieniu krytycznym celu z efektem [Z.Kam.] usuwa z niego [Z.Kam.], a jeśli cel jest wolniejszy: obrażenia krytyczne +10% za każdy 1 różnicy szybkości (maks. 60%)
 
-#### Pasywka wsparcia: Kierowanie sprzątaniem
+#### Pasywka wsparcia: Kierowanie Sprzątaniem
 
 *od ulepszenia 3; posiadane 4× Pycha*
 
 Gdy 1 sojusznik z ostatniej pozycji w składzie wygra starcie: Oddech (licznik +1) (3 razy na turę)
 
-#### Pasywka wsparcia: Kierowanie sprzątaniem
+#### Pasywka wsparcia: Kierowanie Sprzątaniem
 
 *od ulepszenia 4; posiadane 4× Pycha*
 
@@ -1078,7 +1078,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)
 Moneta 1: [Przy trafieniu] Zyskuje: [Drżenie] (licznik o licznik [Drżenie] celu, maks. 4)  
 Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)
 
-#### Umiejętność 2 (×2): Nakręcany klucz zaciskowy
+#### Umiejętność 2 (×2): Nakręcany Klucz Zaciskowy
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1237,14 +1237,14 @@ Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 2
 Moneta 3: [Przy trafieniu] Zyskuje: [Czerwone Oczy] równe ([Krwawienie] celu/2) (maks. 3)  
 Moneta 3: [Przy trafieniu orłem] Jeśli [Czerwone Oczy] wynosi co najmniej 7, zyskuje na następną turę: [Przyspieszenie] 1 (2 razy na turę)
 
-#### Umiejętność 3 (×1): Rozwalenie łba
+#### Umiejętność 3 (×1): Rozwalenie Łba
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Żądza  | Uderzenie |          5 |         +3 |      3 |           +3 |    1 |
 |          4 | Żądza  | Uderzenie |          5 |         +4 |      3 |           +3 |    1 |
 
-*Od ulepszenia 3:* [Przed użyciem] Jeśli [Czerwone Oczy] i [Skrucha] wynoszą po co najmniej 15, aktywuje się jako ‘Rozwalenie łba na serio’  
+*Od ulepszenia 3:* [Przed użyciem] Jeśli [Czerwone Oczy] i [Skrucha] wynoszą po co najmniej 15, aktywuje się jako ‘Rozwalenie Łba na Serio’  
 Jeśli szybkość celu jest o co najmniej 3 niższa niż własna: moc monety +1  
 [Przy użyciu] Przy maksymalnej Poczytalności: moc monety +1  
 - [Po ataku] Jeśli ten efekt się aktywował: Poczytalność -15  
@@ -1254,7 +1254,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2
 Moneta 3: [Przy trafieniu] Ta jednostka i 1 sojusznik z najniższym odsetkiem HP odzyskują HP równe ([Skrucha]/3)% maks. HP każdego celu  
 Moneta 3: [Przy trafieniu] Ta jednostka i 1 sojusznik z najniższą Poczytalnością odzyskują ([Skrucha]-10) pkt Poczytalności (min. 0)
 
-*Od ulepszenia 4:* [Przed użyciem] Jeśli [Czerwone Oczy] i [Skrucha] wynoszą po co najmniej 15, aktywuje się jako ‘Rozwalenie łba na serio’  
+*Od ulepszenia 4:* [Przed użyciem] Jeśli [Czerwone Oczy] i [Skrucha] wynoszą po co najmniej 15, aktywuje się jako ‘Rozwalenie Łba na Serio’  
 Jeśli cel jest wolniejszy: moc monety +1  
 [Przy użyciu] Przy maksymalnej Poczytalności: siła starcia +2, moc monety +1  
 - [Po ataku] Jeśli ten efekt się aktywował: Poczytalność -15  
@@ -1265,7 +1265,7 @@ Moneta 2: [Przy trafieniu orłem] Zyskuje: [Skrucha] 2
 Moneta 3: [Przy trafieniu] Ta jednostka i 1 sojusznik z najniższym odsetkiem HP odzyskują HP równe ([Skrucha]/2)% maks. HP każdego celu  
 Moneta 3: [Przy trafieniu] Ta jednostka i 1 sojusznik z najniższą Poczytalnością odzyskują ([Skrucha]-10) pkt Poczytalności (min. 0)
 
-#### Umiejętność 4 (×0): Rozwalenie łba na serio
+#### Umiejętność 4 (×0): Rozwalenie Łba na Serio
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1360,7 +1360,7 @@ Gdy trafia wroga monetą dającą [Skrucha]
   
 Po przyjęciu ciosu od wroga zyskuje: [Skrucha] 1 (maks. 3)
 
-#### Pasywka wsparcia: Jedz i śpij
+#### Pasywka wsparcia: Jedz i Śpij
 
 *od ulepszenia 3; rezonans 3× Zazdrość*
 
@@ -1413,7 +1413,7 @@ Season 5: Oblivion [Nocne Zamiatanie] · Heishou, Wataha Heishou - Gałąź Mao,
 | Słowa kluczowe            | Rozerwanie                                                                 |
 | Data aktualizacji         | 20250320                                                                   |
 
-#### Umiejętność 1 (×3): Błyskawiczny krok
+#### Umiejętność 1 (×3): Błyskawiczny Krok
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1437,7 +1437,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)  
 Moneta 2: [Przy trafieniu] Jeśli własna szybkość wynosi co najmniej 10, ponownie używa monety (1 raz) (1 raz na umiejętność)
 
-#### Umiejętność 2 (×2): Jak zapisano
+#### Umiejętność 2 (×2): Jak Zapisano
 
 | Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1467,7 +1467,7 @@ Moneta 1: [Przy trafieniu] Jeśli własna szybkość wynosi co najmniej 10, nak�
 Moneta 2: Jeśli własna szybkość wynosi co najmniej 10: obrażenia +30%  
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 
-#### Umiejętność 3 (×1): Wypatroszę cię ostrzem z wyrytą klątwą
+#### Umiejętność 3 (×1): Wypatroszę Cię Ostrzem z Wyrytą Klątwą
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1526,7 +1526,7 @@ Jeśli ma efekt [Siła Nóg [Mao]]: obrażenia zadawane +5%
 Jeśli ma efekt [Siła Nóg [Mao]]: obrażenia zadawane +5%  
 Jeśli cel ma efekt [Wyrok [Pęd]]: obrażenia zadawane +5%
 
-#### Pasywka wsparcia: Trening częściowej mutacji Heishou
+#### Pasywka wsparcia: Trening Częściowej Mutacji Heishou
 
 *od ulepszenia 3; posiadane 5× Obżarstwo*
 
@@ -1575,7 +1575,7 @@ Season 6: Zàng Huā Yín · Ekwipunek E.G.O, N Corp.
 | Słowa kluczowe            | Krwawienie, Drżenie                                                        |
 | Data aktualizacji         | 20250911                                                                   |
 
-#### Umiejętność 1 (×3): Coś godnego pogardy
+#### Umiejętność 1 (×3): Coś Godnego Pogardy
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1597,7 +1597,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)
 Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +1)  
 Moneta 2: [Przy trafieniu] Nakłada: [Spojrzenie] 1
 
-#### Umiejętność 2 (×2): Drżyj z bojaźni
+#### Umiejętność 2 (×2): Drżyj z Bojaźni
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1665,7 +1665,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Spojrzenie] 3
 Moneta 3: [Przy trafieniu całą monetą] Wywołuje: [Przekształcenie Amplitudy] (nowy rodzaj: [Drżenie - Krwotok])  
 Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-#### Umiejętność 4 (×0): Spojrzenie bojaźni spływające spod pogardy
+#### Umiejętność 4 (×0): Spojrzenie Bojaźni Spływające Spod Pogardy
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1702,7 +1702,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 4 (licznik +2)
 Moneta 1: [Przy trafieniu] Wywołuje: [Przekształcenie Amplitudy] (nowy rodzaj: [Drżenie - Krwotok])  
 Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-#### Umiejętność 5 (×0): Wystrzelę / Kiedy zechcesz
+#### Umiejętność 5 (×0): Wystrzelę / Kiedy Zechcesz
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1771,12 +1771,12 @@ Po śmierci poniższe efekty działają na 3 wrogów w kolejności od największ
 - Nakłada: [Krwawienie] 2 (licznik +1)  
 - Nakłada: [Drżenie] 2 (licznik +1)
 
-#### Pasywka bojowa: Pokażę wam wszystkim coś ciekawego
+#### Pasywka bojowa: Pokażę Wam Wszystkim Coś Ciekawego
 
 *od ulepszenia 1*
 
-Na początku walki ‘Ogień z korektą celu’ Yi Sanga z N Corp. E.G.O::Złowieszcza Kula zyskuje poniższe efekty  
-- Przed użyciem: jeśli Ryōshū z N Corp. E.G.O::Pogarda, Bojaźń ma efekt [Pogarda dla Spojrzenia] i może użyć umiejętności bazowej, zamiast tego używa na niej ‘Wystrzelę / Kiedy zechcesz’ (1 raz na turę. Dla ‘Wystrzelę / Kiedy zechcesz’ obowiązuje poziom synchronizacji Yi Sanga)  
+Na początku walki ‘Ogień z Korektą Celu’ Yi Sanga z N Corp. E.G.O::Złowieszcza Kula zyskuje poniższe efekty  
+- Przed użyciem: jeśli Ryōshū z N Corp. E.G.O::Pogarda, Bojaźń ma efekt [Pogarda dla Spojrzenia] i może użyć umiejętności bazowej, zamiast tego używa na niej ‘Wystrzelę / Kiedy Zechcesz’ (1 raz na turę. Dla ‘Wystrzelę / Kiedy Zechcesz’ obowiązuje poziom synchronizacji Yi Sanga)  
 - Przed użyciem: jeśli Ryōshū z N Corp. E.G.O::Pogarda, Bojaźń nie jest głównym celem i może użyć umiejętności bazowej, atakuje jednostronnie główny cel umiejętnością 1 (1 raz na turę. [Na oślep]. Obrażenia umiejętności 1 -50%. Ta umiejętność nie może zabić głównego celu)
 
 #### Pasywka bojowa: Uścisk, co nie pozwala upaść
@@ -1790,12 +1790,12 @@ Po śmierci poniższe efekty działają na 3 wrogów w kolejności od największ
 - Nakłada: [Krwawienie] 2 (licznik +1)  
 - Nakłada: [Drżenie] 2 (licznik +1)
 
-#### Pasywka bojowa: Pokażę wam wszystkim coś ciekawego
+#### Pasywka bojowa: Pokażę Wam Wszystkim Coś Ciekawego
 
 *od ulepszenia 2*
 
-Na początku walki ‘Ogień z korektą celu’ Yi Sanga z N Corp. E.G.O::Złowieszcza Kula zyskuje poniższe efekty  
-- Przed użyciem: jeśli Ryōshū z N Corp. E.G.O::Pogarda, Bojaźń ma efekt [Pogarda dla Spojrzenia] i może użyć umiejętności bazowej, zamiast tego używa na niej ‘Wystrzelę / Kiedy zechcesz’ (1 raz na turę. Dla ‘Wystrzelę / Kiedy zechcesz’ obowiązuje poziom synchronizacji Yi Sanga)  
+Na początku walki ‘Ogień z Korektą Celu’ Yi Sanga z N Corp. E.G.O::Złowieszcza Kula zyskuje poniższe efekty  
+- Przed użyciem: jeśli Ryōshū z N Corp. E.G.O::Pogarda, Bojaźń ma efekt [Pogarda dla Spojrzenia] i może użyć umiejętności bazowej, zamiast tego używa na niej ‘Wystrzelę / Kiedy Zechcesz’ (1 raz na turę. Dla ‘Wystrzelę / Kiedy Zechcesz’ obowiązuje poziom synchronizacji Yi Sanga)  
 - Przed użyciem: jeśli Ryōshū z N Corp. E.G.O::Pogarda, Bojaźń nie jest głównym celem i może użyć umiejętności bazowej, atakuje jednostronnie główny cel umiejętnością 1 (1 raz na turę. [Na oślep]. Obrażenia umiejętności 1 -50%. Ta umiejętność nie może zabić głównego celu)
 
 #### Pasywka bojowa: Dłoń @#$, którą wypuściłam
@@ -1822,12 +1822,12 @@ Po śmierci poniższe efekty działają na 3 wrogów w kolejności od największ
 - Nakłada: [Krwawienie] 2 (licznik +1)  
 - Nakłada: [Drżenie] 2 (licznik +1)
 
-#### Pasywka bojowa: Pokażę wam wszystkim coś ciekawego
+#### Pasywka bojowa: Pokażę Wam Wszystkim Coś Ciekawego
 
 *od ulepszenia 4*
 
-Na początku walki ‘Ogień z korektą celu’ Yi Sanga z N Corp. E.G.O::Złowieszcza Kula zyskuje poniższe efekty  
-- Przed użyciem: jeśli Ryōshū z N Corp. E.G.O::Pogarda, Bojaźń ma efekt [Pogarda dla Spojrzenia] i może użyć umiejętności bazowej, zamiast tego używa na niej ‘Wystrzelę / Kiedy zechcesz’ (1 raz na turę. Dla ‘Wystrzelę / Kiedy zechcesz’ obowiązuje poziom synchronizacji Yi Sanga)  
+Na początku walki ‘Ogień z Korektą Celu’ Yi Sanga z N Corp. E.G.O::Złowieszcza Kula zyskuje poniższe efekty  
+- Przed użyciem: jeśli Ryōshū z N Corp. E.G.O::Pogarda, Bojaźń ma efekt [Pogarda dla Spojrzenia] i może użyć umiejętności bazowej, zamiast tego używa na niej ‘Wystrzelę / Kiedy Zechcesz’ (1 raz na turę. Dla ‘Wystrzelę / Kiedy Zechcesz’ obowiązuje poziom synchronizacji Yi Sanga)  
 - Przed użyciem: jeśli Ryōshū z N Corp. E.G.O::Pogarda, Bojaźń nie jest głównym celem i może użyć umiejętności bazowej, atakuje jednostronnie główny cel umiejętnością 1 (1 raz na turę. [Na oślep]. Obrażenia umiejętności 1 -50%. Ta umiejętność nie może zabić głównego celu)
 
 #### Pasywka bojowa: Dłoń @#$, którą wypuściłam
@@ -1843,7 +1843,7 @@ Po przyjęciu ciosu od wroga nakłada na atakującego: [Spojrzenie] 1 (maks. 1 r
 Jeśli podstawową umiejętnością ataku zużyto [Spojrzenie] lub [Pogarda] wroga,  
 w następnej turze zyskuje: [Pogardliwe Spojrzenie] w liczbie (zużyty [Spojrzenie] wroga/2 + zużyty [Pogarda] wroga x 3) (maks. 6 na turę, z zaokrągleniem w dół)
 
-#### Pasywka wsparcia: To płynie i łka
+#### Pasywka wsparcia: To Płynie i Łka
 
 *od ulepszenia 3; rezonans 3× Żądza*
 
@@ -1920,7 +1920,7 @@ Moneta 1: Obrażenia krytyczne +20%
 Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
 Moneta 1: [Przy trafieniu krytycznym] Nakłada: [Rozerwanie] 1
 
-#### Umiejętność 2 (×2): Wyryte w ciele i kościach
+#### Umiejętność 2 (×2): Wyryte w Ciele i Kościach
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1949,7 +1949,7 @@ Moneta 3: Obrażenia krytyczne +20%
 Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
 Moneta 3: [Przy trafieniu krytycznym] Nakłada: [Rozerwanie] 1
 
-#### Umiejętność 3 (×1): Uderzenie na odsiecz
+#### Umiejętność 3 (×1): Uderzenie na Odsiecz
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2019,11 +2019,11 @@ Gdy umiejętność innego sojusznika trafi wroga, po tym ataku atakuje go jednos
 W turze wejścia z rezerwy lub powrotu na pole walki zyskuje: [Postawa Strażnika] 2  
 Gdy pasywka ‘Władca Heishou’ Władcy Hongyuan Hong Lu nakazuje atak jednostronny, ta jednostka liczy się jako należąca do Heishou lub rodu Jia
 
-#### Pasywka bojowa: Rycerski wojownik
+#### Pasywka bojowa: Rycerski Wojownik
 
 *od ulepszenia 2; posiadane 3× Pycha*
 
-Jeśli po ataku wroga sojusznik ginie lub ma poniżej 25% HP, po tym ataku Wędrowny szermierz z Hongyuan Ryōshū atakuje tego wroga jednostronnie: ‘Uderzenie na odsiecz’ (1 raz na walkę)  
+Jeśli po ataku wroga sojusznik ginie lub ma poniżej 25% HP, po tym ataku Wędrowny szermierz z Hongyuan Ryōshū atakuje tego wroga jednostronnie: ‘Uderzenie na Odsiecz’ (1 raz na walkę)  
 - Władca Hongyuan Hong Lu może aktywować ten efekt 1 raz ponad limit  
   
 Gdy przez pasywkę ‘S.U.B.W.’ uruchamia się ‘Hej, odsuń się’: obrażenia krytyczne tej umiejętności +30%, a 1 inny sojusznik z najniższą Poczytalnością odzyskuje 2 ~ 4 pkt (1 raz na turę, poza sojusznikami z Poczytalnością -40 lub niższą)
@@ -2102,7 +2102,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +2)
 Moneta 2: Zużywa: [Nabój - Samotność] 1  
 Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 3
 
-#### Umiejętność 2 (×2): Woń rozkwitająca w pustce
+#### Umiejętność 2 (×2): Woń Rozkwitająca w Pustce
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2133,7 +2133,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)
 Moneta 3: [Przy trafieniu] Nakłada: [Ulotna Woń] 3  
 Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)
 
-#### Umiejętność 3 (×1): Pełen rozkwit
+#### Umiejętność 3 (×1): Pełen Rozkwit
 
 | Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2159,7 +2159,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] 2
 Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
 Moneta 3: [Przy trafieniu] Obrażenia od Przygnębienia równe wartości efektu [Zatonięcie] celu
 
-#### Umiejętność 4 (×0): Niekończące się opowieści
+#### Umiejętność 4 (×0): Niekończące się Opowieści
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2175,7 +2175,7 @@ Moneta 2: [Przy trafieniu] Nakłada na następną turę: [Samotność] 2
 Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] 2  
 Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Samotność] 2
 
-#### Umiejętność 5 (×0): Wspaniały koniec
+#### Umiejętność 5 (×0): Wspaniały Koniec
 
 | Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2206,7 +2206,7 @@ Moneta 1: [Przy trafieniu] Obrażenia od Przygnębienia równe wartości efektu 
 *Od ulepszenia 4:* [Na koniec tury] Zyskuje: [Płatki] 10 (1 raz na turę)  
 [Na koniec tury] Zyskuje na następną turę: [Podatność] 2, [Wzrost Mocy Ataku] 2 (1 raz na turę)
 
-#### Pasywka bojowa: Pustka nie do wypełnienia
+#### Pasywka bojowa: Pustka nie do Wypełnienia
 
 *od ulepszenia 1*
 
@@ -2215,9 +2215,9 @@ Stale: ma: [Nabój - Samotność] 6
 Jeśli [Nabój - Samotność] wynosi co najmniej 1, po ataku własnym lub sojusznika, gdy Poczytalność wroga  
 jest poniżej -40 lub wróg jest przełamany, atakuje go jednostronnie: ‘Pif. Paf.’ (1 raz na turę)  
   
-Jeśli po własnym ataku [Nabój - Samotność] wynosi 0, atakuje cel jednostronnie: ‘Niekończące się opowieści’ i zużywa 10 pkt Poczytalności, wywołując: [Przeładowanie]
+Jeśli po własnym ataku [Nabój - Samotność] wynosi 0, atakuje cel jednostronnie: ‘Niekończące się Opowieści’ i zużywa 10 pkt Poczytalności, wywołując: [Przeładowanie]
 
-#### Pasywka bojowa: Niewiędnący kwiat
+#### Pasywka bojowa: Niewiędnący Kwiat
 
 *od ulepszenia 1; posiadane 1× Lenistwo, posiadane 2× Przygnębienie*
 
@@ -2225,7 +2225,7 @@ Gdy wróg otrzyma obrażenia od efektu [Zatonięcie], zyskuje: [Płatki] 1
 Zyskuje: [Płatki] w liczbie nałożonego na wrogów efektu [Ulotna Woń]  
 Gdy następuje [Wybuch Drżenia], zyskuje: [Płatki] 2
 
-#### Pasywka bojowa: Pustka nie do wypełnienia
+#### Pasywka bojowa: Pustka nie do Wypełnienia
 
 *od ulepszenia 3*
 
@@ -2234,9 +2234,9 @@ Stale: ma: [Nabój - Samotność] 6
 Jeśli [Nabój - Samotność] wynosi co najmniej 1, po ataku własnym lub sojusznika, gdy Poczytalność wroga  
 jest poniżej -40 lub wróg jest przełamany, atakuje go jednostronnie: ‘Pif. Paf.’ (1 raz na turę)  
   
-Jeśli po własnym ataku [Nabój - Samotność] wynosi 0, atakuje cel jednostronnie: ‘Niekończące się opowieści’ i zużywa 10 pkt Poczytalności, wywołując: [Przeładowanie]
+Jeśli po własnym ataku [Nabój - Samotność] wynosi 0, atakuje cel jednostronnie: ‘Niekończące się Opowieści’ i zużywa 10 pkt Poczytalności, wywołując: [Przeładowanie]
 
-#### Pasywka bojowa: Niewiędnący kwiat
+#### Pasywka bojowa: Niewiędnący Kwiat
 
 *od ulepszenia 3; posiadane 1× Lenistwo, posiadane 2× Przygnębienie*
 
@@ -2244,13 +2244,13 @@ Gdy wróg otrzyma obrażenia od efektu [Zatonięcie], zyskuje: [Płatki] 1
 Zyskuje: [Płatki] w liczbie nakładanego na wrogów efektu [Ulotna Woń]  
 Gdy następuje [Wybuch Drżenia], zyskuje: [Płatki] 2  
   
-Po własnej umiejętności ataku, jeśli [Płatki] na sobie wynosi co najmniej 30, używa ‘Wspaniały koniec’ na celu z najwyższym efektem [Ulotna Woń]  
+Po własnej umiejętności ataku, jeśli [Płatki] na sobie wynosi co najmniej 30, używa ‘Wspaniały Koniec’ na celu z najwyższym efektem [Ulotna Woń]  
   
 Obrażenia zadawane przełamanym celom +(efekt [Ulotna Woń] celu)%  
   
 Jeśli w tej turze traci co najmniej 10% maks. HP, odzyskuje 3% maks. HP i 10 pkt Poczytalności (1 raz na turę)
 
-#### Pasywka wsparcia: Narodziny wiosny
+#### Pasywka wsparcia: Narodziny Wiosny
 
 *od ulepszenia 3; rezonans 3× Lenistwo*
 
@@ -2299,7 +2299,7 @@ Season 7: Kumo no ito · oti on akA · Palce, Gwiazda Mądrości Ziemi, Mały Pa
 | Słowa kluczowe            | Oparzenie, Krwawienie, Oddech                                              |
 | Data aktualizacji         | 20260514                                                                   |
 
-#### Umiejętność 1 (×3): Potrójne cięcie
+#### Umiejętność 1 (×3): Potrójne Cięcie
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2343,7 +2343,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Ślad Ostrza [Powidok]] o wartości [Splą
 Moneta 3: [Przy trafieniu krytycznym] Nakłada: [Krwawienie] 2  
 Moneta 3: [Przy trafieniu krytycznym] Obrażenia od Cięcia równe ([Splątanie] x 2)% końcowych obrażeń tej monety
 
-#### Umiejętność 2 (×2): Potrójne cięcie - Echo
+#### Umiejętność 2 (×2): Potrójne Cięcie - Echo
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2380,7 +2380,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 2
 Moneta 3: [Przy trafieniu krytycznym] Nakłada: [Krwawienie] 2  
 Moneta 3: [Przy trafieniu krytycznym] Obrażenia od Cięcia równe ([Splątanie] x 3)% końcowych obrażeń tej monety
 
-#### Umiejętność 3 (×1): Cięcie przestrzeni
+#### Umiejętność 3 (×1): Cięcie Przestrzeni
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2414,7 +2414,7 @@ Moneta 1: [Przy trafieniu krytycznym] Wywołuje efekt [Oparzenie] celu. [Oparzen
 Moneta 1: [Przy trafieniu krytycznym] Wywołuje efekt [Krwawienie] celu. [Krwawienie] celu: licznik -1  
 Moneta 1: [Przy trafieniu krytycznym] Obrażenia od Cięcia równe ([Splątanie] x 4)% końcowych obrażeń tej monety
 
-#### Umiejętność 4 (×0): Zgładzić niebiosa
+#### Umiejętność 4 (×0): Zgładzić Niebiosa
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2429,7 +2429,7 @@ W czasie jej użycia nie działają podstawowe warunki spadku Poczytalności soj
 Moneta 1: [Przy trafieniu] Nakłada: [Ślad Ostrza [Powidok]] 20  
 Moneta 1: [Przy trafieniu] Jeśli cel to sojusznicza Tożsamość z Domu Pająków: stałe obrażenia równe 120% maks. HP celu
 
-#### Umiejętność 5 (×0): Nieuniknione zakończenie
+#### Umiejętność 5 (×0): Nieuniknione Zakończenie
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2448,7 +2448,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Ślad Ostrza [Powidok]] o wartości [Splą
 Moneta 1: [Przy trafieniu] Wywołuje efekt [Oparzenie] celu. [Oparzenie] celu: licznik -1  
 Moneta 1: [Przy trafieniu krytycznym] Nakłada: [Podatność na Cięcie] 1
 
-#### Umiejętność 6 (×0): Cięcie przestrzeni - Echo
+#### Umiejętność 6 (×0): Cięcie Przestrzeni - Echo
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2468,7 +2468,7 @@ Moneta 2: [Przy trafieniu krytycznym] Obrażenia od Cięcia równe ([Splątanie]
 Moneta 2: [Przy trafieniu krytycznym] Wywołuje efekt [Oparzenie] celu. [Oparzenie] celu: licznik -1  
 Moneta 2: [Przy trafieniu krytycznym] Wywołuje efekt [Krwawienie] celu. [Krwawienie] celu: licznik -1
 
-#### Umiejętność 7 (×0): Cięcie przestrzeni - Więź
+#### Umiejętność 7 (×0): Cięcie Przestrzeni - Więź
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2492,18 +2492,18 @@ Moneta 2: [Przy trafieniu] Wywołuje efekt [Oparzenie] celu. [Oparzenie] celu: l
 
 *Od ulepszenia 1:* [Na początku walki] Wyznacza 1 sojuszniczą Tożsamość z Domu Pająków o najpóźniejszej pozycji w składzie (2 razy na turę)  
 - Jeśli [Zerwanie Więzów] na sobie wynosi co najmniej 1, wyznacza 1 więcej  
-- Gdy cel skończy wszystkie wyposażone umiejętności tej tury, zostanie przełamany lub nie ma czego użyć, atakuje go jednostronnie: ‘Zgładzić niebiosa’ (1 raz na Tożsamość)  
+- Gdy cel skończy wszystkie wyposażone umiejętności tej tury, zostanie przełamany lub nie ma czego użyć, atakuje go jednostronnie: ‘Zgładzić Niebiosa’ (1 raz na Tożsamość)  
 - Uczeń Małego Palca z Domu Pająków Sinclair ma najniższy priorytet wyznaczenia  
 [Na początku walki] Zyskuje: [Oddech] (licznik +3) (1 raz na turę)
 
 *Od ulepszenia 4:* [Na początku walki] Wyznacza 1 sojuszniczą Tożsamość z Domu Pająków o najpóźniejszej pozycji w składzie (2 razy na turę)  
 - Jeśli [Zerwanie Więzów] na sobie wynosi co najmniej 1, wyznacza 1 więcej  
-- Gdy cel skończy wszystkie wyposażone umiejętności tej tury, zostanie przełamany lub nie ma czego użyć, atakuje go jednostronnie: ‘Zgładzić niebiosa’ (1 raz na Tożsamość)  
+- Gdy cel skończy wszystkie wyposażone umiejętności tej tury, zostanie przełamany lub nie ma czego użyć, atakuje go jednostronnie: ‘Zgładzić Niebiosa’ (1 raz na Tożsamość)  
 - Uczeń Małego Palca z Domu Pająków Sinclair ma najniższy priorytet wyznaczenia  
 [Na początku walki] Zyskuje: [Oddech] (licznik +3) (1 raz na turę)  
 [Po udanym uniku] Zyskuje: [Oddech] 1 (3 razy na turę)
 
-#### Pasywka bojowa: Ponowne spotkanie
+#### Pasywka bojowa: Ponowne Spotkanie
 
 *od ulepszenia 1*
 
@@ -2533,18 +2533,18 @@ Ta Tożsamość liczy się tylko jako nakładająca: [Oparzenie], [Krwawienie], 
   
 Po spełnieniu określonego warunku zmienia muzykę bitewną do końca walki (poza niektórymi walkami)
 
-#### Pasywka bojowa: Rozpad czasoprzestrzennego powidoku
+#### Pasywka bojowa: Rozpad Czasoprzestrzennego Powidoku
 
 *od ulepszenia 1*
 
 Na początku tury nakłada na 1 losowego wroga: [Powidok] (w skupionej walce liczy się Korpus)  
 - Za każde 3 poległe sojusznicze Tożsamości z Domu Pająków nakłada na kolejnego losowego wroga: [Powidok] (maks. 3)  
-- Jeśli na początku walki wróg z efektem [Powidok] jest głównym celem podstawowej umiejętności ataku, przed jej użyciem atakuje go jednostronnie: ‘Nieuniknione zakończenie’ (1 raz na turę)  
+- Jeśli na początku walki wróg z efektem [Powidok] jest głównym celem podstawowej umiejętności ataku, przed jej użyciem atakuje go jednostronnie: ‘Nieuniknione Zakończenie’ (1 raz na turę)  
 - Przy podstawowej umiejętności ataku na cel z efektem [Powidok]:  
  · wszystkie jej monety zmieniają się w: [Niezniszczalna Moneta], moc końcowa +1  
  · zyskuje: [Splątanie] 1 (1 raz na turę)
 
-#### Pasywka bojowa: Ponowne spotkanie
+#### Pasywka bojowa: Ponowne Spotkanie
 
 *od ulepszenia 2*
 
@@ -2574,18 +2574,18 @@ Ta Tożsamość liczy się tylko jako nakładająca: [Oparzenie], [Krwawienie], 
   
 Po spełnieniu określonego warunku zmienia muzykę bitewną do końca walki (poza niektórymi walkami)
 
-#### Pasywka bojowa: Rozpad czasoprzestrzennego powidoku
+#### Pasywka bojowa: Rozpad Czasoprzestrzennego Powidoku
 
 *od ulepszenia 2*
 
 Na początku tury nakłada na 1 losowego wroga: [Powidok] (w skupionej walce liczy się Korpus)  
 - Za każde 3 poległe sojusznicze Tożsamości z Domu Pająków nakłada na kolejnego losowego wroga: [Powidok] (maks. 3)  
-- Jeśli na początku walki wróg z efektem [Powidok] jest głównym celem podstawowej umiejętności ataku, przed jej użyciem atakuje go jednostronnie: ‘Nieuniknione zakończenie’ (1 raz na turę)  
+- Jeśli na początku walki wróg z efektem [Powidok] jest głównym celem podstawowej umiejętności ataku, przed jej użyciem atakuje go jednostronnie: ‘Nieuniknione Zakończenie’ (1 raz na turę)  
 - Przy podstawowej umiejętności ataku na cel z efektem [Powidok]:  
  · wszystkie jej monety zmieniają się w: [Niezniszczalna Moneta], moc końcowa +1  
  · zyskuje: [Splątanie] 1 (1 raz na turę)
 
-#### Pasywka bojowa: Echo powidoku
+#### Pasywka bojowa: Echo Powidoku
 
 *od ulepszenia 2; posiadane 5× Pycha*
 
@@ -2594,7 +2594,7 @@ Przy trafieniu krytycznym podstawowej umiejętności ataku nakłada: [Ślad Ostr
   
 Ataki wycelowane w sojuszników mogą wywołać pasywkę E.G.O Wielkiego Trzytysięcznego Świata
 
-#### Pasywka bojowa: Ponowne spotkanie
+#### Pasywka bojowa: Ponowne Spotkanie
 
 *od ulepszenia 3*
 
@@ -2624,13 +2624,13 @@ Ta Tożsamość liczy się tylko jako nakładająca: [Oparzenie], [Krwawienie], 
   
 Po spełnieniu określonego warunku zmienia muzykę bitewną do końca walki (poza niektórymi walkami)
 
-#### Pasywka bojowa: Rozpad czasoprzestrzennego powidoku
+#### Pasywka bojowa: Rozpad Czasoprzestrzennego Powidoku
 
 *od ulepszenia 3*
 
 Na początku tury nakłada na 1 losowego wroga: [Powidok] (w skupionej walce liczy się Korpus)  
 - Za każde 3 poległe sojusznicze Tożsamości z Domu Pająków nakłada na kolejnego losowego wroga: [Powidok] (maks. 3)  
-- Jeśli na początku walki wróg z efektem [Powidok] jest głównym celem podstawowej umiejętności ataku, przed jej użyciem atakuje go jednostronnie: ‘Nieuniknione zakończenie’ (1 raz na turę)  
+- Jeśli na początku walki wróg z efektem [Powidok] jest głównym celem podstawowej umiejętności ataku, przed jej użyciem atakuje go jednostronnie: ‘Nieuniknione Zakończenie’ (1 raz na turę)  
 - Przy podstawowej umiejętności ataku na cel z efektem [Powidok]:  
  · wszystkie jej monety zmieniają się w: [Niezniszczalna Moneta], moc końcowa +1  
  · zyskuje: [Splątanie] 1 (1 raz na turę)
@@ -2639,12 +2639,12 @@ Na początku tury nakłada na 1 losowego wroga: [Powidok] (w skupionej walce lic
 
 *od ulepszenia 3*
 
-Jeśli [Miecz Gwiazdy Mądrości Ziemi] na sobie wynosi co najmniej 50, na końcu kolejności tej tury używa ‘Cięcie przestrzeni - Więź’ na losowym wrogu (1 raz na walkę)  
-- Po użyciu ‘Cięcie przestrzeni - Więź’ tym efektem:  
+Jeśli [Miecz Gwiazdy Mądrości Ziemi] na sobie wynosi co najmniej 50, na końcu kolejności tej tury używa ‘Cięcie Przestrzeni - Więź’ na losowym wrogu (1 raz na walkę)  
+- Po użyciu ‘Cięcie Przestrzeni - Więź’ tym efektem:  
 · do końca walki nie może się wycofać  
-· jeśli na koniec tury [Miecz Gwiazdy Mądrości Ziemi] na sobie wynosi co najmniej 50, na początku następnej jedną podstawową umiejętność zmienia w ‘Cięcie przestrzeni - Echo’ (najpierw dolna umiejętność z lewego skrajnego slotu)
+· jeśli na koniec tury [Miecz Gwiazdy Mądrości Ziemi] na sobie wynosi co najmniej 50, na początku następnej jedną podstawową umiejętność zmienia w ‘Cięcie Przestrzeni - Echo’ (najpierw dolna umiejętność z lewego skrajnego slotu)
 
-#### Pasywka bojowa: Echo powidoku
+#### Pasywka bojowa: Echo Powidoku
 
 *od ulepszenia 3; posiadane 5× Pycha*
 
@@ -2653,7 +2653,7 @@ Przy trafieniu krytycznym podstawowej umiejętności ataku nakłada: [Ślad Ostr
   
 Ataki wycelowane w sojuszników mogą wywołać pasywkę E.G.O Wielkiego Trzytysięcznego Świata
 
-#### Pasywka wsparcia: Przekazanie nauk
+#### Pasywka wsparcia: Przekazanie Nauk
 
 *od ulepszenia 3; rezonans 3× Pycha*
 
@@ -2738,7 +2738,7 @@ siła starcia +1, obrażenia +30%
 Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 2  
 Moneta 2: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +5)
 
-#### Umiejętność 2 (×2): Chodź przymierzyć
+#### Umiejętność 2 (×2): Chodź Przymierzyć
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2897,7 +2897,7 @@ używa ‘One Kick - Couture Multiple’ (1 raz na turę)
 Moneta 2: [Niezniszczalna Moneta]  
 Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 2 (2 razy na turę)
 
-#### Pasywka bojowa: Le Noir: gabardyna
+#### Pasywka bojowa: Le Noir: Gabardyna
 
 *od ulepszenia 1*
 
@@ -2926,7 +2926,7 @@ Przy podstawowej umiejętności ataku:
 · Dla ‘Triple Stamped Stitching’ i ‘One Kick - Couture Multiple’  
 zamiast tego obrażenia +(moc [Zachowanie] na sobie x 4)% (maks. 20%)
 
-#### Pasywka bojowa: Le Noir: gabardyna
+#### Pasywka bojowa: Le Noir: Gabardyna
 
 *od ulepszenia 2*
 
@@ -2955,7 +2955,7 @@ Przy podstawowej umiejętności ataku:
 · Dla ‘Triple Stamped Stitching’ i ‘One Kick - Couture Multiple’  
 zamiast tego obrażenia +(moc [Zachowanie] na sobie x 4)% (maks. 20%)
 
-#### Pasywka bojowa: Sprzężenie zwrotne
+#### Pasywka bojowa: Sprzężenie Zwrotne
 
 *od ulepszenia 2; posiadane 1× Lenistwo, posiadane 1× Pycha, posiadane 2× Zazdrość*
 
@@ -2965,7 +2965,7 @@ Przy [Wybuch Drżenia] na wrogu obrażenia przełamania od [Wybuch Drżenia] +15
 Po przyjęciu ciosu od wroga z Tarczą na sobie  
 nakłada na tego wroga: [Drżenie] (moc 2) (2 razy na turę na wroga)
 
-#### Pasywka bojowa: Le Noir: gabardyna
+#### Pasywka bojowa: Le Noir: Gabardyna
 
 *od ulepszenia 3*
 
@@ -2996,7 +2996,7 @@ Przy podstawowej umiejętności ataku:
 · Dla ‘Triple Stamped Stitching’ i ‘One Kick - Couture Multiple’  
 zamiast tego obrażenia +(moc [Zachowanie] na sobie x 4)% (maks. 20%)
 
-#### Pasywka bojowa: Sprzężenie zwrotne
+#### Pasywka bojowa: Sprzężenie Zwrotne
 
 *od ulepszenia 3; posiadane 1× Lenistwo, posiadane 1× Pycha, posiadane 2× Zazdrość*
 
@@ -3006,7 +3006,7 @@ Przy [Wybuch Drżenia] na wrogu obrażenia przełamania od [Wybuch Drżenia] +15
 Po przyjęciu ciosu od wroga z Tarczą na sobie  
 nakłada na tego wroga: [Drżenie] (moc 2) (2 razy na turę na wroga)
 
-#### Pasywka wsparcia: Cnota i wartość Le Noir
+#### Pasywka wsparcia: Cnota i Wartość Le Noir
 
 *od ulepszenia 3; posiadane 6× Lenistwo*
 

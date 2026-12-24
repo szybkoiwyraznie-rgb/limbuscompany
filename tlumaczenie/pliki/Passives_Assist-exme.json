@@ -21,7 +21,7 @@
       "en_sha256": "4ae63a1cfb6391034944b8ec5de40ffb21f60eec86739e0a803793657e0afaea"
     },
     "dataList[id=40003802].desc": {
-      "pl": "Po użyciu umiejętności za każde 3 efektu [Breath] zyskuje: [WindBlade] 1 (maks. 5, 2 razy na turę)\n\nPo użyciu podstawowej umiejętności ataku, jeśli [WindBlade] wynosi co najmniej 15, aktywuje na wroga ‘Wyrównanie szans - Lśniący falisty płomień’ (1 raz na turę)\n\nPo przegranym starciu umiejętności obronnej, jeśli [Agility] wynosi co najmniej 3, do końca tej umiejętności nie ulega przełamaniu od obrażeń, a po przyjęciu ciosu aktywuje na wroga ‘Zmiażdżyć kości’ (2 razy na turę, nie dotyczy wymuszonego przełamania)",
+      "pl": "Po użyciu umiejętności za każde 3 efektu [Breath] zyskuje: [WindBlade] 1 (maks. 5, 2 razy na turę)\n\nPo użyciu podstawowej umiejętności ataku, jeśli [WindBlade] wynosi co najmniej 15, aktywuje na wroga ‘Wyrównanie Szans - Lśniący Falisty Płomień’ (1 raz na turę)\n\nPo przegranym starciu umiejętności obronnej, jeśli [Agility] wynosi co najmniej 3, do końca tej umiejętności nie ulega przełamaniu od obrażeń, a po przyjęciu ciosu aktywuje na wroga ‘Zmiażdżyć Kości’ (2 razy na turę, nie dotyczy wymuszonego przełamania)",
       "kr_sha256": "d45cfda51b66ba2e377acfe46f95eb57f89cb5eb23ecdfa4da1369f33d346fce",
       "en_sha256": "2042c8fc7097b915e42364761cb12f6d8e69167afbee23a81190c763275502f8"
     },
@@ -111,7 +111,7 @@
       "en_sha256": "8272cf2cda2063f8272b7a01c951b6e6b149b4d9ab4713de2f23750620f7b158"
     },
     "dataList[id=40004005].desc": {
-      "pl": "Gdy w tej walce otrzymuje obrażenia sprowadzające HP do 0, nie otrzymuje ich, a przez tę turę HP utrzymuje się na 1 (1 raz na walkę)\n\nJeśli na koniec tury moc efektu [Breath] wynosi co najmniej 30, w następnej turze szybkość ustalona na 20, a w skrajnym lewym slocie wyposaża ‘Poświęcić ciało’\n- Jeśli przez efekty umiejętności nie można użyć ‘Poświęcić ciało’, ten efekt się nie aktywuje",
+      "pl": "Gdy w tej walce otrzymuje obrażenia sprowadzające HP do 0, nie otrzymuje ich, a przez tę turę HP utrzymuje się na 1 (1 raz na walkę)\n\nJeśli na koniec tury moc efektu [Breath] wynosi co najmniej 30, w następnej turze szybkość ustalona na 20, a w skrajnym lewym slocie wyposaża ‘Poświęcić Ciało’\n- Jeśli przez efekty umiejętności nie można użyć ‘Poświęcić Ciało’, ten efekt się nie aktywuje",
       "kr_sha256": "db560b6a03724b98dd17fc8a68456fd8cbda0998100713881e6553a2f1caf8f9",
       "en_sha256": "5dfe69f3b2df6a0044c6f8b0bb79f55cbe1b541f53c8bf81e9f1336f29bd9fee"
     },

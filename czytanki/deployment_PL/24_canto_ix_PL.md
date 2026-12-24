@@ -28,13 +28,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozdarcie naczyń
+##### Umiejętność: Rozdarcie Naczyń
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Skurcz mięśni
+##### Umiejętność: Skurcz Mięśni
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -107,7 +107,7 @@ Po przegranym starciu zyskuje na następną turę: [Podatność] 2 (1 raz na tur
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          6 |         +4 |      4 |    3 |
 
-##### Umiejętność: Mierzenie zasięgu ostrza
+##### Umiejętność: Mierzenie Zasięgu Ostrza
 
 | Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -147,13 +147,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozdarcie naczyń
+##### Umiejętność: Rozdarcie Naczyń
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Skurcz mięśni
+##### Umiejętność: Skurcz Mięśni
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -203,7 +203,7 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         −1 |      1 |    1 |
 
-##### Umiejętność: Gnuśny uścisk
+##### Umiejętność: Gnuśny Uścisk
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -245,7 +245,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy gniew
+##### Umiejętność: Wybuchowy Gniew
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -287,13 +287,13 @@ TETH
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Ostra odpowiedź
+##### Umiejętność: Ostra Odpowiedź
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Bomba wodna
+##### Umiejętność: Bomba Wodna
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -339,13 +339,13 @@ TETH
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Pora posiłku
+##### Umiejętność: Pora Posiłku
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          2 |         +3 |      4 |    1 |
 
-##### Umiejętność: Chciwa pora posiłku
+##### Umiejętność: Chciwa Pora Posiłku
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -399,7 +399,7 @@ TETH
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zmiażdżenie pychą
+##### Umiejętność: Zmiażdżenie Pychą
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -441,13 +441,13 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rozszarpanie zębami (×3)
+##### Umiejętność: Rozszarpanie Zębami (×3)
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Zachłanny posiłek
+##### Umiejętność: Zachłanny Posiłek
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -489,7 +489,7 @@ ZAYIN
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Pyszne zmiażdżenie
+##### Umiejętność: Pyszne Zmiażdżenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -529,13 +529,13 @@ TETH
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Układanie kamieni
+##### Umiejętność: Układanie Kamieni
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Leniwe przygniecenie
+##### Umiejętność: Leniwe Przygniecenie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -583,13 +583,13 @@ TETH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Smagnięcie ogonem
+##### Umiejętność: Smagnięcie Ogonem
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Tchnięcie oddechu
+##### Umiejętność: Tchnięcie Oddechu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -637,13 +637,13 @@ TETH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Przebite pożądanie
+##### Umiejętność: Przebite Pożądanie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Stłumione pożądanie
+##### Umiejętność: Stłumione Pożądanie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -691,13 +691,13 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rąbnięcie z góry
+##### Umiejętność: Rąbnięcie z Góry
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przeszywająca żądza
+##### Umiejętność: Przeszywająca Żądza
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -863,37 +863,37 @@ P.S. Gdy obiekt namierzył tylko jedną osobę, nie próbował jej oczarować, t
 
 *Opis:* Część
 
-##### Umiejętność: Połknięta przynęta
+##### Umiejętność: Połknięta Przynęta
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wwiercające się korzenie
+##### Umiejętność: Wwiercające się Korzenie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Rozrastające się korzenie
+##### Umiejętność: Rozrastające się Korzenie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          6 |         +8 |      1 |    2 |
 
-##### Umiejętność: Przenikające łodygi
+##### Umiejętność: Przenikające Łodygi
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          7 |         +8 |      1 |    5 |
 
-##### Umiejętność: Odsłonięta otchłań
+##### Umiejętność: Odsłonięta Otchłań
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |         10 |         +8 |      1 |    5 |
 
-##### Umiejętność: Połknięta przynęta
+##### Umiejętność: Połknięta Przynęta
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -901,9 +901,9 @@ P.S. Gdy obiekt namierzył tylko jedną osobę, nie próbował jej oczarować, t
 
 **Pasywki:**
 
-- **Odsłonięta otchłań** — Zniszczenie części Wróżka odsłania Tułów
+- **Odsłonięta Otchłań** — Zniszczenie części Wróżka odsłania Tułów
 Po ponownym ukryciu Tułowia usuwa wszystkie posiadane buffy i debuffy
-- **Zniszczony pień** — Po zniszczeniu części Tułów
+- **Zniszczony Pień** — Po zniszczeniu części Tułów
 - Wróżka odradza się z 60% HP
 - Odzyskiwanie HP Korpusu umiejętnością: +20
 
@@ -1003,43 +1003,43 @@ Nie trzeba chyba mówić, że potężny cios dosięga Grzesznika.
 
 *Opis:* Część
 
-##### Umiejętność: Przecięcie wymiaru
+##### Umiejętność: Przecięcie Wymiaru
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Seria przecięć wymiaru
+##### Umiejętność: Seria Przecięć Wymiaru
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wyplucie produktów ubocznych
+##### Umiejętność: Wyplucie Produktów Ubocznych
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          8 |         +6 |      1 |    2 |
 
-##### Umiejętność: Rozdarcie przestrzeni
+##### Umiejętność: Rozdarcie Przestrzeni
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |         15 |         +3 |      2 |    1 |
 
-##### Umiejętność: Przygotowany odwet
+##### Umiejętność: Przygotowany Odwet
 
 | Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | obrona: kontra |          5 |         +2 |      2 |    1 |
 
-##### Umiejętność: Zwymiotowanie produktów ubocznych
+##### Umiejętność: Zwymiotowanie Produktów Ubocznych
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          6 |         +8 |      1 |    3 |
 
-##### Umiejętność: Szybkie rozdarcie przestrzeni
+##### Umiejętność: Szybkie Rozdarcie Przestrzeni
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1047,13 +1047,13 @@ Nie trzeba chyba mówić, że potężny cios dosięga Grzesznika.
 
 **Pasywki:**
 
-- **Ucieczka w wymiar** — Od drugiej tury co określoną liczbę tur przywołuje 4 losowe wymiary i się ukrywa.
+- **Ucieczka w Wymiar** — Od drugiej tury co określoną liczbę tur przywołuje 4 losowe wymiary i się ukrywa.
 - Jeśli wszystkie części są w stanie przełamania, aktywuje się w następnej turze
 - Ukryty w wymiarze nie ulega przełamaniu.
 - **Ucieczka z wymiaru, który uwięził** — Po zniszczeniu wszystkich wymiarów w następnej turze wychodzi z wymiaru i się ujawnia
 Następnie traci: [Ładunek] (licznik 5), a wszystkie części otrzymują 30 pkt obrażeń przełamania
-- **Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady** — Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia się wzorzec
-- Pasywka ‘Ucieczka w wymiar’ przestaje działać
+- **Próba Wymuszonego Otwarcia Wymiaru - Częściowe Zdjęcie Blokady** — Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia się wzorzec
+- Pasywka ‘Ucieczka w Wymiar’ przestaje działać
 - Pasywka ‘Ucieczka z wymiaru, który uwięził’ przestaje działać
 - Jeśli oba ramiona nie są zniszczone, co kilka tur używa potężnej umiejętności
 
@@ -1086,19 +1086,19 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Dostrzeżona okazja
+##### Umiejętność: Dostrzeżona Okazja
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Atak przez szczelinę
+##### Umiejętność: Atak Przez Szczelinę
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    2 |
 
-##### Umiejętność: Skok międzywymiarowy
+##### Umiejętność: Skok Międzywymiarowy
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1137,19 +1137,19 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Dostrzeżona okazja
+##### Umiejętność: Dostrzeżona Okazja
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Atak przez szczelinę
+##### Umiejętność: Atak Przez Szczelinę
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    2 |
 
-##### Umiejętność: Skok międzywymiarowy
+##### Umiejętność: Skok Międzywymiarowy
 
 | Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1188,19 +1188,19 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Dostrzeżona okazja
+##### Umiejętność: Dostrzeżona Okazja
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Atak przez szczelinę
+##### Umiejętność: Atak Przez Szczelinę
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    2 |
 
-##### Umiejętność: Skok międzywymiarowy
+##### Umiejętność: Skok Międzywymiarowy
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1239,19 +1239,19 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Dostrzeżona okazja
+##### Umiejętność: Dostrzeżona Okazja
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Atak przez szczelinę
+##### Umiejętność: Atak Przez Szczelinę
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    2 |
 
-##### Umiejętność: Skok międzywymiarowy
+##### Umiejętność: Skok Międzywymiarowy
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1345,7 +1345,7 @@ Wytrzymałość ma ogólnie niską, ale kto zacznie je niszczyć w pośpiechu, t
 
 *Opis:* Część
 
-##### Umiejętność: Owoc marności
+##### Umiejętność: Owoc Marności
 
 | Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -1375,43 +1375,43 @@ Wytrzymałość ma ogólnie niską, ale kto zacznie je niszczyć w pośpiechu, t
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wyblakła łodyga
+##### Umiejętność: Wyblakła Łodyga
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ciernista łodyga
+##### Umiejętność: Ciernista Łodyga
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ból wszystkich
+##### Umiejętność: Ból Wszystkich
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          5 |         +8 |      1 |    7 |
 
-##### Umiejętność: Korzeniowy kolec
+##### Umiejętność: Korzeniowy Kolec
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          6 |        +10 |      1 |    5 |
 
-##### Umiejętność: Zazdrosne korzenie
+##### Umiejętność: Zazdrosne Korzenie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |         10 |         +4 |      1 |    7 |
 
-##### Umiejętność: Wwiercające się korzenie
+##### Umiejętność: Wwiercające się Korzenie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Owoc marności
+##### Umiejętność: Owoc Marności
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1419,9 +1419,9 @@ Wytrzymałość ma ogólnie niską, ale kto zacznie je niszczyć w pośpiechu, t
 
 **Pasywki:**
 
-- **Szukające ramię - Częściowe zdjęcie blokady** — Jeśli zniszczono drugą część Ramię, wszystkie umiejętności pozostałej części zyskują: [Niezniszczalna Moneta], a waga ataku +1
+- **Szukające Ramię - Częściowe Zdjęcie Blokady** — Jeśli zniszczono drugą część Ramię, wszystkie umiejętności pozostałej części zyskują: [Niezniszczalna Moneta], a waga ataku +1
 - Przy użyciu umiejętności z tym efektem zyskuje: [Gwałtowny Wzrost] 1
-- **Hebanowa Królowa - Częściowe zdjęcie blokady** — Jeśli jest część Korzeń, po przyjęciu ciosu w część Owoc zyskuje: [Jak śmiesz…!] 1
+- **Hebanowa Królowa - Częściowe Zdjęcie Blokady** — Jeśli jest część Korzeń, po przyjęciu ciosu w część Owoc zyskuje: [Jak śmiesz…!] 1
 
 Gdy [Jak śmiesz…!] na sobie wynosi 4, używa umiejętności o silnych negatywnych efektach
 
@@ -1448,19 +1448,19 @@ Po zniszczeniu później części Owoc efekt [Jak śmiesz…!] zostaje usunięty
 | Progi przełamania | 50%                                                                                                                                                                   |
 | Odporności        | Uderzenie ×0,75; Gniew ×2 (Podatność); Żądza ×0,5 (Odporność); Pycha ×1,5 (Słaby punkt); Zazdrość ×0,5 (Odporność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-##### Umiejętność: Związane mięśnie
+##### Umiejętność: Związane Mięśnie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Naciągnięcie i rozdarcie
+##### Umiejętność: Naciągnięcie i Rozdarcie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zaciskające się wstążki
+##### Umiejętność: Zaciskające się Wstążki
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1469,9 +1469,9 @@ Po zniszczeniu później części Owoc efekt [Jak śmiesz…!] zostaje usunięty
 **Pasywki:**
 
 - **Dzieło Ojca Serdecznego Palca** — Jeśli główny cel ma co najmniej 3 negatywne efekty: moc końcowa +1
-- **Węzeł zawiązany na kościach** — Po przełamaniu w następnej turze wychodzi z niego i zyskuje: [Spętanie] 2
+- **Węzeł Zawiązany na Kościach** — Po przełamaniu w następnej turze wychodzi z niego i zyskuje: [Spętanie] 2
 Odtąd na początku każdej tury zyskuje: [Podatność] 2 , [Wzrost Mocy Ataku] 1
-- **Różowe wstążki** — Po wygranym starciu nakłada: [Różowe Wstążki] 1
+- **Różowe Wstążki** — Po wygranym starciu nakłada: [Różowe Wstążki] 1
 
 #### Automanekin korporystów Serdecznego Palca - badacz
 
@@ -1493,13 +1493,13 @@ Odtąd na początku każdej tury zyskuje: [Podatność] 2 , [Wzrost Mocy Ataku] 
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozdarcie ciała
+##### Umiejętność: Rozdarcie Ciała
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Skurcz mięśni
+##### Umiejętność: Skurcz Mięśni
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1576,37 +1576,37 @@ ZAYIN
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: kontra |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Bezimienne cięcie
+##### Umiejętność: Bezimienne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          7 |         +5 |      1 |    3 |
 
-##### Umiejętność: Łańcuchowe cięcie
+##### Umiejętność: Łańcuchowe Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +6 |      1 |    3 |
 
-##### Umiejętność: Cios spadającej gwiazdy
+##### Umiejętność: Cios Spadającej Gwiazdy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          8 |         +9 |      1 |    8 |
 
-##### Umiejętność: Forma odwrotu
+##### Umiejętność: Forma Odwrotu
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Dwa ciosy
+##### Umiejętność: Dwa Ciosy
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Trzy ciosy
+##### Umiejętność: Trzy Ciosy
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1615,13 +1615,13 @@ ZAYIN
 **Pasywki:**
 
 - **Trening, by odziedziczyć imię gwiazdy** — Po zakończeniu umiejętności ataku zadaje każdemu celowi obrażenia od Cięcia równe (liczba monet Cięcia z trafieniem krytycznym x 10) (te obrażenia nie przełamują)
-- **Ortodoksyjne ostrze** — Na początku etapu zyskuje: [Lazurowe Ostrze w Blasku Księżyca] 50
-- **Spokój ducha** — Jeśli ma efekt [Lazurowe Ostrze w Blasku Księżyca], działają poniższe efekty
+- **Ortodoksyjne Ostrze** — Na początku etapu zyskuje: [Lazurowe Ostrze w Blasku Księżyca] 50
+- **Spokój Ducha** — Jeśli ma efekt [Lazurowe Ostrze w Blasku Księżyca], działają poniższe efekty
 - Poczytalność nie spada poniżej 0. Jeśli była poniżej 0, wynosi 0
 - Otrzymywane obrażenia Poczytalności zamieniają się w obrażenia od Przygnębienia (z wyjątkiem bazowych warunków zmiany Poczytalności)
 - **Łaska** — W starciu z celem innym niż Ryōshū siła starcia -2
 Obrażenia otrzymywane od celów innych niż Ryōshū -20%
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Uczennica Serdecznego Palca - Albina
@@ -1657,43 +1657,43 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Ubój - żebra
+##### Umiejętność: Ubój - Żebra
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Obrotowe zmiażdżenie
+##### Umiejętność: Obrotowe Zmiażdżenie
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zerwanie ścięgien
+##### Umiejętność: Zerwanie Ścięgien
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Fascia głoduje
+##### Umiejętność: Fascia Głoduje
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Stłamszone ciało
+##### Umiejętność: Stłamszone Ciało
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          8 |         +4 |      4 |    1 |
 
-##### Umiejętność: Przygotowania do wystawy
+##### Umiejętność: Przygotowania do Wystawy
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Żelazna kurtyna
+##### Umiejętność: Żelazna Kurtyna
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1706,9 +1706,9 @@ ZAYIN
 Jeśli na początku tury ma efekt [Tytuł Dzieła: Fascia], w tej turze używa potężnego ataku
 
 Po przyjęciu ciosu umiejętnością ataku przed użyciem potężnego ataku zyskuje: [Mocno Rozedrgana Zbroja] 1
-- **Ciało zużyte jako materiał** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
+- **Ciało Zużyte Jako Materiał** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
 Obrażenia otrzymywane od efektu [Krwawienie] -50%
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ## Pula Canto IX · część 1 (`a1c9p1`) — jednostki bez przypisanego etapu
@@ -1747,13 +1747,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozdarcie ciała
+##### Umiejętność: Rozdarcie Ciała
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Skurcz mięśni
+##### Umiejętność: Skurcz Mięśni
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1806,19 +1806,19 @@ Postanowiono wstrzymać prace nad obiektem Różowe Trzewiki do czasu zakończen
 
 *Opis:* Część
 
-##### Umiejętność: Związane mięśnie
+##### Umiejętność: Związane Mięśnie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Naciągnięcie i rozdarcie
+##### Umiejętność: Naciągnięcie i Rozdarcie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zaciskające się wstążki
+##### Umiejętność: Zaciskające się Wstążki
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1827,9 +1827,9 @@ Postanowiono wstrzymać prace nad obiektem Różowe Trzewiki do czasu zakończen
 **Pasywki:**
 
 - **Dzieło Ojca Serdecznego Palca** — Jeśli główny cel ma co najmniej 3 negatywne efekty: moc końcowa +1
-- **Węzeł zawiązany na kościach** — Po przełamaniu w następnej turze wychodzi z niego i zyskuje: [Spętanie] 2
+- **Węzeł Zawiązany na Kościach** — Po przełamaniu w następnej turze wychodzi z niego i zyskuje: [Spętanie] 2
 Odtąd na początku każdej tury zyskuje: [Podatność] 2 , [Wzrost Mocy Ataku] 1
-- **Różowe wstążki** — Po wygranym starciu nakłada: [Różowe Wstążki] 1
+- **Różowe Wstążki** — Po wygranym starciu nakłada: [Różowe Wstążki] 1
 
 #### Automanekin korporystów Serdecznego Palca - badacz
 
@@ -1851,13 +1851,13 @@ Odtąd na początku każdej tury zyskuje: [Podatność] 2 , [Wzrost Mocy Ataku] 
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozdarcie ciała
+##### Umiejętność: Rozdarcie Ciała
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Skurcz mięśni
+##### Umiejętność: Skurcz Mięśni
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1887,13 +1887,13 @@ Odtąd na początku każdej tury zyskuje: [Podatność] 2 , [Wzrost Mocy Ataku] 
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozdarcie naczyń
+##### Umiejętność: Rozdarcie Naczyń
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Skurcz mięśni
+##### Umiejętność: Skurcz Mięśni
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1917,19 +1917,19 @@ Odtąd na początku każdej tury zyskuje: [Podatność] 2 , [Wzrost Mocy Ataku] 
 | Progi przełamania | 50%                                                                                           |
 | Odporności        | Cięcie ×2; Przebicie ×0,75; Uderzenie ×0,5; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-##### Umiejętność: Związane mięśnie (×3)
+##### Umiejętność: Związane Mięśnie (×3)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Naciągnięcie i rozdarcie (×2)
+##### Umiejętność: Naciągnięcie i Rozdarcie (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zaciskające się wstążki
+##### Umiejętność: Zaciskające się Wstążki
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1938,9 +1938,9 @@ Odtąd na początku każdej tury zyskuje: [Podatność] 2 , [Wzrost Mocy Ataku] 
 **Pasywki:**
 
 - **Dzieło Ojca Serdecznego Palca** — Jeśli główny cel ma co najmniej 3 negatywne efekty: moc końcowa +1
-- **Węzeł zawiązany na kościach** — Po przełamaniu w następnej turze wychodzi z niego i zyskuje: [Spętanie] 2
+- **Węzeł Zawiązany na Kościach** — Po przełamaniu w następnej turze wychodzi z niego i zyskuje: [Spętanie] 2
 Odtąd na początku każdej tury zyskuje: [Podatność] 2 , [Wzrost Mocy Ataku] 1
-- **Różowe wstążki** — Po wygranym starciu nakłada: [Różowe Wstążki] 1
+- **Różowe Wstążki** — Po wygranym starciu nakłada: [Różowe Wstążki] 1
 
 #### Surowy Soldato Kciuka
 
@@ -1965,19 +1965,19 @@ jeśli nie udało się nic nałożyć, zyskuje: [Spadek Poziomu Obrony] 2.
 jeśli nałożona moc efektu [Oparzenie] wynosiła co najmniej 2, zyskuje: [Wzrost Obrażeń od Gniewu] 2,
 jeśli nie udało się nic nałożyć, zyskuje: [Spadek Poziomu Obrony] 3.
 
-##### Umiejętność: Wstrząsające pchnięcie (×3)
+##### Umiejętność: Wstrząsające Pchnięcie (×3)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Palące pchnięcie (×2)
+##### Umiejętność: Palące Pchnięcie (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Cięcie z napędem
+##### Umiejętność: Cięcie z Napędem
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1985,10 +1985,10 @@ jeśli nie udało się nic nałożyć, zyskuje: [Spadek Poziomu Obrony] 3.
 
 **Pasywki:**
 
-- **Egzekwowanie reguły - Etap przygotowań** — Jeśli w poprzedniej turze wywołano [Wybuch Drżenia], zyskuje na następną turę: [Wzrost Mocy Ataku] 1, [Wzrost Obrażeń] 1
-- **Egzekwowanie reguły - Zmiażdżenie żuchwy** — Obrażenia zadawane przełamanym wrogom +10%
+- **Egzekwowanie Reguły - Etap Przygotowań** — Jeśli w poprzedniej turze wywołano [Wybuch Drżenia], zyskuje na następną turę: [Wzrost Mocy Ataku] 1, [Wzrost Obrażeń] 1
+- **Egzekwowanie Reguły - Zmiażdżenie Żuchwy** — Obrażenia zadawane przełamanym wrogom +10%
 Jeśli w poprzedniej turze przełamano wroga, w następnej turze przy trafieniu umiejętnością po wygranym starciu nakłada: [Drżenie] 2 (2 razy na turę)
-- **Złamana reguła** — Jeśli zginął co najmniej 1 sojusznik, od następnej tury zyskuje: [Wzrost Siły Starcia] 1
+- **Złamana Reguła** — Jeśli zginął co najmniej 1 sojusznik, od następnej tury zyskuje: [Wzrost Siły Starcia] 1
 
 #### Wyprostowany Soldato Kciuka
 
@@ -2013,19 +2013,19 @@ jeśli nie udało się nic nałożyć, zyskuje: [Spadek Poziomu Obrony] 2.
 jeśli nałożona moc efektu [Oparzenie] wynosiła co najmniej 2, zyskuje: [Wzrost Obrażeń od Gniewu] 2,
 jeśli nie udało się nic nałożyć, zyskuje: [Spadek Poziomu Obrony] 3.
 
-##### Umiejętność: Wstrząsające przebicie (×3)
+##### Umiejętność: Wstrząsające Przebicie (×3)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Palące przebicie (×2)
+##### Umiejętność: Palące Przebicie (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozpłatanie z napędem
+##### Umiejętność: Rozpłatanie z Napędem
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2033,10 +2033,10 @@ jeśli nie udało się nic nałożyć, zyskuje: [Spadek Poziomu Obrony] 3.
 
 **Pasywki:**
 
-- **Egzekwowanie reguły - Etap przygotowań** — Jeśli w poprzedniej turze wywołano [Wybuch Drżenia], zyskuje na następną turę: [Wzrost Mocy Ataku] 1, [Wzrost Obrażeń] 1
-- **Egzekwowanie reguły - Zmiażdżenie żuchwy** — Obrażenia zadawane przełamanym wrogom +10%
+- **Egzekwowanie Reguły - Etap Przygotowań** — Jeśli w poprzedniej turze wywołano [Wybuch Drżenia], zyskuje na następną turę: [Wzrost Mocy Ataku] 1, [Wzrost Obrażeń] 1
+- **Egzekwowanie Reguły - Zmiażdżenie Żuchwy** — Obrażenia zadawane przełamanym wrogom +10%
 Jeśli w poprzedniej turze przełamano wroga, w następnej turze przy trafieniu umiejętnością po wygranym starciu nakłada: [Drżenie] 2 (2 razy na turę)
-- **Złamana reguła** — Jeśli zginął co najmniej 1 sojusznik, od następnej tury zyskuje: [Wzrost Siły Starcia] 1
+- **Złamana Reguła** — Jeśli zginął co najmniej 1 sojusznik, od następnej tury zyskuje: [Wzrost Siły Starcia] 1
 
 #### Krzepki Młodszy Brat Środkowego Palca
 
@@ -2059,7 +2059,7 @@ Jeśli w poprzedniej turze przełamano wroga, w następnej turze przy trafieniu 
 
 *Opis:* Korpus
 
-##### Umiejętność: Prosto w splot słoneczny
+##### Umiejętność: Prosto w Splot Słoneczny
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2071,13 +2071,13 @@ Jeśli w poprzedniej turze przełamano wroga, w następnej turze przy trafieniu 
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Miażdżenie czaszki
+##### Umiejętność: Miażdżenie Czaszki
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          5 |         +6 |      2 |    1 |
 
-##### Umiejętność: Gotowi do wyrycia
+##### Umiejętność: Gotowi do Wyrycia
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2089,7 +2089,7 @@ Jeśli w poprzedniej turze przełamano wroga, w następnej turze przy trafieniu 
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |         15 |         −3 |      2 |    1 |
 
-##### Umiejętność: Oddać z nawiązką
+##### Umiejętność: Oddać z Nawiązką
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -2098,8 +2098,8 @@ Jeśli w poprzedniej turze przełamano wroga, w następnej turze przy trafieniu 
 **Pasywki:**
 
 - **Tatuaż Zemsty** — Za każdym razem, gdy w tej walce ginie sojusznik Środkowego Palca, zyskuje Wzrost Poziomu Ataku 1 (maks. 5)
-- **Drobna uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
-- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
+- **Drobna Uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
+- **Łańcuch Lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
 
 #### Surowy Młodszy Brat Środkowego Palca
 
@@ -2122,7 +2122,7 @@ Jeśli w poprzedniej turze przełamano wroga, w następnej turze przy trafieniu 
 
 *Opis:* Korpus
 
-##### Umiejętność: Prosto w splot słoneczny
+##### Umiejętność: Prosto w Splot Słoneczny
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2134,13 +2134,13 @@ Jeśli w poprzedniej turze przełamano wroga, w następnej turze przy trafieniu 
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozsadzenie czaszki
+##### Umiejętność: Rozsadzenie Czaszki
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          3 |         +7 |      2 |    1 |
 
-##### Umiejętność: Gotowi do wyrycia
+##### Umiejętność: Gotowi do Wyrycia
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2152,7 +2152,7 @@ Jeśli w poprzedniej turze przełamano wroga, w następnej turze przy trafieniu 
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |         14 |         −2 |      2 |    1 |
 
-##### Umiejętność: Oddać z nawiązką
+##### Umiejętność: Oddać z Nawiązką
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -2161,8 +2161,8 @@ Jeśli w poprzedniej turze przełamano wroga, w następnej turze przy trafieniu 
 **Pasywki:**
 
 - **Tatuaż Zemsty** — Za każdym razem, gdy w tej walce ginie sojusznik Środkowego Palca, zyskuje Wzrost Poziomu Ataku 1 (maks. 5)
-- **Drobna uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
-- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
+- **Drobna Uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
+- **Łańcuch Lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
 
 ## Część: Canto IX · część 2 (`a1c9p2`)
 
@@ -2208,7 +2208,7 @@ ZAYIN
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuch przygnębienia
+##### Umiejętność: Wybuch Przygnębienia
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2283,61 +2283,61 @@ Wtedy lepiej zrobić unik, zablokować albo przynajmniej najpierw ocenić sytuac
 
 *Opis:* Część
 
-##### Umiejętność: Rozszarpanie zębami
+##### Umiejętność: Rozszarpanie Zębami
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dźgnięcie ogonem
+##### Umiejętność: Dźgnięcie Ogonem
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Oplecenie i ściśnięcie
+##### Umiejętność: Oplecenie i Ściśnięcie
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          7 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ładunek elektryczny
+##### Umiejętność: Ładunek Elektryczny
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Uwolnienie prądu
+##### Umiejętność: Uwolnienie Prądu
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Wyładowanie elektryczne
+##### Umiejętność: Wyładowanie Elektryczne
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Wysokonapięciowe wyładowanie
+##### Umiejętność: Wysokonapięciowe Wyładowanie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          5 |         +6 |      2 |    4 |
 
-##### Umiejętność: Zwinięcie się w kłębek
+##### Umiejętność: Zwinięcie się w Kłębek
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          1 |         +1 |      1 |    1 |
 
-##### Umiejętność: Wijąca się głowa
+##### Umiejętność: Wijąca się Głowa
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wijący się ogon
+##### Umiejętność: Wijący się Ogon
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2345,7 +2345,7 @@ Wtedy lepiej zrobić unik, zablokować albo przynajmniej najpierw ocenić sytuac
 
 **Pasywki:**
 
-- **Żywe nerwy - Częściowe zdjęcie blokady** — W chwili śmierci anuluje wszystkie umiejętności z tej tury
+- **Żywe Nerwy - Częściowe Zdjęcie Blokady** — W chwili śmierci anuluje wszystkie umiejętności z tej tury
 Gdy ten efekt się aktywuje, zyskuje: [Samoładowanie] 10
 
 ### Etap 9-26 · Skolopendra Porażająca 2
@@ -2456,7 +2456,7 @@ Nic dziwnego, że ten ogień spada na Grzeszników.
 
 *Opis:* Część
 
-##### Umiejętność: Płomienne uderzenie
+##### Umiejętność: Płomienne Uderzenie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2474,7 +2474,7 @@ Nic dziwnego, że ten ogień spada na Grzeszników.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wybuch pyłu
+##### Umiejętność: Wybuch Pyłu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2492,7 +2492,7 @@ Nic dziwnego, że ten ogień spada na Grzeszników.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: Podsycanie ognia
+##### Umiejętność: Podsycanie Ognia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2500,18 +2500,18 @@ Nic dziwnego, że ten ogień spada na Grzeszników.
 
 **Pasywki:**
 
-- **Podsycanie ognia** — Po zniszczeniu części Skrzydło nakłada na ostatniego atakującego tyle
+- **Podsycanie Ognia** — Po zniszczeniu części Skrzydło nakłada na ostatniego atakującego tyle
 efektu [Migocząca Iskra], ile wynosi własny [Iskra Płomienia], po czym własny [Iskra Płomienia] znika
 
 Przy użyciu ‘Gwiazda Płomiennego Kwiatu’, jeśli [Iskra Płomienia] wynosi 0, dodatkowo używa ‘Podsycanie ognia’
-- **Zazębiające się płomienie kwiatu** — Jeśli ma efekt [Iskra Płomienia], tyle umiejętności innych niż typu Gniew, ile wynosi jego wartość, staje się typu Gniew
+- **Zazębiające się Płomienie Kwiatu** — Jeśli ma efekt [Iskra Płomienia], tyle umiejętności innych niż typu Gniew, ile wynosi jego wartość, staje się typu Gniew
 
 Przy trafieniu umiejętnością nakłada [Oparzenie] o wartości równej liczbie umiejętności typu Gniew, których Ćma Płomiennego Kwiatu użyje w tej turze
 
 Przy trafieniu umiejętnością odzyskuje HP równe (liczba tych umiejętności x 2)
-- **Ostatnia iskra** — Gdy HP spadnie do 30% lub mniej, zyskiwany [Iskra Płomienia] +1
-- **Płonąca iskra** — Tyle umiejętności innych typów, ile wynosi [Iskra Płomienia], zmienia typ na Gniew
-- **Płonące skrzydła - Częściowe zdjęcie blokady** — Nie otrzymuje obrażeń od efektu [Oparzenie]
+- **Ostatnia Iskra** — Gdy HP spadnie do 30% lub mniej, zyskiwany [Iskra Płomienia] +1
+- **Płonąca Iskra** — Tyle umiejętności innych typów, ile wynosi [Iskra Płomienia], zmienia typ na Gniew
+- **Płonące Skrzydła - Częściowe Zdjęcie Blokady** — Nie otrzymuje obrażeń od efektu [Oparzenie]
 
 Na koniec tury odzyskuje HP Korpusu równe [Oparzenie] na sobie x 5
 
@@ -2559,7 +2559,7 @@ Obrażenia otrzymywane od celów bez efektu [Cel Nakazu - Wskaziciel] +20%
 
 *Opis:* Część
 
-##### Umiejętność: Miażdżenie czaszki
+##### Umiejętność: Miażdżenie Czaszki
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2577,7 +2577,7 @@ Obrażenia otrzymywane od celów bez efektu [Cel Nakazu - Wskaziciel] +20%
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Proszę się nie opierać i dać się zmiażdżyć
+##### Umiejętność: Proszę się nie Opierać i Dać się Zmiażdżyć
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2607,7 +2607,7 @@ Obrażenia otrzymywane od celów bez efektu [Cel Nakazu - Wskaziciel] +20%
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +3 |      4 |    1 |
 
-##### Umiejętność: Pełnomocnictwo: Zgładź - Najgłębsze pragnienie
+##### Umiejętność: Pełnomocnictwo: Zgładź - Najgłębsze Pragnienie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2615,7 +2615,7 @@ Obrażenia otrzymywane od celów bez efektu [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Nakaz przesłany na urządzenie** — Na początku etapu zyskuje Tarczę równą 20% maks. HP (trwa do końca tej walki)
+- **Nakaz Przesłany na Urządzenie** — Na początku etapu zyskuje Tarczę równą 20% maks. HP (trwa do końca tej walki)
 
 Na początku tury
 - Zależnie od etapu efektu [Odblokowanie] zyskuje: [Nakaz]
@@ -2647,7 +2647,7 @@ W turach z potężnym atakiem minimalna i maksymalna szybkość +10
 zużywa 15 pkt Poczytalności, przechodzi w stan Rozkwitłe E.G.O::Pełnomocnictwo i wychodzi z przełamania
 - W tym stanie zmieniają się odporności i zyskuje: [Niekwestionowana Wiara]
 - Jeśli na początku tury Poczytalność wynosi 0 lub mniej, stan Rozkwitłe E.G.O::Pełnomocnictwo się kończy
-- **Postawa zgładzenia** — Gdy na polu bitwy pojawi się Vespa:
+- **Postawa Zgładzenia** — Gdy na polu bitwy pojawi się Vespa:
 - Jeśli przy pojawieniu się w danej turze etap efektu [Odblokowanie] jest poniżej 2, zyskuje: [Odblokowanie - III], odzyskuje Poczytalność do 45 i wychodzi z przełamania
 - Zyskuje: [Shin - Sora] oraz Tarczę równą 50% maks. HP (trwa do końca tej walki)
 - Zużywanie efektu [Presja] z pasywki ‘Odblokowanie’ przestaje działać
@@ -2656,7 +2656,7 @@ zużywa 15 pkt Poczytalności, przechodzi w stan Rozkwitłe E.G.O::Pełnomocnict
 - Odtąd Poczytalność nie spada poniżej 0
 
 Gdy HP spadnie do 20% lub mniej, [Skrajna Presja] rośnie do maksimum
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 9-33 · Jedna wyraźna nić
@@ -2696,37 +2696,37 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Podwójne cięcie
+##### Umiejętność: Podwójne Cięcie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          7 |         +3 |      2 |    1 |
 
-##### Umiejętność: Potrójne cięcie
+##### Umiejętność: Potrójne Cięcie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          7 |         +2 |      3 |    1 |
 
-##### Umiejętność: Szybki błysk
+##### Umiejętność: Szybki Błysk
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |         +6 |      1 |    3 |
 
-##### Umiejętność: Bezkształtne cięcie
+##### Umiejętność: Bezkształtne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |         12 |         +1 |      1 |    4 |
 
-##### Umiejętność: Cięcie przestrzeni
+##### Umiejętność: Cięcie Przestrzeni
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         15 |         +4 |      1 |    7 |
 
-##### Umiejętność: Krok widma
+##### Umiejętność: Krok Widma
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2738,13 +2738,13 @@ ZAYIN
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          2 |         +1 |      1 |    1 |
 
-##### Umiejętność: Kres życia
+##### Umiejętność: Kres Życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          9 |         +5 |      2 |    1 |
 
-##### Umiejętność: Cięcie przestrzeni - Więź
+##### Umiejętność: Cięcie Przestrzeni - Więź
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2752,7 +2752,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Nałożone powidoki** — Na początku etapu zyskuje: [Poczwórne Splątanie Powidoków]
+- **Nałożone Powidoki** — Na początku etapu zyskuje: [Poczwórne Splątanie Powidoków]
 Na początku pierwszej tury wzorca zyskuje efekt [Rozdźwięk] o wartości (etap efektu [Splątanie Powidoków] x 400)
 (1 raz na każdy etap efektu [Splątanie Powidoków])
 
@@ -2764,7 +2764,7 @@ Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie]
 - **“Potraktuję cię łagodnie”** — Końcowe obrażenia własnych umiejętności przeciw celom, które użyły umiejętności obronnej, -50%
 
 Co 4 tury na koniec tury zyskuje na tę walkę: [Podatność] 2, [Wzrost Obrażeń] 2 (maks. 2 kumulacje na walkę)
-- **Wyjście z paniki** — Jeśli na koniec tury panikuje, Poczytalność wynosi 30.
+- **Wyjście z Paniki** — Jeśli na koniec tury panikuje, Poczytalność wynosi 30.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ## Pula Canto IX · część 2 (`a1c9p2`) — jednostki bez przypisanego etapu
@@ -2800,25 +2800,25 @@ HE
 
 *Opis:* Część
 
-##### Umiejętność: Kolczasty bicz
+##### Umiejętność: Kolczasty Bicz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Trzask bicza
+##### Umiejętność: Trzask Bicza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dusząca korona cierniowa
+##### Umiejętność: Dusząca Korona Cierniowa
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Zwinięcie bicza
+##### Umiejętność: Zwinięcie Bicza
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2830,13 +2830,13 @@ HE
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +4 |      4 |    5 |
 
-##### Umiejętność: Owinięcie biczem
+##### Umiejętność: Owinięcie Biczem
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Chwytająca pętla
+##### Umiejętność: Chwytająca Pętla
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2844,8 +2844,8 @@ HE
 
 **Pasywki:**
 
-- **Rumak spleciony z pnączy** — Szybkość rośnie o liczbę powstałych Kolczastych Pętli.
-- **Splątane cierniste pnącza** — Przy 40% maks. HP lub mniej wzorzec się zmienia.
+- **Rumak Spleciony z Pnączy** — Szybkość rośnie o liczbę powstałych Kolczastych Pętli.
+- **Splątane Cierniste Pnącza** — Przy 40% maks. HP lub mniej wzorzec się zmienia.
 Co turę nakłada na wszystkich wrogów: [Rozerwanie] o wartości szybkości wroga
 Nakładany [Kolczasta Pętla] wynosi 2
 Z każdą turą zyskuje: [Wzrost Poziomu Ataku], [Spadek Poziomu Obrony] po 2 (maks. 12)
@@ -2933,31 +2933,31 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Połknięta przynęta
+##### Umiejętność: Połknięta Przynęta
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wwiercające się korzenie
+##### Umiejętność: Wwiercające się Korzenie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Rozrastające się korzenie
+##### Umiejętność: Rozrastające się Korzenie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          6 |         +8 |      1 |    2 |
 
-##### Umiejętność: Wdzierające się łodygi
+##### Umiejętność: Wdzierające się Łodygi
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          7 |         +8 |      1 |    5 |
 
-##### Umiejętność: Odsłonięta otchłań
+##### Umiejętność: Odsłonięta Otchłań
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2965,9 +2965,9 @@ TETH
 
 **Pasywki:**
 
-- **Odsłonięta otchłań** — Po zniszczeniu części wróżki odsłania się tułów.
+- **Odsłonięta Otchłań** — Po zniszczeniu części wróżki odsłania się tułów.
 Gdy tułów znów się chowa, usuwa wszystkie posiadane wzmocnienia i osłabienia.
-- **Zniszczony pień** — Po zniszczeniu tułowia wróżka odradza się z 60% HP.
+- **Zniszczony Pień** — Po zniszczeniu tułowia wróżka odradza się z 60% HP.
 Po zniszczeniu tułowia leczenie HP korpusu z umiejętności +20
 
 #### Skolopendra Porażająca
@@ -3014,61 +3014,61 @@ HE
 
 *Opis:* Część
 
-##### Umiejętność: Rozszarpanie zębami
+##### Umiejętność: Rozszarpanie Zębami
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          7 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dźgnięcie ogonem
+##### Umiejętność: Dźgnięcie Ogonem
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Oplecenie i ściśnięcie
+##### Umiejętność: Oplecenie i Ściśnięcie
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          7 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ładunek elektryczny
+##### Umiejętność: Ładunek Elektryczny
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Uwolnienie prądu
+##### Umiejętność: Uwolnienie Prądu
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Wyładowanie elektryczne
+##### Umiejętność: Wyładowanie Elektryczne
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Wysokonapięciowe wyładowanie
+##### Umiejętność: Wysokonapięciowe Wyładowanie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          5 |         +6 |      2 |    4 |
 
-##### Umiejętność: Zwinięcie się w kłębek
+##### Umiejętność: Zwinięcie się w Kłębek
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          1 |         +1 |      1 |    1 |
 
-##### Umiejętność: Wijąca się głowa
+##### Umiejętność: Wijąca się Głowa
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wijący się ogon
+##### Umiejętność: Wijący się Ogon
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3118,43 +3118,43 @@ HE
 
 *Opis:* Część
 
-##### Umiejętność: Przecięcie wymiaru
+##### Umiejętność: Przecięcie Wymiaru
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Seria przecięć wymiaru
+##### Umiejętność: Seria Przecięć Wymiaru
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wyplucie produktów ubocznych
+##### Umiejętność: Wyplucie Produktów Ubocznych
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          8 |         +6 |      1 |    2 |
 
-##### Umiejętność: Rozdarcie przestrzeni
+##### Umiejętność: Rozdarcie Przestrzeni
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |         15 |         +3 |      2 |    1 |
 
-##### Umiejętność: Przygotowany odwet
+##### Umiejętność: Przygotowany Odwet
 
 | Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | obrona: kontra |          5 |         +2 |      2 |    1 |
 
-##### Umiejętność: Zwymiotowanie produktów ubocznych
+##### Umiejętność: Zwymiotowanie Produktów Ubocznych
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          6 |         +8 |      1 |    3 |
 
-##### Umiejętność: Szybkie rozdarcie przestrzeni
+##### Umiejętność: Szybkie Rozdarcie Przestrzeni
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3162,13 +3162,13 @@ HE
 
 **Pasywki:**
 
-- **Ucieczka w wymiar** — Od drugiej tury co określoną liczbę tur przywołuje 4 losowe wymiary i się ukrywa.
+- **Ucieczka w Wymiar** — Od drugiej tury co określoną liczbę tur przywołuje 4 losowe wymiary i się ukrywa.
 - Jeśli wszystkie części są w stanie przełamania, aktywuje się w następnej turze
 - Ukryty w wymiarze nie ulega przełamaniu.
 - **Ucieczka z wymiaru, który uwięził** — Po zniszczeniu wszystkich wymiarów w następnej turze wychodzi z wymiaru i się ujawnia
 Następnie traci: [Ładunek] (licznik 5), a wszystkie części otrzymują 30 pkt obrażeń przełamania
-- **Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady** — Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia się wzorzec
-- Pasywka ‘Ucieczka w wymiar’ przestaje działać
+- **Próba Wymuszonego Otwarcia Wymiaru - Częściowe Zdjęcie Blokady** — Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia się wzorzec
+- Pasywka ‘Ucieczka w Wymiar’ przestaje działać
 - Pasywka ‘Ucieczka z wymiaru, który uwięził’ przestaje działać
 - Jeśli oba ramiona nie są zniszczone, co kilka tur używa potężnej umiejętności
 
@@ -3202,19 +3202,19 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Dostrzeżona okazja
+##### Umiejętność: Dostrzeżona Okazja
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Atak przez szczelinę
+##### Umiejętność: Atak Przez Szczelinę
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    2 |
 
-##### Umiejętność: Skok międzywymiarowy
+##### Umiejętność: Skok Międzywymiarowy
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3254,19 +3254,19 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Dostrzeżona okazja
+##### Umiejętność: Dostrzeżona Okazja
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Atak przez szczelinę
+##### Umiejętność: Atak Przez Szczelinę
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    2 |
 
-##### Umiejętność: Skok międzywymiarowy
+##### Umiejętność: Skok Międzywymiarowy
 
 | Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3306,19 +3306,19 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Dostrzeżona okazja
+##### Umiejętność: Dostrzeżona Okazja
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Atak przez szczelinę
+##### Umiejętność: Atak Przez Szczelinę
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    2 |
 
-##### Umiejętność: Skok międzywymiarowy
+##### Umiejętność: Skok Międzywymiarowy
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3358,19 +3358,19 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Dostrzeżona okazja
+##### Umiejętność: Dostrzeżona Okazja
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Atak przez szczelinę
+##### Umiejętność: Atak Przez Szczelinę
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          5 |         +8 |      1 |    2 |
 
-##### Umiejętność: Skok międzywymiarowy
+##### Umiejętność: Skok Międzywymiarowy
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3424,7 +3424,7 @@ HE
 
 *Opis:* Część
 
-##### Umiejętność: Płomienne uderzenie
+##### Umiejętność: Płomienne Uderzenie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3442,7 +3442,7 @@ HE
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wybuch pyłu
+##### Umiejętność: Wybuch Pyłu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3460,7 +3460,7 @@ HE
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: Podsycanie ognia
+##### Umiejętność: Podsycanie Ognia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3468,17 +3468,17 @@ HE
 
 **Pasywki:**
 
-- **Podsycanie ognia** — Po zniszczeniu części Skrzydło nakłada na ostatniego atakującego tyle
+- **Podsycanie Ognia** — Po zniszczeniu części Skrzydło nakłada na ostatniego atakującego tyle
 efektu [Migocząca Iskra], ile wynosi własny [Iskra Płomienia], po czym własny [Iskra Płomienia] znika
 
 Przy użyciu ‘Gwiazda Płomiennego Kwiatu’, jeśli [Iskra Płomienia] wynosi 0, dodatkowo używa ‘Podsycanie ognia’
-- **Zazębiające się płomienie kwiatu** — Jeśli ma efekt [Iskra Płomienia], tyle umiejętności innych niż typu Gniew, ile wynosi jego wartość, staje się typu Gniew
+- **Zazębiające się Płomienie Kwiatu** — Jeśli ma efekt [Iskra Płomienia], tyle umiejętności innych niż typu Gniew, ile wynosi jego wartość, staje się typu Gniew
 
 Przy trafieniu umiejętnością nakłada [Oparzenie] o wartości równej liczbie umiejętności typu Gniew, których Ćma Płomiennego Kwiatu użyje w tej turze
 
 Przy trafieniu umiejętnością odzyskuje HP równe (liczba tych umiejętności x 2)
-- **Ostatnia iskra** — Gdy HP spadnie do 30% lub mniej, zyskiwany [Iskra Płomienia] +1
-- **Płonąca iskra** — Tyle umiejętności innych typów, ile wynosi [Iskra Płomienia], zmienia typ na Gniew
+- **Ostatnia Iskra** — Gdy HP spadnie do 30% lub mniej, zyskiwany [Iskra Płomienia] +1
+- **Płonąca Iskra** — Tyle umiejętności innych typów, ile wynosi [Iskra Płomienia], zmienia typ na Gniew
 
 #### Jabłko Hebanowej Królowej
 
@@ -3550,7 +3550,7 @@ WAW
 
 *Opis:* Część
 
-##### Umiejętność: Owoc marności
+##### Umiejętność: Owoc Marności
 
 | Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -3580,43 +3580,43 @@ WAW
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wyblakła łodyga
+##### Umiejętność: Wyblakła Łodyga
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ciernista łodyga
+##### Umiejętność: Ciernista Łodyga
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ból wszystkich
+##### Umiejętność: Ból Wszystkich
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          5 |         +8 |      1 |    7 |
 
-##### Umiejętność: Korzeniowy kolec
+##### Umiejętność: Korzeniowy Kolec
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          6 |        +10 |      1 |    5 |
 
-##### Umiejętność: Zazdrosne korzenie
+##### Umiejętność: Zazdrosne Korzenie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |         10 |         +4 |      1 |    7 |
 
-##### Umiejętność: Wwiercające się korzenie
+##### Umiejętność: Wwiercające się Korzenie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Owoc marności
+##### Umiejętność: Owoc Marności
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3624,9 +3624,9 @@ WAW
 
 **Pasywki:**
 
-- **Szukające ramię - Częściowe zdjęcie blokady** — Jeśli zniszczono drugą część Ramię, wszystkie umiejętności pozostałej części zyskują: [Niezniszczalna Moneta], a waga ataku +1
+- **Szukające Ramię - Częściowe Zdjęcie Blokady** — Jeśli zniszczono drugą część Ramię, wszystkie umiejętności pozostałej części zyskują: [Niezniszczalna Moneta], a waga ataku +1
 - Przy użyciu umiejętności z tym efektem zyskuje: [Gwałtowny Wzrost] 1
-- **Hebanowa Królowa - Częściowe zdjęcie blokady** — Jeśli jest część Korzeń, po przyjęciu ciosu w część Owoc zyskuje: [Jak śmiesz…!] 1
+- **Hebanowa Królowa - Częściowe Zdjęcie Blokady** — Jeśli jest część Korzeń, po przyjęciu ciosu w część Owoc zyskuje: [Jak śmiesz…!] 1
 
 Gdy [Jak śmiesz…!] na sobie wynosi 4, używa umiejętności o silnych negatywnych efektach
 
@@ -3664,7 +3664,7 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Okazywanie czułości
+##### Umiejętność: Okazywanie Czułości
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3676,31 +3676,31 @@ TETH
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie drapanie
+##### Umiejętność: Dzikie Drapanie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Nieśmiała czułość
+##### Umiejętność: Nieśmiała Czułość
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Szorstka czułość
+##### Umiejętność: Szorstka Czułość
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: Smutny uścisk
+##### Umiejętność: Smutny Uścisk
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          1 |         +1 |      1 |    1 |
 
-##### Umiejętność: Tęskny uścisk z dawnych lat
+##### Umiejętność: Tęskny Uścisk z Dawnych Lat
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3746,13 +3746,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozdarcie ciała
+##### Umiejętność: Rozdarcie Ciała
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Skurcz mięśni
+##### Umiejętność: Skurcz Mięśni
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3796,13 +3796,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozdarcie naczyń
+##### Umiejętność: Rozdarcie Naczyń
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Skurcz mięśni
+##### Umiejętność: Skurcz Mięśni
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3845,43 +3845,43 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Ubój - żebra
+##### Umiejętność: Ubój - Żebra
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Obrotowe zmiażdżenie
+##### Umiejętność: Obrotowe Zmiażdżenie
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zerwanie ścięgien
+##### Umiejętność: Zerwanie Ścięgien
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Fascia głoduje
+##### Umiejętność: Fascia Głoduje
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Stłamszone ciało
+##### Umiejętność: Stłamszone Ciało
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          8 |         +4 |      4 |    1 |
 
-##### Umiejętność: Przygotowania do wystawy
+##### Umiejętność: Przygotowania do Wystawy
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Żelazna kurtyna
+##### Umiejętność: Żelazna Kurtyna
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3894,9 +3894,9 @@ ZAYIN
 Jeśli na początku tury ma efekt [Tytuł Dzieła: Fascia], w tej turze używa potężnego ataku
 
 Po przyjęciu ciosu umiejętnością ataku przed użyciem potężnego ataku zyskuje: [Mocno Rozedrgana Zbroja] 1
-- **Ciało zużyte jako materiał** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
+- **Ciało Zużyte Jako Materiał** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
 Obrażenia otrzymywane od efektu [Krwawienie] -50%
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Teatr Ciał
@@ -3935,11 +3935,11 @@ ZAYIN
 
 **Pasywki:**
 
-- **Zbiór materiału** — Jeśli Teatr Ciał zniszczy Ojciec Serdecznego Palca, połączona postać staje się niezdolna do walki
-- **Ocalenie przed sztuką** — Jeśli Teatr Ciał zniszczy ktoś inny niż Ojciec Serdecznego Palca, działają poniższe efekty:
+- **Zbiór Materiału** — Jeśli Teatr Ciał zniszczy Ojciec Serdecznego Palca, połączona postać staje się niezdolna do walki
+- **Ocalenie przed Sztuką** — Jeśli Teatr Ciał zniszczy ktoś inny niż Ojciec Serdecznego Palca, działają poniższe efekty:
 - W następnej turze połączona postać wraca do walki; jeśli jej Poczytalność jest poniżej 10, rośnie do 10
 - Zyskuje po 2 wszystkie zasoby E.G.O
-- **Materiał łatwopalny** — Obrażenia otrzymywane od efektu [Oparzenie] są potrojone
+- **Materiał Łatwopalny** — Obrażenia otrzymywane od efektu [Oparzenie] są potrojone
 - **Więzy** — Na postać połączoną z Teatrem Ciał działają poniższe efekty:
 - Nie może działać
 - Wzmocnienia, HP i Poczytalność nie są aktualizowane
@@ -3977,19 +3977,19 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Ubój - żebra
+##### Umiejętność: Ubój - Żebra
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Obrotowe zmiażdżenie
+##### Umiejętność: Obrotowe Zmiażdżenie
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zerwanie ścięgien
+##### Umiejętność: Zerwanie Ścięgien
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4001,19 +4001,19 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Wyzwolenie stłamszonego ciała
+##### Umiejętność: Wyzwolenie Stłamszonego Ciała
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |         10 |         +4 |      4 |    4 |
 
-##### Umiejętność: Wystawa się zaczyna
+##### Umiejętność: Wystawa się Zaczyna
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: unik |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Żadnego wandalizmu
+##### Umiejętność: Żadnego Wandalizmu
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4026,15 +4026,15 @@ ZAYIN
 Jeśli na początku tury ma efekt [Tytuł Dzieła: Fascia], w tej turze używa potężnego ataku
 
 Przed użyciem potężnego ataku **po przyjęciu ciosu umiejętnością ataku zyskuje: [Osłabienie Monet Dodatnich] 1, [Spadek Mocy] 1** (1 raz na umiejętność, maks. 3 razy na turę)
-- **Galeria ma własne zasady zwiedzania** — Jeśli ma efekt [Osłanianie], **na początku starcia [Osłanianie] -1** (1 raz na umiejętność)
+- **Galeria Ma Własne Zasady Zwiedzania** — Jeśli ma efekt [Osłanianie], **na początku starcia [Osłanianie] -1** (1 raz na umiejętność)
 - **Korporyzm** — Gdy umiejętność ataku przy trafieniu nakłada negatywny efekt i jednocześnie daje pozytywny, po monecie odzyskuje 4 pkt Poczytalności
 - Jeśli przy tym odzyskaniu Poczytalność jest maksymalna, zyskuje na następną turę: [Przyspieszenie] 1 (2 razy na turę)
 - **Puls ciała, które stało się materiałem** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
 Obrażenia otrzymywane od efektu [Krwawienie] -50%
 
 Na koniec tury za każde 4 punkty efektu [Oparzenie] na sobie zyskuje na następną turę: [Spadek Poziomu Obrony] 1 (maks. 15)
-- **Dziełem dowiodę swej wartości przed Maestro** — Gdy pojawia się Ojciec Serdecznego Palca, a Poczytalność jest poniżej 20, rośnie do 20
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Dziełem Dowiodę Swej Wartości przed Maestro** — Gdy pojawia się Ojciec Serdecznego Palca, a Poczytalność jest poniżej 20, rośnie do 20
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Ojciec Serdecznego Palca - Callisto
@@ -4084,31 +4084,31 @@ ZAYIN
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          6 |         +6 |      2 |    1 |
 
-##### Umiejętność: Pozyskanie materiału - objet skąpany we krwi
+##### Umiejętność: Pozyskanie Materiału - Objet Skąpany we Krwi
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          7 |         +6 |      2 |    1 |
 
-##### Umiejętność: Melodia Tibii - rozebrane rozbiera nierozebrane
+##### Umiejętność: Melodia Tibii - Rozebrane Rozbiera Nierozebrane
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |         10 |         +4 |      4 |    6 |
 
-##### Umiejętność: Kochamy krew i ciało
+##### Umiejętność: Kochamy Krew i Ciało
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: Kuratorowanie wystawy
+##### Umiejętność: Kuratorowanie Wystawy
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: unik |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wandalizmu prosimy nie uprawiać
+##### Umiejętność: Wandalizmu Prosimy nie Uprawiać
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4122,20 +4122,20 @@ ZAYIN
 
 **Pasywki:**
 
-- **Dzieło życia: Tibia** — Jeśli na koniec tury [Materiał z Ciała (Kości)] wynosi 206, a [Materiał z Ciała (Krew)] 5: obie wartości maleją o te liczby i zyskuje: [Tytuł Dzieła: Tibia] 1
+- **Dzieło Życia: Tibia** — Jeśli na koniec tury [Materiał z Ciała (Kości)] wynosi 206, a [Materiał z Ciała (Krew)] 5: obie wartości maleją o te liczby i zyskuje: [Tytuł Dzieła: Tibia] 1
 
 Jeśli na początku tury ma efekt [Tytuł Dzieła: Tibia], w tej turze używa potężnego ataku
 
 Przed użyciem potężnego ataku **po przyjęciu ciosu umiejętnością ataku zyskuje: [Osłabienie Monet Dodatnich] 1, [Spadek Mocy] 1** (1 raz na umiejętność, maks. 3 razy na turę)
-- **Pozwolę sobie obejrzeć wystawę ucznia** — Jeśli ma efekt [Osłanianie], **na początku starcia [Osłanianie] -1** (1 raz na umiejętność)
-- **Estetyka pozyskiwania i obróbki materiału na miejscu** — Po zakończeniu umiejętności, jeśli zadała nią obrażenia, za każdy cel zyskuje: [Materiał z Ciała (Kości)] 30, [Materiał z Ciała (Krew)] 1
+- **Pozwolę Sobie Obejrzeć Wystawę Ucznia** — Jeśli ma efekt [Osłanianie], **na początku starcia [Osłanianie] -1** (1 raz na umiejętność)
+- **Estetyka Pozyskiwania i Obróbki Materiału na Miejscu** — Po zakończeniu umiejętności, jeśli zadała nią obrażenia, za każdy cel zyskuje: [Materiał z Ciała (Kości)] 30, [Materiał z Ciała (Krew)] 1
 - Gdy cel ataku ginie, bez względu na liczbę celów zyskuje tylko: [Materiał z Ciała (Kości)] 30, [Materiał z Ciała (Krew)] 1
-- **Biegających widzów prosimy o zajęcie miejsc** — Na koniec tury nakłada na następną turę na najszybszego Grzesznika i najszybszą jednostkę wsparcia: [Rana Gubiąca Materiał]
-- **Sztuka skupiona na ciele** — Przy pojawieniu się odzyskuje 30 pkt Poczytalności
+- **Biegających Widzów Prosimy o Zajęcie Miejsc** — Na koniec tury nakłada na następną turę na najszybszego Grzesznika i najszybszą jednostkę wsparcia: [Rana Gubiąca Materiał]
+- **Sztuka Skupiona na Ciele** — Przy pojawieniu się odzyskuje 30 pkt Poczytalności
 
 Gdy umiejętność ataku przy trafieniu nakłada negatywny efekt i jednocześnie daje pozytywny, po monecie odzyskuje 4 pkt Poczytalności
 - Jeśli przy tym odzyskaniu Poczytalność jest maksymalna, zyskuje na następną turę: [Wzrost Mocy] 1 (2 razy na turę)
-- **Całe moje ciało należy już do Tibii** — Obrażenia HP i Poczytalności otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
+- **Całe Moje Ciało Należy Już do Tibii** — Obrażenia HP i Poczytalności otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
 Obrażenia otrzymywane od efektu [Krwawienie] -50%
 
 Na początku tury, w stanie przełamania, wychodzi z niego. Następnie zyskuje: [Podatność na Gniew] 2 i do następnej tury nie może używać umiejętności ‘Instalacja nr 3: “Prowizoryczna klatka żeber”’ (1 raz na walkę)
@@ -4145,9 +4145,9 @@ Na koniec tury za każde 4 punkty efektu [Oparzenie] na sobie zyskuje na następ
 - Ojciec Serdecznego Palca - Callisto
 - Uczennica Serdecznego Palca - Albina
 - Teatr Ciał
-- **Przekroczyć ciało** — Jeśli HP jest poniżej 50%, wychodzi z przełamania i kończy tę turę
+- **Przekroczyć Ciało** — Jeśli HP jest poniżej 50%, wychodzi z przełamania i kończy tę turę
 - Na początku tury po aktywacji tego efektu ostatni slot umiejętności otrzymuje ‘Zamknięcie - Instalacja nr 1: “Widownia z waszych rozsianych ciał i kości”’
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 9-38 · Środkowy Palec
@@ -4201,7 +4201,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |         11 |         +2 |      2 |    1 |
 
-##### Umiejętność: Stempel zemsty
+##### Umiejętność: Stempel Zemsty
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4213,7 +4213,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |         12 |         +1 |      3 |    1 |
 
-##### Umiejętność: Złamanie zasad
+##### Umiejętność: Złamanie Zasad
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4237,7 +4237,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |         13 |         +2 |      2 |    1 |
 
-##### Umiejętność: Stempel zemsty
+##### Umiejętność: Stempel Zemsty
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4249,7 +4249,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |         15 |         +1 |      3 |    1 |
 
-##### Umiejętność: Złamanie zasad
+##### Umiejętność: Złamanie Zasad
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4263,7 +4263,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wychowanie córeczki** — Po wygranym starciu zyskuje: [Patrz uważnie, córcia!] 1
+- **Wychowanie Córeczki** — Po wygranym starciu zyskuje: [Patrz uważnie, córcia!] 1
 
 Przy trafieniu umiejętnością zyskuje: [Patrz uważnie, córcia!] 1 (1 raz na umiejętność; nie przy zniszczonej monecie)
 
@@ -4279,7 +4279,7 @@ Jeśli w tej turze trafiły więcej niż 3 umiejętności, w następnej turze zy
 - **Tatuaż Zemsty [Wielki brat]** — Obrażenia otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] -30% (z zaokrągleniem w dół)
 Otrzymywane obrażenia przełamania -50% (z zaokrągleniem w dół)
 - **???** — ???
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Uczennica Środkowego Palca - Kira
@@ -4323,7 +4323,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Kozackie skopanie tyłka
+##### Umiejętność: Kozackie Skopanie Tyłka
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4355,7 +4355,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Pochwała i Kirę porwie do tańca** — Po wygranym starciu zyskuje: [Pochwała!] 1
+- **Pochwała i Kirę Porwie do Tańca** — Po wygranym starciu zyskuje: [Pochwała!] 1
 
 Przy trafieniu umiejętnością zyskuje: [Pochwała!] 1 (1 raz na umiejętność; nie przy zniszczonej monecie)
 
@@ -4365,13 +4365,13 @@ Po wygranym starciu pierwszą umiejętnością użytą w turze zyskuje dodatkowo
 Gdy [Środkowy Palec - Uraza] osiągnie maksimum, używa potężnego ataku
 
 Jeśli na koniec tury HP jest poniżej 80%, 60%, 40%, zyskuje [Środkowy Palec - Uraza] do wartości maksymalnej
-- **Tatuaże w stylu Środkowego Palca** — Jeśli w tej turze trafiły więcej niż 2 umiejętności, w następnej turze zyskuje efekt [Wzmacniające Tatuaże Środkowego Palca] równy nadwyżce
+- **Tatuaże w Stylu Środkowego Palca** — Jeśli w tej turze trafiły więcej niż 2 umiejętności, w następnej turze zyskuje efekt [Wzmacniające Tatuaże Środkowego Palca] równy nadwyżce
 - **Tak się to robi, tato?!** — Rozpoczyna etap z efektem [Rozgrzane Ostrza WYŁ.]
 
 Jeśli na początku tury [Pochwała!] wynosi co najmniej 3, na tę turę efekt zmienia się w: [Rozgrzane Ostrza WŁ.], a umiejętności z nakładaniem: [Krwawienie] nakładają też: [Oparzenie]
 
 Jeśli na koniec tury [Pochwała!] jest poniżej 3, [Rozgrzane Ostrza WŁ.] zmienia się w: [Rozgrzane Ostrza WYŁ.]
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 9-41 · Araya
@@ -4413,31 +4413,31 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Podwójne cięcie
+##### Umiejętność: Podwójne Cięcie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          7 |         +3 |      2 |    1 |
 
-##### Umiejętność: Potrójne cięcie
+##### Umiejętność: Potrójne Cięcie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          7 |         +2 |      3 |    1 |
 
-##### Umiejętność: Szybki błysk
+##### Umiejętność: Szybki Błysk
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |         +6 |      1 |    3 |
 
-##### Umiejętność: Bezkształtne cięcie
+##### Umiejętność: Bezkształtne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |         12 |         +1 |      1 |    4 |
 
-##### Umiejętność: Krok widma
+##### Umiejętność: Krok Widma
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4449,25 +4449,25 @@ ZAYIN
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          2 |         +1 |      1 |    1 |
 
-##### Umiejętność: Kres życia
+##### Umiejętność: Kres Życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          9 |         +5 |      2 |    1 |
 
-##### Umiejętność: Ostateczne cięcie przestrzeni - Zerwanie więzi
+##### Umiejętność: Ostateczne Cięcie Przestrzeni - Zerwanie Więzi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         14 |        +10 |      1 |    7 |
 
-##### Umiejętność: Przesądzony przeciwnik
+##### Umiejętność: Przesądzony Przeciwnik
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +1 |      1 |    1 |
 
-##### Umiejętność: Nie powstrzymałeś przyszłości - Cięcie blizny
+##### Umiejętność: Nie Powstrzymałeś Przyszłości - Cięcie Blizny
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4476,23 +4476,23 @@ ZAYIN
 **Pasywki:**
 
 - **132218** — (Nieużywana pasywka)
-- **Nałożone powidoki** — Na początku etapu zyskuje: [Poczwórne Splątanie Powidoków]
+- **Nałożone Powidoki** — Na początku etapu zyskuje: [Poczwórne Splątanie Powidoków]
 Na początku pierwszej tury wzorca zyskuje efekt [Rozdźwięk] o wartości (etap efektu [Splątanie Powidoków] x 400)
 (1 raz na każdy etap efektu [Splątanie Powidoków])
 
 Na 3. i 4. etapie efektu [Splątanie Powidoków] **po utracie całego efektu [Rozdźwięk] wzorzec się zmienia, a przez następną turę trwa przełamanie**
 
 Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
-- **Powidok przyszłości** — W określonych turach używa umiejętności ‘Przesądzony przeciwnik’
+- **Powidok Przyszłości** — W określonych turach używa umiejętności ‘Przesądzony Przeciwnik’
 **Starcie z tą umiejętnością może podjąć tylko cel wskazany do ataku**
 
-Jeśli własna umiejętność ‘Przesądzony przeciwnik’ przegra starcie, otrzymuje 36 ~ 60 stałych obrażeń
+Jeśli własna umiejętność ‘Przesądzony Przeciwnik’ przegra starcie, otrzymuje 36 ~ 60 stałych obrażeń
 
-Jeśli na koniec walki **wszystkie umiejętności ‘Przesądzony przeciwnik’ przegrały starcia** spośród użytych w tej turze, zyskuje na następną turę: [Podatność] 1
+Jeśli na koniec walki **wszystkie umiejętności ‘Przesądzony Przeciwnik’ przegrały starcia** spośród użytych w tej turze, zyskuje na następną turę: [Podatność] 1
 - **“Potraktuję cię łagodnie”** — Końcowe obrażenia własnych umiejętności przeciw celom, które użyły umiejętności obronnej, -50%
 
 Co 4 tury na koniec tury zyskuje na tę walkę: [Podatność] 2, [Wzrost Obrażeń] 2 (maks. 2 kumulacje na walkę)
-- **Wyjście z paniki** — Jeśli na koniec tury panikuje, Poczytalność wynosi 30.
+- **Wyjście z Paniki** — Jeśli na koniec tury panikuje, Poczytalność wynosi 30.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 9-42 · Los
@@ -4619,7 +4619,7 @@ Przy użyciu umiejętności nie może zyskać Mang
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +4 |      3 |    1 |
 
-##### Umiejętność: Z przyjemnością przestrzelę cię na wylot
+##### Umiejętność: Z Przyjemnością Przestrzelę Cię na Wylot
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4676,13 +4676,13 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Obrotowe zmiażdżenie
+##### Umiejętność: Obrotowe Zmiażdżenie
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zerwanie ścięgien
+##### Umiejętność: Zerwanie Ścięgien
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4694,19 +4694,19 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Wyzwolenie stłamszonego ciała
+##### Umiejętność: Wyzwolenie Stłamszonego Ciała
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |         10 |         +4 |      4 |    4 |
 
-##### Umiejętność: Wystawa się zaczyna
+##### Umiejętność: Wystawa się Zaczyna
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: unik |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Żadnego wandalizmu
+##### Umiejętność: Żadnego Wandalizmu
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4719,15 +4719,15 @@ ZAYIN
 Jeśli na początku tury ma efekt [Tytuł Dzieła: Fascia], w tej turze używa potężnego ataku
 
 Przed użyciem potężnego ataku **po przyjęciu ciosu umiejętnością ataku zyskuje: [Osłabienie Monet Dodatnich] 1, [Spadek Mocy] 1** (1 raz na umiejętność, maks. 3 razy na turę)
-- **Galeria ma własne zasady zwiedzania** — Jeśli ma efekt [Osłanianie], **na początku starcia [Osłanianie] -1** (1 raz na umiejętność)
+- **Galeria Ma Własne Zasady Zwiedzania** — Jeśli ma efekt [Osłanianie], **na początku starcia [Osłanianie] -1** (1 raz na umiejętność)
 - **Puls ciała, które stało się materiałem** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
 Obrażenia otrzymywane od efektu [Krwawienie] -50%
 
 Na koniec tury za każde 4 punkty efektu [Oparzenie] na sobie zyskuje na następną turę: [Spadek Poziomu Obrony] 1 (maks. 15)
 - **Korporyzm** — Gdy umiejętność ataku przy trafieniu nakłada negatywny efekt i jednocześnie daje pozytywny, po monecie odzyskuje 4 pkt Poczytalności
 - Jeśli przy tym odzyskaniu Poczytalność jest maksymalna, zyskuje na następną turę: [Przyspieszenie] 1 (2 razy na turę)
-- **Dobór materiału** — Ta postać w pierwszej kolejności atakuje Grzesznika i jednostkę wsparcia o najniższym poziomie
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Dobór Materiału** — Ta postać w pierwszej kolejności atakuje Grzesznika i jednostkę wsparcia o najniższym poziomie
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Ojciec Serdecznego Palca - Callisto (wariant 2)
@@ -4771,25 +4771,25 @@ ZAYIN
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          6 |         +6 |      2 |    1 |
 
-##### Umiejętność: Pozyskanie materiału - objet skąpany we krwi
+##### Umiejętność: Pozyskanie Materiału - Objet Skąpany we Krwi
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          7 |         +6 |      2 |    1 |
 
-##### Umiejętność: Melodia Tibii - rozebrane rozbiera nierozebrane
+##### Umiejętność: Melodia Tibii - Rozebrane Rozbiera Nierozebrane
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |         10 |         +4 |      4 |    6 |
 
-##### Umiejętność: Kuratorowanie wystawy
+##### Umiejętność: Kuratorowanie Wystawy
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: unik |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wandalizmu prosimy nie uprawiać
+##### Umiejętność: Wandalizmu Prosimy nie Uprawiać
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4803,16 +4803,16 @@ ZAYIN
 
 **Pasywki:**
 
-- **Dzieło życia: Tibia** — Jeśli na koniec tury [Materiał z Ciała (Kości)] wynosi 206, a [Materiał z Ciała (Krew)] 5: obie wartości maleją o te liczby i zyskuje: [Tytuł Dzieła: Tibia] 1
+- **Dzieło Życia: Tibia** — Jeśli na koniec tury [Materiał z Ciała (Kości)] wynosi 206, a [Materiał z Ciała (Krew)] 5: obie wartości maleją o te liczby i zyskuje: [Tytuł Dzieła: Tibia] 1
 
 Jeśli na początku tury ma efekt [Tytuł Dzieła: Tibia], w tej turze używa potężnego ataku
 
 Przed użyciem potężnego ataku **po przyjęciu ciosu umiejętnością ataku zyskuje: [Osłabienie Monet Dodatnich] 1, [Spadek Mocy] 1** (1 raz na umiejętność, maks. 3 razy na turę)
-- **Pozwolę sobie obejrzeć wystawę ucznia** — Jeśli ma efekt [Osłanianie], **na początku starcia [Osłanianie] -1** (1 raz na umiejętność)
-- **Estetyka pozyskiwania i obróbki materiału na miejscu** — Po zakończeniu umiejętności, jeśli zadała nią obrażenia, za każdy cel zyskuje: [Materiał z Ciała (Kości)] 30, [Materiał z Ciała (Krew)] 1
+- **Pozwolę Sobie Obejrzeć Wystawę Ucznia** — Jeśli ma efekt [Osłanianie], **na początku starcia [Osłanianie] -1** (1 raz na umiejętność)
+- **Estetyka Pozyskiwania i Obróbki Materiału na Miejscu** — Po zakończeniu umiejętności, jeśli zadała nią obrażenia, za każdy cel zyskuje: [Materiał z Ciała (Kości)] 30, [Materiał z Ciała (Krew)] 1
 - Gdy cel ataku ginie, bez względu na liczbę celów zyskuje tylko: [Materiał z Ciała (Kości)] 30, [Materiał z Ciała (Krew)] 1
-- **Biegających widzów prosimy o zajęcie miejsc** — Na koniec tury nakłada na następną turę na najszybszego Grzesznika i najszybszą jednostkę wsparcia: [Rana Gubiąca Materiał]
-- **Całe moje ciało należy już do Tibii** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
+- **Biegających Widzów Prosimy o Zajęcie Miejsc** — Na koniec tury nakłada na następną turę na najszybszego Grzesznika i najszybszą jednostkę wsparcia: [Rana Gubiąca Materiał]
+- **Całe Moje Ciało Należy Już do Tibii** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Drżenie], [Rozerwanie], [Zatonięcie] -30%
 Obrażenia otrzymywane od efektu [Krwawienie] -50%
 
 Na początku tury, w stanie przełamania, wychodzi z niego. Następnie zyskuje: [Podatność na Gniew] 2 (1 raz na walkę)
@@ -4824,8 +4824,8 @@ Na koniec tury za każde 4 punkty efektu [Oparzenie] na sobie zyskuje na następ
 - Ojciec Serdecznego Palca - Callisto
 - Uczennica Serdecznego Palca - Albina
 - Teatr Ciał
-- **Dobry materiał bierze się z dobrego ciała** — Obrażenia zadawane Grzesznikowi i jednostce wsparcia o najwyższym poziomie +150%; atakuje ich w pierwszej kolejności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Dobry Materiał Bierze się z Dobrego Ciała** — Obrażenia zadawane Grzesznikowi i jednostce wsparcia o najwyższym poziomie +150%; atakuje ich w pierwszej kolejności
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 9-44 · Rodzina
@@ -4878,7 +4878,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |         13 |         +2 |      2 |    1 |
 
-##### Umiejętność: Złamanie zasad
+##### Umiejętność: Złamanie Zasad
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -4908,7 +4908,7 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |         18 |         +1 |      4 |    1 |
 
-##### Umiejętność: Pora się roztopić na śmierć
+##### Umiejętność: Pora się Roztopić na Śmierć
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4926,7 +4926,7 @@ ZAYIN
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |         19 |         +1 |      4 |    1 |
 
-##### Umiejętność: Wypatroszę cię jak rybę
+##### Umiejętność: Wypatroszę Cię jak Rybę
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4957,7 +4957,7 @@ Otrzymywane obrażenia przełamania -50% (z zaokrągleniem w dół)
 - **Księga Zemsty** — Na początku etapu nakłada na wszystkich Grzeszników i postacie LCD: [Księga Zemsty]
 
 Jeśli w tej turze trafiły więcej niż 3 umiejętności, w następnej turze zyskuje efekt [Środkowy Palec - Tatuaż Zemsty [Wielki Brat]] równy nadwyżce
-- **Wychowanie córeczki** — Po wygranym starciu zyskuje: [Patrz uważnie, córcia!] 1
+- **Wychowanie Córeczki** — Po wygranym starciu zyskuje: [Patrz uważnie, córcia!] 1
 
 Przy trafieniu umiejętnością zyskuje: [Patrz uważnie, córcia!] 1 (1 raz na umiejętność; nie przy zniszczonej monecie)
 
@@ -4970,7 +4970,7 @@ Jeśli na koniec tury HP jest poniżej 80%, 60%, 40%, zyskuje [Środkowy Palec -
 - **Tatuaże Zemsty na pełną moc… Odpieczętować Lævateinn!** — Po uwolnieniu efektu [Lævateinn] zyskuje: [Niedorzeczny Hart Ducha]
 
 Obiera za cel postać z efektem [Głęboki Oddech - Czerwień]
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Uczennica Środkowego Palca - Kira (wariant 2)
@@ -5014,7 +5014,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          4 |         +2 |      3 |    1 |
 
-##### Umiejętność: Kozackie skopanie tyłka
+##### Umiejętność: Kozackie Skopanie Tyłka
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -5054,8 +5054,8 @@ Jeśli na koniec tury [Pochwała!] jest poniżej 3, [Rozgrzane Ostrza WŁ.] zmie
 - **To… wygląda mega groźnie?** — Jeśli Ojciec Środkowego Palca ma efekt [Lævateinn], [Rozgrzane Ostrza WYŁ.] się nie włącza
 
 Obiera za cel postać z efektem [Głęboki Oddech - Czerwień]
-- **Tatuaże w stylu Środkowego Palca** — Jeśli w tej turze trafiły więcej niż 2 umiejętności, w następnej turze zyskuje efekt [Wzmacniające Tatuaże Środkowego Palca] równy nadwyżce
-- **Pochwała i Kirę porwie do tańca** — Po wygranym starciu zyskuje: [Pochwała!] 1
+- **Tatuaże w Stylu Środkowego Palca** — Jeśli w tej turze trafiły więcej niż 2 umiejętności, w następnej turze zyskuje efekt [Wzmacniające Tatuaże Środkowego Palca] równy nadwyżce
+- **Pochwała i Kirę Porwie do Tańca** — Po wygranym starciu zyskuje: [Pochwała!] 1
 
 Przy trafieniu umiejętnością zyskuje: [Pochwała!] 1 (1 raz na umiejętność; nie przy zniszczonej monecie)
 
@@ -5065,7 +5065,7 @@ Po wygranym starciu pierwszą umiejętnością użytą w turze zyskuje dodatkowo
 Gdy [Środkowy Palec - Uraza] osiągnie maksimum, używa potężnego ataku
 
 Jeśli na koniec tury HP jest poniżej 80%, 60%, 40%, zyskuje [Środkowy Palec - Uraza] do wartości maksymalnej
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 9-45 · Pewnego dnia, nagle
@@ -5107,49 +5107,49 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Cesarska pięść
+##### Umiejętność: Cesarska Pięść
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |         12 |        +11 |      2 |    1 |
 
-##### Umiejętność: Cesarski bicz i pięść
+##### Umiejętność: Cesarski Bicz i Pięść
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |         12 |         +8 |      3 |    1 |
 
-##### Umiejętność: Cesarskie pożarcie
+##### Umiejętność: Cesarskie Pożarcie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |         13 |        +13 |      1 |    1 |
 
-##### Umiejętność: Cesarska chłosta
+##### Umiejętność: Cesarska Chłosta
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |         14 |        +13 |      2 |    7 |
 
-##### Umiejętność: Marsz karaluchów
+##### Umiejętność: Marsz Karaluchów
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |         10 |        +10 |      3 |    1 |
 
-##### Umiejętność: Cesarski wstrząs
+##### Umiejętność: Cesarski Wstrząs
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |         17 |         +8 |      4 |    7 |
 
-##### Umiejętność: Cesarskie wycięcie
+##### Umiejętność: Cesarskie Wycięcie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |         12 |         +8 |      2 |    7 |
 
-##### Umiejętność: Cesarska uczta
+##### Umiejętność: Cesarska Uczta
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -5163,13 +5163,13 @@ ZAYIN
 
 **Pasywki:**
 
-- **Zerwane opakowanie** — Szansa monet zawsze wynosi 50%, niezależnie od Poczytalności
+- **Zerwane Opakowanie** — Szansa monet zawsze wynosi 50%, niezależnie od Poczytalności
 
 **Po wygraniu starcia z Grzesznikiem** traci 5 pkt Poczytalności, a obrażenia zadawane Grzesznikom -40%
 
 **W stanie niskiego morale lub paniki** zyskuje: [Spadek Siły Starcia], [Spadek Mocy]
 Po wyjściu z paniki zyskuje: [Spadek Mocy] 2
-- **Cesarscy poddani** — Na początku tury zyskuje: [Szkodnik Broniący [Karaluchy]] 50 (zysk z każdą turą mniejszy o 3, maks. o 20)
+- **Cesarscy Poddani** — Na początku tury zyskuje: [Szkodnik Broniący [Karaluchy]] 50 (zysk z każdą turą mniejszy o 3, maks. o 20)
 - Jeśli ma efekt [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie],
 **losowo zmniejsza ich moc i traci tyle samo efektu [Szkodnik Broniący [Karaluchy]]**
 - Jeśli moc takiego efektu wynosi 1, a licznik co najmniej 2, zamiast tego zmniejsza licznik
@@ -5178,19 +5178,19 @@ Jeśli w walce **cały efekt [Szkodnik Broniący [Karaluchy]] zostanie utracony,
 - Zamiast efektu [Szkodnik Broniący [Karaluchy]] zyskuje: [Spadek Poziomu Obrony] 10
 - Wytwarza dla wrogów po 2 zasoby E.G.O z 3 typów, których brakuje im najbardziej
 - Na koniec tury usuwa z siebie wszystkie negatywne efekty. Zyskuje: [Szkodnik Broniący [Karaluchy]]
-- **Cesarski płaszcz** — Na początku tury zyskuje Tarczę równą ([Szkodnik Broniący [Karaluchy]] x 40)
-- **Cesarskie zastępy** — - Po wygranym starciu nakłada na cel: [Szkodnik Atakujący [Karaluchy]] 3
+- **Cesarski Płaszcz** — Na początku tury zyskuje Tarczę równą ([Szkodnik Broniący [Karaluchy]] x 40)
+- **Cesarskie Zastępy** — - Po wygranym starciu nakłada na cel: [Szkodnik Atakujący [Karaluchy]] 3
 - Przy trafieniu umiejętnością nakłada na cel: [Szkodnik Atakujący [Karaluchy]] 1
-- **Cesarska krew** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -50%
+- **Cesarska Krew** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -50%
 Te obrażenia nie przełamują
 Za każde 25% utraconego HP Korpusu na początku tury zyskuje: [Spadek Mocy] 2
-- **Cesarski gniew** — Gdy HP spada do 50% lub następuje przełamanie, usuwa z siebie negatywne efekty i stan przełamania, a wzorzec się zmienia
+- **Cesarski Gniew** — Gdy HP spada do 50% lub następuje przełamanie, usuwa z siebie negatywne efekty i stan przełamania, a wzorzec się zmienia
 Potem działają poniższe efekty
 - Poczytalność wynosi 0
 - Zyskuje: [Szkodnik Broniący [Karaluchy]] 50
-- Wartość efektu [Szkodnik Atakujący [Karaluchy]] nakładana przez pasywkę ‘Cesarskie zastępy’ rośnie dwukrotnie
+- Wartość efektu [Szkodnik Atakujący [Karaluchy]] nakładana przez pasywkę ‘Cesarskie Zastępy’ rośnie dwukrotnie
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 9-48 · Splątanie czasu
 
@@ -5230,61 +5230,61 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Podwójne cięcie
+##### Umiejętność: Podwójne Cięcie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          7 |         +3 |      2 |    1 |
 
-##### Umiejętność: Potrójne cięcie
+##### Umiejętność: Potrójne Cięcie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          7 |         +2 |      3 |    1 |
 
-##### Umiejętność: Szybki błysk
+##### Umiejętność: Szybki Błysk
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |         +6 |      1 |    3 |
 
-##### Umiejętność: Bezkształtne cięcie
+##### Umiejętność: Bezkształtne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |         12 |         +1 |      1 |    4 |
 
-##### Umiejętność: Krok widma
+##### Umiejętność: Krok Widma
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +3 |      1 |    1 |
 
-##### Umiejętność: Kres życia
+##### Umiejętność: Kres Życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          9 |         +5 |      2 |    1 |
 
-##### Umiejętność: Ostateczne cięcie przestrzeni - Zerwanie więzi
+##### Umiejętność: Ostateczne Cięcie Przestrzeni - Zerwanie Więzi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         14 |        +10 |      1 |    7 |
 
-##### Umiejętność: Przesądzony przeciwnik
+##### Umiejętność: Przesądzony Przeciwnik
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +1 |      1 |    1 |
 
-##### Umiejętność: Podwójne cięcie - Echo
+##### Umiejętność: Podwójne Cięcie - Echo
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          8 |         +7 |      1 |    1 |
 
-##### Umiejętność: Nieuniknione zakończenie
+##### Umiejętność: Nieuniknione Zakończenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5317,25 +5317,25 @@ ZAYIN
 **Pasywki:**
 
 - **Rana Gwiazdy Niebobójczej** — Na początku etapu zyskuje: [Rana Gwiazdy Niebobójczej], [Szał - Splątanie Powidoków] 4
-- **Ostatnia walka** — Gdy w tej walce obrażenia miałyby sprowadzić HP do 0, nie otrzymuje ich i działają poniższe efekty (1 raz na walkę)
+- **Ostatnia Walka** — Gdy w tej walce obrażenia miałyby sprowadzić HP do 0, nie otrzymuje ich i działają poniższe efekty (1 raz na walkę)
 - Odzyskuje całe HP i usuwa z siebie wszystkie usuwalne negatywne efekty
 - Do końca tej walki zyskuje: [Podatność] 1, a wartość efektu [Szał - Splątanie Powidoków] zostaje zablokowana na 1.
 - Na koniec każdej tury otrzymuje (numer obecnej tury x 10) stałych obrażeń
 - Potem tura się kończy, a wzorzec zostaje wzmocniony
-- **Od świtu do zmierzchu** — Jeśli na początku tury Poczytalność wynosi co najmniej 0, zyskuje: [Z Prądem - Współczucie] 1
+- **Od Świtu do Zmierzchu** — Jeśli na początku tury Poczytalność wynosi co najmniej 0, zyskuje: [Z Prądem - Współczucie] 1
 Za każde 2 pkt Poczytalności powyżej 0 zyskuje: [Z Prądem - Współczucie] 1
 
 Jeśli na początku tury Poczytalność jest poniżej 0, zyskuje: [Pod Prąd - Nienawiść] 1
 Za każde 2 pkt Poczytalności poniżej 0 zyskuje: [Pod Prąd - Nienawiść] 1
-- **Rozpad czasoprzestrzennego powidoku** — Na koniec tury za każde 5 pkt różnicy Poczytalności względem początku tury: [Szał - Splątanie Powidoków] +1 (maks. +5 na turę)
+- **Rozpad Czasoprzestrzennego Powidoku** — Na koniec tury za każde 5 pkt różnicy Poczytalności względem początku tury: [Szał - Splątanie Powidoków] +1 (maks. +5 na turę)
 Za każde 100 łącznie otrzymanych obrażeń: [Szał - Splątanie Powidoków] -1 (wliczając obrażenia Tarczy)
-- **Powidok przyszłości** — W określonych turach używa umiejętności ‘Przesądzony przeciwnik’
+- **Powidok Przyszłości** — W określonych turach używa umiejętności ‘Przesądzony Przeciwnik’
 **Starcie z tą umiejętnością może podjąć tylko cel wskazany do ataku**
 
-Jeśli własna umiejętność ‘Przesądzony przeciwnik’ przegra starcie, otrzymuje 36 ~ 60 stałych obrażeń
+Jeśli własna umiejętność ‘Przesądzony Przeciwnik’ przegra starcie, otrzymuje 36 ~ 60 stałych obrażeń
 
-Jeśli na koniec walki **wszystkie umiejętności ‘Przesądzony przeciwnik’ przegrały starcia** spośród użytych w tej turze, zyskuje na następną turę: [Podatność] 1
-- **Wyjście z paniki** — Jeśli na koniec tury panikuje, Poczytalność wynosi 30.
+Jeśli na koniec walki **wszystkie umiejętności ‘Przesądzony Przeciwnik’ przegrały starcia** spośród użytych w tej turze, zyskuje na następną turę: [Podatność] 1
+- **Wyjście z Paniki** — Jeśli na koniec tury panikuje, Poczytalność wynosi 30.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 9-49 · Nie-ja
@@ -5402,7 +5402,7 @@ Obrażenia otrzymywane od celów bez efektu [Cel Nakazu - Wskaziciel] +20%
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          4 |         +3 |      4 |    1 |
 
-##### Umiejętność: Pełnomocnictwo: Zgładź - Najgłębsze pragnienie
+##### Umiejętność: Pełnomocnictwo: Zgładź - Najgłębsze Pragnienie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -5452,7 +5452,7 @@ W turach z potężnym atakiem minimalna i maksymalna szybkość +10
 - Zyskuje: [Shin - Sora] i Tarczę równą 50% maks. HP (trwa do końca tej walki)
 - Następuje zmiana efektu [Presja]; nowy efekt: [Skrajna Presja] (maksymalna wartość)
 - Na początku tury zyskuje: [Skrajna Presja] 1
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Uczeń Małego Palca - Ren (wariant 2)
@@ -5501,37 +5501,37 @@ ZAYIN
 | ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: kontra |          8 |        +12 |      1 |    1 |
 
-##### Umiejętność: Bezimienne cięcie
+##### Umiejętność: Bezimienne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         11 |         +7 |      1 |    3 |
 
-##### Umiejętność: Łańcuchowe cięcie
+##### Umiejętność: Łańcuchowe Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |         +8 |      1 |    3 |
 
-##### Umiejętność: Dwa ciosy
+##### Umiejętność: Dwa Ciosy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Trzy ciosy
+##### Umiejętność: Trzy Ciosy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Cios spadającej gwiazdy
+##### Umiejętność: Cios Spadającej Gwiazdy
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |         14 |         +9 |      1 |    8 |
 
-##### Umiejętność: Cięcie przestrzeni - Lazur
+##### Umiejętność: Cięcie Przestrzeni - Lazur
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5540,13 +5540,13 @@ ZAYIN
 **Pasywki:**
 
 - **Trening, by odziedziczyć imię gwiazdy** — Po zakończeniu umiejętności ataku zadaje każdemu celowi obrażenia od Cięcia równe (liczba monet Cięcia z trafieniem krytycznym x 10) (te obrażenia nie przełamują)
-- **Ortodoksyjne ostrze** — Na początku etapu zyskuje: [Lazurowe Ostrze w Blasku Księżyca] 50
-- **Spokój ducha** — Jeśli ma efekt [Lazurowe Ostrze w Blasku Księżyca], działają poniższe efekty
+- **Ortodoksyjne Ostrze** — Na początku etapu zyskuje: [Lazurowe Ostrze w Blasku Księżyca] 50
+- **Spokój Ducha** — Jeśli ma efekt [Lazurowe Ostrze w Blasku Księżyca], działają poniższe efekty
 - Poczytalność nie spada poniżej 0. Jeśli była poniżej 0, wynosi 0
 - Otrzymywane obrażenia Poczytalności zamieniają się w obrażenia od Przygnębienia (z wyjątkiem bazowych warunków zmiany Poczytalności)
 - **Łaska** — W starciu z celem innym niż Ryōshū siła starcia -2
 Obrażenia otrzymywane od celów innych niż Ryōshū -20%
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ### Etap 9-50 · Pajęcza nić
@@ -5638,7 +5638,7 @@ ZAYIN
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          3 |         +3 |      4 |    1 |
 
-##### Umiejętność: Wytnij kształt ostro wykutym sekretem
+##### Umiejętność: Wytnij Kształt Ostro Wykutym Sekretem
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -5711,7 +5711,7 @@ Jeśli na koniec czwartej tury etap efektu [Odblokowanie] jest niższy niż 2, z
 Przy zdobyciu efektu [Odblokowanie] przez warunek HP lub tury
 - Jeśli [Błogosławieństwo Nakazu] jest poniżej 3/6/9, zmienia się na 3/6/9,
 za każdy punkt przyrostu na początku następnej tury zyskuje: [Karma] 10
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ## Pula Canto IX · część 3 (`a1c9p3`) — jednostki bez przypisanego etapu
@@ -5800,7 +5800,7 @@ ZAYIN
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +2 |      4 |    1 |
 
-##### Umiejętność: Wytnij kształt ostro wykutym sekretem
+##### Umiejętność: Wytnij Kształt Ostro Wykutym Sekretem
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -5883,7 +5883,7 @@ Jeśli na początku tury [Pełnomocnictwo [Hermes]] wynosi 9, używa potężnej 
 Efekt działa od tury, w której zmieniła się faza
 - Co cztery tury, jeśli [Pełnomocnictwo [Hermes]] jest poniżej 9,
 rośnie do 9 i zyskuje efekt [Karma [Fortuna]] równy (przyrost x 5)
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Prozelita Wskaziciela podążający za Rozkazem
@@ -5909,7 +5909,7 @@ Obrażenia otrzymywane od celów bez efektu [Cel Nakazu - Wskaziciel] +20%
 
 *Opis:* Prozelita Wskaziciela
 
-##### Umiejętność: Namierzono cel
+##### Umiejętność: Namierzono Cel
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -5929,7 +5929,7 @@ Obrażenia otrzymywane od celów bez efektu [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Nakaz przekazany na karteczkach** — Na początku tury
+- **Nakaz Przekazany na Karteczkach** — Na początku tury
 - Zależnie od wartości [Błogosławieństwo Nakazu] zyskuje: [Nakaz [Karteczka] I]/[Nakaz [Karteczka] II]/[Nakaz [Karteczka] III]/[Nakaz [Karteczka] IV] 
 - Nakłada na 1 losowego Grzesznika: [Cel Nakazu - Wskaziciel]
 (w skupionej walce atakuje go w pierwszej kolejności)
@@ -5972,7 +5972,7 @@ Obrażenia otrzymywane od celów bez efektu [Cel Nakazu - Wskaziciel] +20%
 
 *Opis:* Prozelita Wskaziciela
 
-##### Umiejętność: Namierzono cel
+##### Umiejętność: Namierzono Cel
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -5992,7 +5992,7 @@ Obrażenia otrzymywane od celów bez efektu [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Nakaz przekazany na karteczkach** — Na początku tury
+- **Nakaz Przekazany na Karteczkach** — Na początku tury
 - Zależnie od wartości [Błogosławieństwo Nakazu] zyskuje: [Nakaz [Karteczka] I]/[Nakaz [Karteczka] II]/[Nakaz [Karteczka] III]/[Nakaz [Karteczka] IV] 
 - Nakłada na 1 losowego Grzesznika: [Cel Nakazu - Wskaziciel]
 (w skupionej walce atakuje go w pierwszej kolejności)

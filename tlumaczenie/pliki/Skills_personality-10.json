@@ -11,7 +11,7 @@
       "en_sha256": "48117c5f8da2ee770a05e58435a290ebf0b08d94e7388d98358883281e6a91cb"
     },
     "dataList[id=1100701].levelList[level=1].name": {
-      "pl": "Zaciekły atak",
+      "pl": "Zaciekły Atak",
       "kr_sha256": "bfb5fffae86232234e43057e3faa6f8add116b0d9d744ac072312f24fe379489",
       "en_sha256": "6d8defb6eb10771dcc8e40b293bd1b897b712bacea5766799075a5e8f8f29fbc"
     },
@@ -41,7 +41,7 @@
       "en_sha256": "ea84678044cd42084b63b3d00f92b6b11693928f75ed37a8c781724e9ba715e6"
     },
     "dataList[id=1100701].levelList[level=2].name": {
-      "pl": "Zaciekły atak",
+      "pl": "Zaciekły Atak",
       "kr_sha256": "bfb5fffae86232234e43057e3faa6f8add116b0d9d744ac072312f24fe379489",
       "en_sha256": "6d8defb6eb10771dcc8e40b293bd1b897b712bacea5766799075a5e8f8f29fbc"
     },
@@ -71,7 +71,7 @@
       "en_sha256": "ea84678044cd42084b63b3d00f92b6b11693928f75ed37a8c781724e9ba715e6"
     },
     "dataList[id=1100701].levelList[level=4].name": {
-      "pl": "Zaciekły atak",
+      "pl": "Zaciekły Atak",
       "kr_sha256": "bfb5fffae86232234e43057e3faa6f8add116b0d9d744ac072312f24fe379489",
       "en_sha256": "6d8defb6eb10771dcc8e40b293bd1b897b712bacea5766799075a5e8f8f29fbc"
     },
@@ -126,7 +126,7 @@
       "en_sha256": "3730390606e96e59f152610c7ba743969eb6a4242adbfa249b0dc9aa30c841cb"
     },
     "dataList[id=1100703].levelList[level=3].name": {
-      "pl": "Ryzykowne zagranie",
+      "pl": "Ryzykowne Zagranie",
       "kr_sha256": "d40a02d3f58bb5243bd930bb0c1244e9bf0beb6185b69b8e3295ae89a588293c",
       "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce"
     },
@@ -141,7 +141,7 @@
       "en_sha256": "31df6a92ede8e43b818a74b759e87a895a3b1aa1d03c82e8a55f74761a175b64"
     },
     "dataList[id=1100703].levelList[level=4].name": {
-      "pl": "Ryzykowne zagranie",
+      "pl": "Ryzykowne Zagranie",
       "kr_sha256": "d40a02d3f58bb5243bd930bb0c1244e9bf0beb6185b69b8e3295ae89a588293c",
       "en_sha256": "b12075ac7a57a26acbeac376487c2930835903824b71f8e0383bb7e147feacce"
     },
@@ -341,7 +341,7 @@
       "en_sha256": "9954e6b880eb0cb18a3605a1f933fc4ca9c6f92b1576adcb5de3440d8ad06a59"
     },
     "dataList[id=1100901].levelList[level=1].name": {
-      "pl": "Zaciekła szarża",
+      "pl": "Zaciekła Szarża",
       "kr_sha256": "f9173ef84d3e35472e3e45281e509f16dae00698897627734435b1ce17a9d13c",
       "en_sha256": "320169cba778901b1d191c94f67e49db6dafbf6a43645e1392a648f3d7358385"
     },
@@ -361,7 +361,7 @@
       "en_sha256": "9954e6b880eb0cb18a3605a1f933fc4ca9c6f92b1576adcb5de3440d8ad06a59"
     },
     "dataList[id=1100901].levelList[level=2].name": {
-      "pl": "Zaciekła szarża",
+      "pl": "Zaciekła Szarża",
       "kr_sha256": "f9173ef84d3e35472e3e45281e509f16dae00698897627734435b1ce17a9d13c",
       "en_sha256": "320169cba778901b1d191c94f67e49db6dafbf6a43645e1392a648f3d7358385"
     },
@@ -381,7 +381,7 @@
       "en_sha256": "8ea6fd6d6503dd2f2c11eb4c1e9094ac0f1332415a29257f9cb111a408c29280"
     },
     "dataList[id=1100901].levelList[level=4].name": {
-      "pl": "Zaciekła szarża",
+      "pl": "Zaciekła Szarża",
       "kr_sha256": "f9173ef84d3e35472e3e45281e509f16dae00698897627734435b1ce17a9d13c",
       "en_sha256": "320169cba778901b1d191c94f67e49db6dafbf6a43645e1392a648f3d7358385"
     },
@@ -406,7 +406,7 @@
       "en_sha256": "b3a515a95e1bf8829f2d0dcac348cafb9c8fbc48ada493c775cf30658e20d39b"
     },
     "dataList[id=1100902].levelList[level=1].name": {
-      "pl": "Ostrze barwy zachodu",
+      "pl": "Ostrze Barwy Zachodu",
       "kr_sha256": "7e65285d59aef270a5334ca41b3a08f8af9d5cc9b50b96f1d0d1b3a358be62b6",
       "en_sha256": "ecca231404bf9e98ee48be04d37547e1487583c8bea41533f350b1f29ce06d4d"
     },
@@ -431,7 +431,7 @@
       "en_sha256": "626f6a51f15ceffa0b3928c554b4214a529f0bd3ae738132c908520680fc6252"
     },
     "dataList[id=1100902].levelList[level=2].name": {
-      "pl": "Ostrze barwy zachodu",
+      "pl": "Ostrze Barwy Zachodu",
       "kr_sha256": "7e65285d59aef270a5334ca41b3a08f8af9d5cc9b50b96f1d0d1b3a358be62b6",
       "en_sha256": "ecca231404bf9e98ee48be04d37547e1487583c8bea41533f350b1f29ce06d4d"
     },
@@ -456,7 +456,7 @@
       "en_sha256": "6221c3999505477b43845167561339beb652e20a0820355381bb304004ac127f"
     },
     "dataList[id=1100902].levelList[level=4].name": {
-      "pl": "Ostrze barwy zachodu",
+      "pl": "Ostrze Barwy Zachodu",
       "kr_sha256": "7e65285d59aef270a5334ca41b3a08f8af9d5cc9b50b96f1d0d1b3a358be62b6",
       "en_sha256": "ecca231404bf9e98ee48be04d37547e1487583c8bea41533f350b1f29ce06d4d"
     },
@@ -471,7 +471,7 @@
       "en_sha256": "ad75333e1148013d6a391622284f8cc1408aaebcb375a884e4a8d748fdcb628e"
     },
     "dataList[id=1100903].levelList[level=3].desc": {
-      "pl": "Jeśli [Combustion] celu wynosi co najmniej 10: moc monety +1\nPrzy niestabilnym E.G.O: aktywuje się jako ‘Płonący cios’\n[WinDuel] Odzyskuje 10 pkt Poczytalności\n[DefeatDuel] Traci 10 pkt Poczytalności",
+      "pl": "Jeśli [Combustion] celu wynosi co najmniej 10: moc monety +1\nPrzy niestabilnym E.G.O: aktywuje się jako ‘Płonący Cios’\n[WinDuel] Odzyskuje 10 pkt Poczytalności\n[DefeatDuel] Traci 10 pkt Poczytalności",
       "kr_sha256": "002490b5a90635ccbae3c26a3715dcb6e16884051825c8ee277b2208b31acd3f",
       "en_sha256": "ababb09d2f83428c57122dc5d0d3f84cd0988678481ad37a5a84188e5f024bda"
     },
@@ -491,7 +491,7 @@
       "en_sha256": "ad75333e1148013d6a391622284f8cc1408aaebcb375a884e4a8d748fdcb628e"
     },
     "dataList[id=1100903].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">Za każde 7 pkt efektu [Combustion] celu: moc monety +1 (maks. 2)</style>\nPrzy niestabilnym E.G.O: aktywuje się jako ‘Płonący cios’\n[WinDuel] Odzyskuje 10 pkt Poczytalności\n[DefeatDuel] Traci 10 pkt Poczytalności",
+      "pl": "<style=\"highlight\">Za każde 7 pkt efektu [Combustion] celu: moc monety +1 (maks. 2)</style>\nPrzy niestabilnym E.G.O: aktywuje się jako ‘Płonący Cios’\n[WinDuel] Odzyskuje 10 pkt Poczytalności\n[DefeatDuel] Traci 10 pkt Poczytalności",
       "kr_sha256": "66cde4f3810937984aa6c970c6abeb97610d4b1023bff198889fd60bb27a4937",
       "en_sha256": "03a9953f1888ec3e3fd763c12953d464149e638471c95eaa33350d3a1b25d196"
     },
@@ -561,7 +561,7 @@
       "en_sha256": "481626fa5b913b95ae55b4329bbc8302ca24ceaf4013844769e8c3437fee73a4"
     },
     "dataList[id=1100905].levelList[level=3].name": {
-      "pl": "Płonący cios",
+      "pl": "Płonący Cios",
       "kr_sha256": "26245c1b98856c34d776fa341b423d334b4a8ce63143bbfaa56a69b5773e5bdb",
       "en_sha256": "ad350a0ad4140280b8f750afe461fe0d9cafdda9c91ca1862aa35311449005c2"
     },
@@ -606,12 +606,12 @@
       "en_sha256": "17c14fe2845350f9607f78f09697b478145b60df6b2b54c7304cf0947ea33bdb"
     },
     "dataList[id=1100905].levelList[level=4].name": {
-      "pl": "Płonący cios",
+      "pl": "Płonący Cios",
       "kr_sha256": "26245c1b98856c34d776fa341b423d334b4a8ce63143bbfaa56a69b5773e5bdb",
       "en_sha256": "ad350a0ad4140280b8f750afe461fe0d9cafdda9c91ca1862aa35311449005c2"
     },
     "dataList[id=1100906].levelList[level=3].name": {
-      "pl": "Ponownie płonący cios",
+      "pl": "Ponownie Płonący Cios",
       "kr_sha256": "f38576805f4d9cca3755d37c04ba18ef0d799ee38ea54aa620daad01d4321a14",
       "en_sha256": "c423b1073245e1ffa85a7bcd109005a431796dce8329ccb46bf7022fc1917def"
     },
@@ -686,7 +686,7 @@
       "en_sha256": "02c0474d37c2c21b5dbb04daca4cbeca54606c5bc1ef95df3aac4afab7f55535"
     },
     "dataList[id=1101002].levelList[level=1].name": {
-      "pl": "Przygotowanie do walki",
+      "pl": "Przygotowanie do Walki",
       "kr_sha256": "1ebe691beae8cc99c98432bf3e785c7007a53e6718b7629c02de6d5d3bdd4a51",
       "en_sha256": "7c2b9eada8101000f6468403860a01d4ef8bfa52c82bc2c4c4fb4cc65540124c"
     },
@@ -706,7 +706,7 @@
       "en_sha256": "59cc135ea74cd75c248ad3c0ce6dab91ea862e52df4592535367f80b2f5707a4"
     },
     "dataList[id=1101002].levelList[level=2].name": {
-      "pl": "Przygotowanie do walki",
+      "pl": "Przygotowanie do Walki",
       "kr_sha256": "1ebe691beae8cc99c98432bf3e785c7007a53e6718b7629c02de6d5d3bdd4a51",
       "en_sha256": "7c2b9eada8101000f6468403860a01d4ef8bfa52c82bc2c4c4fb4cc65540124c"
     },
@@ -726,7 +726,7 @@
       "en_sha256": "074b92071c1208ab4db31e432467dfb5978c800157d1149e65c3ef5fda02a4e3"
     },
     "dataList[id=1101002].levelList[level=4].name": {
-      "pl": "Przygotowanie do walki",
+      "pl": "Przygotowanie do Walki",
       "kr_sha256": "1ebe691beae8cc99c98432bf3e785c7007a53e6718b7629c02de6d5d3bdd4a51",
       "en_sha256": "7c2b9eada8101000f6468403860a01d4ef8bfa52c82bc2c4c4fb4cc65540124c"
     },
@@ -826,7 +826,7 @@
       "en_sha256": "843dca6e35450a5cf344b2a2d7f5ecca49defe2f7bfa1ec7a365b6b1c2605bc7"
     },
     "dataList[id=1101101].levelList[level=1].name": {
-      "pl": "Kufer kurierski - młot rozpadu",
+      "pl": "Kufer Kurierski - Młot Rozpadu",
       "kr_sha256": "d3f6cfb539081f02cf44ecbbbe127ae3ba4ab68c9796c217d1d6ddf2909c9255",
       "en_sha256": "325c0c8c9c424bcae7d1b921cabe345140ec640af1709a209ec713270a0875ec"
     },
@@ -846,7 +846,7 @@
       "en_sha256": "582c9e1b01f913db580e7266967cd112c9ef4d2e890ff60b51b0ba8d6c80f122"
     },
     "dataList[id=1101101].levelList[level=2].name": {
-      "pl": "Kufer kurierski - młot rozpadu",
+      "pl": "Kufer Kurierski - Młot Rozpadu",
       "kr_sha256": "d3f6cfb539081f02cf44ecbbbe127ae3ba4ab68c9796c217d1d6ddf2909c9255",
       "en_sha256": "325c0c8c9c424bcae7d1b921cabe345140ec640af1709a209ec713270a0875ec"
     },
@@ -866,7 +866,7 @@
       "en_sha256": "9f466bab32772bdb6af17fcf98334e690bdff02f08e115a4c3d92078f98cadae"
     },
     "dataList[id=1101101].levelList[level=4].name": {
-      "pl": "Kufer kurierski - młot rozpadu",
+      "pl": "Kufer Kurierski - Młot Rozpadu",
       "kr_sha256": "d3f6cfb539081f02cf44ecbbbe127ae3ba4ab68c9796c217d1d6ddf2909c9255",
       "en_sha256": "325c0c8c9c424bcae7d1b921cabe345140ec640af1709a209ec713270a0875ec"
     },
@@ -891,7 +891,7 @@
       "en_sha256": "51c1696b31641794d940a9de7ba08e1c11d113a9d79c1a0fbdfa4e8cf4b914c5"
     },
     "dataList[id=1101102].levelList[level=1].name": {
-      "pl": "Kufer kurierski - gadżet wyburzeniowy",
+      "pl": "Kufer Kurierski - Gadżet Wyburzeniowy",
       "kr_sha256": "73240e71f00c20210754f92482cb773210152e1dd7604c79e21e29a3748e60e0",
       "en_sha256": "16c9724250f52ac480c32f2ba785659af6522df2d1a522c666cd3b4820a74f8e"
     },
@@ -916,7 +916,7 @@
       "en_sha256": "c0b3af3242957a648eb7004bf6696fb46b6122ba590bb24d899d76d46408f4ed"
     },
     "dataList[id=1101102].levelList[level=2].name": {
-      "pl": "Kufer kurierski - gadżet wyburzeniowy",
+      "pl": "Kufer Kurierski - Gadżet Wyburzeniowy",
       "kr_sha256": "73240e71f00c20210754f92482cb773210152e1dd7604c79e21e29a3748e60e0",
       "en_sha256": "16c9724250f52ac480c32f2ba785659af6522df2d1a522c666cd3b4820a74f8e"
     },
@@ -941,7 +941,7 @@
       "en_sha256": "28fd02abb42dfe49f6572e4b62d9ebd109c5852639a521b5a0d2eff6d31d72db"
     },
     "dataList[id=1101102].levelList[level=4].name": {
-      "pl": "Kufer kurierski - gadżet wyburzeniowy",
+      "pl": "Kufer Kurierski - Gadżet Wyburzeniowy",
       "kr_sha256": "73240e71f00c20210754f92482cb773210152e1dd7604c79e21e29a3748e60e0",
       "en_sha256": "16c9724250f52ac480c32f2ba785659af6522df2d1a522c666cd3b4820a74f8e"
     },
@@ -1111,7 +1111,7 @@
       "en_sha256": "a3a8139a3a2eb0d7f8c04f9ae73dc25c7711f7a6238eb840bb36e0ba41b9fdcf"
     },
     "dataList[id=1101202].levelList[level=1].name": {
-      "pl": "Odpłacę z procentem",
+      "pl": "Odpłacę z Procentem",
       "kr_sha256": "e50abf65ffa34dd810aa389bae310aa4e8a05cd892e3eabc38836b918832d01e",
       "en_sha256": "3efb0b62ab840225712dbfe4b17104f7f65a581755f399bf398e8b71c8fec110"
     },
@@ -1131,7 +1131,7 @@
       "en_sha256": "c66490a56da89fdd7d75d7a3582168372ddca8adf330dc484ac9312f3fad7645"
     },
     "dataList[id=1101202].levelList[level=2].name": {
-      "pl": "Odpłacę z procentem",
+      "pl": "Odpłacę z Procentem",
       "kr_sha256": "e50abf65ffa34dd810aa389bae310aa4e8a05cd892e3eabc38836b918832d01e",
       "en_sha256": "3efb0b62ab840225712dbfe4b17104f7f65a581755f399bf398e8b71c8fec110"
     },
@@ -1151,7 +1151,7 @@
       "en_sha256": "2da2a944445f2c91f6d29fedc3127510ebedb5c94bc68600b4d044d3457ca9c9"
     },
     "dataList[id=1101202].levelList[level=4].name": {
-      "pl": "Odpłacę z procentem",
+      "pl": "Odpłacę z Procentem",
       "kr_sha256": "e50abf65ffa34dd810aa389bae310aa4e8a05cd892e3eabc38836b918832d01e",
       "en_sha256": "3efb0b62ab840225712dbfe4b17104f7f65a581755f399bf398e8b71c8fec110"
     },
@@ -1176,7 +1176,7 @@
       "en_sha256": "b31de4df030ddb5a3b3e1e0fa42fe754bc0a76fba15b4c385a416c3800bedd6b"
     },
     "dataList[id=1101203].levelList[level=3].name": {
-      "pl": "Zapisz to sobie dobrze",
+      "pl": "Zapisz to Sobie Dobrze",
       "kr_sha256": "d5f252efb878f70e407d47a9db4f681123502259ffe2113c3e1d71acc66b6d0f",
       "en_sha256": "10757ccfcd21392e3fb4fda028178d7f1d70786117d0d5ba7429223fe5da636f"
     },
@@ -1201,7 +1201,7 @@
       "en_sha256": "1ed1752f6b32486878f1f684930ecf722c1f28ca96b666142583fc21888ef0fd"
     },
     "dataList[id=1101203].levelList[level=4].name": {
-      "pl": "Zapisz to sobie dobrze",
+      "pl": "Zapisz to Sobie Dobrze",
       "kr_sha256": "d5f252efb878f70e407d47a9db4f681123502259ffe2113c3e1d71acc66b6d0f",
       "en_sha256": "10757ccfcd21392e3fb4fda028178d7f1d70786117d0d5ba7429223fe5da636f"
     },
@@ -1236,7 +1236,7 @@
       "en_sha256": "94ce9fce6cad666e5b1df96e1ffa7d649380a2c8918b92ca831a6cc7e89a2eca"
     },
     "dataList[id=1101204].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">[StartBattle] Efekt zmienia się zależnie od sumy pełnych rezonansów Zazdrości\n- Przy 4+ kontruje umiejętnością ‘Odpłacę z procentem’\n- Przy 6+ kontruje umiejętnością ‘Zapisz to sobie dobrze’\n(Najpierw od lewych slotów panelu sterowania, maks. 2 razy na turę)</style>\n[StartBattle] Zyskuje Tarczę równą <style=\"highlight\">30%</style> utraconego HP (1 raz na turę)",
+      "pl": "<style=\"highlight\">[StartBattle] Efekt zmienia się zależnie od sumy pełnych rezonansów Zazdrości\n- Przy 4+ kontruje umiejętnością ‘Odpłacę z Procentem’\n- Przy 6+ kontruje umiejętnością ‘Zapisz to Sobie Dobrze’\n(Najpierw od lewych slotów panelu sterowania, maks. 2 razy na turę)</style>\n[StartBattle] Zyskuje Tarczę równą <style=\"highlight\">30%</style> utraconego HP (1 raz na turę)",
       "kr_sha256": "70d4f53a3814c0193af828a16459300d5a60403b948c2dfe4a72351307ed28a6",
       "en_sha256": "b74dd2e7e8e2695c8e4ae87cc3281a73dc92cd340e6e5bd2b6f73751c46cc6ca"
     },
@@ -1466,7 +1466,7 @@
       "en_sha256": "3707a6f12da6a0c814b6deb573c7aed46bf9b257f8380160183130dbd3e7fcdc"
     },
     "dataList[id=1101303].levelList[level=3].name": {
-      "pl": "Kompresja ciągu",
+      "pl": "Kompresja Ciągu",
       "kr_sha256": "8aa79d96858ff1627e11900b8d5cdf3f52cedc4c395ac5d020605223b94ee5db",
       "en_sha256": "f1bb7c87f37a157ab27832163e39bac7bdd8161b4b3e2e989a311ff59e5dc58c"
     },
@@ -1556,7 +1556,7 @@
       "en_sha256": "dd25d59a0f450346c07e0b59107a9c0a00acea5a28eb09ad0f563ab9368f959f"
     },
     "dataList[id=1101303].levelList[level=4].name": {
-      "pl": "Kompresja ciągu",
+      "pl": "Kompresja Ciągu",
       "kr_sha256": "8aa79d96858ff1627e11900b8d5cdf3f52cedc4c395ac5d020605223b94ee5db",
       "en_sha256": "f1bb7c87f37a157ab27832163e39bac7bdd8161b4b3e2e989a311ff59e5dc58c"
     },
@@ -1766,7 +1766,7 @@
       "en_sha256": "a0e9439d169c50a4a01288bd3812ef44da37b688eaab4a0b39b8e6b2a5ea3db4"
     },
     "dataList[id=1101403].levelList[level=3].name": {
-      "pl": "Rzeź krwawego płomienia",
+      "pl": "Rzeź Krwawego Płomienia",
       "kr_sha256": "62a154c438934d17bf514af358cf8584cda976e247f8b6e7386bc6be6ccd89f1",
       "en_sha256": "783208944831691ab617e72201a16d90f7903cc6793996010c641f1f005d85e6"
     },
@@ -1816,7 +1816,7 @@
       "en_sha256": "4def430323632be1a58a5ca94a1b90ce2e92d45e7454580bd3ea59e8ac615a9f"
     },
     "dataList[id=1101403].levelList[level=4].name": {
-      "pl": "Rzeź krwawego płomienia",
+      "pl": "Rzeź Krwawego Płomienia",
       "kr_sha256": "62a154c438934d17bf514af358cf8584cda976e247f8b6e7386bc6be6ccd89f1",
       "en_sha256": "783208944831691ab617e72201a16d90f7903cc6793996010c641f1f005d85e6"
     },
@@ -1881,7 +1881,7 @@
       "en_sha256": "1cf73c8e22e654454c8af614fc4f30bee5d45aca58cb2247ed4a10ac3e2c23d1"
     },
     "dataList[id=1101501].levelList[level=1].name": {
-      "pl": "Seria ciosów",
+      "pl": "Seria Ciosów",
       "kr_sha256": "929a6e5f805f89fd22621fa824ff9000418c08ccf285c2dad4f69ac79e1122a4",
       "en_sha256": "147ebe47c90e9d49e9232cf64e51ace66d090faa95af22bd976e5297d4ad0b81"
     },
@@ -1911,7 +1911,7 @@
       "en_sha256": "202826541f6db999663c0fb5338ff10f28c4e448ba2679ff0f9d1f622dda7f03"
     },
     "dataList[id=1101501].levelList[level=2].name": {
-      "pl": "Seria ciosów",
+      "pl": "Seria Ciosów",
       "kr_sha256": "929a6e5f805f89fd22621fa824ff9000418c08ccf285c2dad4f69ac79e1122a4",
       "en_sha256": "147ebe47c90e9d49e9232cf64e51ace66d090faa95af22bd976e5297d4ad0b81"
     },
@@ -1946,7 +1946,7 @@
       "en_sha256": "1287a1836f5fc1a65609edcb892f81d1b5e4e90d48421c87e41802b30b114001"
     },
     "dataList[id=1101501].levelList[level=4].name": {
-      "pl": "Seria ciosów",
+      "pl": "Seria Ciosów",
       "kr_sha256": "929a6e5f805f89fd22621fa824ff9000418c08ccf285c2dad4f69ac79e1122a4",
       "en_sha256": "147ebe47c90e9d49e9232cf64e51ace66d090faa95af22bd976e5297d4ad0b81"
     },
@@ -1976,7 +1976,7 @@
       "en_sha256": "70dcd1e82dd3c89c899771c8ae3f2bfe82677d1c37ec95895f33bddfe28b3213"
     },
     "dataList[id=1101502].levelList[level=1].name": {
-      "pl": "Bezimienne cięcie",
+      "pl": "Bezimienne Cięcie",
       "kr_sha256": "d7f0ed5a3967b82bd6dbe850f4b10ee1626523472f439e53e7928e24b0c5850c",
       "en_sha256": "ded5312995fbce1a2e8516a2b35091dea13041acbda6e2db104535ef8de53002"
     },
@@ -2011,7 +2011,7 @@
       "en_sha256": "209bc0182e52614605f2def1b6c0a333f07a0f81ec4701adf4d21efe5bde7497"
     },
     "dataList[id=1101502].levelList[level=2].name": {
-      "pl": "Bezimienne cięcie",
+      "pl": "Bezimienne Cięcie",
       "kr_sha256": "d7f0ed5a3967b82bd6dbe850f4b10ee1626523472f439e53e7928e24b0c5850c",
       "en_sha256": "ded5312995fbce1a2e8516a2b35091dea13041acbda6e2db104535ef8de53002"
     },
@@ -2056,7 +2056,7 @@
       "en_sha256": "a3f858e3c026116690c2ebfda0743f84b3864481a154c28922b95de730399cf3"
     },
     "dataList[id=1101502].levelList[level=4].name": {
-      "pl": "Bezimienne cięcie",
+      "pl": "Bezimienne Cięcie",
       "kr_sha256": "d7f0ed5a3967b82bd6dbe850f4b10ee1626523472f439e53e7928e24b0c5850c",
       "en_sha256": "ded5312995fbce1a2e8516a2b35091dea13041acbda6e2db104535ef8de53002"
     },
@@ -2081,7 +2081,7 @@
       "en_sha256": "fd97af532e6cd3aaa33a9711c73383992614ac972973cde52c284e577571fc9d"
     },
     "dataList[id=1101503].levelList[level=3].name": {
-      "pl": "Cios spadającej gwiazdy",
+      "pl": "Cios Spadającej Gwiazdy",
       "kr_sha256": "7f6d0e44db63c21c0bd436ec1cf37c8b6a36b0a0277f9e980b82f2da7e42bb3c",
       "en_sha256": "8b8aabdac168dea556884cbae01e80afe8874eafb09f5ad0c33a29ea70517518"
     },
@@ -2106,7 +2106,7 @@
       "en_sha256": "e3903598d702c52769b83c4ed5ac153c8f5130f06d58c939807df459a44b449a"
     },
     "dataList[id=1101503].levelList[level=4].name": {
-      "pl": "Cios spadającej gwiazdy",
+      "pl": "Cios Spadającej Gwiazdy",
       "kr_sha256": "7f6d0e44db63c21c0bd436ec1cf37c8b6a36b0a0277f9e980b82f2da7e42bb3c",
       "en_sha256": "8b8aabdac168dea556884cbae01e80afe8874eafb09f5ad0c33a29ea70517518"
     },
@@ -2286,7 +2286,7 @@
       "en_sha256": "38ea2411948e0b131cfc5e66fb6459233566145b16f5285b97bc4b03493c4829"
     },
     "dataList[id=1101603].levelList[level=3].name": {
-      "pl": "Le Baptême rouge",
+      "pl": "Le Baptême Rouge",
       "kr_sha256": "2e78b7758ed7ef1d77c2f08fb9329284140482895736255178aaca644c53f73a",
       "en_sha256": "49013041a427d2c178bad26338b171b747e7dd13d7e710dc916971ef94056a22"
     },
@@ -2326,7 +2326,7 @@
       "en_sha256": "c207306c293128be3979d92ae05f42d05a531127f5ef3531a081dc49694069f6"
     },
     "dataList[id=1101603].levelList[level=4].name": {
-      "pl": "Le Baptême rouge",
+      "pl": "Le Baptême Rouge",
       "kr_sha256": "2e78b7758ed7ef1d77c2f08fb9329284140482895736255178aaca644c53f73a",
       "en_sha256": "49013041a427d2c178bad26338b171b747e7dd13d7e710dc916971ef94056a22"
     },
@@ -2361,7 +2361,7 @@
       "en_sha256": "9592b6df4e3f67bdc2ab75c25c547c95bea91f60ed905c8a672523e43c452da3"
     },
     "dataList[id=1101605].levelList[level=1].name": {
-      "pl": "Je vous aide",
+      "pl": "Je Vous Aide",
       "kr_sha256": "8fcb7ea06e41a802d923f942f335195815d13fc91ff8222a8a1cbe894e48a4b1",
       "en_sha256": "a47753e35c91285b758210a724c21508f31b0a91c94f1a111ed520dac8465b15"
     },
@@ -2376,7 +2376,7 @@
       "en_sha256": "2334371d5d3f867ff93e713dfcedb300b66b1923851ba821cf5f4dc0a44d1665"
     },
     "dataList[id=1101605].levelList[level=2].name": {
-      "pl": "Je vous aide",
+      "pl": "Je Vous Aide",
       "kr_sha256": "8fcb7ea06e41a802d923f942f335195815d13fc91ff8222a8a1cbe894e48a4b1",
       "en_sha256": "a47753e35c91285b758210a724c21508f31b0a91c94f1a111ed520dac8465b15"
     },
@@ -2396,7 +2396,7 @@
       "en_sha256": "3be3a16f16da4fcb1f83ebc89dd6e8a5c249c004ae3ad51ba3c7f95606c0293d"
     },
     "dataList[id=1101605].levelList[level=4].name": {
-      "pl": "Je vous aide",
+      "pl": "Je Vous Aide",
       "kr_sha256": "8fcb7ea06e41a802d923f942f335195815d13fc91ff8222a8a1cbe894e48a4b1",
       "en_sha256": "a47753e35c91285b758210a724c21508f31b0a91c94f1a111ed520dac8465b15"
     },
@@ -2421,7 +2421,7 @@
       "en_sha256": "978d27c350e20a5c167f7b87cfb46e63aa07c69991c21d0e5efc0f582799428d"
     },
     "dataList[id=1101606].levelList[level=3].name": {
-      "pl": "Je m'expulse",
+      "pl": "Je M'expulse",
       "kr_sha256": "3c4b8bbe207e1f3a6cbf15567080535a30e5fd71bec605e7696bba17aa2e4593",
       "en_sha256": "7de1c044f289098f312629fbb01c6074d9247a2406bca0a9c1da02652e1de5c3"
     },
@@ -2446,7 +2446,7 @@
       "en_sha256": "13997e92d0bb9d3e9c42a3b09303c07ffe3cac22bf3448404ca17c4af24ecf65"
     },
     "dataList[id=1101606].levelList[level=4].name": {
-      "pl": "Je m'expulse",
+      "pl": "Je M'expulse",
       "kr_sha256": "3c4b8bbe207e1f3a6cbf15567080535a30e5fd71bec605e7696bba17aa2e4593",
       "en_sha256": "7de1c044f289098f312629fbb01c6074d9247a2406bca0a9c1da02652e1de5c3"
     },
@@ -2481,7 +2481,7 @@
       "en_sha256": "4f474538f4a2656273d829b85d84c21805999096d204a8bef5406ce561f39c87"
     },
     "dataList[id=1101607].levelList[level=3].name": {
-      "pl": "Je m'abjecte",
+      "pl": "Je M'abjecte",
       "kr_sha256": "93c9c26f1b3ceea99d666b38889650c381610994a541b34e44db138afdf19681",
       "en_sha256": "ab7001ce75e512f1c78f99b9068a38e1d4ed95669dd9aa9a19aca2b7f1545814"
     },
@@ -2516,7 +2516,7 @@
       "en_sha256": "7571d90d2ceeb249af8a3d6803026558d3cbf0492be68815e279e6247bd7ad24"
     },
     "dataList[id=1101607].levelList[level=4].name": {
-      "pl": "Je m'abjecte",
+      "pl": "Je M'abjecte",
       "kr_sha256": "93c9c26f1b3ceea99d666b38889650c381610994a541b34e44db138afdf19681",
       "en_sha256": "ab7001ce75e512f1c78f99b9068a38e1d4ed95669dd9aa9a19aca2b7f1545814"
     },
@@ -3011,7 +3011,7 @@
       "en_sha256": "2e8d8ed6111a0ccb1bbf36f7a460bd2582604ee0840885c1cd016b4df60f7641"
     },
     "dataList[id=1101702].levelList[level=1].name": {
-      "pl": "Na fali natarcia",
+      "pl": "Na Fali Natarcia",
       "kr_sha256": "8942a20f6448dd8758a544fdda3ebbc926858652ad2bcbc89304edb5a58564f6",
       "en_sha256": "d21eb22f0d7634fba4e91ea9e1c21a2661ef01e3d1bf37ca4ee4149766acde97"
     },
@@ -3036,7 +3036,7 @@
       "en_sha256": "387106acb5d2109734d026455890e337119b4e4d2456a982938a959be2eada7e"
     },
     "dataList[id=1101702].levelList[level=2].name": {
-      "pl": "Na fali natarcia",
+      "pl": "Na Fali Natarcia",
       "kr_sha256": "8942a20f6448dd8758a544fdda3ebbc926858652ad2bcbc89304edb5a58564f6",
       "en_sha256": "d21eb22f0d7634fba4e91ea9e1c21a2661ef01e3d1bf37ca4ee4149766acde97"
     },
@@ -3061,7 +3061,7 @@
       "en_sha256": "b5d1c598cd931ea7d45b6be12e622f431da19f437be7965cb0dbeb120886cca8"
     },
     "dataList[id=1101702].levelList[level=4].name": {
-      "pl": "Na fali natarcia",
+      "pl": "Na Fali Natarcia",
       "kr_sha256": "8942a20f6448dd8758a544fdda3ebbc926858652ad2bcbc89304edb5a58564f6",
       "en_sha256": "d21eb22f0d7634fba4e91ea9e1c21a2661ef01e3d1bf37ca4ee4149766acde97"
     },
@@ -3101,7 +3101,7 @@
       "en_sha256": "d179461f0fbdc3b625797e54e632df2ecf543b6d0056f8ce0714f7b5fd781f25"
     },
     "dataList[id=1101703].levelList[level=3].name": {
-      "pl": "Zamach włócznią",
+      "pl": "Zamach Włócznią",
       "kr_sha256": "240e28117cec0530102170f627771b15dcfb638f7178d354a54a1318b25956c3",
       "en_sha256": "6966ddd42e4e667d26c4a319e20c1a793e4c5eebc24fb150aba6174cec5d489f"
     },
@@ -3141,7 +3141,7 @@
       "en_sha256": "66e3ef31e39eef287e73bfa3e062c8bf937558e598bce55d4549c339b388aafb"
     },
     "dataList[id=1101703].levelList[level=4].name": {
-      "pl": "Zamach włócznią",
+      "pl": "Zamach Włócznią",
       "kr_sha256": "240e28117cec0530102170f627771b15dcfb638f7178d354a54a1318b25956c3",
       "en_sha256": "6966ddd42e4e667d26c4a319e20c1a793e4c5eebc24fb150aba6174cec5d489f"
     },
@@ -3156,7 +3156,7 @@
       "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27"
     },
     "dataList[id=1101704].levelList[level=3].desc": {
-      "pl": "<style=\"highlight\">[StartBattle] Jeśli [WedgeMarkYellow] celu wynosi co najmniej 4, zamiast tego aktywuje się jako ‘Przebiję cię szybko i pewnie’ (1 raz na turę, działa też przy ataku jednostronnym)</style>\n[WhenUse] Jeśli moc [Breath] na sobie wynosi co najmniej 6: moc monety +1\n[OnSucceedEvade] Zyskuje: [Breath] <style=\"highlight\">2</style> (3 razy na turę)\n[OnBattleEnd] Bez [BattleFieldKnow] z efektów umiejętności w tej turze zyskuje: [BattleFieldKnow] 1 (1 raz na turę)",
+      "pl": "<style=\"highlight\">[StartBattle] Jeśli [WedgeMarkYellow] celu wynosi co najmniej 4, zamiast tego aktywuje się jako ‘Przebiję Cię Szybko i Pewnie’ (1 raz na turę, działa też przy ataku jednostronnym)</style>\n[WhenUse] Jeśli moc [Breath] na sobie wynosi co najmniej 6: moc monety +1\n[OnSucceedEvade] Zyskuje: [Breath] <style=\"highlight\">2</style> (3 razy na turę)\n[OnBattleEnd] Bez [BattleFieldKnow] z efektów umiejętności w tej turze zyskuje: [BattleFieldKnow] 1 (1 raz na turę)",
       "kr_sha256": "1db4c292794eff6c8849f0f15e0c6eff171cdaad54220c621127aba85e4298d4",
       "en_sha256": "3b76a51d89414877895a28b48915e1e7671a534200a9ee145fafce2506bf2482"
     },
@@ -3166,7 +3166,7 @@
       "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27"
     },
     "dataList[id=1101704].levelList[level=4].desc": {
-      "pl": "[StartBattle] Jeśli [WedgeMarkYellow] celu wynosi co najmniej 4, zamiast tego aktywuje się jako ‘Przebiję cię szybko i pewnie’ (1 raz na turę, działa też przy ataku jednostronnym)\n[WhenUse] Jeśli moc [Breath] na sobie wynosi co najmniej 6: moc monety +1\n[OnSucceedEvade] Zyskuje: [Breath] 2 (3 razy na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje na następną turę: [Agility] 1 (1 raz na turę)</style>\n[OnBattleEnd] Bez [BattleFieldKnow] z efektów umiejętności w tej turze zyskuje: [BattleFieldKnow] 1 (1 raz na turę)",
+      "pl": "[StartBattle] Jeśli [WedgeMarkYellow] celu wynosi co najmniej 4, zamiast tego aktywuje się jako ‘Przebiję Cię Szybko i Pewnie’ (1 raz na turę, działa też przy ataku jednostronnym)\n[WhenUse] Jeśli moc [Breath] na sobie wynosi co najmniej 6: moc monety +1\n[OnSucceedEvade] Zyskuje: [Breath] 2 (3 razy na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje na następną turę: [Agility] 1 (1 raz na turę)</style>\n[OnBattleEnd] Bez [BattleFieldKnow] z efektów umiejętności w tej turze zyskuje: [BattleFieldKnow] 1 (1 raz na turę)",
       "kr_sha256": "da18e1d2a8ddb8ef9598ee1b7bfddf3115e481be4418e37efe0d41ece6ffa59f",
       "en_sha256": "05d47e3146d841a647a4855c9324765f4879c16973f5360122127b5f1d7c6d39"
     },
@@ -3256,7 +3256,7 @@
       "en_sha256": "c848e3b21acbbab7b308271f4526f803e0224c21668a37c131c52757884a5bf4"
     },
     "dataList[id=1101705].levelList[level=3].name": {
-      "pl": "Przebiję cię szybko i pewnie",
+      "pl": "Przebiję Cię Szybko i Pewnie",
       "kr_sha256": "7cb8d96e59cc1d7f86b813e26dd7022dbf9a41246d02a4c4bc29f08ffe9620fa",
       "en_sha256": "fb346f106df28e480fd12d9a4d646ed8c26dcf81357aa08be9954eb3f96391f9"
     },
@@ -3341,7 +3341,7 @@
       "en_sha256": "a52341368714a2c144d15a1407c45958271d2c734f010abd52b6d83eaf32db4c"
     },
     "dataList[id=1101705].levelList[level=4].name": {
-      "pl": "Przebiję cię szybko i pewnie",
+      "pl": "Przebiję Cię Szybko i Pewnie",
       "kr_sha256": "7cb8d96e59cc1d7f86b813e26dd7022dbf9a41246d02a4c4bc29f08ffe9620fa",
       "en_sha256": "fb346f106df28e480fd12d9a4d646ed8c26dcf81357aa08be9954eb3f96391f9"
     },
@@ -3356,7 +3356,7 @@
       "en_sha256": "6c71b643f5c3c3be96316a4513d02c77b8177e368c8bad5ddd6f97b381f0e1d0"
     },
     "dataList[id=1101801].levelList[level=1].name": {
-      "pl": "Cięcie z obrotu",
+      "pl": "Cięcie z Obrotu",
       "kr_sha256": "eb2156aebd4ea63c3d0c6870097e6b019b9883fed6cfe0a41c929a06ad9a1511",
       "en_sha256": "b7115589f6b4a964f84751283f662bcf70ba50b81e8ea50f4ff7e6d0ccf1e5fa"
     },
@@ -3381,7 +3381,7 @@
       "en_sha256": "6b86d806cdeceb5fe486da069ac53417a5da9be193702ad8f21d43cbc98d8726"
     },
     "dataList[id=1101801].levelList[level=2].name": {
-      "pl": "Cięcie z obrotu",
+      "pl": "Cięcie z Obrotu",
       "kr_sha256": "eb2156aebd4ea63c3d0c6870097e6b019b9883fed6cfe0a41c929a06ad9a1511",
       "en_sha256": "b7115589f6b4a964f84751283f662bcf70ba50b81e8ea50f4ff7e6d0ccf1e5fa"
     },
@@ -3406,7 +3406,7 @@
       "en_sha256": "88057210bd003d517635e18fa6a1b09bf136bcbf5035a7846f0f29861bff1303"
     },
     "dataList[id=1101801].levelList[level=4].name": {
-      "pl": "Cięcie z obrotu",
+      "pl": "Cięcie z Obrotu",
       "kr_sha256": "eb2156aebd4ea63c3d0c6870097e6b019b9883fed6cfe0a41c929a06ad9a1511",
       "en_sha256": "b7115589f6b4a964f84751283f662bcf70ba50b81e8ea50f4ff7e6d0ccf1e5fa"
     },
@@ -3531,12 +3531,12 @@
       "en_sha256": "4f45f6966ff4213a657aeb3845121741105a8234e4440c2b966021231f22ca64"
     },
     "dataList[id=1101803].levelList[level=3].desc": {
-      "pl": "Po odrzuceniu tej umiejętności ze skrajnie lewego slotu zyskuje: [ResultEnhancement] 2, [SipOfAlcoholAlly] 6 (1 raz na turę)\nJeśli własna szybkość jest o co najmniej 2 wyższa niż celu: moc monety +1\n\n[TurnStartBattle] Jeśli w żadnym slocie nie ma ‘Pijanego Snu na Falach’, a są efekty [Hoegwangbanjo] i [DrunkAwakeningAlly], zmienia umiejętność w ‘Pijacki sen, rozkołysane fale’ (1 raz na turę, najpierw dolną umiejętność skrajnie lewego slotu)\n[BeforeUse] Z efektem [DrunkAwakeningAlly] aktywuje się jako ‘Prawda - Ostateczne ścięcie’ (1 raz na turę)\n\n[WhenUse] [Discard] nieużytej umiejętności z tego slotu umiejętności\n[WhenUse] Jeśli suma mocy [Breath] na sobie i mocy [Burst] celu wynosi co najmniej 6: moc monety +1\n[WhenUse] Jeśli ma efekt [SamjaeGeombeop]: moc końcowa +1, wszystkie monety zmieniają się w: [SuperCoin]\n[WhenUse] Zyskuje: [Breath] 3",
+      "pl": "Po odrzuceniu tej umiejętności ze skrajnie lewego slotu zyskuje: [ResultEnhancement] 2, [SipOfAlcoholAlly] 6 (1 raz na turę)\nJeśli własna szybkość jest o co najmniej 2 wyższa niż celu: moc monety +1\n\n[TurnStartBattle] Jeśli w żadnym slocie nie ma ‘Pijanego Snu na Falach’, a są efekty [Hoegwangbanjo] i [DrunkAwakeningAlly], zmienia umiejętność w ‘Pijacki sen, rozkołysane fale’ (1 raz na turę, najpierw dolną umiejętność skrajnie lewego slotu)\n[BeforeUse] Z efektem [DrunkAwakeningAlly] aktywuje się jako ‘Prawda - Ostateczne Ścięcie’ (1 raz na turę)\n\n[WhenUse] [Discard] nieużytej umiejętności z tego slotu umiejętności\n[WhenUse] Jeśli suma mocy [Breath] na sobie i mocy [Burst] celu wynosi co najmniej 6: moc monety +1\n[WhenUse] Jeśli ma efekt [SamjaeGeombeop]: moc końcowa +1, wszystkie monety zmieniają się w: [SuperCoin]\n[WhenUse] Zyskuje: [Breath] 3",
       "kr_sha256": "680cd6c933ea5be6a62b38297ab93d662bf43b3ea8aa73a7ff695cf27f0ebdca",
       "en_sha256": "9b758b65c62677ce4e054cad4e1a3bc9708eb838ba1b751d03ae2b0ce8440ca6"
     },
     "dataList[id=1101803].levelList[level=3].name": {
-      "pl": "Ostateczne ścięcie",
+      "pl": "Ostateczne Ścięcie",
       "kr_sha256": "452c0502359825efee068abe19d7fa230dea7163c9690b8d1c2969715362a833",
       "en_sha256": "2e275ff4ea12b61be298b0837efb5b021ed1223a151d7ca01c6ca0d345ec3f9f"
     },
@@ -3571,12 +3571,12 @@
       "en_sha256": "36fed2a636b7efe860a0a3b926d1946a2c0915b898ca54d5d7d9703941777240"
     },
     "dataList[id=1101803].levelList[level=4].desc": {
-      "pl": "Po odrzuceniu tej umiejętności ze skrajnie lewego slotu zyskuje: [ResultEnhancement] 2, [SipOfAlcoholAlly] 6 (1 raz na turę)\nJeśli własna szybkość jest o co najmniej 2 wyższa niż celu: moc monety +1\n\n[TurnStartBattle] Jeśli w żadnym slocie nie ma ‘Pijanego Snu na Falach’, a są efekty [Hoegwangbanjo] i [DrunkAwakeningAlly], zmienia umiejętność w ‘Pijacki sen, rozkołysane fale’ (1 raz na turę, najpierw dolną umiejętność skrajnie lewego slotu)\n[BeforeUse] Z efektem [DrunkAwakeningAlly] aktywuje się jako ‘Prawda - Ostateczne ścięcie’ (1 raz na turę)\n\n[WhenUse] [Discard] nieużytej umiejętności z tego slotu umiejętności\n[WhenUse] Moc monety +1 <style=\"highlight\">za każde 6 punktów</style> sumy mocy [Breath] na sobie i mocy [Burst] celu <style=\"highlight\">(maks. 2)</style>\n[WhenUse] Jeśli ma efekt [SamjaeGeombeop]: moc końcowa +1, wszystkie monety zmieniają się w: [SuperCoin]\n[WhenUse] Zyskuje: [Breath] 3",
+      "pl": "Po odrzuceniu tej umiejętności ze skrajnie lewego slotu zyskuje: [ResultEnhancement] 2, [SipOfAlcoholAlly] 6 (1 raz na turę)\nJeśli własna szybkość jest o co najmniej 2 wyższa niż celu: moc monety +1\n\n[TurnStartBattle] Jeśli w żadnym slocie nie ma ‘Pijanego Snu na Falach’, a są efekty [Hoegwangbanjo] i [DrunkAwakeningAlly], zmienia umiejętność w ‘Pijacki sen, rozkołysane fale’ (1 raz na turę, najpierw dolną umiejętność skrajnie lewego slotu)\n[BeforeUse] Z efektem [DrunkAwakeningAlly] aktywuje się jako ‘Prawda - Ostateczne Ścięcie’ (1 raz na turę)\n\n[WhenUse] [Discard] nieużytej umiejętności z tego slotu umiejętności\n[WhenUse] Moc monety +1 <style=\"highlight\">za każde 6 punktów</style> sumy mocy [Breath] na sobie i mocy [Burst] celu <style=\"highlight\">(maks. 2)</style>\n[WhenUse] Jeśli ma efekt [SamjaeGeombeop]: moc końcowa +1, wszystkie monety zmieniają się w: [SuperCoin]\n[WhenUse] Zyskuje: [Breath] 3",
       "kr_sha256": "134e70d6195173a4f976a967dc8932e3ad4b1f8158d64b3ef545477df25a0dbb",
       "en_sha256": "04c8ac49f62ceecd13e109287e3810cdbe7554e6986e1586307bb1c7d564ee3d"
     },
     "dataList[id=1101803].levelList[level=4].name": {
-      "pl": "Ostateczne ścięcie",
+      "pl": "Ostateczne Ścięcie",
       "kr_sha256": "452c0502359825efee068abe19d7fa230dea7163c9690b8d1c2969715362a833",
       "en_sha256": "2e275ff4ea12b61be298b0837efb5b021ed1223a151d7ca01c6ca0d345ec3f9f"
     },
@@ -3586,7 +3586,7 @@
       "en_sha256": "4f4006e0ade8b4bb2169fcf64510e9d841d6ab7b55ea1c8a264d37e8fec048dd"
     },
     "dataList[id=1101804].levelList[level=1].name": {
-      "pl": "Pijacki krok cienia",
+      "pl": "Pijacki Krok Cienia",
       "kr_sha256": "768a0b41d517e112a3d1590b009c8bc4c2f381691aba864a3f6cf440b9b5ed75",
       "en_sha256": "b69a43552978406d11f6734b2991040133cccf696e646bb306e1801b08aa3373"
     },
@@ -3596,7 +3596,7 @@
       "en_sha256": "4001125b3e6bd858a1bbc661fbb8aea5aeca3164cb062a846d6cf86dd54335f7"
     },
     "dataList[id=1101804].levelList[level=4].name": {
-      "pl": "Pijacki krok cienia",
+      "pl": "Pijacki Krok Cienia",
       "kr_sha256": "768a0b41d517e112a3d1590b009c8bc4c2f381691aba864a3f6cf440b9b5ed75",
       "en_sha256": "b69a43552978406d11f6734b2991040133cccf696e646bb306e1801b08aa3373"
     },
@@ -3631,7 +3631,7 @@
       "en_sha256": "877cc0db724dbfc38d55ce8aae398475a4b5aaa3b35e711f86a2631e24b880b1"
     },
     "dataList[id=1101805].levelList[level=3].name": {
-      "pl": "Prawda - Ostateczne ścięcie",
+      "pl": "Prawda - Ostateczne Ścięcie",
       "kr_sha256": "ba6d95058eb80217045cc28e3867c4df91edc5592a3bfa187e6d4b27929e3da8",
       "en_sha256": "2842a6916ce073c07689cd80bdf7a96841f331b6383e3fa412037090b074f950"
     },
@@ -3666,7 +3666,7 @@
       "en_sha256": "7ebff392f0cab539cfc24631fd60aac6fc0de2ccb0074d93573817f7ba5a5818"
     },
     "dataList[id=1101805].levelList[level=4].name": {
-      "pl": "Prawda - Ostateczne ścięcie",
+      "pl": "Prawda - Ostateczne Ścięcie",
       "kr_sha256": "ba6d95058eb80217045cc28e3867c4df91edc5592a3bfa187e6d4b27929e3da8",
       "en_sha256": "2842a6916ce073c07689cd80bdf7a96841f331b6383e3fa412037090b074f950"
     },
@@ -3711,7 +3711,7 @@
       "en_sha256": "a7925365b7512805fa8f5367ff2da98654de3fee4d351e68974976d3ab47b21c"
     },
     "dataList[id=1101806].levelList[level=3].desc": {
-      "pl": "Na tę umiejętność nie działa efekt [Discard]\n\n[BeforeUse] Bez efektu [DrunkAwakeningAlly] zmienia się zamiast tego w ‘Ostateczne ścięcie’\n\n[WhenUse] Siła starcia +(liczba negatywnych efektów głównego celu/2) (maks. 2)\n[WhenUse] Moc monety +1 za każde 6 punktów sumy mocy [Breath] na sobie i mocy [Burst] wszystkich celów ataku (maks. 3)\n[WhenUse] Obrażenia zadawane głównemu celowi +20% za każdy cel ataku poniżej wagi ataku tej umiejętności (w walce skupionej liczone wg części)\n[WhenUse] Zyskuje: [Breath] 6\n[WhenUse] Zyskuje na następną turę: [Agility] 1\n\n[EndSkill] Zużywa w całości: [Hoegwangbanjo], [DrunkAwakeningAlly]",
+      "pl": "Na tę umiejętność nie działa efekt [Discard]\n\n[BeforeUse] Bez efektu [DrunkAwakeningAlly] zmienia się zamiast tego w ‘Ostateczne Ścięcie’\n\n[WhenUse] Siła starcia +(liczba negatywnych efektów głównego celu/2) (maks. 2)\n[WhenUse] Moc monety +1 za każde 6 punktów sumy mocy [Breath] na sobie i mocy [Burst] wszystkich celów ataku (maks. 3)\n[WhenUse] Obrażenia zadawane głównemu celowi +20% za każdy cel ataku poniżej wagi ataku tej umiejętności (w walce skupionej liczone wg części)\n[WhenUse] Zyskuje: [Breath] 6\n[WhenUse] Zyskuje na następną turę: [Agility] 1\n\n[EndSkill] Zużywa w całości: [Hoegwangbanjo], [DrunkAwakeningAlly]",
       "kr_sha256": "ee42b9d5d4f42ca39147d32bfaee175e1c2b00492ff4b134c6b60cd4a90068ce",
       "en_sha256": "0c5adc60420f8ada49988ac78c651910cd1c1e29630a9512e1af6865a00c8e6c"
     },
@@ -3766,7 +3766,7 @@
       "en_sha256": "a7925365b7512805fa8f5367ff2da98654de3fee4d351e68974976d3ab47b21c"
     },
     "dataList[id=1101806].levelList[level=4].desc": {
-      "pl": "Na tę umiejętność nie działa efekt [Discard]\n\n[BeforeUse] Bez efektu [DrunkAwakeningAlly] zmienia się zamiast tego w ‘Ostateczne ścięcie’\n\n[WhenUse] Siła starcia +(<style=\"highlight\">liczba negatywnych efektów głównego celu</style>) (maks. 2)\n[WhenUse] Moc monety +1 za każde 6 punktów sumy mocy [Breath] na sobie i mocy [Burst] wszystkich celów ataku (maks. <style=\"highlight\">4</style>)\n[WhenUse] Obrażenia zadawane głównemu celowi +<style=\"highlight\">40%</style> za każdy cel ataku poniżej wagi ataku tej umiejętności (w walce skupionej liczone wg części)\n[WhenUse] Zyskuje: [Breath] 6\n[WhenUse] Zyskuje na następną turę: [Agility] <style=\"highlight\">2</style>\n\n[EndSkill] Zużywa w całości: [Hoegwangbanjo], [DrunkAwakeningAlly]",
+      "pl": "Na tę umiejętność nie działa efekt [Discard]\n\n[BeforeUse] Bez efektu [DrunkAwakeningAlly] zmienia się zamiast tego w ‘Ostateczne Ścięcie’\n\n[WhenUse] Siła starcia +(<style=\"highlight\">liczba negatywnych efektów głównego celu</style>) (maks. 2)\n[WhenUse] Moc monety +1 za każde 6 punktów sumy mocy [Breath] na sobie i mocy [Burst] wszystkich celów ataku (maks. <style=\"highlight\">4</style>)\n[WhenUse] Obrażenia zadawane głównemu celowi +<style=\"highlight\">40%</style> za każdy cel ataku poniżej wagi ataku tej umiejętności (w walce skupionej liczone wg części)\n[WhenUse] Zyskuje: [Breath] 6\n[WhenUse] Zyskuje na następną turę: [Agility] <style=\"highlight\">2</style>\n\n[EndSkill] Zużywa w całości: [Hoegwangbanjo], [DrunkAwakeningAlly]",
       "kr_sha256": "da017f92441bc8e490a25f06a795738804708c0dac8101ceab246a1b32f66ddc",
       "en_sha256": "7770ec8e5a0d6022c1e1905c5b664482558b11cbcf448c8f2dd8b76ecccac34b"
     },

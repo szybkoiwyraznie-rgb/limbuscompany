@@ -25,13 +25,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Rozpoczęcie zdjęć z bliska (×2)
+##### Umiejętność: Rozpoczęcie Zdjęć z Bliska (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Odwrót; odwrót; (×2)
+##### Umiejętność: Odwrót; Odwrót; (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -39,8 +39,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Mechaniczny umysł** — Poczytalność stale wynosi 0.
-- **Uwaga: kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
+- **Mechaniczny Umysł** — Poczytalność stale wynosi 0.
+- **Uwaga: Kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
 
 #### Dron aresztujący K Corp.
 
@@ -59,19 +59,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Rozpoczęcie zdjęć z bliska (×2)
+##### Umiejętność: Rozpoczęcie Zdjęć z Bliska (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Odwrót; odwrót; (×2)
+##### Umiejętność: Odwrót; Odwrót; (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Błysk; błysk; (×2)
+##### Umiejętność: Błysk; Błysk; (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -85,8 +85,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Mechaniczny umysł** — Poczytalność stale wynosi 0.
-- **Uwaga: kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
+- **Mechaniczny Umysł** — Poczytalność stale wynosi 0.
+- **Uwaga: Kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
 
 #### Dron filmujący K Corp. (wariant 2)
 
@@ -105,19 +105,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Rozpoczęcie zdjęć z bliska (×2)
+##### Umiejętność: Rozpoczęcie Zdjęć z Bliska (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Odwrót; odwrót; (×2)
+##### Umiejętność: Odwrót; Odwrót; (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Błysk; błysk; (×2)
+##### Umiejętność: Błysk; Błysk; (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -137,8 +137,8 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Mechaniczny umysł** — Poczytalność stale wynosi 0.
-- **Uwaga: kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
+- **Mechaniczny Umysł** — Poczytalność stale wynosi 0.
+- **Uwaga: Kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
 
 ### Etap 4-3 · Drony i Anomalie
 
@@ -174,19 +174,19 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rozpoczęcie zdjęć z bliska (×3)
+##### Umiejętność: Rozpoczęcie Zdjęć z Bliska (×3)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Odwrót; odwrót; (×2)
+##### Umiejętność: Odwrót; Odwrót; (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Błysk; błysk;
+##### Umiejętność: Błysk; Błysk;
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -277,19 +277,19 @@ TETH · M-01-11-07-tear
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Przelewający się smutek
+##### Umiejętność: Przelewający się Smutek
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          7 |         +4 |      1 |    1 |
 
-##### Umiejętność: Gorący płacz
+##### Umiejętność: Gorący Płacz
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          8 |        +10 |      1 |    1 |
 
-##### Umiejętność: Gorący krzyk
+##### Umiejętność: Gorący Krzyk
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -297,7 +297,7 @@ TETH · M-01-11-07-tear
 
 **Pasywki:**
 
-- **Całkowite obezwładnienie** — Po zniszczeniu głowy w następnej turze przełamane są wszystkie części. Potem do końca walki wszystkie części mają Spadek Mocy Ataku 3.
+- **Całkowite Obezwładnienie** — Po zniszczeniu głowy w następnej turze przełamane są wszystkie części. Potem do końca walki wszystkie części mają Spadek Mocy Ataku 3.
 
 ### Etap 4-4 · Drony i Anomalie 2
 
@@ -352,9 +352,9 @@ TETH · M-01-11-07-tear
 
 **Pasywki:**
 
-- **Mechaniczny umysł** — Poczytalność stale wynosi 0.
-- **Uwaga: chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
-- **Uwaga: kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
+- **Mechaniczny Umysł** — Poczytalność stale wynosi 0.
+- **Uwaga: Chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
+- **Uwaga: Kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
 
 #### Prymitywny robot z kulą burzącą
 
@@ -387,9 +387,9 @@ TETH · M-01-11-07-tear
 
 **Pasywki:**
 
-- **Mechaniczny umysł** — Poczytalność stale wynosi 0.
-- **Uwaga: chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
-- **Uwaga: kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
+- **Mechaniczny Umysł** — Poczytalność stale wynosi 0.
+- **Uwaga: Chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
+- **Uwaga: Kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
 
 ### Etap 4-11 · Organizacja terrorystyczna 2
 
@@ -438,7 +438,7 @@ TETH · M-01-11-07-tear
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          5 |         +2 |      3 |    1 |
 
-##### Umiejętność: Tryb obronny (×2)
+##### Umiejętność: Tryb Obronny (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -446,10 +446,10 @@ TETH · M-01-11-07-tear
 
 **Pasywki:**
 
-- **Mechaniczny umysł** — Poczytalność stale wynosi 0.
-- **Uwaga: chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
-- **Uwaga: kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
-- **Uszkodzona funkcja rozrywania** — Po wpadnięciu w stan przełamania nakładane Rozerwanie i jego licznik -1
+- **Mechaniczny Umysł** — Poczytalność stale wynosi 0.
+- **Uwaga: Chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
+- **Uwaga: Kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
+- **Uszkodzona Funkcja Rozrywania** — Po wpadnięciu w stan przełamania nakładane Rozerwanie i jego licznik -1
 
 ### Etap 4-13 · Ampułki rozpadu 2
 
@@ -492,7 +492,7 @@ TETH · M-01-11-07-tear
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          5 |         +2 |      2 |    1 |
 
-##### Umiejętność: Tryb obronny (×2)
+##### Umiejętność: Tryb Obronny (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -500,10 +500,10 @@ TETH · M-01-11-07-tear
 
 **Pasywki:**
 
-- **Mechaniczny umysł** — Poczytalność stale wynosi 0.
-- **Uwaga: chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
-- **Uwaga: kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
-- **Uszkodzona funkcja wstrząsów** — Po wpadnięciu w stan przełamania nakładane Drżenie i jego licznik -1
+- **Mechaniczny Umysł** — Poczytalność stale wynosi 0.
+- **Uwaga: Chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
+- **Uwaga: Kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
+- **Uszkodzona Funkcja Wstrząsów** — Po wpadnięciu w stan przełamania nakładane Drżenie i jego licznik -1
 
 ### Etap 4-14 · Ampułki rozpadu 3
 
@@ -541,7 +541,7 @@ TETH · M-01-11-07-tear
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wzmocnienie drgań (×2)
+##### Umiejętność: Wzmocnienie Drgań (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -559,13 +559,13 @@ TETH · M-01-11-07-tear
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          8 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wykryto lukę (×2)
+##### Umiejętność: Wykryto Lukę (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |         20 |         −5 |      1 |    1 |
 
-##### Umiejętność: Tryb obronny (×2)
+##### Umiejętność: Tryb Obronny (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -579,11 +579,11 @@ TETH · M-01-11-07-tear
 
 **Pasywki:**
 
-- **Mechaniczny umysł** — Poczytalność stale wynosi 0.
-- **Uwaga: chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
-- **Przegrzana funkcja ataku** — Po przełamaniu celu własnym atakiem w następnej turze zyskuje Wzrost Obrażeń 3
-- **Zniszczona funkcja rozrywania** — Po wpadnięciu w stan przełamania nakładane Rozerwanie i jego licznik -3
-- **Zniszczona funkcja wstrząsów** — Po wpadnięciu w stan przełamania nakładane Drżenie i jego licznik -3
+- **Mechaniczny Umysł** — Poczytalność stale wynosi 0.
+- **Uwaga: Chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
+- **Przegrzana Funkcja Ataku** — Po przełamaniu celu własnym atakiem w następnej turze zyskuje Wzrost Obrażeń 3
+- **Zniszczona Funkcja Rozrywania** — Po wpadnięciu w stan przełamania nakładane Rozerwanie i jego licznik -3
+- **Zniszczona Funkcja Wstrząsów** — Po wpadnięciu w stan przełamania nakładane Drżenie i jego licznik -3
 
 ### Etap 4-16 · Wiek człowieka
 
@@ -647,7 +647,7 @@ TETH · M-01-11-07-tear
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wzmocnienie drgań (×2)
+##### Umiejętność: Wzmocnienie Drgań (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -659,7 +659,7 @@ TETH · M-01-11-07-tear
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Odpalenie silnika
+##### Umiejętność: Odpalenie Silnika
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -686,7 +686,7 @@ TETH · M-01-11-07-tear
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Przyspieszenie tarcia (×2)
+##### Umiejętność: Przyspieszenie Tarcia (×2)
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -704,7 +704,7 @@ TETH · M-01-11-07-tear
 | ---: | -------- | ------ | ---------: | ----------------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 | +1 / +1 / +1 / +2 |      4 |    1 |
 
-##### Umiejętność: Odpalenie silnika
+##### Umiejętność: Odpalenie Silnika
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -743,31 +743,31 @@ TETH · M-01-11-07-tear
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Silne wzmocnienie (×2)
+##### Umiejętność: Silne Wzmocnienie (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Przemiana drgań
+##### Umiejętność: Przemiana Drgań
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Ściśnięcie drgań
+##### Umiejętność: Ściśnięcie Drgań
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          6 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zagrajmy o całą pulę
+##### Umiejętność: Zagrajmy o Całą Pulę
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |         20 |         −8 |      1 |    1 |
 
-##### Umiejętność: Ostatnia rozgrzewka
+##### Umiejętność: Ostatnia Rozgrzewka
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -775,10 +775,10 @@ TETH · M-01-11-07-tear
 
 **Pasywki:**
 
-- **Klucz w ruch** — Zyskuje Współdrganie o wartości równej liczbie monet z orłem, które trafiły w tej turze. (maks. 10)
+- **Klucz w Ruch** — Zyskuje Współdrganie o wartości równej liczbie monet z orłem, które trafiły w tej turze. (maks. 10)
 - **Szef Warsztatu Różany Klucz** — Nakłada dodatkowe Drżenie równe liczbie sojuszników poległych w tej fali
 - **To już koniec?** — Gdy zostaje bez sojuszników, co turę zyskuje: Współdrganie 1, Asymilacja Drżenia 1.
-- **Nie ma wyjścia** — Gdy zostaje bez sojuszników, w następnej turze obiera za cel tego, kto ostatnio go zaatakował.
+- **Nie Ma Wyjścia** — Gdy zostaje bez sojuszników, w następnej turze obiera za cel tego, kto ostatnio go zaatakował.
 
 ### Etap 4-22 · Zdrajca 2
 
@@ -813,13 +813,13 @@ TETH · M-01-11-07-tear
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Zakręci ci się w głowie (×2)
+##### Umiejętność: Zakręci Ci się w Głowie (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Przyspieszenie drgań (×2)
+##### Umiejętność: Przyspieszenie Drgań (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -831,7 +831,7 @@ TETH · M-01-11-07-tear
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Odpalenie silnika
+##### Umiejętność: Odpalenie Silnika
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -886,13 +886,13 @@ TETH · M-01-11-07-tear
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Aktywacja pocisków HP
+##### Umiejętność: Aktywacja Pocisków HP
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Obezwładnienie celu
+##### Umiejętność: Obezwładnienie Celu
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -902,7 +902,7 @@ TETH · M-01-11-07-tear
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Urządzenie grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
+- **Urządzenie Grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
 
 #### Skamieniały ochroniarz punktu kontrolnego K Corp.
 
@@ -925,7 +925,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Aktywacja pocisków HP (×3)
+##### Umiejętność: Aktywacja Pocisków HP (×3)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -947,7 +947,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Urządzenie grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
+- **Urządzenie Grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
 
 #### Zhakowany dron regeneracyjny K Corp.
 
@@ -992,9 +992,9 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Mechaniczny umysł** — Poczytalność stale wynosi 0.
-- **Uwaga: chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
-- **Uwaga: kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
+- **Mechaniczny Umysł** — Poczytalność stale wynosi 0.
+- **Uwaga: Chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
+- **Uwaga: Kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
 
 ### Etap 4-31 · Przejęcie
 
@@ -1051,7 +1051,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Urządzenie grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
+- **Urządzenie Grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
 
 ### Etap 4-32 · Przejęcie 2
 
@@ -1080,19 +1080,19 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Zatrzymać intruza (×3)
+##### Umiejętność: Zatrzymać Intruza (×3)
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wstęp wzbroniony
+##### Umiejętność: Wstęp Wzbroniony
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Odcięcie wejścia
+##### Umiejętność: Odcięcie Wejścia
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1108,7 +1108,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Urządzenie grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
+- **Urządzenie Grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
 
 ### Etap 4-33 · Sprytny złoczyńca
 
@@ -1136,25 +1136,25 @@ Po 3. turze ucieka
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Płyn obezwładniający (×2)
+##### Umiejętność: Płyn Obezwładniający (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wybuchowy płyn (×2)
+##### Umiejętność: Wybuchowy Płyn (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Chlupoczący płyn (×2)
+##### Umiejętność: Chlupoczący Płyn (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Płynna osłona (×2)
+##### Umiejętność: Płynna Osłona (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1181,25 +1181,25 @@ Po 3. turze ucieka
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Klątwa ranienia (×2)
+##### Umiejętność: Klątwa Ranienia (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Mnożąca się klątwa (×2)
+##### Umiejętność: Mnożąca się Klątwa (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Rozwarta rana (×2)
+##### Umiejętność: Rozwarta Rana (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Talizman obronny (×2)
+##### Umiejętność: Talizman Obronny (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1238,31 +1238,31 @@ Po 3. turze ucieka
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Klątwa ranienia (×2)
+##### Umiejętność: Klątwa Ranienia (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Mnożąca się klątwa (×2)
+##### Umiejętność: Mnożąca się Klątwa (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Klątwa pętania (×2)
+##### Umiejętność: Klątwa Pętania (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          6 |         +3 |      2 |    1 |
 
-##### Umiejętność: Uwydatniona rana
+##### Umiejętność: Uwydatniona Rana
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Talizman obronny
+##### Umiejętność: Talizman Obronny
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1295,25 +1295,25 @@ Po 3. turze ucieka
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Płyn obezwładniający (×2)
+##### Umiejętność: Płyn Obezwładniający (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wybuchowy płyn (×2)
+##### Umiejętność: Wybuchowy Płyn (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Chlupoczący płyn (×2)
+##### Umiejętność: Chlupoczący Płyn (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Płynna osłona
+##### Umiejętność: Płynna Osłona
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1322,7 +1322,7 @@ Po 3. turze ucieka
 **Pasywki:**
 
 - **Upojenie** — Gdy ma 5 kotów, zyskuje Upojenie 5.
-- **Lek na kaca** — Gdy Upojenie wynosi 5, używa umiejętności obronnej.
+- **Lek na Kaca** — Gdy Upojenie wynosi 5, używa umiejętności obronnej.
 
 ### Etap 4-37 · Pilne wezwanie 3
 
@@ -1357,7 +1357,7 @@ Po 3. turze ucieka
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Aktywacja pocisków HP (×2)
+##### Umiejętność: Aktywacja Pocisków HP (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1369,7 +1369,7 @@ Po 3. turze ucieka
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          6 |         +2 |      2 |    1 |
 
-##### Umiejętność: Obezwładnienie celu
+##### Umiejętność: Obezwładnienie Celu
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1379,7 +1379,7 @@ Po 3. turze ucieka
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Urządzenie grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
+- **Urządzenie Grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
 
 ### Etap 4-39 · Chwalebna przeszłość 2
 
@@ -1422,7 +1422,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          1 |         +1 |      1 |    1 |
 
-##### Umiejętność: Awaryjny wystrzał Ampułki Rozpadu (×2)
+##### Umiejętność: Awaryjny Wystrzał Ampułki Rozpadu (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1454,9 +1454,9 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Mechaniczny umysł** — Poczytalność stale wynosi 0.
-- **Uwaga: chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
-- **Uwaga: kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
+- **Mechaniczny Umysł** — Poczytalność stale wynosi 0.
+- **Uwaga: Chwiejność** — Otrzymywane obrażenia przełamania od Wybuchu Drżenia +50%
+- **Uwaga: Kruche** — Obrażenia otrzymywane od Rozerwania +30% (z zaokrągleniem w dół)
 
 ### Etap 4-41 · Pierwsza klasa
 
@@ -1497,43 +1497,43 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrogi boss
 
-##### Umiejętność: Pętająca klątwa (×2)
+##### Umiejętność: Pętająca Klątwa (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Klątwa obuchowa (×2)
+##### Umiejętność: Klątwa Obuchowa (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Mnożące się talizmany (×2)
+##### Umiejętność: Mnożące się Talizmany (×2)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          6 |         +3 |      2 |    1 |
 
-##### Umiejętność: Paraliżująca klątwa (×2)
+##### Umiejętność: Paraliżująca Klątwa (×2)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Talizman dławiącej klątwy (×2)
+##### Umiejętność: Talizman Dławiącej Klątwy (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Talizman gasnącej klątwy (×2)
+##### Umiejętność: Talizman Gasnącej Klątwy (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          5 |         +6 |      2 |    1 |
 
-##### Umiejętność: Talizman przenoszącej się klątwy (×2)
+##### Umiejętność: Talizman Przenoszącej się Klątwy (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1541,10 +1541,10 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Oplatający talizman klątwy** — Zyskuje Wplątane Talizmany Klątwy w liczbie równej starciom w tej turze.
-- **Dławiący talizman klątwy** — Gdy Wplątanych Talizmanów Klątwy jest 10, otrzymuje 10 pkt obrażeń przełamania. Wszystkie znikają.
-- **Mnożący się talizman klątwy** — Przy HP 30% lub niższym nakładany Ponownie Przyklejony Talizman Klątwy +1
-- **Wżerający się talizman klątwy** — Przy HP 30% lub niższym po ataku, jeśli cel ma co najmniej 5 Ponownie Przyklejonych Talizmanów Klątwy, nakłada na następną turę: Paraliż 2
+- **Oplatający Talizman Klątwy** — Zyskuje Wplątane Talizmany Klątwy w liczbie równej starciom w tej turze.
+- **Dławiący Talizman Klątwy** — Gdy Wplątanych Talizmanów Klątwy jest 10, otrzymuje 10 pkt obrażeń przełamania. Wszystkie znikają.
+- **Mnożący się Talizman Klątwy** — Przy HP 30% lub niższym nakładany Ponownie Przyklejony Talizman Klątwy +1
+- **Wżerający się Talizman Klątwy** — Przy HP 30% lub niższym po ataku, jeśli cel ma co najmniej 5 Ponownie Przyklejonych Talizmanów Klątwy, nakłada na następną turę: Paraliż 2
 
 ### Etap 4-44 · Wiek bez techniki 2
 
@@ -1628,13 +1628,13 @@ zdaje się, że wybrała, by wszyscy razem rdzewieli, niczym parasol pokryty rdz
 
 *Opis:* Część
 
-##### Umiejętność: Piekące wspomnienia
+##### Umiejętność: Piekące Wspomnienia
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ciernie wspomnień
+##### Umiejętność: Ciernie Wspomnień
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1646,13 +1646,13 @@ zdaje się, że wybrała, by wszyscy razem rdzewieli, niczym parasol pokryty rdz
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |         10 |         −5 |      1 |    1 |
 
-##### Umiejętność: Bolące serce
+##### Umiejętność: Bolące Serce
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |         13 |         −4 |      2 |    1 |
 
-##### Umiejętność: Niech wszystko zatonie
+##### Umiejętność: Niech Wszystko Zatonie
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1673,9 +1673,9 @@ zdaje się, że wybrała, by wszyscy razem rdzewieli, niczym parasol pokryty rdz
 **Pasywki:**
 
 - **Lobotomy E.G.O** — Rozpoczyna walkę z 1200 pkt Tarczy
-- **Chwiejny umysł** — Na koniec każdej tury Poczytalność spada o 10
-- **Chwiejne serce** — W stanie Niskiego morale zyskuje Wzrost Mocy Ataku 2 i Spętanie 3
-- **Rozchwiane serce** — W stanie paniki wpada w stan przełamania
+- **Chwiejny Umysł** — Na koniec każdej tury Poczytalność spada o 10
+- **Chwiejne Serce** — W stanie Niskiego morale zyskuje Wzrost Mocy Ataku 2 i Spętanie 3
+- **Rozchwiane Serce** — W stanie paniki wpada w stan przełamania
 - **Determinacja** — Po wyjściu z Paniki odzyskuje całą Poczytalność i zyskuje Przyspieszenie 2 oraz Wzrost Mocy Ataku 2
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
@@ -1715,7 +1715,7 @@ TETH
 
 **Pasywki:**
 
-- **Mur wokół serca** — Po każdym zniszczeniu tej jednostki licznik Zatonięcia Dongbaek +5, Zatonięcie wszystkich Grzeszników -2, a w następnej turze zyskują Ochronę 1 i Wzrost Mocy Ataku 2
+- **Mur Wokół Serca** — Po każdym zniszczeniu tej jednostki licznik Zatonięcia Dongbaek +5, Zatonięcie wszystkich Grzeszników -2, a w następnej turze zyskują Ochronę 1 i Wzrost Mocy Ataku 2
 
 ### Etap 4-48 · Pąk
 
@@ -1784,19 +1784,19 @@ Dongbaek… Fajerwerki, za którymi przepadałaś, wreszcie znów rozbłyskują 
 
 *Opis:* Część
 
-##### Umiejętność: Rozwiany zapach
+##### Umiejętność: Rozwiany Zapach
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Cierpki zapach
+##### Umiejętność: Cierpki Zapach
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          7 |         +1 |      2 |    3 |
 
-##### Umiejętność: Rozkwitające pąki
+##### Umiejętność: Rozkwitające Pąki
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1808,37 +1808,37 @@ Dongbaek… Fajerwerki, za którymi przepadałaś, wreszcie znów rozbłyskują 
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          8 |         +1 |      3 |    1 |
 
-##### Umiejętność: Wspaniały wiosenny wiatr
+##### Umiejętność: Wspaniały Wiosenny Wiatr
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |         16 |         +4 |      1 |    7 |
 
-##### Umiejętność: Trzeba przysypać ziemią
+##### Umiejętność: Trzeba Przysypać Ziemią
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Opadający kwiat
+##### Umiejętność: Opadający Kwiat
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          8 |         +1 |      3 |    1 |
 
-##### Umiejętność: Zapach w apogeum
+##### Umiejętność: Zapach w Apogeum
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |         20 |         +5 |      3 |   15 |
 
-##### Umiejętność: Cierpka woń
+##### Umiejętność: Cierpka Woń
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          6 |         +2 |      1 |    1 |
 
-##### Umiejętność: Czekając na tę chwilę
+##### Umiejętność: Czekając na Tę Chwilę
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1846,9 +1846,9 @@ Dongbaek… Fajerwerki, za którymi przepadałaś, wreszcie znów rozbłyskują 
 
 **Pasywki:**
 
-- **Cena rozkwitu** — Po przegranym starciu umiejętności ‘Wspaniały wiosenny wiatr’ Poczytalność -10
-- **Pełny rozkwit** — Na początku 5. tury tworzy 4 Kwiaty Bliskie Rozkwitu ze Wzrostem 3
-- **Bujnie kwitnące serce** — Gdy HP spadnie do 50% lub mniej, przechodzi w 2. fazę. Przed nią HP nie spada poniżej 50%
+- **Cena Rozkwitu** — Po przegranym starciu umiejętności ‘Wspaniały Wiosenny Wiatr’ Poczytalność -10
+- **Pełny Rozkwit** — Na początku 5. tury tworzy 4 Kwiaty Bliskie Rozkwitu ze Wzrostem 3
+- **Bujnie Kwitnące Serce** — Gdy HP spadnie do 50% lub mniej, przechodzi w 2. fazę. Przed nią HP nie spada poniżej 50%
 - **Pojedynek** — Gdy HP spadnie do 50% lub mniej, używa specjalnej umiejętności wskazującej 1 konkretny cel
 Przez tę i 2 następne tury nie ulega przełamaniu ani panice.
 Jeśli Yi Sang ma efekt Pojedynek, Dongbaek zyskuje Wzrost Mocy Ataku 1
@@ -1886,31 +1886,31 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Kwietny wiatr
+##### Umiejętność: Kwietny Wiatr
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wonny kwietny wiatr
+##### Umiejętność: Wonny Kwietny Wiatr
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Cierpki kwietny wiatr
+##### Umiejętność: Cierpki Kwietny Wiatr
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +1 |      3 |    2 |
 
-##### Umiejętność: Zatrzymany zapach
+##### Umiejętność: Zatrzymany Zapach
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: Kwiat w pełnym rozkwicie
+##### Umiejętność: Kwiat w Pełnym Rozkwicie
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1918,7 +1918,7 @@ TETH
 
 **Pasywki:**
 
-- **Rosnący kwiat** — Powstaje ze Wzrostem 1
+- **Rosnący Kwiat** — Powstaje ze Wzrostem 1
 
 #### Rozkwitły Kwiat
 
@@ -1950,7 +1950,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Pełen rozkwit
+##### Umiejętność: Pełen Rozkwit
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1987,13 +1987,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Obezwładnienie celu (×3)
+##### Umiejętność: Obezwładnienie Celu (×3)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          5 |         +2 |      3 |    1 |
 
-##### Umiejętność: Aktywacja pocisków HP
+##### Umiejętność: Aktywacja Pocisków HP
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2003,8 +2003,8 @@ ZAYIN
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 #### Wskrzeszony ochroniarz K Corp. (wariant 2)
 
@@ -2049,8 +2049,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 #### Wskrzeszony pracownik 1. klasy K Corp.
 
@@ -2073,19 +2073,19 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Zatrzymać intruza (×3)
+##### Umiejętność: Zatrzymać Intruza (×3)
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wstęp wzbroniony
+##### Umiejętność: Wstęp Wzbroniony
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Odcięcie wejścia
+##### Umiejętność: Odcięcie Wejścia
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2101,8 +2101,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 #### Wskrzeszony pracownik 1. klasy K Corp. (wariant 2)
 
@@ -2153,8 +2153,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 ### Etap 4-50 · Nic 2
 
@@ -2187,25 +2187,25 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Płyn obezwładniający (×2)
+##### Umiejętność: Płyn Obezwładniający (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wybuchowy płyn (×2)
+##### Umiejętność: Wybuchowy Płyn (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Chlupoczący płyn (×2)
+##### Umiejętność: Chlupoczący Płyn (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Płynna osłona (×2)
+##### Umiejętność: Płynna Osłona (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2214,9 +2214,9 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 **Pasywki:**
 
 - **Upojenie** — Gdy ma 5 kotów, zyskuje Upojenie 5.
-- **Lek na kaca** — Gdy Upojenie wynosi 5, używa umiejętności obronnej.
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Lek na Kaca** — Gdy Upojenie wynosi 5, używa umiejętności obronnej.
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 #### Odrodzone Lobotomy E.G.O::Czerwony Arkusz
 
@@ -2239,25 +2239,25 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Klątwa ranienia (×2)
+##### Umiejętność: Klątwa Ranienia (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Mnożąca się klątwa (×2)
+##### Umiejętność: Mnożąca się Klątwa (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Klątwa pętania (×2)
+##### Umiejętność: Klątwa Pętania (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          6 |         +3 |      2 |    1 |
 
-##### Umiejętność: Uwydatniona rana
+##### Umiejętność: Uwydatniona Rana
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2265,8 +2265,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 ### Etap 4-52 · Więź 2
 
@@ -2299,7 +2299,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Wstęp wzbroniony (×5)
+##### Umiejętność: Wstęp Wzbroniony (×5)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2311,7 +2311,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Odcięcie wejścia (×2)
+##### Umiejętność: Odcięcie Wejścia (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2319,9 +2319,9 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Wstrzyknięcie ampułki regenerującej** — Na początku tury odzyskuje 20 pkt HP
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Wstrzyknięcie Ampułki Regenerującej** — Na początku tury odzyskuje 20 pkt HP
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 #### Wskrzeszony wzmocniony pracownik 3. klasy K Corp.
 
@@ -2363,11 +2363,11 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Przeciążony pocisk HP** — Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 2.
-- **Wstrzyknięcie ampułki regenerującej** — Na początku tury odzyskuje 20 pkt HP
-- **Awaryjne podanie ampułki** — Gdy HP spadnie poniżej 25%, leczy się do 40% maks. HP (maks. 1 raz)
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Przeciążony Pocisk HP** — Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 2.
+- **Wstrzyknięcie Ampułki Regenerującej** — Na początku tury odzyskuje 20 pkt HP
+- **Awaryjne Podanie Ampułki** — Gdy HP spadnie poniżej 25%, leczy się do 40% maks. HP (maks. 1 raz)
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 ### Etap 4-54 · Koło Dziewięciu we wspomnieniach
 
@@ -2434,13 +2434,13 @@ To chyba naprawdę upiorne stworzenia.
 
 *Opis:* Część
 
-##### Umiejętność: Rozszarpanie zębami (×3)
+##### Umiejętność: Rozszarpanie Zębami (×3)
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Zachłanny posiłek
+##### Umiejętność: Zachłanny Posiłek
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3020,13 +3020,13 @@ W tej chwili wszystkie talizmany na ciele Grzesznika zaczęły się wić, po czy
 
 *Opis:* Część
 
-##### Umiejętność: Oplatający talizman
+##### Umiejętność: Oplatający Talizman
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Narastająca klątwa
+##### Umiejętność: Narastająca Klątwa
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3038,13 +3038,13 @@ W tej chwili wszystkie talizmany na ciele Grzesznika zaczęły się wić, po czy
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          3 |         +3 |      5 |    1 |
 
-##### Umiejętność: Przenoszący się talizman
+##### Umiejętność: Przenoszący się Talizman
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Mnożąca się klątwa
+##### Umiejętność: Mnożąca się Klątwa
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3109,7 +3109,7 @@ ZAYIN · S-08-10-01
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuch przygnębienia
+##### Umiejętność: Wybuch Przygnębienia
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3199,7 +3199,7 @@ I ja zapewne również.
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         −1 |      1 |    1 |
 
-##### Umiejętność: Gnuśny uścisk
+##### Umiejętność: Gnuśny Uścisk
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3326,25 +3326,25 @@ ale ten pod parasolem musiał czuć samo przygnębienie i zapadanie się w sobie
 
 *Opis:* Część
 
-##### Umiejętność: Ponury jęk
+##### Umiejętność: Ponury Jęk
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Nawałnica przygnębienia
+##### Umiejętność: Nawałnica Przygnębienia
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Odrzut smutku
+##### Umiejętność: Odrzut Smutku
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rwący nurt smutku
+##### Umiejętność: Rwący Nurt Smutku
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -3364,7 +3364,7 @@ ale ten pod parasolem musiał czuć samo przygnębienie i zapadanie się w sobie
 
 **Pasywki:**
 
-- **Ostatnie podrygi** — Przy HP na poziomie 15% szybkość to zawsze 1. Zyskuje co turę Spadek Mocy Ataku 1
+- **Ostatnie Podrygi** — Przy HP na poziomie 15% szybkość to zawsze 1. Zyskuje co turę Spadek Mocy Ataku 1
 Nowo przywołane Stare Parasole mają +30% HP. Co turę używa ‘Płaczu, który czegoś szuka’
 
 #### Stary Parasol (wariant 2)
@@ -3397,7 +3397,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rozsiewany smutek (×2)
+##### Umiejętność: Rozsiewany Smutek (×2)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3405,7 +3405,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Porzucony stary parasol** — Po śmierci Grzesznik, który dokonał zabicia, zyskuje w następnej turze Przyspieszenie 2.
+- **Porzucony Stary Parasol** — Po śmierci Grzesznik, który dokonał zabicia, zyskuje w następnej turze Przyspieszenie 2.
 Nakłada na następną turę na wszystkie części Włóczęgi Lisa Spętanie 2 i Odłamki Parasola 1.
 
 **Spotkanie 19 · Walka z Anomalią** (piętro 2, sektor 1) — *Coraz gwarniejsze Koło Dziewięciu*
@@ -3536,43 +3536,43 @@ Przy narzekaniach Grzeszników opuściliśmy pokój.
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Pętająca klątwa (×2)
+##### Umiejętność: Pętająca Klątwa (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Klątwa obuchowa (×2)
+##### Umiejętność: Klątwa Obuchowa (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Mnożące się talizmany (×2)
+##### Umiejętność: Mnożące się Talizmany (×2)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          6 |         +3 |      2 |    1 |
 
-##### Umiejętność: Paraliżująca klątwa (×2)
+##### Umiejętność: Paraliżująca Klątwa (×2)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Talizman dławiącej klątwy (×2)
+##### Umiejętność: Talizman Dławiącej Klątwy (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Talizman gasnącej klątwy (×2)
+##### Umiejętność: Talizman Gasnącej Klątwy (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          5 |         +6 |      2 |    1 |
 
-##### Umiejętność: Talizman przenoszącej się klątwy (×2)
+##### Umiejętność: Talizman Przenoszącej się Klątwy (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3580,12 +3580,12 @@ Przy narzekaniach Grzeszników opuściliśmy pokój.
 
 **Pasywki:**
 
-- **Oplatający talizman klątwy** — Zyskuje Wplątane Talizmany Klątwy w liczbie równej starciom w tej turze.
-- **Dławiący talizman klątwy** — Gdy Wplątanych Talizmanów Klątwy jest 10, otrzymuje 10 pkt obrażeń przełamania. Wszystkie znikają.
-- **Mnożący się talizman klątwy** — Przy HP 30% lub niższym nakładany Ponownie Przyklejony Talizman Klątwy +1
-- **Wżerający się talizman klątwy** — Przy HP 30% lub niższym po ataku, jeśli cel ma co najmniej 5 Ponownie Przyklejonych Talizmanów Klątwy, nakłada na następną turę: Paraliż 2
-- **Napływ przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
-- **Przelewający się smutek** — Na koniec tury własna Poczytalność -5
+- **Oplatający Talizman Klątwy** — Zyskuje Wplątane Talizmany Klątwy w liczbie równej starciom w tej turze.
+- **Dławiący Talizman Klątwy** — Gdy Wplątanych Talizmanów Klątwy jest 10, otrzymuje 10 pkt obrażeń przełamania. Wszystkie znikają.
+- **Mnożący się Talizman Klątwy** — Przy HP 30% lub niższym nakładany Ponownie Przyklejony Talizman Klątwy +1
+- **Wżerający się Talizman Klątwy** — Przy HP 30% lub niższym po ataku, jeśli cel ma co najmniej 5 Ponownie Przyklejonych Talizmanów Klątwy, nakłada na następną turę: Paraliż 2
+- **Napływ Przygnębienia** — Przy trafieniu reszką nakłada: Zatonięcie 2
+- **Przelewający się Smutek** — Na koniec tury własna Poczytalność -5
 
 **Spotkanie 24 · Walka z bossem** (piętro 2, sektor 1) — *Więdnące Koło Dziewięciu*
 
@@ -3709,55 +3709,55 @@ Lepiej się przygotować, prawda?
 
 *Opis:* Część
 
-##### Umiejętność: Rozszarpanie zębami
+##### Umiejętność: Rozszarpanie Zębami
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Dźgnięcie ogonem
+##### Umiejętność: Dźgnięcie Ogonem
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Oplecenie i ściśnięcie
+##### Umiejętność: Oplecenie i Ściśnięcie
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Ładunek elektryczny
+##### Umiejętność: Ładunek Elektryczny
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uwolnienie prądu
+##### Umiejętność: Uwolnienie Prądu
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wysokonapięciowe wyładowanie
+##### Umiejętność: Wysokonapięciowe Wyładowanie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          5 |         +4 |      2 |    5 |
 
-##### Umiejętność: Zwinięcie się w kłębek
+##### Umiejętność: Zwinięcie się w Kłębek
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          1 |         +1 |      1 |    1 |
 
-##### Umiejętność: Wijąca się głowa
+##### Umiejętność: Wijąca się Głowa
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          6 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wijący się ogon
+##### Umiejętność: Wijący się Ogon
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3765,7 +3765,7 @@ Lepiej się przygotować, prawda?
 
 **Pasywki:**
 
-- **Żywe nerwy** — Po śmierci anuluje wszystkie umiejętności tej tury.
+- **Żywe Nerwy** — Po śmierci anuluje wszystkie umiejętności tej tury.
 Posiadane Samoładowanie podwaja się.
 
 **Spotkanie 25 · Walka z Anomalią** (piętro 3, sektor 1) — *N Corp. - kwadratowy pokój*
@@ -3897,25 +3897,25 @@ Tam, gdzie przebiegła, znaleźliśmy niebieski płyn.
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Zazębiona chwila
+##### Umiejętność: Zazębiona Chwila
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Wchłonięcie czasu
+##### Umiejętność: Wchłonięcie Czasu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          6 |        +10 |      1 |    1 |
 
-##### Umiejętność: Przyspieszająca chwila
+##### Umiejętność: Przyspieszająca Chwila
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          8 |         +4 |      2 |    1 |
 
-##### Umiejętność: Pożyczony czas
+##### Umiejętność: Pożyczony Czas
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -3923,8 +3923,8 @@ Tam, gdzie przebiegła, znaleźliśmy niebieski płyn.
 
 **Pasywki:**
 
-- **Złota godzina** — Jeśli na koniec tury HP wynosi 12%-24%, natychmiast odzyskuje 65% maks. HP. Wychodzi z przełamania. (maks. 1 raz)
-- **Odrzut cofania czasu** — Po aktywacji Złotej godziny na koniec tury zyskuje Podatność 3
+- **Złota Godzina** — Jeśli na koniec tury HP wynosi 12%-24%, natychmiast odzyskuje 65% maks. HP. Wychodzi z przełamania. (maks. 1 raz)
+- **Odrzut Cofania Czasu** — Po aktywacji Złotej godziny na koniec tury zyskuje Podatność 3
 
 **Wydarzenie · Podejściedokwiatu** (piętro 3, sektor 1) — *N Corp. - kwadratowy pokój*
 
@@ -4032,7 +4032,7 @@ A teraz, gdy przypomina sobie Płowego z rodzinnych stron, o którym zapomniał 
 
 *Opis:* Część
 
-##### Umiejętność: Ty też jesteś pusty
+##### Umiejętność: Ty Też Jesteś Pusty
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4058,7 +4058,7 @@ A teraz, gdy przypomina sobie Płowego z rodzinnych stron, o którym zapomniał 
 
 **Pasywki:**
 
-- **Tekst niewyświetlany (bez tłumaczenia)** — Tekst niewyświetlany (bez tłumaczenia)
+- **Tekst Niewyświetlany (bez tłumaczenia)** — Tekst Niewyświetlany (bez tłumaczenia)
 
 #### Drzewo Próżności
 
@@ -4095,12 +4095,12 @@ ZAYIN
 
 **Pasywki:**
 
-- **Lśniąca próżność** — Dopóki ta jednostka żyje, na początku tury nakłada na Dongranga Ochronę 1 i Wzrost Mocy Ataku 1
-- **Upragnione osiągnięcie** — Gdy ta jednostka ma Upragnione Osiągnięcie:
+- **Lśniąca Próżność** — Dopóki ta jednostka żyje, na początku tury nakłada na Dongranga Ochronę 1 i Wzrost Mocy Ataku 1
+- **Upragnione Osiągnięcie** — Gdy ta jednostka ma Upragnione Osiągnięcie:
 - Może ją zabić tylko atak Dongranga.
 - Gdy Grzesznik obniży jej HP do 1, leczy się, a ta jednostka zyskuje Pusty Zaszczyt
 - Gdy Dongrang ją zabije, leczy się i w następnej turze się wzmacnia
-- **Pusty zaszczyt** — Gdy ta jednostka ma Pusty Zaszczyt:
+- **Pusty Zaszczyt** — Gdy ta jednostka ma Pusty Zaszczyt:
 - Może ją zabić tylko atak Dongranga.
 - Gdy Dongrang ją zabije, traci HP, zyskuje Pustkę 1 i w następnej turze słabnie
 
@@ -4139,7 +4139,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Zawiązany owoc** — Kto zniszczy tę jednostkę, odzyskuje 5% maks. HP i w następnej turze zyskuje Przyspieszenie 1 i Wzrost Mocy Ataku 1
+- **Zawiązany Owoc** — Kto zniszczy tę jednostkę, odzyskuje 5% maks. HP i w następnej turze zyskuje Przyspieszenie 1 i Wzrost Mocy Ataku 1
 
 **Spotkanie 33 · Walka z bossem** (piętro 3, sektor 1) — *Pracownia doświadczalna gdzieś w K Corp.*
 
@@ -4351,13 +4351,13 @@ Dongrang sam wepchnął w siebie jeszcze głębiej wbitą w niego broń.
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          8 |         +1 |      3 |    1 |
 
-##### Umiejętność: Nadmierny wzrost
+##### Umiejętność: Nadmierny Wzrost
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Czas żniw
+##### Umiejętność: Czas Żniw
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4371,12 +4371,12 @@ Dongrang sam wepchnął w siebie jeszcze głębiej wbitą w niego broń.
 
 **Pasywki:**
 
-- **Ku ideałowi** — Przy 85% i 50% maks. HP tworzy 2 Drzewa Pragnień i zmienia układ umiejętności
-- **Ku ideałowi** — Przy 85% maks. HP tworzy 2 Drzewa Pragnień i zmienia układ umiejętności
-- **Ku ideałowi** — Przy 50% maks. HP tworzy 2 Drzewa Pragnień i zmienia układ umiejętności
-- **Cena odwrócenia się** — Po przegranym starciu umiejętności ‘Czas żniw’ Poczytalność -5
-- **Gorzki uśmiech** — W stanie Paniki na początku następnej tury zyskuje Ochronę 2, a Poczytalność wraca do 0
-- **Wyczerpanie sił** — Po 3 użyciach ‘Proszę, zostań moją pożywką’ w następnej turze wpada w przełamanie
+- **Ku Ideałowi** — Przy 85% i 50% maks. HP tworzy 2 Drzewa Pragnień i zmienia układ umiejętności
+- **Ku Ideałowi** — Przy 85% maks. HP tworzy 2 Drzewa Pragnień i zmienia układ umiejętności
+- **Ku Ideałowi** — Przy 50% maks. HP tworzy 2 Drzewa Pragnień i zmienia układ umiejętności
+- **Cena Odwrócenia się** — Po przegranym starciu umiejętności ‘Czas Żniw’ Poczytalność -5
+- **Gorzki Uśmiech** — W stanie Paniki na początku następnej tury zyskuje Ochronę 2, a Poczytalność wraca do 0
+- **Wyczerpanie Sił** — Po 3 użyciach ‘Proszę, zostań moją pożywką’ w następnej turze wpada w przełamanie
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Drzewo Pragnień
@@ -4408,7 +4408,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rosnące plony
+##### Umiejętność: Rosnące Plony
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4422,7 +4422,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Lśniące pragnienie** — Dopóki ta jednostka żyje, Dongrang na początku tury zyskuje Wzrost Obrażeń i Ochronę 1
+- **Lśniące Pragnienie** — Dopóki ta jednostka żyje, Dongrang na początku tury zyskuje Wzrost Obrażeń i Ochronę 1
 
 #### Chłonące Drzewo
 
@@ -4459,4 +4459,4 @@ ZAYIN
 
 **Pasywki:**
 
-- **Lśniące pragnienie** — Dopóki ta jednostka żyje, Dongrang na początku tury zyskuje Wzrost Obrażeń i Ochronę 1
+- **Lśniące Pragnienie** — Dopóki ta jednostka żyje, Dongrang na początku tury zyskuje Wzrost Obrażeń i Ochronę 1

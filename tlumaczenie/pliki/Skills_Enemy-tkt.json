@@ -51,7 +51,7 @@
       "en_sha256": "ee1510fdffa50e997c3e71112ac4443f3f585affa2b0f54fa68ca3f80984e810"
     },
     "dataList[id=9014002].levelList[level=1].name": {
-      "pl": "Moja tajna broń",
+      "pl": "Moja Tajna Broń",
       "kr_sha256": "2e50d9b3fd0e95d587bf9b3240a85870e17700da38aed53199f6daf101109b16",
       "en_sha256": "64e5dc5c0eafddbf16959dea5bdb64207b8d80406975eaa97f20a6434c369e56"
     },
@@ -191,7 +191,7 @@
       "en_sha256": "5b7a46ef16fb06fa1433b0221892db8b2b9fa4bd952ec7b8432579b0e0b5a17f"
     },
     "dataList[id=9014201].levelList[level=1].name": {
-      "pl": "Kontrola poborowa",
+      "pl": "Kontrola Poborowa",
       "kr_sha256": "e370389bc330fc11c135265abb0cdd1ad7fb7578b52bb0ff4f6a3fc8b6053724",
       "en_sha256": "9b409eae1bdf5f8811c93cf17fcca4317aebc20b8777cd1e688b1f98a1546f6d"
     },
@@ -291,7 +291,7 @@
       "en_sha256": "a3cbe59ba83d577eeb7649091f2db26a3590030cc6b4cccf7030e6a40e3f0f2a"
     },
     "dataList[id=9014204].levelList[level=1].name": {
-      "pl": "Pożyczony czas",
+      "pl": "Pożyczony Czas",
       "kr_sha256": "95171872520fb873df76db5551918f8e3c53e234543704204f5afdcc25f4c280",
       "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461"
     },
@@ -311,7 +311,7 @@
       "en_sha256": "ee1510fdffa50e997c3e71112ac4443f3f585affa2b0f54fa68ca3f80984e810"
     },
     "dataList[id=9014301].levelList[level=1].name": {
-      "pl": "Przygotowanie do poboru",
+      "pl": "Przygotowanie do Poboru",
       "kr_sha256": "e3892f05cbdcbcc9267426e930c88c32ba2ec6b7c5e93ca7d9a7c6569bc6fb65",
       "en_sha256": "21a99f4384ae4a511edfa28ed73cd9815b146670e23fb23542ed0a4e06b983e6"
     },
@@ -416,7 +416,7 @@
       "en_sha256": "63321548d0bd4e499b0989b64985eaab36a9cbdabd95145d344e3e7530b8465e"
     },
     "dataList[id=9014305].levelList[level=1].name": {
-      "pl": "Pożyczony czas",
+      "pl": "Pożyczony Czas",
       "kr_sha256": "95171872520fb873df76db5551918f8e3c53e234543704204f5afdcc25f4c280",
       "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461"
     },
@@ -436,7 +436,7 @@
       "en_sha256": "ee1510fdffa50e997c3e71112ac4443f3f585affa2b0f54fa68ca3f80984e810"
     },
     "dataList[id=9014401].levelList[level=1].name": {
-      "pl": "Przygotowanie do poboru",
+      "pl": "Przygotowanie do Poboru",
       "kr_sha256": "e3892f05cbdcbcc9267426e930c88c32ba2ec6b7c5e93ca7d9a7c6569bc6fb65",
       "en_sha256": "21a99f4384ae4a511edfa28ed73cd9815b146670e23fb23542ed0a4e06b983e6"
     },
@@ -526,7 +526,7 @@
       "en_sha256": "63321548d0bd4e499b0989b64985eaab36a9cbdabd95145d344e3e7530b8465e"
     },
     "dataList[id=9014405].levelList[level=1].name": {
-      "pl": "Pożyczony czas",
+      "pl": "Pożyczony Czas",
       "kr_sha256": "95171872520fb873df76db5551918f8e3c53e234543704204f5afdcc25f4c280",
       "en_sha256": "f02a901f1eb249eb6e8403a1041d1c00f2e793c0b443d5021234c5a353da3461"
     },
@@ -616,7 +616,7 @@
       "en_sha256": "ee1510fdffa50e997c3e71112ac4443f3f585affa2b0f54fa68ca3f80984e810"
     },
     "dataList[id=9101704].levelList[level=1].name": {
-      "pl": "Tej broni już nie użyjesz",
+      "pl": "Tej Broni Już nie Użyjesz",
       "kr_sha256": "3026d53716f357baa7938e158852fa8753c30b4166884506e19ba04c7704c2b5",
       "en_sha256": "c6582bae0e8150f0db0042b57ec0465fdea4665b5da405cf7b294ce38089c376"
     },
@@ -691,7 +691,7 @@
       "en_sha256": "03632ce84439447926e587f18c9467f89744834a765e6b627609337d4bb6fe24"
     },
     "dataList[id=9101707].levelList[level=1].name": {
-      "pl": "Zbiórka dla większego dobra",
+      "pl": "Zbiórka dla Większego Dobra",
       "kr_sha256": "a6d392b0dca6bbf0b229a42785a470ea8510ff4fe3120fc48f0d59fed764b1e0",
       "en_sha256": "5d47399888143817f5af1e68a6e6cf757b416f2d9262ff66365b963a3bcc40c7"
     }

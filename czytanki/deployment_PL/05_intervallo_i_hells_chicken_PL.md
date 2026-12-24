@@ -271,7 +271,7 @@ Zęby w ich paszczach są ostre, toteż nieco kłują, ale nic to! Zniosę to m�
 
 **Pasywki:**
 
-- **Spacerujący kurczak Bongi** — Na koniec tury zadaje 1 losowemu wrogowi 3 pkt obrażeń Poczytalności.
+- **Spacerujący Kurczak Bongi** — Na koniec tury zadaje 1 losowemu wrogowi 3 pkt obrażeń Poczytalności.
 
 #### Rosołek a.k.a. Bongi (wariant 2)
 
@@ -345,7 +345,7 @@ Słodkawa pikantna marynata smakuje doprawdy wybornie!
 
 **Pasywki:**
 
-- **Spacerujący kurczak Bongi** — Na koniec tury zadaje 1 losowemu wrogowi 3 pkt obrażeń Poczytalności.
+- **Spacerujący Kurczak Bongi** — Na koniec tury zadaje 1 losowemu wrogowi 3 pkt obrażeń Poczytalności.
 
 ### Etap 4 · Hell’s Chicken 2
 
@@ -425,7 +425,7 @@ Głęboki, słony smak sosu sojowego jeszcze bardziej pobudza apetyt!
 
 **Pasywki:**
 
-- **Spacerujący kurczak Bongi** — Na koniec tury zadaje 1 losowemu wrogowi 3 pkt obrażeń Poczytalności.
+- **Spacerujący Kurczak Bongi** — Na koniec tury zadaje 1 losowemu wrogowi 3 pkt obrażeń Poczytalności.
 
 ### Etap 5 · Danie z kurczaka, poproszę
 
@@ -532,9 +532,9 @@ Dziękuję.
 
 **Pasywki:**
 
-- **Szczęśliwy kurczak** — Na koniec tury odzyskuje HP równe (liczba surowych kurczaków w walce x 5).
-- **Kruchy kurczak** — Po zniszczeniu części co turę zyskuje Podatność równą liczbie surowych kurczaków poległych do tego momentu.
-- **Silny kurczak** — Dopóki część nie jest zniszczona, co turę zyskuje Wzrost Obrażeń równy liczbie żywych kurcząt.
+- **Szczęśliwy Kurczak** — Na koniec tury odzyskuje HP równe (liczba surowych kurczaków w walce x 5).
+- **Kruchy Kurczak** — Po zniszczeniu części co turę zyskuje Podatność równą liczbie surowych kurczaków poległych do tego momentu.
+- **Silny Kurczak** — Dopóki część nie jest zniszczona, co turę zyskuje Wzrost Obrażeń równy liczbie żywych kurcząt.
 
 ### Etap 6 · Danie z kurczaka, poproszę 2
 
@@ -614,8 +614,8 @@ Ten zaś jest o wiele tłustszy i delikatniejszy w smaku od pozostałych, istny 
 
 **Pasywki:**
 
-- **Spacerujący kurczak Bongi** — Na koniec tury zadaje 1 losowemu wrogowi 3 pkt obrażeń Poczytalności.
-- **Kurczak Bongi nabiera sił** — Na koniec tury nakłada na następną turę na wszystkich sojuszników (z sobą) Wzrost Obrażeń 2 i Ochronę 2.
+- **Spacerujący Kurczak Bongi** — Na koniec tury zadaje 1 losowemu wrogowi 3 pkt obrażeń Poczytalności.
+- **Kurczak Bongi Nabiera Sił** — Na koniec tury nakłada na następną turę na wszystkich sojuszników (z sobą) Wzrost Obrażeń 2 i Ochronę 2.
 
 ### Etap 7 · Master Chicken Chef
 
@@ -739,10 +739,10 @@ Dziękuję.
 
 **Pasywki:**
 
-- **Szczęśliwy kurczak** — Na koniec tury odzyskuje HP równe (liczba surowych kurczaków w walce x 5).
-- **Przygnębiony kurczak** — Na koniec tury zadaje wszystkim wrogom obrażenia Poczytalności równe (surowe kurczaki w walce x 5).
-- **Kruchy kurczak** — Po zniszczeniu części co turę zyskuje Podatność równą liczbie surowych kurczaków poległych do tego momentu.
-- **Silny kurczak** — Dopóki część nie jest zniszczona, co turę zyskuje Wzrost Obrażeń równy liczbie żywych kurcząt.
+- **Szczęśliwy Kurczak** — Na koniec tury odzyskuje HP równe (liczba surowych kurczaków w walce x 5).
+- **Przygnębiony Kurczak** — Na koniec tury zadaje wszystkim wrogom obrażenia Poczytalności równe (surowe kurczaki w walce x 5).
+- **Kruchy Kurczak** — Po zniszczeniu części co turę zyskuje Podatność równą liczbie surowych kurczaków poległych do tego momentu.
+- **Silny Kurczak** — Dopóki część nie jest zniszczona, co turę zyskuje Wzrost Obrażeń równy liczbie żywych kurcząt.
 
 ### Intervallo I - loch Hell’s Chicken
 

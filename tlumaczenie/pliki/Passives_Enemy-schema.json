@@ -86,7 +86,7 @@
       "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a"
     },
     "dataList[id=600202].desc": {
-      "pl": "Na początku trzeciej tury zakłada w slocie umiejętności ‘Postawę dobycia’ i używa jej powtarzalnie przez tę turę\n- Na początku tej tury zyskuje (25 + procent utraconego HP/2) efektu [SharpSensibility] (z zaokrągleniem w dół)\n- Jeśli w tej turze <color=#ff6000><mark=#ff000040><b><u>przyjmie 1 cios umiejętnością E.G.O Grzesznika z podstawową wagą ataku 1, ‘Postawa dobycia’ zostaje anulowana</u></b></mark></color> i działają poniższe efekty\n(każda umiejętność liczy się jako 1 cios)\n· [SharpSensibility] spada do 0\n· Wszystkie zasoby E.G.O +1\n· Zyskuje na następną turę: [Vulnerable] 5, a siła starcia ‘Kumogiri’ i ‘Cięcia przestrzeni’ -5\n- Potem powtarza się to co dwie tury, a <color=#ff6000><mark=#ff000040><b><u>z każdym powtórzeniem liczba ciosów potrzebnych do anulowania rośnie o 1 (maks. +3)</u></b></mark></color>\n\nPo turze z założoną ‘Postawą dobycia’ na początku następnej tury używa ‘Kumogiri’\n\nGdy w tej walce HP po raz pierwszy spadnie do 50% lub mniej, tura natychmiast się kończy,\na jeśli sojuszników z Klanu Kurokumo (poza tą jednostką i Junem) jest mniej niż pięciu, wzywa członkinie Klanu Kurokumo: wprawne i znużone, łącznie do pięciu (nowi wrogowie pojawiają się z 30 pkt Poczytalności)\n\nPo zmianie wzorca działają poniższe efekty\n- Zadawane obrażenia +(procent utraconego HP)% (maks. 100%)\n- ‘Kumogiri’ zmienia się w ‘Cięcie przestrzeni’",
+      "pl": "Na początku trzeciej tury zakłada w slocie umiejętności ‘Postawę dobycia’ i używa jej powtarzalnie przez tę turę\n- Na początku tej tury zyskuje (25 + procent utraconego HP/2) efektu [SharpSensibility] (z zaokrągleniem w dół)\n- Jeśli w tej turze <color=#ff6000><mark=#ff000040><b><u>przyjmie 1 cios umiejętnością E.G.O Grzesznika z podstawową wagą ataku 1, ‘Postawa Dobycia’ zostaje anulowana</u></b></mark></color> i działają poniższe efekty\n(każda umiejętność liczy się jako 1 cios)\n· [SharpSensibility] spada do 0\n· Wszystkie zasoby E.G.O +1\n· Zyskuje na następną turę: [Vulnerable] 5, a siła starcia ‘Kumogiri’ i ‘Cięcia przestrzeni’ -5\n- Potem powtarza się to co dwie tury, a <color=#ff6000><mark=#ff000040><b><u>z każdym powtórzeniem liczba ciosów potrzebnych do anulowania rośnie o 1 (maks. +3)</u></b></mark></color>\n\nPo turze z założoną ‘Postawą dobycia’ na początku następnej tury używa ‘Kumogiri’\n\nGdy w tej walce HP po raz pierwszy spadnie do 50% lub mniej, tura natychmiast się kończy,\na jeśli sojuszników z Klanu Kurokumo (poza tą jednostką i Junem) jest mniej niż pięciu, wzywa członkinie Klanu Kurokumo: wprawne i znużone, łącznie do pięciu (nowi wrogowie pojawiają się z 30 pkt Poczytalności)\n\nPo zmianie wzorca działają poniższe efekty\n- Zadawane obrażenia +(procent utraconego HP)% (maks. 100%)\n- ‘Kumogiri’ zmienia się w ‘Cięcie Przestrzeni’",
       "kr_sha256": "6a8cbdc762d6056609abc5b1f5ee19a19a0b3930766079ca8a3821f144035e94",
       "en_sha256": "e9086b3878ac6566ccde7b00dd12e8241d93ed2d7b5e20ab72fda3aeb2807f42"
     },
@@ -101,7 +101,7 @@
       "en_sha256": "2b8c2215ecbbedc5ec88093448a8d14092cd7988a249b3d78fbe56809af4b8b4"
     },
     "dataList[id=600202].summary": {
-      "pl": "Co dwie tury ‘Postawa dobycia’, potem ‘Kumogiri’\n‘Postawę dobycia’ anuluje cios E.G.O\nPrzy HP 50% lub mniej wzywa bandytów i zadaje więcej",
+      "pl": "Co dwie tury ‘Postawa Dobycia’, potem ‘Kumogiri’\n‘Postawę dobycia’ anuluje cios E.G.O\nPrzy HP 50% lub mniej wzywa bandytów i zadaje więcej",
       "kr_sha256": "e2b49f3c0c354e4b4fa9f4c8e99362a1398c75cbabc05e3a3b0fc8f210d57b2a",
       "en_sha256": "2b1e2b2b1860018318a612c2468c5351a25a0ad188c1df9d1dba450b877638f6"
     },
@@ -151,7 +151,7 @@
       "en_sha256": "bff695e7aa9a2adae4e5b96e7cc5dff9e7a305288a7862d75875225ee15ca16a"
     },
     "dataList[id=600508].desc": {
-      "pl": "W tej walce na Ricarda działają efekty:\n- Maks. HP +25%, znika jeden próg przełamania (25%)\n- <color=#ff6000><mark=#ff000040><b><u>Obrażenia otrzymywane od umiejętności typu Uderzenie +50% (od umiejętności E.G.O: 100%)</u></b></mark></color>\n- Poczytalność nie spada poniżej -15\n- Przy Poczytalności -15 zamiast utraty Poczytalności od efektu [Sinking] otrzymuje obrażenia od Przygnębienia\n- Za każdym razem, gdy ginie sojusznik ze Środkowego Palca, minimalna i maksymalna szybkość Ricarda +1 (maks. po 3)\n- Przy użyciu ‘Wszyscy na zbiórkę’ wzywa dodatkowo 2 sojuszników (1 raz na turę)",
+      "pl": "W tej walce na Ricarda działają efekty:\n- Maks. HP +25%, znika jeden próg przełamania (25%)\n- <color=#ff6000><mark=#ff000040><b><u>Obrażenia otrzymywane od umiejętności typu Uderzenie +50% (od umiejętności E.G.O: 100%)</u></b></mark></color>\n- Poczytalność nie spada poniżej -15\n- Przy Poczytalności -15 zamiast utraty Poczytalności od efektu [Sinking] otrzymuje obrażenia od Przygnębienia\n- Za każdym razem, gdy ginie sojusznik ze Środkowego Palca, minimalna i maksymalna szybkość Ricarda +1 (maks. po 3)\n- Przy użyciu ‘Wszyscy na Zbiórkę’ wzywa dodatkowo 2 sojuszników (1 raz na turę)",
       "kr_sha256": "f51a37a80979a36b40b3eee022dfe3521207353776e6a0b70e960fe28c13f992",
       "en_sha256": "08d08bda7362fba2185cc4e4bedffe671f1ac2cc65ab5c0bcc962dbf648f79a6"
     },

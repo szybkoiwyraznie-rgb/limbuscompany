@@ -16,7 +16,7 @@
       "en_sha256": "a58a2c2b77dcc5058f21d1cb6f202eaee3142d10032d343c6ef41dafbcea82fd"
     },
     "dataList[id=130602].name": {
-      "pl": "Styl palermitański",
+      "pl": "Styl Palermitański",
       "kr_sha256": "3c0c083bb133590d191baae8fd1f2a68a4767817266d5b747dfd99cd05f00e35",
       "en_sha256": "adf38b56b9073716297907c3a7996b0a04110a8e6ca3e5f462f9bb4410abe7e6"
     },
@@ -26,7 +26,7 @@
       "en_sha256": "a21fd5a7514da3d815a5182d334b81a52364bc95073e6092a084e7cd9e5e56ae"
     },
     "dataList[id=130603].name": {
-      "pl": "Rapier palermitański / Tnące ostrze",
+      "pl": "Rapier Palermitański / Tnące Ostrze",
       "kr_sha256": "95bcd8dd041d5d23c3c57d04ffb25e3a1e7e278e159578f7cd6e93fa01495e0c",
       "en_sha256": "e22e0ccce764200588a8538bab2aa37dce0e300588905b0536807cbc5b6a482d"
     },
@@ -36,7 +36,7 @@
       "en_sha256": "5965dd52bbcc84f87a2ba9adb1eb47f4b0df584205a63b93de3bd4af7d246608"
     },
     "dataList[id=130604].name": {
-      "pl": "Znak łowcy",
+      "pl": "Znak Łowcy",
       "kr_sha256": "d841bcceb7a98b800bba975002936a2b54faf73127be00493ab78850c74c4138",
       "en_sha256": "d3c050dcd5d3e90df06f42c2772e45b8e67b807196af064a26fcc5ce7007b678"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "d2f18de32446cefc2141d8f2d2515f8839f55c61e8b2a5e187f64bb69adf572c"
     },
     "dataList[id=130605].name": {
-      "pl": "Podręcznik stworzony w jednym celu",
+      "pl": "Podręcznik Stworzony w Jednym Celu",
       "kr_sha256": "721487b690147cd1122b131ad7ca9782cb4a180dc571c9ce0be3ce8dc433361c",
       "en_sha256": "b978969095c7321ef77372592a12f49820b1549fbb303f60e1e4a30b8165646b"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "09a5cbe407c9dbc0a15a0fceb87d6ef1f2577519aa1bbd0f13b65380a248ac93"
     },
     "dataList[id=130701].name": {
-      "pl": "Szukające ramię - Częściowe zdjęcie blokady",
+      "pl": "Szukające Ramię - Częściowe Zdjęcie Blokady",
       "kr_sha256": "5965e71dc132f63aa675a6aedb096a6d8de4e5894016e5f226bc916c352309a8",
       "en_sha256": "b15bc01c2cd985b91764290d49f217d7fa267a0257a42dfeb77dcfed847d94ce"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "67657966bfe28ff448eb0fbbdbad8206b574ffa83696aa70d450053dab5640ef"
     },
     "dataList[id=130702].name": {
-      "pl": "Hebanowa Królowa - Częściowe zdjęcie blokady",
+      "pl": "Hebanowa Królowa - Częściowe Zdjęcie Blokady",
       "kr_sha256": "f39ec4813f74fa4d418565f8ba04a20791e78c0b7a492afd43b589672aa528a1",
       "en_sha256": "ee8afc78efd2ceb0363150d28cb1f137c8b85701e8a35de92c8ce11a276202ef"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "dbe89194f497d93163cee3cfea8f0b27fa80617a1db01b371f1382467251d958"
     },
     "dataList[id=130703].name": {
-      "pl": "Oplatające korzenie",
+      "pl": "Oplatające Korzenie",
       "kr_sha256": "2d64e79353081df0e19035138754f47d3ba46e96eec006f65a5166586930aea2",
       "en_sha256": "01f5eb20117ecb9bc64cd9399b40f9b90041358e8004c7517a86d498c52e77ef"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "936c2b1eb6afa240037fad70627cb430a6afaf55db94e74ed2d57601255585c4"
     },
     "dataList[id=130704].name": {
-      "pl": "Jedyny korzeń",
+      "pl": "Jedyny Korzeń",
       "kr_sha256": "ea955cf1e652b3d3c6ca45448739d524fc0871df8d2be5feb225d5c45ecf3440",
       "en_sha256": "f1e02eebcb9f9d3080aec0c7bfce55cba8d3a93d74e6d404bef3494199be9b51"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "71b3566de15fb7b920d216df5c8f7593d3fbe688dc91694a03690d4ecf279e13"
     },
     "dataList[id=130802].name": {
-      "pl": "Odsłonięta otchłań",
+      "pl": "Odsłonięta Otchłań",
       "kr_sha256": "0e7ceb54804ad594cb69763af3b5813f1bf3221d1321fa80c72ef557317b8405",
       "en_sha256": "6707a4fc853592d6b7ce2c8b7e966596463360cae58382f311dcfb4b7278e554"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "ccfdd996b11f80600e8c9eb37a3eb99330102bc8298497421851af850f2d55be"
     },
     "dataList[id=130803].name": {
-      "pl": "Wysunięta przynęta",
+      "pl": "Wysunięta Przynęta",
       "kr_sha256": "bd14e67dedddccce0a3a18c6f90345862c4f9f88fde29b10d5950c6e15678ee4",
       "en_sha256": "21eec32ac748cc668d82c5da7c335c688e20ca8b142b6b1254f9cd2ed917c954"
     },
@@ -126,7 +126,7 @@
       "en_sha256": "7e9f6b75e364463875bfab9112f2d49e9dcf6c93eea53eefdd90e59c161e9421"
     },
     "dataList[id=130804].name": {
-      "pl": "Zniszczony pień",
+      "pl": "Zniszczony Pień",
       "kr_sha256": "18d051611245676c89083ce5741b33861f295133f155e58860491bcdd190d968",
       "en_sha256": "414669f7869733e506126a4ed743a76c14b5e1141eacc74bdfb237d4a6d1f1e4"
     },
@@ -136,7 +136,7 @@
       "en_sha256": "a5005c6ba028a9b5902d1cb7a5b9f5884da9177ce9535e167c9162ec1349ec0e"
     },
     "dataList[id=130805].name": {
-      "pl": "Ewoluująca przynęta",
+      "pl": "Ewoluująca Przynęta",
       "kr_sha256": "6a75ab50eefcc2ab8a71c5d27f4bc3a4d8a8bb9355e6da9c7f3ee2a5c99f4926",
       "en_sha256": "55e3a7e57862951c0df008d71c6d4014dc344f253547aad0e3260a3510d98cc3"
     },
@@ -146,7 +146,7 @@
       "en_sha256": "f41989f74eebaf9c6560bdb232b330450f0fb680a10aff42fa4384921c5f1504"
     },
     "dataList[id=130806].name": {
-      "pl": "Wróżkowy pył",
+      "pl": "Wróżkowy Pył",
       "kr_sha256": "ed3744540f1e200974811a3554b475e324abbaae477408675fc68725343a587e",
       "en_sha256": "787b5e39da68c74739a33e66612f54d332e51d88fc8af37c24b27d9e77057981"
     },
@@ -156,7 +156,7 @@
       "en_sha256": "a9a7e7c4728816953b2663784b053a8b82e40e3f716b20ae68d5ca1b015d84b5"
     },
     "dataList[id=130807].name": {
-      "pl": "Wzmożona agresja - Częściowe zdjęcie blokady",
+      "pl": "Wzmożona Agresja - Częściowe Zdjęcie Blokady",
       "kr_sha256": "d1fa23fb863dbb7001bef6bbb21a63433a329c8d504ad89d8c73aa055e1d589d",
       "en_sha256": "072f54cfa8693ea41d741cb58114d88fcb264290632ad3f6d1e008a85d383234"
     },
@@ -166,7 +166,7 @@
       "en_sha256": "5cbae53997cfd5fcf0790133e4af04f4fff795062821782e3b1e34a4af756dd0"
     },
     "dataList[id=130901].name": {
-      "pl": "Ucieczka w wymiar",
+      "pl": "Ucieczka w Wymiar",
       "kr_sha256": "f794395f7b24303e4d9cb3c802846787debadf467117e80a1f3d0ba4178b9798",
       "en_sha256": "f38d7e02d1486d2602c739fd6280e00ee48e456aef2a56058341dbfd3182b8bf"
     },
@@ -186,17 +186,17 @@
       "en_sha256": "2b1926ba91017e10a0731f3711ce61d391829487dcdc7902a9f685cc0efcc453"
     },
     "dataList[id=130903].name": {
-      "pl": "Odnowa ostrza załamania wymiarowego",
+      "pl": "Odnowa Ostrza Załamania Wymiarowego",
       "kr_sha256": "2a10d1487644b4a846ca6399a604d8bb00d6fa3fa3690740e2735cfd77773485",
       "en_sha256": "11c86b14fec53c1a92d625f8496d8e24310696782be3d8c435c27b9fdb0cb22e"
     },
     "dataList[id=130904].desc": {
-      "pl": "Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia się wzorzec\n- Pasywka ‘Ucieczka w wymiar’ przestaje działać\n- Pasywka ‘Ucieczka z wymiaru, który uwięził’ przestaje działać\n- Jeśli oba ramiona nie są zniszczone, co kilka tur używa potężnej umiejętności",
+      "pl": "Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia się wzorzec\n- Pasywka ‘Ucieczka w Wymiar’ przestaje działać\n- Pasywka ‘Ucieczka z wymiaru, który uwięził’ przestaje działać\n- Jeśli oba ramiona nie są zniszczone, co kilka tur używa potężnej umiejętności",
       "kr_sha256": "d403dd995ece59710423ff51b607a3e234a95a9489db9e2e5b17447137471fca",
       "en_sha256": "1f14e408dad53efec386180e1d95da97200b036540af89a224784e7654889366"
     },
     "dataList[id=130904].name": {
-      "pl": "Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady",
+      "pl": "Próba Wymuszonego Otwarcia Wymiaru - Częściowe Zdjęcie Blokady",
       "kr_sha256": "d7e0bb7e8314c778e70649bb7561be37d5eefae72b794dfd46d6e7a830a83836",
       "en_sha256": "e4407a8f8fb0d43a9afd88de390230188cb5c079c7ab5dea1e89e4da2665baa9"
     },
@@ -256,7 +256,7 @@
       "en_sha256": "6d74365c43d0c4f68a48c6bd0edcf09169fb5e2a1cc8f87b871855013d57ee65"
     },
     "dataList[id=131802].name": {
-      "pl": "Umysł skupiony w jednym",
+      "pl": "Umysł Skupiony w Jednym",
       "kr_sha256": "4434a2949d1a331439b7d70693dad09f5427d3a8ccd0170c8754999d3284ba7b",
       "en_sha256": "f83f0045167f7c96175fb90d1eafd3632cef487d639ae15d6768b08effd1c854"
     },
@@ -266,7 +266,7 @@
       "en_sha256": "3a25b6abf713b0e0fc4bfe895219bd15bba27316bf7e49addce444a0e439173f"
     },
     "dataList[id=131803].name": {
-      "pl": "Ortodoksyjne ostrze",
+      "pl": "Ortodoksyjne Ostrze",
       "kr_sha256": "b4e4b7e866695e95dd41dc3235d53bf7811b60647dc219919854ec701428f408",
       "en_sha256": "be814813775c0ee7423d52acadfa5e8e50c096018dee202f68cafccd6da1e796"
     },
@@ -276,7 +276,7 @@
       "en_sha256": "3a93cbc59563408e2e9792aead796be0ce511b64def6f5045896fe0e6d26eeb2"
     },
     "dataList[id=131804].name": {
-      "pl": "Spokój ducha",
+      "pl": "Spokój Ducha",
       "kr_sha256": "7c2839907392d176eb9ff0a4779f60571110f7259a81785d912a276b730d640c",
       "en_sha256": "8a95087b99633367957cd386355394dd660fb824e46749aedeaba1e3a8c73967"
     },
@@ -291,12 +291,12 @@
       "en_sha256": "f2465f78e06e9352f9f851e5268a84a24fcb51ffef792fca1196e5d9c2c9559b"
     },
     "dataList[id=131901].desc": {
-      "pl": "Na początku tury, jeśli nie jest w stanie przełamania, zyskuje: [Protection] 2, [DefenseUp] 10 oraz Tarczę równą 10% obecnego HP\n\nZa każde użycie ‘Stłamszone ciało’ w tej walce z powyższego: [Protection] -1, [DefenseUp] -5, wartość Tarczy -5%",
+      "pl": "Na początku tury, jeśli nie jest w stanie przełamania, zyskuje: [Protection] 2, [DefenseUp] 10 oraz Tarczę równą 10% obecnego HP\n\nZa każde użycie ‘Stłamszone Ciało’ w tej walce z powyższego: [Protection] -1, [DefenseUp] -5, wartość Tarczy -5%",
       "kr_sha256": "92dba3fb42c67e0a5ba1f5f3b975c98a81f4423a36ed3b7bf85a7fd0f86b01e7",
       "en_sha256": "a5f746fcf6e4a1fd928747316eb1b0f056c8c219b2a29931f1363882e516412f"
     },
     "dataList[id=131901].name": {
-      "pl": "Zbroja ochrony i tłamszenia",
+      "pl": "Zbroja Ochrony i Tłamszenia",
       "kr_sha256": "15d5a19411e52c0b72bfbe17751adcf99819a0654e5f11708bbab330048ee9e0",
       "en_sha256": "fcdefc586860709486239fb6e82c2a9d31fa09c01777982cb5cfab909ca85a9d"
     },
@@ -326,7 +326,7 @@
       "en_sha256": "89b1dbbbc0e1f3aa83edc0c014bfbc4cc183b74ffc8de31e71fb9f1a1aa07335"
     },
     "dataList[id=131904].name": {
-      "pl": "Ciało zużyte jako materiał",
+      "pl": "Ciało Zużyte Jako Materiał",
       "kr_sha256": "309b4b8a76bb64b5b679845041e7b6d561033fcaf71e095d245b2981227f7458",
       "en_sha256": "196fabb2b724c20dfa5cd3bfb3a8c5bf6d1367eba83d668cb82cfa4488fd2198"
     },

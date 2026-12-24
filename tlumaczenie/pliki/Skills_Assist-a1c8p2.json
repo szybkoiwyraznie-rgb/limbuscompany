@@ -16,7 +16,7 @@
       "en_sha256": "a7470bf0b792c74aab0b126686850e34ee5d5dcfb0ed2f63407bce6eab1e6a99"
     },
     "dataList[id=40000201].levelList[level=1].name": {
-      "pl": "Pchnięcie w lukę",
+      "pl": "Pchnięcie w Lukę",
       "kr_sha256": "a936d41e0dcba86a75330f7e8f0422be67c08800388f07874141af3f3202d3d1",
       "en_sha256": "664e8b2f364c77ed3caa658a25037b8f2c25a9a46ed8e4fbc7708549f11effd3"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "3b2b28579e05e858fece15ba287b5c1f634a0ed3817b941a4222a1d7d2fbf033"
     },
     "dataList[id=40000202].levelList[level=1].name": {
-      "pl": "Zastępcze pchnięcie dwoma ostrzami",
+      "pl": "Zastępcze Pchnięcie Dwoma Ostrzami",
       "kr_sha256": "f217e992b2ea64586b60f93fb985e81e8ace05355ee46bcbbbfda3ee86400bef",
       "en_sha256": "fef3b2de38c5c5a89ca988d5f7fe68f55fb67771efe9ddae96dcc6c388fa24db"
     },
@@ -81,7 +81,7 @@
       "en_sha256": "2257608cd3020333e2562d2add967ad6c89262f66a013cbba6b32117f071f5f5"
     },
     "dataList[id=40000203].levelList[level=1].name": {
-      "pl": "Cios wsparcia",
+      "pl": "Cios Wsparcia",
       "kr_sha256": "b9a33b6adc4e60ce1db3ed172b745c34c373dca6d0f2732adfbcabe403f18ae7",
       "en_sha256": "c0a213075f7637e903f02f6ffe4be170bbe2bdfcc1d13e64bbc2b9d63e32b780"
     },

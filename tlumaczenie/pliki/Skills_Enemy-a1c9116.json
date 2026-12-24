@@ -11,7 +11,7 @@
       "en_sha256": "1c5e5bba480a231e99b731edabb5dd60c093d293baed723855b437b352dd36b0"
     },
     "dataList[id=9018301].levelList[level=1].name": {
-      "pl": "Nieuprzejmy atak",
+      "pl": "Nieuprzejmy Atak",
       "kr_sha256": "621b812e2e729f1f9845aad808d53acead8a641ac38e3d15926db7161353f0d6",
       "en_sha256": "fcbcbf065ea09911fa2bead48bfef256e0e7b7afd222ad6f6c8d271e38b9b746"
     },
@@ -36,7 +36,7 @@
       "en_sha256": "7f18f68b33d427c41bd35aca84dc356ed3709619ca5bc9ba5b83e51c279e45ad"
     },
     "dataList[id=9018302].levelList[level=1].name": {
-      "pl": "Cięcie ścięgien",
+      "pl": "Cięcie Ścięgien",
       "kr_sha256": "65caf3dc1e9b78b33291aa92b2c0980aa10258af850a4ab0349308f733b36369",
       "en_sha256": "fd1989806afad9a1e278cdb851df70753796ff4a1dd3348954eae6b3ed453f59"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "71cfb41af714471b52b060d108f759f141118af951648c6504a78879d09636ce"
     },
     "dataList[id=9018303].levelList[level=1].name": {
-      "pl": "Chaotyczny atak",
+      "pl": "Chaotyczny Atak",
       "kr_sha256": "f7e1e289e81517d715422292b538b2c9f303529557900756590e9ffbe96fba6c",
       "en_sha256": "b5bfa44761764af22b5e5daa3391109db0e724ba5d3e30dbaef6d1dbe0e7bebd"
     },
@@ -101,7 +101,7 @@
       "en_sha256": "be0201c1d1acc4cbe33533271b9236f71033a4e1f8a759f50e37ea3832b62b90"
     },
     "dataList[id=9018402].levelList[level=1].name": {
-      "pl": "Zranienie nogi",
+      "pl": "Zranienie Nogi",
       "kr_sha256": "857dc180477ab8df073a5be2ca5d92d89c573cb92d037ae6665ba1b343849a78",
       "en_sha256": "bba54ebc4be0195f6d9f74e5657de37753f236e25f8a0eece4ae209222d4bea6"
     },
@@ -121,7 +121,7 @@
       "en_sha256": "be0201c1d1acc4cbe33533271b9236f71033a4e1f8a759f50e37ea3832b62b90"
     },
     "dataList[id=9018403].levelList[level=1].name": {
-      "pl": "Atak na oślep",
+      "pl": "Atak na Oślep",
       "kr_sha256": "194e20744f216d4e83d90e58f62ee14eb3465967470fffe54fe8fe1c6b05d411",
       "en_sha256": "0a04d24a44ff839c2cee72d3b6fb7fabfaf9ba70575e82183233c18e6a7ad039"
     },
@@ -151,7 +151,7 @@
       "en_sha256": "e08a9b1573ad1a3c6c00e1b78c07c733552d45fde80a9af7141a318cc1a20f7d"
     },
     "dataList[id=9018501].levelList[level=1].name": {
-      "pl": "Zaskakujący cios",
+      "pl": "Zaskakujący Cios",
       "kr_sha256": "bdc201f500c6626233a0732a2408a0a529c567276714eda3e0909d6c9dccdd5d",
       "en_sha256": "e8d5a422616651a3fe9e45e161d04d0e15e2ec1288e1504f7eedb9c3d4b407c6"
     },
@@ -216,7 +216,7 @@
       "en_sha256": "22f466c769efb1ec092a23e0e8307554c11aa873d50851a86e1e2548ec0bacf1"
     },
     "dataList[id=9018503].levelList[level=1].name": {
-      "pl": "Szybki cios",
+      "pl": "Szybki Cios",
       "kr_sha256": "0952862c2ba02389f1fc5ff383c38510e6475dbbc56efd4ebf44d6dab52ad941",
       "en_sha256": "87265eaae5e67db268a69f2b91ba8cd3c21aa71b7cd108d28132f5acd1ed2c52"
     },
@@ -306,7 +306,7 @@
       "en_sha256": "22f466c769efb1ec092a23e0e8307554c11aa873d50851a86e1e2548ec0bacf1"
     },
     "dataList[id=9018603].levelList[level=1].name": {
-      "pl": "Cios z cienia",
+      "pl": "Cios z Cienia",
       "kr_sha256": "8a9dc97171933aa6e73dcf9b21952179288ca91ddb1f0efc8c0e295e42626639",
       "en_sha256": "e19ce55db0b9d34307fa92b5c75031516f667970f86e9d6a83d03ecfdfab2b78"
     },
@@ -341,7 +341,7 @@
       "en_sha256": "841619e1b8ce8faa7e8ebd4e4c6a48add6cc339c20284b9df060c3f5e751219b"
     },
     "dataList[id=9018701].levelList[level=1].name": {
-      "pl": "Wysysanie paliwa",
+      "pl": "Wysysanie Paliwa",
       "kr_sha256": "6d8d4c9e0768868024bf5cfada99283c6e31b57d2d1f93093ff4d9d295e3df22",
       "en_sha256": "b5022a38a8c3aa634504551f1fa1470ccd74c434f03e4f2f55b5ffc3be9d82b8"
     },
@@ -396,7 +396,7 @@
       "en_sha256": "112a1a18facc4b3f8fb47ff561d07602ad5c31e25da308ce3a10e611e5c583e6"
     },
     "dataList[id=9018703].levelList[level=1].name": {
-      "pl": "Wywóz śmieci",
+      "pl": "Wywóz Śmieci",
       "kr_sha256": "400fc1a8c51b370bce7e07d9d325695e67d791f09b1527be62854648354671ad",
       "en_sha256": "789e4608f0e9fde05716fd537e7c495adea26faa55b9e2e82c18e37e486b5492"
     },
@@ -436,7 +436,7 @@
       "en_sha256": "3973787db73ed55f2e2a18644f586dbd48210fae57b4d8cb3320cecbf99e1226"
     },
     "dataList[id=9018705].levelList[level=1].name": {
-      "pl": "Dla rodziny",
+      "pl": "Dla Rodziny",
       "kr_sha256": "2a9ebc70d5f8244537f92e6a2f2f7863413d241c12531a637a6fb972c3253255",
       "en_sha256": "427d60ffef1d0b24d32faf7942bc85d965c4ac388163a509cc6aea10b957cecf"
     },
@@ -491,7 +491,7 @@
       "en_sha256": "1c5e5bba480a231e99b731edabb5dd60c093d293baed723855b437b352dd36b0"
     },
     "dataList[id=9019301].levelList[level=1].name": {
-      "pl": "Nagły atak",
+      "pl": "Nagły Atak",
       "kr_sha256": "fd5d7624e7b16159575bc50c1a614329e425d1d1c4a0a138bbac29cea908fff0",
       "en_sha256": "42fac7065a6a82c2879c7d6076c725709398d46002084309cdebc22addafa4be"
     },
@@ -516,7 +516,7 @@
       "en_sha256": "7f18f68b33d427c41bd35aca84dc356ed3709619ca5bc9ba5b83e51c279e45ad"
     },
     "dataList[id=9019302].levelList[level=1].name": {
-      "pl": "Cięcie mięśni",
+      "pl": "Cięcie Mięśni",
       "kr_sha256": "574a7a107797c858ee0500e84caf2535c236f8a770983859822445e54aa681fa",
       "en_sha256": "38559cb755c9f7aa8397746b4abbaca63152f6f496062f5de3d24166a0101014"
     },
@@ -536,7 +536,7 @@
       "en_sha256": "03e91b442656a121e33a645b38842b075ae42c0becdb40df8fc674f10dcb85a6"
     },
     "dataList[id=9019303].levelList[level=1].name": {
-      "pl": "Bezmyślny atak",
+      "pl": "Bezmyślny Atak",
       "kr_sha256": "12aaba5f4596f2f6d95ab236ae72a14a7c81400786bf598d50bb0d1e80323ba4",
       "en_sha256": "3991e116905a8031d6d886589f45efc715b9a12cf0559abc0e32e32e7cce13e8"
     },
@@ -581,7 +581,7 @@
       "en_sha256": "be0201c1d1acc4cbe33533271b9236f71033a4e1f8a759f50e37ea3832b62b90"
     },
     "dataList[id=9019402].levelList[level=1].name": {
-      "pl": "Zranienie mięśni",
+      "pl": "Zranienie Mięśni",
       "kr_sha256": "a600bee94c4be037f2864ea98cd9f7f0cd373889f809eee5c1946e88915a7013",
       "en_sha256": "75a1e1e64c1aabf2a535322cb3b8a226c1c6598281c0600b3af9dde03d234802"
     },
@@ -601,7 +601,7 @@
       "en_sha256": "be0201c1d1acc4cbe33533271b9236f71033a4e1f8a759f50e37ea3832b62b90"
     },
     "dataList[id=9019403].levelList[level=1].name": {
-      "pl": "Błyskawiczny atak",
+      "pl": "Błyskawiczny Atak",
       "kr_sha256": "5ab446f3e8f1fd98ec26de90e22c108da5551687be807eb3be9fcacbdca90cec",
       "en_sha256": "df2c8bee57aa2c237b6a6d0d87ee537d69064409729fa52c0877762beb7fe6e3"
     },
@@ -626,7 +626,7 @@
       "en_sha256": "7b458c4b48cde39483eb2455e90bce854b7bb9835460657f98b8c22bc052a946"
     },
     "dataList[id=9102001].levelList[level=1].name": {
-      "pl": "Cel: splot słoneczny",
+      "pl": "Cel: Splot Słoneczny",
       "kr_sha256": "e0c7f7db8d730d0618fe7a38a721334eb87919c0766984ae421a267969b66674",
       "en_sha256": "583c477ef14aa6d8274f996e7d236594dd9eab2a7d9433893534b5b2d1c2e5d3"
     },
@@ -646,7 +646,7 @@
       "en_sha256": "4b379b1d13b58c4f3093d85d505797317f04bda5ebec56e5ea737ed8f1d73092"
     },
     "dataList[id=9102002].levelList[level=1].name": {
-      "pl": "Cios w łeb",
+      "pl": "Cios w Łeb",
       "kr_sha256": "5b08f4f15a8ac0cad5ee77002a7bb6ffc4f8eb95bff837976faafa8c79d9b105",
       "en_sha256": "2e0f5c2ddc49f247ecc7e7401e43074eeabda119c9edccdf073320a19a196735"
     },
@@ -676,7 +676,7 @@
       "en_sha256": "2c51e418913d99d83dbb4dae817bc3f592670f2f8854b2db7caa4c71f8d15599"
     },
     "dataList[id=9102003].levelList[level=1].name": {
-      "pl": "Zmiażdżenie brzucha",
+      "pl": "Zmiażdżenie Brzucha",
       "kr_sha256": "cb80784e38e69cf3b69ef41e6eda3eece48fafda9b764607692360f14735bf86",
       "en_sha256": "87bbf40e57f027445706925a584875eda9448b3e18b89d1ec012d70dbf653091"
     },
@@ -731,7 +731,7 @@
       "en_sha256": "2cc2d08ade9a78f6b8e19ea6f4d1f0c4d769744e065403a6ae182d3c17d28a3d"
     },
     "dataList[id=9102005].levelList[level=1].name": {
-      "pl": "Łap okazję",
+      "pl": "Łap Okazję",
       "kr_sha256": "2cad27303c63c7ee710a558518dbacb1a289b0dc8bee7feec7c6b92713e3f039",
       "en_sha256": "0d51cd56b105ff509f39c7a62a4678029cab9620ba121cc3ad93fcd9014d2b66"
     }

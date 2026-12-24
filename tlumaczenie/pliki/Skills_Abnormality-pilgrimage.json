@@ -11,7 +11,7 @@
       "en_sha256": "97f9f659d33c0e7aada3c1360ecb5e43a2d1e80e1970575eb49379cb54a919fe"
     },
     "dataList[id=128801].levelList[level=1].name": {
-      "pl": "Lanca przebijająca fale",
+      "pl": "Lanca Przebijająca Fale",
       "kr_sha256": "461f923b0f0d254811a3d0d750aa4936fb4549f0856bd6bce98434279d39a0ac",
       "en_sha256": "6ec01912e6410e8b9865ef47a65eaeaf8a8af19de553c6cc4256e887dfba1204"
     },
@@ -36,7 +36,7 @@
       "en_sha256": "528b6e3c49977fb24e7f173a068ac6c6effd730451eb41b81ecda1b2e3d7efc6"
     },
     "dataList[id=128802].levelList[level=1].name": {
-      "pl": "Lanca krusząca fale",
+      "pl": "Lanca Krusząca Fale",
       "kr_sha256": "422646ea9a979e7b546e15b717cf35e304334505710ed377b73ad30c78ebbb9a",
       "en_sha256": "d40aeb944bf3aabdc9e1e36b2f709c32a0e0cebb6bf499730290e1b8fb6ea505"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "319d0ceb9572e2c835382f80522fb4a732de7de6a5b92b8a63e61a49a8a5746b"
     },
     "dataList[id=128803].levelList[level=1].name": {
-      "pl": "Polowanie na fale",
+      "pl": "Polowanie na Fale",
       "kr_sha256": "f651ed5cc48e00b49113c5cf180284eafb9a2e6fd2b2193f6a0b85b9e8bff1d1",
       "en_sha256": "2f6a2fca3703cc3f5ac4f84f5f8e699aba2cbaa40f6f774e4fdcf2031cd12315"
     },
@@ -166,7 +166,7 @@
       "en_sha256": "f18f3bf0346311487b0d7cdf3ddf48fc59568a469b7317ce2f64f8f6919c3280"
     },
     "dataList[id=128806].levelList[level=1].name": {
-      "pl": "Nieugięty rycerz",
+      "pl": "Nieugięty Rycerz",
       "kr_sha256": "5a73fabcdf31b7d6fa6a544cc3fd7d6b5a5151bb81396a6e1469763a2ef1d44c",
       "en_sha256": "ddb58892804ff00a316a940299da6df58be3ebea4f89609aefab9c2180ee2927"
     },
@@ -191,7 +191,7 @@
       "en_sha256": "80e579b3b7eb556b805d0542751b3b6c6c6e5d8b56a05994a26bd8c117042d51"
     },
     "dataList[id=128901].levelList[level=1].name": {
-      "pl": "Wstrzyknięcie komórek",
+      "pl": "Wstrzyknięcie Komórek",
       "kr_sha256": "a220e659d781f073fb122d80d985b89669b80eb17a9e857d1120f36b41cbc58a",
       "en_sha256": "60d40d4b4e2b86cc90db2b823c0eac707017c5294443f0de0b2692f994eaf365"
     },
@@ -211,7 +211,7 @@
       "en_sha256": "86db80f9c11143cd88cb21f88aeff2ff2ecb94326afb6ac5dd0d369802ceb283"
     },
     "dataList[id=128902].levelList[level=1].name": {
-      "pl": "Cięcie rozrywające",
+      "pl": "Cięcie Rozrywające",
       "kr_sha256": "d1621ef59cf0e502264d998eed7885c57b16e8edc7ac3b4c1cce4466451fb853",
       "en_sha256": "db940353476cb01da9c6476bf68e0e313688051840264b3023c23aed95144a16"
     },
@@ -236,7 +236,7 @@
       "en_sha256": "e572bdfbd1b35a16c4d8f9831bf765109840f4287b418e914bf9daac2836ea77"
     },
     "dataList[id=128903].levelList[level=1].name": {
-      "pl": "Cięcie z zamachu",
+      "pl": "Cięcie z Zamachu",
       "kr_sha256": "0f0e9f664f227477c7bfbfc58fe343da1f344e70b7a9b4e381685c3503caf6f5",
       "en_sha256": "18638f1295cfc6bfd74f2689d60c9d35b68f13662b78d94efac4e53ba657bf8d"
     },
@@ -256,7 +256,7 @@
       "en_sha256": "86db80f9c11143cd88cb21f88aeff2ff2ecb94326afb6ac5dd0d369802ceb283"
     },
     "dataList[id=128904].levelList[level=1].name": {
-      "pl": "Szybkie dźgnięcia",
+      "pl": "Szybkie Dźgnięcia",
       "kr_sha256": "a28b69aaa9d0e5fbf606519668d43eb16684c6ff9529a82e80dc265ed01370df",
       "en_sha256": "789f7b8ec83f6f89f71fac20ff1cdfdebe184af86aa238c8a7543cef1bc14fd4"
     },
@@ -281,7 +281,7 @@
       "en_sha256": "761185c627d488b02262fe66981f60f2b24b9c8293f2ee4e8f701b7e019aa08f"
     },
     "dataList[id=129101].levelList[level=1].name": {
-      "pl": "Zjednoczona wola",
+      "pl": "Zjednoczona Wola",
       "kr_sha256": "ee4f2e5d2c701b4622025651d74674d3f229c0c55d162f8f4cbfbaaa12fc3257",
       "en_sha256": "1ada1a0146f4ee152feaf8250df91a76766cb62d900d73941087d0a9351e06d6"
     },
@@ -301,7 +301,7 @@
       "en_sha256": "1b41b41c285f6e42522fa5ecda7ffb25cd5c03ee89bb5617b9f9f5e0d7bc728a"
     },
     "dataList[id=129102].levelList[level=1].name": {
-      "pl": "Szerząca się błogość",
+      "pl": "Szerząca się Błogość",
       "kr_sha256": "726f81e196340e2f4173be70926eb7458b016ad348173c13ae36e4b9959ed80c",
       "en_sha256": "74dc8ec9dd7d03eac79e0b1988939fb4d5cfdc303b520cfefd1bc61d4f5d9934"
     },
@@ -341,7 +341,7 @@
       "en_sha256": "fa7374538759993b18a84634894ab0638c8525354b206b4d117e5884cd730454"
     },
     "dataList[id=129103].levelList[level=1].name": {
-      "pl": "Obrzęd wyzwolenia",
+      "pl": "Obrzęd Wyzwolenia",
       "kr_sha256": "d456fa8003d6d1b8ca79e2a224074b8be42ac2f173a901e94ac56e3774a9f2c8",
       "en_sha256": "0a55b37b9c90e0d9c58b94b49e54cb562341c6a6b12ee4cf535b1abc8b73c2e8"
     },
@@ -351,7 +351,7 @@
       "en_sha256": "33edc483ed48b9a1298a7a65c0c45b6e60220e3f93599f516eecb3638cd36d82"
     },
     "dataList[id=129104].levelList[level=1].name": {
-      "pl": "Przystosowanie do środowiska",
+      "pl": "Przystosowanie do Środowiska",
       "kr_sha256": "ec9129be2af7a9c8f85aa496aa707276f459c40ec3ebf60b8088488e02678943",
       "en_sha256": "5b59781c0a0ab0f76ef1c5847b15eb613771678b84ec35085e60a3662083058b"
     },
@@ -406,7 +406,7 @@
       "en_sha256": "87577b0aa195acf414047b080cbd134a6a25b99773305e03d852c70731732ab0"
     },
     "dataList[id=129105].levelList[level=1].name": {
-      "pl": "Dla współbraci na lądzie",
+      "pl": "Dla Współbraci na Lądzie",
       "kr_sha256": "3c57d7e7948fe23960c15b2f883df20cd88f0e9a667fc8cc5b806e6cbc846131",
       "en_sha256": "36d373e17874097369a038f1fc8b71219e9dfba38a7b08660d6477b61b674b29"
     },
@@ -416,7 +416,7 @@
       "en_sha256": "27579eef469bec6179fdbcd06747a1d0e79a4ee71cea15fec296aab63a185808"
     },
     "dataList[id=129701].levelList[level=1].name": {
-      "pl": "Boczna ścieżka niecierpliwego ego",
+      "pl": "Boczna Ścieżka Niecierpliwego Ego",
       "kr_sha256": "11c58b301eaf176af52941a8bb205ae54a47721bf655769ce86cab0f784f2dc2",
       "en_sha256": "9e9f083a6c91e26fde4c39f2fabe39d67fa4188367e835ddcc4602062ec74fa9"
     },
@@ -436,7 +436,7 @@
       "en_sha256": "59bad9e4e61b2d2a8ea4c8c58f4abacbc06c4ba2ae359c30534fb63eceb7b632"
     },
     "dataList[id=129702].levelList[level=1].name": {
-      "pl": "Echa wytchnienia",
+      "pl": "Echa Wytchnienia",
       "kr_sha256": "1ea1d8ccecda3c1c66d53ee7f358ce1e47beeec449c5cf5806481809154c96d0",
       "en_sha256": "7b6b0ca17aaefdbf9eed015c8377c862a490807b9ab8828a096d7c870c0e45e3"
     },
@@ -456,7 +456,7 @@
       "en_sha256": "4fe21dd72e81d5ed9f0cff164bbd893dfc8f333b6a86a80a790dbf74eab1ad0d"
     },
     "dataList[id=129703].levelList[level=1].name": {
-      "pl": "Echa wznoszenia",
+      "pl": "Echa Wznoszenia",
       "kr_sha256": "2f6165a88e700c5a619b4f878c9e7d2e2ecedfe5bb42de1b5562ca15424c3d52",
       "en_sha256": "6d5a1d85aa6d552a9ca5c107f986275c29053795433930b411951f5af28c4e81"
     },
@@ -471,7 +471,7 @@
       "en_sha256": "5da78c330f282c9f8f315d9d1e1bc31c93e5cbdb059bcff5792adf0c0a1e0fb4"
     },
     "dataList[id=129704].levelList[level=1].name": {
-      "pl": "Ekosystem w obiegu",
+      "pl": "Ekosystem w Obiegu",
       "kr_sha256": "28f8761f0ae8a05c17f5aad1c311bb895f7004783505d5c90d15331b63c1b285",
       "en_sha256": "c60be90d2a3f9487c49eef183cad632a4e5067eda9c92db9059739d7e47036d5"
     },
@@ -561,7 +561,7 @@
       "en_sha256": "e7a426567bd2f6312d8ca23fbc8ac7c87e27acd691f67faec438d3ee19adc6cf"
     },
     "dataList[id=129706].levelList[level=1].name": {
-      "pl": "Łuk przypływu",
+      "pl": "Łuk Przypływu",
       "kr_sha256": "95d842ca4874d41453e328de71b134f09af150db7ca9d40c37a42c39cfdd6f4e",
       "en_sha256": "be128c52c5fc42c1c9cf3e26e7648130b3d839e1790bb748b78968c6a2719ab0"
     },
@@ -596,7 +596,7 @@
       "en_sha256": "e4d1de253e969e07485b34950dcc44b39cae182272f5dbd2b303d3f9c11978ef"
     },
     "dataList[id=129707].levelList[level=1].name": {
-      "pl": "Gwałtowne prądy",
+      "pl": "Gwałtowne Prądy",
       "kr_sha256": "b620223633abb374d8ec8aabc603794e6f696d81f0621e7178d80eb45b347777",
       "en_sha256": "20816d1582a1eece73bc23743ce11e60bec178ccd30bcafb26f2c32cbaf2faeb"
     },
@@ -621,7 +621,7 @@
       "en_sha256": "740f78bac3046bf3e003891d79f2c12454d32bde2bfef61f3d9d2acc7ac439b6"
     },
     "dataList[id=129708].levelList[level=1].name": {
-      "pl": "Kołyszące się fale",
+      "pl": "Kołyszące się Fale",
       "kr_sha256": "fb2f0c38b05f26562e1eed0a383c9e3cef3626fa73b07b28ff688e4a89a85aff",
       "en_sha256": "23f9e662df5cc9ee3c1d114813ef98e62486709fb10cc44aceb8efb89a37dbe0"
     },
@@ -686,7 +686,7 @@
       "en_sha256": "27579eef469bec6179fdbcd06747a1d0e79a4ee71cea15fec296aab63a185808"
     },
     "dataList[id=130301].levelList[level=1].name": {
-      "pl": "Boczna ścieżka niecierpliwego ego",
+      "pl": "Boczna Ścieżka Niecierpliwego Ego",
       "kr_sha256": "11c58b301eaf176af52941a8bb205ae54a47721bf655769ce86cab0f784f2dc2",
       "en_sha256": "9e9f083a6c91e26fde4c39f2fabe39d67fa4188367e835ddcc4602062ec74fa9"
     },
@@ -706,7 +706,7 @@
       "en_sha256": "59bad9e4e61b2d2a8ea4c8c58f4abacbc06c4ba2ae359c30534fb63eceb7b632"
     },
     "dataList[id=130302].levelList[level=1].name": {
-      "pl": "Echa wytchnienia",
+      "pl": "Echa Wytchnienia",
       "kr_sha256": "1ea1d8ccecda3c1c66d53ee7f358ce1e47beeec449c5cf5806481809154c96d0",
       "en_sha256": "7b6b0ca17aaefdbf9eed015c8377c862a490807b9ab8828a096d7c870c0e45e3"
     },
@@ -726,7 +726,7 @@
       "en_sha256": "4fe21dd72e81d5ed9f0cff164bbd893dfc8f333b6a86a80a790dbf74eab1ad0d"
     },
     "dataList[id=130303].levelList[level=1].name": {
-      "pl": "Echa wznoszenia",
+      "pl": "Echa Wznoszenia",
       "kr_sha256": "2f6165a88e700c5a619b4f878c9e7d2e2ecedfe5bb42de1b5562ca15424c3d52",
       "en_sha256": "6d5a1d85aa6d552a9ca5c107f986275c29053795433930b411951f5af28c4e81"
     },
@@ -741,7 +741,7 @@
       "en_sha256": "5da78c330f282c9f8f315d9d1e1bc31c93e5cbdb059bcff5792adf0c0a1e0fb4"
     },
     "dataList[id=130304].levelList[level=1].name": {
-      "pl": "Ekosystem w obiegu",
+      "pl": "Ekosystem w Obiegu",
       "kr_sha256": "28f8761f0ae8a05c17f5aad1c311bb895f7004783505d5c90d15331b63c1b285",
       "en_sha256": "c60be90d2a3f9487c49eef183cad632a4e5067eda9c92db9059739d7e47036d5"
     },
@@ -826,7 +826,7 @@
       "en_sha256": "b01ad4215a3c4072f880a016c7e599611267aaa5a18888ac775ef019ce8b661a"
     },
     "dataList[id=130306].levelList[level=1].name": {
-      "pl": "Łuk przypływu",
+      "pl": "Łuk Przypływu",
       "kr_sha256": "95d842ca4874d41453e328de71b134f09af150db7ca9d40c37a42c39cfdd6f4e",
       "en_sha256": "be128c52c5fc42c1c9cf3e26e7648130b3d839e1790bb748b78968c6a2719ab0"
     },
@@ -861,7 +861,7 @@
       "en_sha256": "e4d1de253e969e07485b34950dcc44b39cae182272f5dbd2b303d3f9c11978ef"
     },
     "dataList[id=130307].levelList[level=1].name": {
-      "pl": "Gwałtowne prądy",
+      "pl": "Gwałtowne Prądy",
       "kr_sha256": "b620223633abb374d8ec8aabc603794e6f696d81f0621e7178d80eb45b347777",
       "en_sha256": "20816d1582a1eece73bc23743ce11e60bec178ccd30bcafb26f2c32cbaf2faeb"
     },
@@ -886,7 +886,7 @@
       "en_sha256": "8bf61ac6a38ed3fa69b7f8f8b72193f775261934ae46bbd3b7dbbbf2d8c2982a"
     },
     "dataList[id=130308].levelList[level=1].name": {
-      "pl": "Kołyszące się fale",
+      "pl": "Kołyszące się Fale",
       "kr_sha256": "fb2f0c38b05f26562e1eed0a383c9e3cef3626fa73b07b28ff688e4a89a85aff",
       "en_sha256": "23f9e662df5cc9ee3c1d114813ef98e62486709fb10cc44aceb8efb89a37dbe0"
     }

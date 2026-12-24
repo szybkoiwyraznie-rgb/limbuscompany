@@ -86,7 +86,7 @@
       "en_sha256": "df36f0a161cce621ff78134815f959e82e28ef0b913fdd44864cee4684268c73"
     },
     "dataList[id=500101].levelList[level=1].name": {
-      "pl": "Okładanie pięściami",
+      "pl": "Okładanie Pięściami",
       "kr_sha256": "57992fc3e44c762d91dd8b2186a5de0b4deb8b8d1621e6065551dceb898e7802",
       "en_sha256": "122224098ac978ae16bf5a4224fc0221d6e05be1ca7d4416a697af6745cee37b"
     },
@@ -151,12 +151,12 @@
       "en_sha256": "f031c1a6e2ff3be8ae5be8940c9d7ee33c815e91f3283c96c92159d5c71cf5f5"
     },
     "dataList[id=500105].levelList[level=1].name": {
-      "pl": "Wszyscy na zbiórkę",
+      "pl": "Wszyscy na Zbiórkę",
       "kr_sha256": "7bcf832aeaf41d3cc77a404f686983b0165f72eeb18034865ad2a5c0c5fae740",
       "en_sha256": "cfc3f8e950bb812b948d85c1d4e52c27c29f6b8faa0b7215577b675f4225aba4"
     },
     "dataList[id=500106].levelList[level=1].name": {
-      "pl": "Spróbuj coś na mnie wyryć",
+      "pl": "Spróbuj Coś na Mnie Wyryć",
       "kr_sha256": "fa6c85ff04b301ed194ecd8d2a463c917c9512800f28ee08124e5f446ca0d6b4",
       "en_sha256": "df1fcc867d864368011dbdb92dd7857f5895c0787e6ba99ebce85b8ec3abe62c"
     },
@@ -211,7 +211,7 @@
       "en_sha256": "020fcda61367c1edc75062c722703a6f3010f5dac070732403ce66adc3fdd3d5"
     },
     "dataList[id=500108].levelList[level=1].name": {
-      "pl": "Wyryte cierpienie",
+      "pl": "Wyryte Cierpienie",
       "kr_sha256": "0b51554170e237d72d47ce275e16b35c5a635af38321ea52ec385f6a3b67ad84",
       "en_sha256": "18f761b8cb50b282a2c7aa13ea2dba36628f08813a59aab697e4b19daa5a2264"
     },
@@ -221,7 +221,7 @@
       "en_sha256": "3ac956afd3c18827ac83ca8a869069b61cc9b3c7fc2018dccf09583ac6e53e35"
     },
     "dataList[id=500109].levelList[level=1].name": {
-      "pl": "Dość tych zabaw",
+      "pl": "Dość Tych Zabaw",
       "kr_sha256": "0516751cf716cf2ed8134682f8c114f09536db9eb44b1a2260905925aec7089b",
       "en_sha256": "a4692fae59dfda7124c3b53ad828de772524f23ef8a8c21e80e6c0e45acaf782"
     },
@@ -281,7 +281,7 @@
       "en_sha256": "72e899b1be2fb84c78d048cdcb03e43b14b0f88602454a468dab1d0912985394"
     },
     "dataList[id=500113].levelList[level=1].name": {
-      "pl": "Przeżuwanie urazy",
+      "pl": "Przeżuwanie Urazy",
       "kr_sha256": "5af562bab168cec35ecadfa50d8eeb5efc9e3d1013999bbc7c510d9630cf706d",
       "en_sha256": "04810092f6d3ba01513ed850f8ac3768ecb7c3d000d0f6cd6ee76cdf92f1590e"
     },
@@ -311,7 +311,7 @@
       "en_sha256": "95b3c8fa010d2b8bdd1aa0877d20e54d11353e638a747d5dfb70671f9bc0f2ad"
     },
     "dataList[id=500115].levelList[level=1].name": {
-      "pl": "Koniec testów",
+      "pl": "Koniec Testów",
       "kr_sha256": "2c56eb8c9494f9755010b249ca97962c960480456e16ff6db12ed23bfb418815",
       "en_sha256": "0437fe9ac5e72590a7b54f2adfff1dd883f212b0d6d2c4bbb07f18f4695898d6"
     },
@@ -341,12 +341,12 @@
       "en_sha256": "2cc2d08ade9a78f6b8e19ea6f4d1f0c4d769744e065403a6ae182d3c17d28a3d"
     },
     "dataList[id=500301].levelList[level=1].name": {
-      "pl": "Łap okazję",
+      "pl": "Łap Okazję",
       "kr_sha256": "2cad27303c63c7ee710a558518dbacb1a289b0dc8bee7feec7c6b92713e3f039",
       "en_sha256": "0d51cd56b105ff509f39c7a62a4678029cab9620ba121cc3ad93fcd9014d2b66"
     },
     "dataList[id=500401].levelList[level=1].name": {
-      "pl": "Oddać z nawiązką",
+      "pl": "Oddać z Nawiązką",
       "kr_sha256": "7403d4a9fc1db23096cf3091775d3c8e9c32f22decc803933cc8bae01c1ddcb6",
       "en_sha256": "cb25a2398d7d56e0cc3329858a2ce3722244d21b7037eb94f437a9c1f666a6de"
     },
@@ -366,7 +366,7 @@
       "en_sha256": "b1c1f795a68d078bc8bf6792224e1fac5693eeada251f1922dd70540b53fa37a"
     },
     "dataList[id=501203].levelList[level=1].name": {
-      "pl": "Łamanie niedźwiedziego grzbietu",
+      "pl": "Łamanie Niedźwiedziego Grzbietu",
       "kr_sha256": "c620cabc345a7eacee8f9576b7839fc6a28f7c3edda1ddea6d184d1ebfd6fd72",
       "en_sha256": "b446b0d3b23e193144598d4f3c80138d26f22a3a37ea24d353dca55a07ba9735"
     },
@@ -396,7 +396,7 @@
       "en_sha256": "1727d738ca0675185c6728ce34de04681b77f7fa20adee8a3573de726fb94e0a"
     },
     "dataList[id=501207].levelList[level=1].name": {
-      "pl": "Rozpłatanie tygrysa",
+      "pl": "Rozpłatanie Tygrysa",
       "kr_sha256": "c7b53d45fe8b29b26310aaadaab870bda19d46b0015bcc8c21ade53b340d4246",
       "en_sha256": "f0cdbca20fe7db461748577658873b190f98bb43423dd48fdabfe3035a9c1dc4"
     },
@@ -436,7 +436,7 @@
       "en_sha256": "b62431cee58c6cbb28d4c2db03d9a9b09ca9fce0310ee50cc854ef211cf8032f"
     },
     "dataList[id=501303].levelList[level=1].name": {
-      "pl": "Łamanie niedźwiedziego grzbietu",
+      "pl": "Łamanie Niedźwiedziego Grzbietu",
       "kr_sha256": "c620cabc345a7eacee8f9576b7839fc6a28f7c3edda1ddea6d184d1ebfd6fd72",
       "en_sha256": "b446b0d3b23e193144598d4f3c80138d26f22a3a37ea24d353dca55a07ba9735"
     },
@@ -466,7 +466,7 @@
       "en_sha256": "8b3b1a72f19a5fa5d5fe2d017805823c7f0739d9e80c7cdb1397102f475e68df"
     },
     "dataList[id=501304].levelList[level=1].name": {
-      "pl": "Nawet Pan Gór padnie rozpłatany pod tym ostrzem",
+      "pl": "Nawet Pan Gór Padnie Rozpłatany pod Tym Ostrzem",
       "kr_sha256": "bf21b0b066b17026c1d48d9834d21501275a3d79093c7270f8889e4e2355237f",
       "en_sha256": "6f18c375167c3a9969a9736596cc1d4999a5df022b5d9d81670bf7ea8f0ba75a"
     },
@@ -496,7 +496,7 @@
       "en_sha256": "1727d738ca0675185c6728ce34de04681b77f7fa20adee8a3573de726fb94e0a"
     },
     "dataList[id=501307].levelList[level=1].name": {
-      "pl": "Rozpłatanie tygrysa",
+      "pl": "Rozpłatanie Tygrysa",
       "kr_sha256": "c7b53d45fe8b29b26310aaadaab870bda19d46b0015bcc8c21ade53b340d4246",
       "en_sha256": "f0cdbca20fe7db461748577658873b190f98bb43423dd48fdabfe3035a9c1dc4"
     },
@@ -566,7 +566,7 @@
       "en_sha256": "f2059d6904fa6c174e8ac7797f72a8806a63ad460673e79848d38fc4349eeedc"
     },
     "dataList[id=501308].levelList[level=1].name": {
-      "pl": "Rozetnę ciało każdego górskiego tygrysa",
+      "pl": "Rozetnę Ciało Każdego Górskiego Tygrysa",
       "kr_sha256": "da8700e5f3b30abeab68e7806a44fa91320cc30c80b9f7840eb43244e4407892",
       "en_sha256": "cf4b2f20b8e8688ff0ff71923876e201921da88d24fa2ff7ea0ec99f372888a7"
     },
@@ -606,7 +606,7 @@
       "en_sha256": "11b4b4211c1f1c2eb1b63f9da74c1867fe3ec2d552cf21dc1677d9cbf4924331"
     },
     "dataList[id=501901].levelList[level=1].name": {
-      "pl": "Podwójne cięcie",
+      "pl": "Podwójne Cięcie",
       "kr_sha256": "23bb91a7402a321d91f86791e16f76ee18e6c85a7afe7ff7c5beec56913ea35e",
       "en_sha256": "ce199070357cdffa27f61bffab84ae43d9d8dc87a9838a653623022ee11260d3"
     },
@@ -631,7 +631,7 @@
       "en_sha256": "11b4b4211c1f1c2eb1b63f9da74c1867fe3ec2d552cf21dc1677d9cbf4924331"
     },
     "dataList[id=501902].levelList[level=1].name": {
-      "pl": "Potrójny cios",
+      "pl": "Potrójny Cios",
       "kr_sha256": "56bfd02a17d775bd534eafc278a2574bf828c4c457d7130b244a793c1c737318",
       "en_sha256": "bd3a1b77a794ec128ef38ee456454095b99054efa8718693ee51ed61b2cdf530"
     },
@@ -661,7 +661,7 @@
       "en_sha256": "4b176d6c5fae5434b9f03588e504a5fdcefd1e6e09c9b037937602cb6be24b25"
     },
     "dataList[id=501903].levelList[level=1].name": {
-      "pl": "Podwójne cięcie - Wybuch",
+      "pl": "Podwójne Cięcie - Wybuch",
       "kr_sha256": "4febe75e4d8c35314bff29ccf5385efc8735fefa8633801aa1a8fd5f10690d34",
       "en_sha256": "3c100cf1935db05dfc3980addca98f747e2a01afc2f3bb538da395d4c93aecf1"
     },
@@ -706,7 +706,7 @@
       "en_sha256": "4b176d6c5fae5434b9f03588e504a5fdcefd1e6e09c9b037937602cb6be24b25"
     },
     "dataList[id=501904].levelList[level=1].name": {
-      "pl": "Potrójny cios - Wybuch",
+      "pl": "Potrójny Cios - Wybuch",
       "kr_sha256": "bcda15d4ca6be907f083ebd084d8584a2ddee459046e84b5873823869c1b4de7",
       "en_sha256": "c0b931a5cb2574e6deaf76a677f27a73087afcaaf6c8d50ddc453b98f639ec58"
     },
@@ -791,7 +791,7 @@
       "en_sha256": "97288d1d14ea6288a8f3bf72ba02bb5cc4e7aab12d74af106b50c895d2c41008"
     },
     "dataList[id=501905].levelList[level=1].name": {
-      "pl": "Wybuchowe cięcie kruszące",
+      "pl": "Wybuchowe Cięcie Kruszące",
       "kr_sha256": "1251ce910eb228964fe6c71bd4054d6f453318565f6fdcfeac17a0029110639c",
       "en_sha256": "5f00573a709e15de561dc9aaf754ead3275e00eee4f0ffc83a909087aa13f05c"
     },
@@ -826,7 +826,7 @@
       "en_sha256": "b2ce05048c08b5a8399a4dea98f7e34cc293633ff85a6d7f0c1376a462ad3464"
     },
     "dataList[id=501906].levelList[level=1].name": {
-      "pl": "Przecięcie węzła gordyjskiego",
+      "pl": "Przecięcie Węzła Gordyjskiego",
       "kr_sha256": "97aec544f191ea3f9a75bc6b312ce81b668d03cbbe305920aba6cdfb41418218",
       "en_sha256": "08c8321429f59020ababe542b67c56347e6486fda3a7c98ab44048a43cc54741"
     },
@@ -926,7 +926,7 @@
       "en_sha256": "3eecf37451492cd8417a2c6ab9c9d1c2ff17d59c1583e20b590c8f0ea47661de"
     },
     "dataList[id=501907].levelList[level=1].name": {
-      "pl": "Doskonała nawała ostrzy Pogromcy Tygrysów",
+      "pl": "Doskonała Nawała Ostrzy Pogromcy Tygrysów",
       "kr_sha256": "5320e364e320a5633dd1f78d3128e41fab87b859925829c2ceea08c8f362e59a",
       "en_sha256": "0058a092edee0577598924bad76537f1473659268f8ddb9fbc1858977e0a07e2"
     },
@@ -966,7 +966,7 @@
       "en_sha256": "668dbf047b08d1a5e68ce311f00ccc54a7ac658b9735caf7b3a9e85a11053fbf"
     },
     "dataList[id=502001].levelList[level=1].name": {
-      "pl": "Wsparcie dzikim tygrysim pociskiem",
+      "pl": "Wsparcie Dzikim Tygrysim Pociskiem",
       "kr_sha256": "ecee0bd70d5cf67b139d604b2c455c69991fe2c68ddb4885ea51ca793b3a9d16",
       "en_sha256": "932c682270fe97e59df00a69ea29de658e839d67fd80b40c12670b4469e2b04a"
     },

@@ -4205,12 +4205,47 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   z piaskownicy (jak w E-147) — porównano rozmiary assetów i lokalne
   odtworzenie `build_release.py`.
 
-## E-151 · 2026-12-24 · Zwrotka zbiorcza Tłumacza `LC_PL_2026-12-24.zip` — start
+## E-151 · 2026-12-24 · Zwrotka zbiorcza Tłumacza `LC_PL_2026-12-24.zip` — patch v62, Czytanki v67
 
-- **Wejście:** `LC_PL_2026-12-24.zip` z Dysku (`16 701 302` B, MD5 zgodny
-  z metadanymi Dysku) — paczka zbiorcza z prośby właściciela: zmienione
-  formatowanie przekładów Tłumacza. W środku `PL/` (baza: 66 scen + 102
-  widoki) i pięć delt wg buildów (`26917622`, `27030324`, `27283367`,
-  `27436545`, `27565855`); kolejność importu wg `CZYTAJ_MNIE.md` Tłumacza.
-- Import addytywnie jako `LC_PL14` + `LC_PL14.1`–`.5` na końcu rejestru
-  (D-13); nowy patch i Czytanki po imporcie. W trakcie.
+- **Wejście:** `LC_PL_2026-12-24.zip` z Dysku (`16 701 302` B, SHA-256
+  `5a281a6ee5dd79f8a0a798dfbc2729da8eb609ef7106d73f48f9b6c603c0c8eb`;
+  MD5 zgodny z metadanymi Dysku) — paczka zbiorcza przesłana na prośbę
+  właściciela po zmianie formatowania przekładów przez Tłumacza.
+  Zawartość: `PL/` (baza: 66 scen + 102 widoki) i pięć delt wg buildów
+  (`26917622`: 20 plików, `27030324`: 11, `27283367`: 28,
+  `27436545`: 11, `27565855`: 20); kolejność importu wg `CZYTAJ_MNIE.md`
+  Tłumacza. Baza wobec `LC_PL12`: 70 plików zmienionych, 56 identycznych,
+  a 42 pliki scen bez odpowiednika w `LC_PL12` to dokładnie te, które
+  E-142 pominął jako identyczne z wcześniejszymi zwrotkami.
+- **Charakter zmian:** wg Tłumacza ujednolicenie wielkich liter w
+  nazwach Umiejętności, pasywek, E.G.O i statusów; potwierdzone na
+  magazynie po imporcie — zmienia się 4 679 wpisów i **każdy wyłącznie
+  wielkością liter** (porównanie `casefold` równe), 0 dodanych/0 usuniętych
+  adresów, `slowniki.json` i MANIFEST bez zmian.
+- **Import (D-13, addytywnie):** `LC_PL14` (baza, 156 817 adresów,
+  414 ostrzeżeń) + `LC_PL14.1`–`.4` (`starszy_pakiet`, jak odpowiedniki
+  z `LC_PL12.x`) + `LC_PL14.5` (delta `27565855` bez `starszy_pakiet`:
+  752 przełożone + 198 powtórzeń = 1 010 adresów, 3 ostrzeżenia o limicie
+  — te same co w `LC_PL13`). Rejestr: 52 → 58 pozycji. Poprawki
+  techniczne znaczników TMP jak w E-142 (2 elementy: `02_tozsamosc_02_
+  Faust_a` 384 i `04_wrogowie_dymki_i_umiejetnosci_t` 8 — zamknięcia
+  `</link></u></color>` zamiast `</color></link></u>`, treść bez zmian);
+  bez nich importer odrzuca bazę (7 błędów LIFO).
+- **Magazyn:** `rebuild_store.py --write` + `--check` bajt w bajt;
+  225 plików zmienionych (4 679 wierszy wpisów).
+- **Rozbieżność do decyzji właściciela:** baza `PL/` nie zawiera
+  `05_muzyka_i_piosenki.md` (Tłumacz: „teksty piosenek celowo
+  nieprzetłumaczone”). Import addytywny zostawia dotychczasowy przekład
+  piosenek z `LC_PL12` (883 wypełnione `PL:`) w magazynie i paczce —
+  usunięcie wymagałoby osobnej decyzji właściciela.
+- **Patch v62:** `LCB_PL_Polski_27565855_v62.zip` — `7 449 264` B,
+  SHA-256 `bddd869c45fb14300ba4108ad4353f8d463368d92e9742487181339785b0f599`,
+  2 456 plików JSON (2 430 zmienionych), **`196 573 / 196 573`**,
+  0 znaczników diagnostycznych; etykiety D-21 nadal „Wydarzenia” /
+  „Systemowe”.
+- **Czytanki PL v67:** 112 plików, `3 029 865` B, SHA-256
+  `77f718c931492fa9b52c7305fbebd23a55f158928c01f5f2b2e49422a4ca470b`;
+  wobec v66 zmienionych 57 plików (same linie z nazwami w nowym zapisie).
+- **Testy:** `run_tests.py` 158/158, `check_repository.py` OK. Testu
+  w grze nie było — patch v61 nie został przetestowany przed
+  zastąpieniem go przez v62; do testu jest v62.

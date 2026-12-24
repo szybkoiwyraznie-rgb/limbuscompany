@@ -11,7 +11,7 @@
       "en_sha256": "9a89023e54cfeaf7b70436fd6b891077144def9bb8a5b0d85dd4198de0709c36"
     },
     "dataList[id=144801].name": {
-      "pl": "Opaska obławy",
+      "pl": "Opaska Obławy",
       "kr_sha256": "7f0596770642839a1dda0715a10b19c16b8421005c28ea93aeb811122417239a",
       "en_sha256": "ef781b4f7d17aa7f325927ebe6bc1174857fba9b35cb67d0d56712b21d5c2340"
     },
@@ -21,7 +21,7 @@
       "en_sha256": "7baa56ce7d740e1f201434d832264a80ad96bcb868f551979f9b7fce55e9e568"
     },
     "dataList[id=144802].name": {
-      "pl": "Tropienie śladów",
+      "pl": "Tropienie Śladów",
       "kr_sha256": "f56e0f4d4ce438c8cd806351960f9ea1c78f9a9e67cbeff2169802ff7e834146",
       "en_sha256": "cb4b48c6c003f2212f56bc83fec09a520dc402bee1fe409594c5f1954ec524d6"
     },
@@ -31,7 +31,7 @@
       "en_sha256": "612ac3ba074ec4b13dbb8749553d44f85614101985dacce6b243d4ce352c518e"
     },
     "dataList[id=144803].name": {
-      "pl": "Zarzucenie powrozu",
+      "pl": "Zarzucenie Powrozu",
       "kr_sha256": "d629db371ee4a6197446173df1b8054153bd3dd2c4d18a91930578fd95055c44",
       "en_sha256": "34c6410bcbdc08a1347479e4a42ca250c425890ddaaac96bedd426d2abc452fb"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "fc7050a4c7d476932f348ec985c7d295d87e6832eb752278c387fb8f67f1df3e"
     },
     "dataList[id=144804].name": {
-      "pl": "Łowca zbiegów",
+      "pl": "Łowca Zbiegów",
       "kr_sha256": "947bd730ee3d4fa02d323f152e7325ce9b0814e31b38d3d42e15bcd0a5aa2bc8",
       "en_sha256": "c85bc164becb49d4de9c4bbd46e66c674dd145acc9e7d57d1748e4a7b31ca557"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "3c1bc9d9aeb1a0ecf0b84bc6c2b66faccc02719fc4f42a9f970a478c5766c8eb"
     },
     "dataList[id=144805].name": {
-      "pl": "Wykonanie rozkazów",
+      "pl": "Wykonanie Rozkazów",
       "kr_sha256": "a5ea7670e54e0844b03ecb81c4277a47df416162c3af7a120add75b4f7ae3f15",
       "en_sha256": "923493ee0047ea3096b5d2bddb407a188f4159c42f96d04dda83b6fe3ebf17c0"
     },
@@ -101,7 +101,7 @@
       "en_sha256": "a1ef2e1a0e4b49761a24d6ab4ff68b0eab3a97c8f82c597d435bdf65f316bd71"
     },
     "dataList[id=145003].name": {
-      "pl": "Szlifowanie sztuk walki",
+      "pl": "Szlifowanie Sztuk Walki",
       "kr_sha256": "ec5779a0d828089be2b847b3afb473f70f98178db483d3375f80c113b6064bb9",
       "en_sha256": "1b6e790e35ac939fdfc77e38dfe58f45cdc1ac3ba041e3bd66573c06029114f1"
     },
@@ -126,7 +126,7 @@
       "en_sha256": "8647e6ed5c77bcf69a8459f651d39b43f99cf55597f59fd1229e203db3dbd9cc"
     },
     "dataList[id=145005].name": {
-      "pl": "Poświęcić ciało",
+      "pl": "Poświęcić Ciało",
       "kr_sha256": "d944fcaef320d3d7fe1dff98413f36a7bc465c43fdebcb234ed1718cbbdb2034",
       "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0"
     },
@@ -146,7 +146,7 @@
       "en_sha256": "834dfe08ef1c9ad04c3ad529fe26dabe1cef5229c1b5766795aa877ebd3c80b3"
     },
     "dataList[id=145007].name": {
-      "pl": "Rozbieżne wspomnienia",
+      "pl": "Rozbieżne Wspomnienia",
       "kr_sha256": "7a457614ea9d3c29b1faf2ecbe843241af0ec4534cb9ef8fa1713d373ae3e01a",
       "en_sha256": "03f555f668918a353cb766487704d4b3eb842fb3710b570af463e4de25a82a17"
     },
@@ -196,7 +196,7 @@
       "en_sha256": "018b6ce1004f2641eeddeccb9a4ba89e2cccd7bb5254316a6cdf838fbe88695a"
     },
     "dataList[id=145201].name": {
-      "pl": "Uporządkowane informacje",
+      "pl": "Uporządkowane Informacje",
       "kr_sha256": "76034f65811e46fdb2244ae599aa8b64043c6f2e006719a9d79c2071fec3e0ab",
       "en_sha256": "99b3c2e3ff465cc294473ab611bf9ff81767418e9f80947ce21a1e7a9f840e12"
     },
@@ -206,7 +206,7 @@
       "en_sha256": "5175dab4cf5084deaa4fa93cf9f7f97ba7706f8749614eb37b431c8fb6d96479"
     },
     "dataList[id=145202].name": {
-      "pl": "Solidne wbijanie gwoździ",
+      "pl": "Solidne Wbijanie Gwoździ",
       "kr_sha256": "7e74170bd171b6f7d63243f5ecc9d9e2d31fac503014fbaa01bf14fea247ad65",
       "en_sha256": "20837d50405c6ddf8dac663c5be81dbeaf8df27cb0858061636b60e97c2d0667"
     },
@@ -216,7 +216,7 @@
       "en_sha256": "df97f707c35c3c423e346f80423ee1f945f2b588c9606a8ad0d8078ffe04b66d"
     },
     "dataList[id=145204].name": {
-      "pl": "Wykonanie rozkazów",
+      "pl": "Wykonanie Rozkazów",
       "kr_sha256": "a5ea7670e54e0844b03ecb81c4277a47df416162c3af7a120add75b4f7ae3f15",
       "en_sha256": "923493ee0047ea3096b5d2bddb407a188f4159c42f96d04dda83b6fe3ebf17c0"
     },
@@ -226,7 +226,7 @@
       "en_sha256": "10cdb561cbebd02840df80beb59b1159d591e08eb0d362a2581d014eb14d1669"
     },
     "dataList[id=146001].name": {
-      "pl": "Zniekształcenie miejsca: Ciemnia",
+      "pl": "Zniekształcenie Miejsca: Ciemnia",
       "kr_sha256": "01744b367bdf2ccb1cb3675af0c4e8c6e5b769364345408b60038be022cd1c22",
       "en_sha256": "97b7fc8a8f4684d7d41bd03f435c961d64f347e316a2d7c3c340f6ec57bfeb0f"
     },
@@ -236,7 +236,7 @@
       "en_sha256": "f3c7ba5304801755ed12fa9e1b7a0bc31e683129b9f0a951b537edd10b4f1ab9"
     },
     "dataList[id=146002].name": {
-      "pl": "Od wspomnienia do zapisu",
+      "pl": "Od Wspomnienia do Zapisu",
       "kr_sha256": "a1bb3ed2b9437d6880ae5c09ad8f409bb349fc63c37244a07688c953c149c0d9",
       "en_sha256": "a5c7423bc8976b4704ff5f8085b93dae540b8051d2a62698973dc3b4ce4a3f19"
     },
@@ -246,7 +246,7 @@
       "en_sha256": "c1f1a050cd7ee7d3d68a79260b30695740a25c6c5947bb7830c8c50afd9285a2"
     },
     "dataList[id=146101].name": {
-      "pl": "Rozwiewające się wspomnienia",
+      "pl": "Rozwiewające się Wspomnienia",
       "kr_sha256": "1051edaf4f7cec42938951ade3a06dbf057ed27aa31f94ab0f4643cda4d39b17",
       "en_sha256": "8562e3e3273ef8bcd2c3201df9059ca5c2d9a33e1ed7620d54295c2d05bed975"
     },

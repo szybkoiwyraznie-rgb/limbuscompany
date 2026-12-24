@@ -28,19 +28,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Nieuprzejmy atak
+##### Umiejętność: Nieuprzejmy Atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Cięcie ścięgien
+##### Umiejętność: Cięcie Ścięgien
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Chaotyczny atak
+##### Umiejętność: Chaotyczny Atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -74,19 +74,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Nagły atak
+##### Umiejętność: Nagły Atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cięcie mięśni
+##### Umiejętność: Cięcie Mięśni
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Bezmyślny atak
+##### Umiejętność: Bezmyślny Atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -130,13 +130,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zranienie nogi
+##### Umiejętność: Zranienie Nogi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Atak na oślep
+##### Umiejętność: Atak na Oślep
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -174,13 +174,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Zranienie mięśni
+##### Umiejętność: Zranienie Mięśni
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +3 |      2 |    1 |
 
-##### Umiejętność: Błyskawiczny atak
+##### Umiejętność: Błyskawiczny Atak
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -222,7 +222,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Zaskakujący cios
+##### Umiejętność: Zaskakujący Cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -234,7 +234,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Szybki cios
+##### Umiejętność: Szybki Cios
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -280,7 +280,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Cios z cienia
+##### Umiejętność: Cios z Cienia
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -341,31 +341,31 @@ HE
 
 *Opis:* Część
 
-##### Umiejętność: Zaskakujący cios
+##### Umiejętność: Zaskakujący Cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Zabójcze pchnięcie
+##### Umiejętność: Zabójcze Pchnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wyryty cios
+##### Umiejętność: Wyryty Cios
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rzeźnicze ostrze klątwy - Błyskawiczny krok
+##### Umiejętność: Rzeźnicze Ostrze Klątwy - Błyskawiczny Krok
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Wyryta klątwa
+##### Umiejętność: Wyryta Klątwa
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -373,7 +373,7 @@ HE
 
 **Pasywki:**
 
-- **Powierzona misja** — Na początku etapu zyskuje: [Zdławiona Żądza Krwi]
+- **Powierzona Misja** — Na początku etapu zyskuje: [Zdławiona Żądza Krwi]
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Surowy Młodszy Brat Środkowego Palca
@@ -444,8 +444,8 @@ ALEPH
 **Pasywki:**
 
 - **Tatuaż Zemsty** — Za każdym razem, gdy w tej walce ginie sojusznik Środkowego Palca, zyskuje Wzrost Poziomu Ataku 1 (maks. 5)
-- **Drobna uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
-- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
+- **Drobna Uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
+- **Łańcuch Lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
 
 #### Krzepki Młodszy Brat Środkowego Palca
 
@@ -514,8 +514,8 @@ ALEPH
 **Pasywki:**
 
 - **Tatuaż Zemsty** — Za każdym razem, gdy w tej walce ginie sojusznik Środkowego Palca, zyskuje Wzrost Poziomu Ataku 1 (maks. 5)
-- **Drobna uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
-- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
+- **Drobna Uraza** — Po przegranym starciu zyskuje na następną turę: Wzmocnienie Monet Ujemnych 1 (maks. 2 razy na turę)
+- **Łańcuch Lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1.
 
 #### Ricardo
 
@@ -553,7 +553,7 @@ ALEPH
 
 *Opis:* Część
 
-##### Umiejętność: Okładanie pięściami
+##### Umiejętność: Okładanie Pięściami
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -577,25 +577,25 @@ ALEPH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |         10 |         +6 |      2 |    1 |
 
-##### Umiejętność: Wszyscy na zbiórkę
+##### Umiejętność: Wszyscy na Zbiórkę
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Koniec testów
+##### Umiejętność: Koniec Testów
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          5 |         +7 |      2 |    3 |
 
-##### Umiejętność: Wyryte cierpienie
+##### Umiejętność: Wyryte Cierpienie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Dość tych zabaw
+##### Umiejętność: Dość Tych Zabaw
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -611,13 +611,13 @@ ALEPH
 
 - **Starszy Brat** — Na początku tury sojusznicy (wraz z tą jednostką) odzyskują 10 pkt Poczytalności
 Otrzymywane obrażenia od [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -20%
-- **Łańcuch lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1. (maks. 2)
+- **Łańcuch Lojalności** — Gdy zginie sojusznik Środkowego Palca, zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1. (maks. 2)
 - **Otrząsnąć się** — Gdy wpadnie w panikę, na początku następnej tury panika ustaje, a Poczytalność wraca do 0.
 - **Tatuaż Zemsty** — Przy każdej śmierci sojusznika ze Środkowego Palca w tej walce zyskuje: [Wzrost Poziomu Ataku] 1 (maks. 5)
-- **Jeszcze bardziej spierzchnięta czupryna** — Po 2 przegranych starciach zyskuje na następną turę: [Spadek Poziomu Obrony] 6
+- **Jeszcze Bardziej Spierzchnięta Czupryna** — Po 2 przegranych starciach zyskuje na następną turę: [Spadek Poziomu Obrony] 6
 - **Księga Zemsty** — Gdy ta jednostka lub sojuszniczy członek Środkowego Palca przyjmuje cios, nakłada na atakującego: [Cel Odwetu Środkowego Palca] 1 i zyskuje na następną turę: [Wzrost Poziomu Ataku] 1 (maks. 5 na turę)
 - Gdy sojuszniczy członek Środkowego Palca ginie od umiejętności, nakłada na atakującego dodatkowo: [Cel Odwetu Środkowego Palca] 2
-- **Rany odniesione w walce** — Zaczyna walkę z HP obniżonym o 10% maks. HP (także części)
+- **Rany Odniesione w Walce** — Zaczyna walkę z HP obniżonym o 10% maks. HP (także części)
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Młodszy Brat Werner
@@ -713,7 +713,7 @@ ALEPH
 
 *Opis:* Korpus
 
-##### Umiejętność: Wysysanie paliwa (×3)
+##### Umiejętność: Wysysanie Paliwa (×3)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -725,7 +725,7 @@ ALEPH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wywóz śmieci
+##### Umiejętność: Wywóz Śmieci
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -763,7 +763,7 @@ ALEPH
 
 *Opis:* Korpus
 
-##### Umiejętność: Wysysanie paliwa (×3)
+##### Umiejętność: Wysysanie Paliwa (×3)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -781,7 +781,7 @@ ALEPH
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dla rodziny
+##### Umiejętność: Dla Rodziny
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |

@@ -197,7 +197,7 @@ Moneta 1: [Przy trafieniu] Nakłada: Podatność na Lenistwo 1
 Moneta 1: [Przy trafieniu] Nakłada: Paraliż 2  
 Moneta 1: [Przy trafieniu orłem] Nakłada na następną turę: Spętanie 3
 
-#### Pasywka: Dol hareubang
+#### Pasywka: Dol Hareubang
 
 Co turę zyskuje po 3: Ochrona przed Uderzeniem, Ochrona przed Lenistwem
 
@@ -311,7 +311,7 @@ Atakuje losowy cel
 [Przed atakiem] W tej i 2 następnych turach zyskuje: Wzrost Mocy Lenistwa 2, Wzrost Obrażeń od Lenistwa 2  
 Moneta 1: [Przy trafieniu] Nakłada na tę i następną turę: Podatność na Lenistwo 2, Podatność na Przebicie 2
 
-#### Pasywka: Słońce po deszczu
+#### Pasywka: Słońce po Deszczu
 
 Na początku tury wszyscy sojusznicy odzyskują 3 pkt Poczytalności
 
@@ -364,7 +364,7 @@ Atakuje losowy cel
 Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 2. Nakłada na następną turę: [Spętanie] 2  
 Moneta 1: [Przy trafieniu] Jeśli [Zatonięcie] celu wynosi co najmniej 6, nakłada na następną turę: [Spętanie] 2
 
-#### Pasywka: Rozbite wczoraj
+#### Pasywka: Rozbite Wczoraj
 
 Jeśli moc efektu [Zatonięcie] celu wynosi co najmniej 6: siła starcia +1  
 Jeśli [Zatonięcie] celu ma licznik co najmniej 4: siła starcia +1
@@ -616,7 +616,7 @@ Moneta 4: [Niezniszczalna Moneta]
 Moneta 4: [Przy rzucie monetą] Obrażenia +10% za każde 10 pkt sumy mocy efektów [Oparzenie] i [Zatonięcie] wszystkich celów (maks. 60%)  
 Moneta 4: [Przy trafieniu całą monetą] Wywołuje efekt [Oparzenie] (1 raz). [Oparzenie]: licznik -1
 
-#### Pasywka: Tkanie nieba
+#### Pasywka: Tkanie Nieba
 
 Jeśli cel ma efekt [Rozbity Świat], nakładana przez własne bazowe umiejętności ataku moc efektów [Oparzenie], [Zatonięcie] +1 (dodatkowo maks. 8 na turę)  
 Za każdego wroga zabitego obrażeniami od efektu [Oparzenie] zyskuje na następną turę: Wzrost Obrażeń losowego typu fizycznego 1 (maks. 3 na turę, losowane przy każdym zyskaniu)

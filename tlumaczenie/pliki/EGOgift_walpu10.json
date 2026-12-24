@@ -71,7 +71,7 @@
       "en_sha256": "8358c7fa619b8f094369c08b0e583caafd8fa435470fd6d23506e587f7dad9d0"
     },
     "dataList[id=9297].desc": {
-      "pl": "Aktywuje się na początku tury, jeśli są co najmniej 3 Tożsamości <noparse>Biura Klin</noparse> (z rezerwowymi)\n\n[Efekt tylko dla Outis (Szef Biura <noparse>Klin</noparse>)]\n- Na początku tury, w której warunek spełnia się po raz pierwszy, zyskuje: [ComboWedge] 20\n- Po użyciu ‘Szyk klina’, ‘…Wszystkie jednostki, gotowość do zderzenia.’, ‘Klin nadciągający za świtem’ zyskuje na następną turę: [ComboWedgeDawn] 1 (2 razy na turę)\n- Po użyciu ‘Szyk klina’ na początku następnej tury odzyskuje połowę zużytego przez nią efektu [ComboWedge] (1 raz na turę, z zaokrągleniem w dół)",
+      "pl": "Aktywuje się na początku tury, jeśli są co najmniej 3 Tożsamości <noparse>Biura Klin</noparse> (z rezerwowymi)\n\n[Efekt tylko dla Outis (Szef Biura <noparse>Klin</noparse>)]\n- Na początku tury, w której warunek spełnia się po raz pierwszy, zyskuje: [ComboWedge] 20\n- Po użyciu ‘Szyk Klina’, ‘…Wszystkie jednostki, gotowość do zderzenia.’, ‘Klin Nadciągający za Świtem’ zyskuje na następną turę: [ComboWedgeDawn] 1 (2 razy na turę)\n- Po użyciu ‘Szyk Klina’ na początku następnej tury odzyskuje połowę zużytego przez nią efektu [ComboWedge] (1 raz na turę, z zaokrągleniem w dół)",
       "kr_sha256": "ecc19b8007816dff878c2dd9d570fb1ae62309db8564eba9a79c818cf97e4e70",
       "en_sha256": "f97827d8bd769396409444587ccd947048e1f8ae14a460c199b3c8c65d7a6ca4"
     },

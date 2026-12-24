@@ -75,7 +75,7 @@ Standard · Limbus Company, LCB
 
 *Od ulepszenia 4:* Moneta 1: [Przy trafieniu] Nakłada: Zatonięcie 2
 
-#### Umiejętność 2 (×2): Pchnięcie na koniec wersu
+#### Umiejętność 2 (×2): Pchnięcie na Koniec Wersu
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -108,13 +108,13 @@ Moneta 3: [Przy trafieniu] Jeśli Poczytalność celu jest poniżej 0, nakłada 
 |          1 | Neutral       | obrona: blok |          7 |         +3 |      1 |           −2 |    1 |
 |          4 | Przygnębienie | obrona: blok |          7 |         +3 |      1 |           −2 |    1 |
 
-#### Pasywka bojowa: Przekaz informacji
+#### Pasywka bojowa: Przekaz Informacji
 
 *od ulepszenia 1; rezonans 4× Przygnębienie*
 
 Nakłada na 2 sojuszników za tą jednostką na panelu sterowania: Wzrost Obrażeń 1
 
-#### Pasywka wsparcia: Neutralizacja informacji
+#### Pasywka wsparcia: Neutralizacja Informacji
 
 *od ulepszenia 3; posiadane 4× Przygnębienie*
 
@@ -267,7 +267,7 @@ Standard · Syndykaty, Ród Ostrza
 | Słowa kluczowe            | Oddech                                                                     |
 | Data aktualizacji         | 20230227                                                                   |
 
-#### Umiejętność 1 (×3): Postawa do ciosu
+#### Umiejętność 1 (×3): Postawa do Ciosu
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -282,7 +282,7 @@ Standard · Syndykaty, Ród Ostrza
 *Od ulepszenia 4:* [Przy użyciu] Zyskuje: Oddech (licznik +2)  
 Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Oddech 3
 
-#### Umiejętność 2 (×2): Obrót na pięcie
+#### Umiejętność 2 (×2): Obrót na Pięcie
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -296,7 +296,7 @@ Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Oddech 3
 
 *Od ulepszenia 4:* [Po wygranym starciu] Zyskuje na następną turę: Oddech (licznik +2)
 
-#### Umiejętność 3 (×1): Pchnięcie z flanki
+#### Umiejętność 3 (×1): Pchnięcie z Flanki
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -332,7 +332,7 @@ Po wygranym starciu zyskuje: Oddech (licznik +1)
 Po wygranym starciu: Oddech (licznik +1)  
 Za każde 5 punktów licznika Oddechu moc monety +1 (maks. 3)
 
-#### Pasywka wsparcia: Przekazanie nauk
+#### Pasywka wsparcia: Przekazanie Nauk
 
 *od ulepszenia 3; posiadane 3× Pycha*
 
@@ -381,7 +381,7 @@ Season 2: Reminiscence · Sojusz Wyzwolenia Techniki
 | Słowa kluczowe            | Drżenie, Zatonięcie                                                        |
 | Data aktualizacji         | 20230615                                                                   |
 
-#### Umiejętność 1 (×3): Pękający pąk
+#### Umiejętność 1 (×3): Pękający Pąk
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -400,7 +400,7 @@ Moneta 3: [Przy trafieniu] Nakłada na następną turę: Zatonięcie (licznik +1
 Moneta 2: [Przy trafieniu] Nakłada na następną turę: Zatonięcie (licznik +1)  
 Moneta 3: [Przy trafieniu] Nakłada na następną turę: Zatonięcie (licznik +2)
 
-#### Umiejętność 2 (×2): Ulotny kwietny powiew
+#### Umiejętność 2 (×2): Ulotny Kwietny Powiew
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -423,7 +423,7 @@ Moneta 1: [Przy trafieniu] Nakłada na następną turę: Zatonięcie 2
 Moneta 2: [Przy trafieniu] Nakłada na następną turę: Zatonięcie 2  
 Moneta 3: [Przy trafieniu] Nakłada na następną turę: Zatonięcie 2
 
-#### Umiejętność 3 (×1): Woń nasiąknięta krwią
+#### Umiejętność 3 (×1): Woń Nasiąknięta Krwią
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -452,13 +452,13 @@ Moneta 3: [Przy trafieniu] Jeśli Drżenie na sobie ma licznik co najmniej 10: d
 
 [Po udanym uniku] Nakłada: Zatonięcie 1
 
-#### Pasywka bojowa: Pełen rozkwit
+#### Pasywka bojowa: Pełen Rozkwit
 
 *od ulepszenia 2; posiadane 4× Lenistwo*
 
 Przy ataku na co najmniej 2 cele: obrażenia +30%
 
-#### Pasywka wsparcia: Cierpki wiosenny wiatr
+#### Pasywka wsparcia: Cierpki Wiosenny Wiatr
 
 *od ulepszenia 3; rezonans 3× Lenistwo*
 
@@ -526,7 +526,7 @@ Moneta 2: [Przy trafieniu] Nakłada: Drżenie (licznik +2)
 Jeśli Drżenie na sobie ma licznik co najmniej 5: moc monety +1  
 Moneta 2: [Przy trafieniu] Nakłada: Drżenie (licznik +2)
 
-#### Umiejętność 2 (×2): Ryzykowne zagranie
+#### Umiejętność 2 (×2): Ryzykowne Zagranie
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -547,7 +547,7 @@ Moneta 1: [Przy trafieniu] Jeśli Drżenie na sobie ma licznik co najmniej 5, wy
 Moneta 1: [Przy trafieniu] Nakłada: Drżenie (licznik +3)  
 Moneta 1: [Przy trafieniu] Jeśli Drżenie na sobie ma licznik co najmniej 5, wywołuje: Wybuch Drżenia. Drżenie celu: licznik -2
 
-#### Umiejętność 3 (×1): Zgrzyt trzonowców
+#### Umiejętność 3 (×1): Zgrzyt Trzonowców
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -584,7 +584,7 @@ Moneta 3: [Przy trafieniu] Jeśli przy użyciu umiejętności zużyto licznik ef
 
 Za każde 4 pkt obrażeń przełamania zadanych wrogom przez efekt Wybuch Drżenia nakłada: [Spadek Poziomu Obrony] 1 (maks. 5 na 1 wroga na turę)
 
-#### Pasywka wsparcia: Sprzątanie bałaganu
+#### Pasywka wsparcia: Sprzątanie Bałaganu
 
 *od ulepszenia 3; posiadane 3× Lenistwo*
 
@@ -633,7 +633,7 @@ Standard · W Corp.
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                        |
 | Data aktualizacji         | 20231109                                                                   |
 
-#### Umiejętność 1 (×3): Cięcie wymiaru
+#### Umiejętność 1 (×3): Cięcie Wymiaru
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -652,7 +652,7 @@ Jeśli Ładunek ma licznik co najmniej 10: moc monety +2
 Moneta 1: [Przy trafieniu] Zyskuje: Ładunek (licznik +2)  
 Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie 2
 
-#### Umiejętność 2 (×2): Obieg energii
+#### Umiejętność 2 (×2): Obieg Energii
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -675,7 +675,7 @@ Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spętanie 1
 Moneta 2: [Przy trafieniu] Nakłada: Rozerwanie 3  
 Moneta 2: [Przy trafieniu] Jeśli Ładunek na sobie ma licznik co najmniej 10, nakłada: Rozerwanie 3 (licznik +2)
 
-#### Umiejętność 3 (×1): Szczelina wymiarów
+#### Umiejętność 3 (×1): Szczelina Wymiarów
 
 | Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -710,21 +710,21 @@ Moneta 3: [Po zabiciu wroga] Zyskuje: Pole Siłowe Ładunku 5
 *Od ulepszenia 4:* Moc bazowa +1 za każde 5 licznika efektu Ładunek (maks. 2)  
 [Po udanym uniku] W następnej turze pierwsze nakładane umiejętnością Rozerwanie +1 (maks. wzrost na turę: 3)
 
-#### Pasywka bojowa: Opróżnione myśli
+#### Pasywka bojowa: Opróżnione Myśli
 
 *od ulepszenia 2; posiadane 4× Obżarstwo*
 
 - Na koniec tury za każde 5 licznika efektu Ładunek na sobie zyskuje na następną turę: Przyspieszenie 1 (maks. 2)  
 - Gdy zużywa licznik efektu Ładunek umiejętnością, nakłada na 1 sojusznika z najniższym procentem HP: Pole Siłowe Ładunku 3
 
-#### Pasywka bojowa: Opróżnione myśli
+#### Pasywka bojowa: Opróżnione Myśli
 
 *od ulepszenia 4; posiadane 4× Obżarstwo*
 
 - Na koniec tury za każde 5 licznika efektu Ładunek na sobie zyskuje na następną turę: Przyspieszenie 1 (maks. 3)  
 - Gdy zużywa licznik efektu Ładunek umiejętnością, nakłada na 1 sojusznika z najniższym procentem HP: Pole Siłowe Ładunku 3
 
-#### Pasywka wsparcia: Pokazowe szkolenie porządkowe
+#### Pasywka wsparcia: Pokazowe Szkolenie Porządkowe
 
 *od ulepszenia 3; posiadane 4× Obżarstwo*
 
@@ -791,7 +791,7 @@ Moneta 2: [Przy trafieniu] Nakłada: Krwawienie 2
 Moneta 2: [Przy trafieniu] Nakłada na następną turę: Spętanie 1  
 Moneta 2: [Przy trafieniu] Nakłada: Krwawienie 2
 
-#### Umiejętność 2 (×2): Dźgaj i dźgaj
+#### Umiejętność 2 (×2): Dźgaj i Dźgaj
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -839,13 +839,13 @@ Moneta 2: [Przy trafieniu krytycznym] Nakłada: Krwawienie (licznik +6)
 |          1 | Neutral | obrona: unik |          2 |        +10 |      1 |           −3 |    1 |
 |          4 | Pycha   | obrona: unik |          3 |        +10 |      1 |           −3 |    1 |
 
-#### Pasywka bojowa: Harpun pierwszego oficera
+#### Pasywka bojowa: Harpun Pierwszego Oficera
 
 *od ulepszenia 2; posiadane 4× Pycha*
 
 Krwawienie nakładane umiejętnością przy trafieniu krytycznym: moc +2 (maks. 6 razy na turę)
 
-#### Pasywka wsparcia: Wprawa pierwszego oficera
+#### Pasywka wsparcia: Wprawa Pierwszego Oficera
 
 *od ulepszenia 3; posiadane 4× Pycha*
 
@@ -894,7 +894,7 @@ Standard · Fikserzy, Stowarzyszenie Dieci
 | Słowa kluczowe            | Zatonięcie                                                                 |
 | Data aktualizacji         | 20240125                                                                   |
 
-#### Umiejętność 1 (×3): Zużycie wiedzy
+#### Umiejętność 1 (×3): Zużycie Wiedzy
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -917,7 +917,7 @@ Moneta 2: [Przy trafieniu] Odzyskuje przełamanie o wartość efektu [Zgłębion
 Moneta 1: [Przy trafieniu] Odzyskuje przełamanie o wartość efektu [Zgłębiona Wiedza]  
 Moneta 2: [Przy trafieniu] Odzyskuje przełamanie o wartość efektu [Zgłębiona Wiedza]
 
-#### Umiejętność 2 (×2): Zamknięcie na klucz
+#### Umiejętność 2 (×2): Zamknięcie na Klucz
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -942,7 +942,7 @@ Moneta 3: [Przy trafieniu orłem] Nakłada efekt [Zatonięcie] o wartości efekt
 Moneta 2: [Przy trafieniu] Nakłada efekt [Zatonięcie] o wartości efektu [Zgłębiona Wiedza]  
 Moneta 3: [Przy trafieniu] Nakłada efekt [Zatonięcie] o wartości efektu [Zgłębiona Wiedza]
 
-#### Umiejętność 3 (×1): Łaska wiedzy
+#### Umiejętność 3 (×1): Łaska Wiedzy
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -970,25 +970,25 @@ Moneta 4: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 *Od ulepszenia 4:* [Przy użyciu] Odrzuca 2 losowe umiejętności ze wszystkich swoich slotów umiejętności, zaczynając od najniższego poziomu  
 [Przy użyciu] W następnej turze Prowokacja tego slotu +5
 
-#### Pasywka bojowa: Tonąca wiedza
+#### Pasywka bojowa: Tonąca Wiedza
 
 *od ulepszenia 2; posiadane 3× Lenistwo*
 
 Po przyjęciu ciosu nakłada na atakującego: Zatonięcie 1 (maks. 4 razy)
 
-#### Pasywka bojowa: Tonąca wiedza
+#### Pasywka bojowa: Tonąca Wiedza
 
 *od ulepszenia 4; posiadane 3× Lenistwo*
 
 Po przyjęciu ciosu nakłada na atakującego: Zatonięcie 1. Dopóki ma Tarczę, po przyjęciu ciosu nakłada dodatkowo: Zatonięcie 1 (maks. 4 razy)
 
-#### Pasywka wsparcia: Powtórka wiedzy
+#### Pasywka wsparcia: Powtórka Wiedzy
 
 *od ulepszenia 3; posiadane 4× Lenistwo*
 
 Gdy 1 najszybszy sojusznik odrzuca umiejętność, zyskuje Tarczę równą (3 x poziom odrzuconej umiejętności)% swojego maks. HP (maks. 1 raz na turę)
 
-#### Pasywka wsparcia: Powtórka wiedzy
+#### Pasywka wsparcia: Powtórka Wiedzy
 
 *od ulepszenia 4; posiadane 4× Lenistwo*
 
@@ -1054,7 +1054,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 2
 Moneta 2: [Przy trafieniu orłem] Nakłada licznik +2 1 losowemu efektowi spośród: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie]  
 Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 2
 
-#### Umiejętność 2 (×2): Krwawy pointylizm
+#### Umiejętność 2 (×2): Krwawy Pointylizm
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1076,7 +1076,7 @@ Moneta 1: [Przy trafieniu] 40% szans na ponowne użycie monety. Szansa +20% za k
 Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +1)  
 Moneta 1: [Przy trafieniu] Nakłada licznik +3 1 losowemu efektowi spośród: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie]
 
-#### Umiejętność 3 (×1): Barwienie kroplami krwi
+#### Umiejętność 3 (×1): Barwienie Kroplami Krwi
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1110,19 +1110,19 @@ Moneta 4: [Po ataku] Jeśli cel jest w przełamaniu lub nie żyje, nakłada na 2
 
 *Od ulepszenia 4:* Moc bazowa +1 za każdy punkt efektu [Krwawienie] celu (maks. 10)
 
-#### Pasywka bojowa: Krwawy pointylista
+#### Pasywka bojowa: Krwawy Pointylista
 
 *od ulepszenia 1*
 
 Ta Tożsamość jest traktowana wyłącznie jako nakładająca efekt [Krwawienie]. Umiejętności losowo nakładające [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] nie są przez ten efekt uznawane za umiejętności nakładające te słowa kluczowe.
 
-#### Pasywka bojowa: Krwawy pointylista
+#### Pasywka bojowa: Krwawy Pointylista
 
 *od ulepszenia 2*
 
 Ta Tożsamość jest traktowana wyłącznie jako nakładająca efekt [Krwawienie]. Umiejętności losowo nakładające [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] nie są przez ten efekt uznawane za umiejętności nakładające te słowa kluczowe.
 
-#### Pasywka bojowa: Ocena zadania
+#### Pasywka bojowa: Ocena Zadania
 
 *od ulepszenia 2; posiadane 4× Żądza*
 
@@ -1131,13 +1131,13 @@ Dodatkowo 1 pkt Poczytalności za każdy negatywny efekt celu.(maks. 3)
 Jeśli po tym odzyskaniu Poczytalność jest maksymalna, zyskuje na następną turę: [Wzrost Poziomu Ataku] 1.  
 (maks. aktywacje pasywki na turę: 4)
 
-#### Pasywka bojowa: Krwawy pointylista
+#### Pasywka bojowa: Krwawy Pointylista
 
 *od ulepszenia 4*
 
 Ta Tożsamość jest traktowana wyłącznie jako nakładająca efekt [Krwawienie]. Umiejętności losowo nakładające [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] nie są przez ten efekt uznawane za umiejętności nakładające te słowa kluczowe.
 
-#### Pasywka bojowa: Ocena zadania
+#### Pasywka bojowa: Ocena Zadania
 
 *od ulepszenia 4; posiadane 4× Żądza*
 
@@ -1146,14 +1146,14 @@ Dodatkowo 1 pkt Poczytalności za każdy negatywny efekt celu.(maks. 3)
 Jeśli po tym odzyskaniu Poczytalność jest maksymalna, zyskuje na następną turę: [Wzrost Poziomu Ataku] 2.  
 (maks. aktywacje pasywki na turę: 4)
 
-#### Pasywka wsparcia: Praktyki z estetyki
+#### Pasywka wsparcia: Praktyki z Estetyki
 
 *od ulepszenia 3; posiadane 4× Żądza*
 
 Gdy sojusznik z najniższą Poczytalnością trafia atakiem, odzyskuje 2 pkt Poczytalności za każdy negatywny efekt celu.(maks. 6)  
 (maks. aktywacje pasywki na turę: 2)
 
-#### Pasywka wsparcia: Praktyki z estetyki
+#### Pasywka wsparcia: Praktyki z Estetyki
 
 *od ulepszenia 4; posiadane 4× Żądza*
 
@@ -1396,7 +1396,7 @@ Po zyskaniu efektu [Żywe i Martwe Motyle] zyskuje na następną turę: [Przyspi
 
 
 
-#### Pasywka wsparcia: Dłoń zbawienia
+#### Pasywka wsparcia: Dłoń Zbawienia
 
 *od ulepszenia 3; posiadane 6× Przygnębienie*
 
@@ -1503,7 +1503,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +2)
 Moneta 1: [Niezniszczalna Moneta]  
 Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +2)
 
-#### Umiejętność 3 (×1): cechy pierwowzoru można wykorzystać z większą swobodą
+#### Umiejętność 3 (×1): Cechy Pierwowzoru Można Wykorzystać z Większą Swobodą
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1611,7 +1611,7 @@ Standard · Fikserzy, Stowarzyszenie Liu
 | Słowa kluczowe            | Oparzenie                                                                  |
 | Data aktualizacji         | 20250220                                                                   |
 
-#### Umiejętność 1 (×3): Płomienne cięcie
+#### Umiejętność 1 (×3): Płomienne Cięcie
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1633,7 +1633,7 @@ Moneta 1: [Przy trafieniu orłem] Nakłada: [Oparzenie] 1
 Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 1  
 Moneta 2: [Przy trafieniu orłem] Nakłada: [Oparzenie] 1
 
-#### Umiejętność 2 (×2): Natarcie czołowe
+#### Umiejętność 2 (×2): Natarcie Czołowe
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1658,7 +1658,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 2
 Moneta 3: Obrażenia +5% za każdy punkt efektu [Oparzenie] celu (maks. 60%)  
 Moneta 3: [Przy trafieniu] Jeśli [Oparzenie] celu wynosi co najmniej 6, nakłada: [Oparzenie] (licznik +2)
 
-#### Umiejętność 3 (×1): Nurt miecza
+#### Umiejętność 3 (×1): Nurt Miecza
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1704,14 +1704,14 @@ Moneta 1: [Przy trafieniu orłem] Nakłada: [Oparzenie] 1
 Moneta 2: [Przy trafieniu orłem] Nakłada: [Oparzenie] 1  
 - Jeśli ma Tarczę, nakłada dodatkowo: [Oparzenie] 1
 
-#### Pasywka bojowa: Wewnętrzny żar
+#### Pasywka bojowa: Wewnętrzny Żar
 
 *od ulepszenia 2; posiadane 4× Gniew*
 
 Na koniec tury 1 sojusznik z najniższą Poczytalnością odzyskuje (5 + najwyższy rezonans) pkt Poczytalności. (maks. 10) (z wyjątkiem siebie oraz sojuszników w Panice lub Korozji E.G.O)  
 - Jeśli leczony ma umiejętność podstawową nakładającą moc lub licznik efektu [Oparzenie], odzyskuje dodatkowo 5 pkt
 
-#### Pasywka bojowa: Wewnętrzny żar
+#### Pasywka bojowa: Wewnętrzny Żar
 
 *od ulepszenia 4; posiadane 4× Gniew*
 
@@ -1719,13 +1719,13 @@ Na koniec tury 1 sojusznik z najniższą Poczytalnością odzyskuje (5 + najwyż
 - Jeśli leczony ma umiejętność podstawową nakładającą moc lub licznik efektu [Oparzenie], odzyskuje dodatkowo 5 pkt  
 - Przy rezonansie Gniewu 4 lub wyższym: 1 cel więcej
 
-#### Pasywka wsparcia: Szyk obronny Liu
+#### Pasywka wsparcia: Szyk Obronny Liu
 
 *od ulepszenia 3; rezonans 3× Gniew*
 
 Jeśli 2 sojuszników z najniższą Poczytalnością straciło ją w tej turze, na koniec tury odzyskują 5 pkt Poczytalności
 
-#### Pasywka wsparcia: Szyk obronny Liu
+#### Pasywka wsparcia: Szyk Obronny Liu
 
 *od ulepszenia 4; rezonans 3× Gniew*
 
@@ -1775,7 +1775,7 @@ Season 6: Zàng Huā Yín · Ekwipunek E.G.O, N Corp.
 | Słowa kluczowe            | Krwawienie, Oddech                                                         |
 | Data aktualizacji         | 20250703                                                                   |
 
-#### Umiejętność 1 (×3): Wypatrzenie luki
+#### Umiejętność 1 (×3): Wypatrzenie Luki
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1803,7 +1803,7 @@ Moneta 1: [Przy trafieniu] Zyskuje: [Oddech] (licznik +1)
 Moneta 1: [Przy trafieniu krytycznym] Nakłada: [Krwawienie] (licznik +1)  
 Moneta 1: [Przy trafieniu krytycznym] Zyskuje: [Rozdarte Wspomnienia] 1
 
-#### Umiejętność 2 (×2): Przebiję na wylot
+#### Umiejętność 2 (×2): Przebiję na Wylot
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1841,7 +1841,7 @@ Moneta 2: [Przy trafieniu] Zyskuje: [Rozdarte Wspomnienia] 1
 Moneta 2: [Przy trafieniu krytycznym] Nakłada: [Krwawienie] 2  
 Moneta 2: [Przy trafieniu krytycznym] Zyskuje: [Rozdarte Wspomnienia] 2
 
-#### Umiejętność 3 (×1): Ogień z korektą celu
+#### Umiejętność 3 (×1): Ogień z Korektą Celu
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1921,13 +1921,13 @@ Moneta 1: [Przy trafieniu] Zyskuje: [Oddech] (licznik +2)
 Moneta 1: [Przy trafieniu] Zyskuje: [Oddech] 2  
 Moneta 1: [Przy trafieniu] Zyskuje: [Oddech] (licznik +2)
 
-#### Pasywka bojowa: Ulotnione wspomnienia
+#### Pasywka bojowa: Ulotnione Wspomnienia
 
 *od ulepszenia 1*
 
 Na koniec tury usuwa cały efekt [Rozdarte Wspomnienia] i na następną turę zyskuje: [Rozdarte Wspomnienia] w usuniętej wartości
 
-#### Pasywka bojowa: Ulotnione wspomnienia
+#### Pasywka bojowa: Ulotnione Wspomnienia
 
 *od ulepszenia 2*
 
@@ -1940,7 +1940,7 @@ Na koniec tury usuwa cały efekt [Rozdarte Wspomnienia] i na następną turę zy
 Po zabiciu sojusznika własnym atakiem w walce (w tym w Korozji E.G.O i atakiem na sojusznika) zyskuje na następną turę: [Złowieszcza Kula]  
 Jeśli przy użyciu własnego E.G.O Złowieszczej Kuli zużywany jest [Rozdarte Wspomnienia], na koniec tury na następną turę zyskuje: [Rozdarte Wspomnienia] w zużytej wartości
 
-#### Pasywka wsparcia: Wyznaczenie celu
+#### Pasywka wsparcia: Wyznaczenie Celu
 
 *od ulepszenia 3; rezonans 4× Pycha*
 
@@ -1991,7 +1991,7 @@ Season 6: Zàng Huā Yín [Wiosenne Szlify] · Heishou, Przodownik Heishou, Ród
 | Słowa kluczowe            | Rozerwanie, Drżenie                                                        |
 | Data aktualizacji         | 20250828                                                                   |
 
-#### Umiejętność 1 (×3): Zetnę i stratuję
+#### Umiejętność 1 (×3): Zetnę i Stratuję
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2015,7 +2015,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 2
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)  
 Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 2
 
-#### Umiejętność 2 (×2): Cios półksiężycowym ostrzem
+#### Umiejętność 2 (×2): Cios Półksiężycowym Ostrzem
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2048,7 +2048,7 @@ Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: liczni
 Moneta 2: [Przy trafieniu] Jeśli cel nie ma Wyroku, nakłada: [Wstrząs Mózgu] 1  
 Moneta 2: [Przy trafieniu] Jeśli cel ma Wyrok, nakłada: [Rozerwanie] 3
 
-#### Umiejętność 3 (×1): Szarża awangardy
+#### Umiejętność 3 (×1): Szarża Awangardy
 
 | Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2060,7 +2060,7 @@ Moneta 2: [Przy trafieniu] Jeśli cel ma Wyrok, nakłada: [Rozerwanie] 3
   
 Obrażenia rosną o (wartość Tarczy x 2)% (maks. 50%)  
   
-[Przed użyciem] Jeśli [Przełamujący Szyki] na sobie wynosi 5, zużywa całość i aktywuje się jako ‘Półksiężycowe ścięcie Czarnego Wichru’  
+[Przed użyciem] Jeśli [Przełamujący Szyki] na sobie wynosi 5, zużywa całość i aktywuje się jako ‘Półksiężycowe Ścięcie Czarnego Wichru’  
 [Przy użyciu] Zyskuje: [Siła Nóg [Wu]] 3  
 [Przy użyciu] Moc monety +1 za każde 5 sumy efektów [Rozerwanie] i [Drżenie] celu (maks. 2)  
 Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
@@ -2076,7 +2076,7 @@ Moneta 3: [Przy trafieniu] Jeśli [Siła Nóg [Wu]] na sobie wynosi co najmniej 
   
 Obrażenia rosną o (wartość Tarczy x 2)% (maks. 50%)  
   
-[Przed użyciem] Jeśli [Przełamujący Szyki] na sobie wynosi 5, zużywa całość i aktywuje się jako ‘Półksiężycowe ścięcie Czarnego Wichru’  
+[Przed użyciem] Jeśli [Przełamujący Szyki] na sobie wynosi 5, zużywa całość i aktywuje się jako ‘Półksiężycowe Ścięcie Czarnego Wichru’  
 [Przy użyciu] Zyskuje: [Siła Nóg [Wu]] 3  
 [Przy użyciu] Moc monety +1 za każde 5 sumy efektów [Rozerwanie] i [Drżenie] celu (maks. 2)  
 [Przy użyciu] Jeśli [Przełamujący Szyki] na sobie wynosi co najmniej 3, wszystkie monety zmieniają się: [Niezniszczalna Moneta]  
@@ -2088,7 +2088,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)
 Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1.  
 Moneta 3: [Przy trafieniu] Jeśli [Siła Nóg [Wu]] na sobie wynosi co najmniej 2, nakłada: [Wstrząs Mózgu] 2
 
-#### Umiejętność 4 (×0): Półksiężycowe ścięcie Czarnego Wichru
+#### Umiejętność 4 (×0): Półksiężycowe Ścięcie Czarnego Wichru
 
 | Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2145,7 +2145,7 @@ Moneta 1: [Niezniszczalna Moneta]
 [Na koniec tury] Usuwa 1 losowy, możliwy do usunięcia negatywny efekt nałożony na siebie (1 raz na turę)  
 Moneta 1: [Niezniszczalna Moneta]
 
-#### Pasywka bojowa: Psia wierność rumaka
+#### Pasywka bojowa: Psia Wierność Rumaka
 
 *od ulepszenia 1*
 
@@ -2155,16 +2155,16 @@ Gdy [Wedle Rozkazu] aktywuje się z Władcą Hongyuan Hong Lu, ten zyskuje poni�
 Jeśli w składzie walczy Ishmael (Kandydat na głowę rodu), działają poniższe efekty  
 - Gdy ta Ishmael efektem umiejętności nakłada [Rozerwanie] lub licznik Rozerwania, zyskuje moc [Oddech] 3 (2 razy na turę, nie dotyczy umiejętności E.G.O)  
 - Na początku tury nakłada na tę Ishmael: [Wzrost Mocy Ataku] 1. Jeśli moc [Oddech] Ishmael wynosi co najmniej 10, nakłada dodatkowo: [Wzrost Mocy Ataku] 1  
-- Po użyciu ‘Półksiężycowe ścięcie Czarnego Wichru’ ta Ishmael wykonuje Atak Wspierający umiejętnością ‘Szkarłatna wiosna’ (1 raz na turę)
+- Po użyciu ‘Półksiężycowe Ścięcie Czarnego Wichru’ ta Ishmael wykonuje Atak Wspierający umiejętnością ‘Szkarłatna Wiosna’ (1 raz na turę)
 
-#### Pasywka bojowa: Przodownik w awangardzie
+#### Pasywka bojowa: Przodownik w Awangardzie
 
 *od ulepszenia 1*
 
 Przy nakładaniu efektu [Okrzyk Rozkazu] zyskuje w tej i następnej turze: [Wzrost Poziomu Ataku] 3  
 (jeśli ta pasywka dała już [Wzrost Poziomu Ataku], zyskuje tylko na następną turę)
 
-#### Pasywka bojowa: Psia wierność rumaka
+#### Pasywka bojowa: Psia Wierność Rumaka
 
 *od ulepszenia 2*
 
@@ -2174,9 +2174,9 @@ Gdy [Wedle Rozkazu] aktywuje się z Władcą Hongyuan Hong Lu, ten zyskuje poni�
 Jeśli w składzie walczy Ishmael (Kandydat na głowę rodu), działają poniższe efekty  
 - Gdy ta Ishmael efektem umiejętności nakłada [Rozerwanie] lub licznik Rozerwania, zyskuje moc [Oddech] 3 (2 razy na turę, nie dotyczy umiejętności E.G.O)  
 - Na początku tury nakłada na tę Ishmael: [Wzrost Mocy Ataku] 1. Jeśli moc [Oddech] Ishmael wynosi co najmniej 10, nakłada dodatkowo: [Wzrost Mocy Ataku] 1  
-- Po użyciu ‘Półksiężycowe ścięcie Czarnego Wichru’ ta Ishmael wykonuje Atak Wspierający umiejętnością ‘Szkarłatna wiosna’ (1 raz na turę)
+- Po użyciu ‘Półksiężycowe Ścięcie Czarnego Wichru’ ta Ishmael wykonuje Atak Wspierający umiejętnością ‘Szkarłatna Wiosna’ (1 raz na turę)
 
-#### Pasywka bojowa: Przodownik w awangardzie
+#### Pasywka bojowa: Przodownik w Awangardzie
 
 *od ulepszenia 2*
 
@@ -2191,9 +2191,9 @@ Po spełnieniu poniższych warunków zyskuje: [Przełamujący Szyki] 1
 - Na początku ataku szybkość wyższa od celu o co najmniej 2  
 - Gdy [Wybuch Drżenia] z własnych umiejętności (w tym E.G.O) aktywuje się 2 razy  
 - Po wygranym starciu przy posiadaniu efektu [Siła Nóg [Wu]]  
-※ Na turę można zyskać najwyżej: [Przełamujący Szyki] 3; umiejętność ‘Półksiężycowe ścięcie Czarnego Wichru’ go nie daje
+※ Na turę można zyskać najwyżej: [Przełamujący Szyki] 3; umiejętność ‘Półksiężycowe Ścięcie Czarnego Wichru’ go nie daje
 
-#### Pasywka bojowa: Psia wierność rumaka
+#### Pasywka bojowa: Psia Wierność Rumaka
 
 *od ulepszenia 4*
 
@@ -2203,9 +2203,9 @@ Gdy [Wedle Rozkazu] aktywuje się z Władcą Hongyuan Hong Lu, ten zyskuje poni�
 Jeśli w składzie walczy Ishmael (Kandydat na głowę rodu), działają poniższe efekty  
 - Gdy ta Ishmael efektem umiejętności nakłada [Rozerwanie] lub licznik Rozerwania, zyskuje moc [Oddech] 3 (2 razy na turę, nie dotyczy umiejętności E.G.O)  
 - Na początku tury nakłada na tę Ishmael: [Wzrost Mocy Ataku] 1. Jeśli moc [Oddech] Ishmael wynosi co najmniej 10, nakłada dodatkowo: [Wzrost Mocy Ataku] 1  
-- Po użyciu ‘Półksiężycowe ścięcie Czarnego Wichru’ ta Ishmael wykonuje Atak Wspierający umiejętnością ‘Szkarłatna wiosna’ (1 raz na turę)
+- Po użyciu ‘Półksiężycowe Ścięcie Czarnego Wichru’ ta Ishmael wykonuje Atak Wspierający umiejętnością ‘Szkarłatna Wiosna’ (1 raz na turę)
 
-#### Pasywka bojowa: Przodownik w awangardzie
+#### Pasywka bojowa: Przodownik w Awangardzie
 
 *od ulepszenia 4*
 
@@ -2220,11 +2220,11 @@ Po spełnieniu poniższych warunków zyskuje: [Przełamujący Szyki] 1
 - Na początku ataku szybkość wyższa od celu o co najmniej 2  
 - Gdy [Wybuch Drżenia] z własnych umiejętności (w tym E.G.O) aktywuje się 2 razy  
 - Po wygranym starciu przy posiadaniu efektu [Siła Nóg [Wu]]  
-※ Na turę można zyskać najwyżej: [Przełamujący Szyki] 3; umiejętność ‘Półksiężycowe ścięcie Czarnego Wichru’ go nie daje  
+※ Na turę można zyskać najwyżej: [Przełamujący Szyki] 3; umiejętność ‘Półksiężycowe Ścięcie Czarnego Wichru’ go nie daje  
   
 Dopóki ma Tarczę, poziom obrony rośnie o (wartość Tarczy / 10) (maks. 5, z zaokrągleniem w dół)
 
-#### Pasywka wsparcia: Czarny pancerz wyrośnie z ciała i mnie ochroni
+#### Pasywka wsparcia: Czarny Pancerz Wyrośnie z Ciała i Mnie Ochroni
 
 *od ulepszenia 3; posiadane 4× Obżarstwo*
 
@@ -2448,7 +2448,7 @@ Moneta 9: [Przy trafieniu całą monetą] Nakłada: Zatonięcie (licznik +3)
 - [Błogosławieństwo Nakazu] poniżej 6 zmienia się na 6  
 - Za każdy punkt przyrostu efektu [Błogosławieństwo Nakazu] na początku następnej tury zyskuje: [Karma] 5
 
-#### Pasywka bojowa: Nakaz przesłany na urządzenie
+#### Pasywka bojowa: Nakaz Przesłany na Urządzenie
 
 *od ulepszenia 1*
 
@@ -2459,7 +2459,7 @@ Na początku tury:
 · Od efektu [Odblokowanie - II] wzwyż: najpierw na Umiejętność 3 (pierwszeństwo ma umiejętność wzmocniona)  
 - W stanie przełamania, unieruchomienia, paniki lub Korozji E.G.O powyższe efekty i wykonanie efektu [Nakaz] nie mają zastosowania
 
-#### Pasywka bojowa: Pełnomocnik wyroczni / Odblokowanie
+#### Pasywka bojowa: Pełnomocnik Wyroczni / Odblokowanie
 
 *od ulepszenia 1*
 
@@ -2509,7 +2509,7 @@ Każda moneta podstawowych umiejętności ataku dostaje losową broń ze specjal
   
 Przy użyciu umiejętności z efektem [Znak Nakazu] zyskuje: [Pełnomocnictwo [Hermes]] 1
 
-#### Pasywka bojowa: Nakaz przesłany na urządzenie
+#### Pasywka bojowa: Nakaz Przesłany na Urządzenie
 
 *od ulepszenia 2*
 
@@ -2520,7 +2520,7 @@ Na początku tury:
 · Od efektu [Odblokowanie - II] wzwyż: najpierw na Umiejętność 3 (pierwszeństwo ma umiejętność wzmocniona)  
 - W stanie przełamania, unieruchomienia, paniki lub Korozji E.G.O powyższe efekty i wykonanie efektu [Nakaz] nie mają zastosowania
 
-#### Pasywka bojowa: Pełnomocnik wyroczni / Odblokowanie
+#### Pasywka bojowa: Pełnomocnik Wyroczni / Odblokowanie
 
 *od ulepszenia 2*
 
@@ -2570,7 +2570,7 @@ Każda moneta podstawowych umiejętności ataku dostaje losową broń ze specjal
   
 Przy użyciu umiejętności z efektem [Znak Nakazu] zyskuje: [Pełnomocnictwo [Hermes]] 1
 
-#### Pasywka bojowa: Imitacja życia
+#### Pasywka bojowa: Imitacja Życia
 
 *od ulepszenia 2; posiadane 1× Obżarstwo, posiadane 1× Przygnębienie, posiadane 1× Pycha*
 
@@ -2580,7 +2580,7 @@ Obrażenia umiejętności z efektem [Znak Nakazu] +2% za każdy punkt własnego 
 Gdy [Niezniszczalna Moneta] podstawowej umiejętności ataku trafia, zyskuje: [Pełnomocnictwo [Hermes]] 1  
 - Po ataku zyskuje: [Pełnomocnictwo [Hermes]] (wartość: liczba pozostałych monet z efektem [Niezniszczalna Moneta])
 
-#### Pasywka bojowa: Nakaz przesłany na urządzenie
+#### Pasywka bojowa: Nakaz Przesłany na Urządzenie
 
 *od ulepszenia 3*
 
@@ -2591,7 +2591,7 @@ Na początku tury:
 · Od efektu [Odblokowanie - II] wzwyż: najpierw na Umiejętność 3 (pierwszeństwo ma umiejętność wzmocniona)  
 - W stanie przełamania, unieruchomienia, paniki lub Korozji E.G.O powyższe efekty i wykonanie efektu [Nakaz] nie mają zastosowania
 
-#### Pasywka bojowa: Pełnomocnik wyroczni / Odblokowanie
+#### Pasywka bojowa: Pełnomocnik Wyroczni / Odblokowanie
 
 *od ulepszenia 3*
 
@@ -2647,7 +2647,7 @@ na koniec tej tury [Maska Kryjąca Rany] przechodzi w nowy efekt: [Skwiercząca 
 Jeśli na początku tury ma efekt [Skwiercząca Rana],  
 a w panelu sterowania jest ‘Furioso-Replica’, zyskuje: [Pogrążenie w Nakazach]
 
-#### Pasywka bojowa: Imitacja życia
+#### Pasywka bojowa: Imitacja Życia
 
 *od ulepszenia 3; posiadane 1× Obżarstwo, posiadane 1× Przygnębienie, posiadane 1× Pycha*
 
@@ -2661,7 +2661,7 @@ Gdy [Niezniszczalna Moneta] podstawowej umiejętności ataku trafia, zyskuje: [P
 Jeśli na koniec tury [Pełnomocnictwo [Hermes]] rośnie w tej turze do 9,  
 a na początku następnej tury w panelu sterowania nie ma Umiejętności 3: 1 umiejętność podstawowa zmienia się w Umiejętność 3 (najpierw dolna w slocie najbardziej po lewej)
 
-#### Pasywka wsparcia: Boska łaska
+#### Pasywka wsparcia: Boska Łaska
 
 *od ulepszenia 3; posiadane 1× Obżarstwo, posiadane 1× Przygnębienie, posiadane 1× Pycha*
 
@@ -2712,7 +2712,7 @@ Season 7: Kumo no ito · oti on akA · Ekwipunek E.G.O, Limbus Company, LCE
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                        |
 | Data aktualizacji         | 20260805                                                                   |
 
-#### Umiejętność 1 (×3): Przecięcie wymiaru
+#### Umiejętność 1 (×3): Przecięcie Wymiaru
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2736,7 +2736,7 @@ Moneta 1: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +6) (1 raz na umiejętno
 Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
 Moneta 1: [Przy trafieniu] Zużywa: [Dryf Wymiarowy] 1: ponowne użycie monety (1 raz na umiejętność)
 
-#### Umiejętność 2 (×2): Seria przecięć wymiaru
+#### Umiejętność 2 (×2): Seria Przecięć Wymiaru
 
 | Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2767,14 +2767,14 @@ Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 2
 Moneta 2: [Przy trafieniu] Nakłada: [Pęknięcie Wymiaru] 1  
 Moneta 2: [Przy trafieniu] Obrażenia od Cięcia równe (moc efektu [Ładunek] na sobie x 4)% końcowych obrażeń tej monety (maks. 20%)
 
-#### Umiejętność 3 (×1): Rozdarcie przestrzeni
+#### Umiejętność 3 (×1): Rozdarcie Przestrzeni
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Zazdrość | Cięcie |          4 |         +4 |      3 |           +4 |    1 |
 |          4 | Zazdrość | Cięcie |          5 |         +4 |      3 |           +4 |    1 |
 
-*Od ulepszenia 3:* [Przed użyciem] Jeśli [Ładunek] na sobie ma licznik co najmniej 15: aktywuje się jako ‘Cięcie szeregu czasowego w czterowymiarowym zniekształceniu’  
+*Od ulepszenia 3:* [Przed użyciem] Jeśli [Ładunek] na sobie ma licznik co najmniej 15: aktywuje się jako ‘Cięcie Szeregu Czasowego w Czterowymiarowym Zniekształceniu’  
 [Przy użyciu] Jeśli [Ładunek] na sobie ma licznik co najmniej 7 i poniżej 15:  
 - Zużywa cały licznik efektu [Ładunek]; moc monety +1 za każde 7 zużytego licznika efektu [Ładunek] (maks. 2)  
   
@@ -2787,7 +2787,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 Moneta 3: [Przy trafieniu] Nakłada: [Pęknięcie Wymiaru] 2  
 Moneta 3: [Przy trafieniu] Obrażenia od Cięcia równe (moc efektu [Ładunek] na sobie x 4)% końcowych obrażeń tej monety (maks. 20%)
 
-*Od ulepszenia 4:* [Przed użyciem] Jeśli [Ładunek] na sobie ma licznik co najmniej 15: aktywuje się jako ‘Cięcie szeregu czasowego w czterowymiarowym zniekształceniu’  
+*Od ulepszenia 4:* [Przed użyciem] Jeśli [Ładunek] na sobie ma licznik co najmniej 15: aktywuje się jako ‘Cięcie Szeregu Czasowego w Czterowymiarowym Zniekształceniu’  
 [Przy użyciu] Jeśli [Ładunek] na sobie ma licznik co najmniej 7 i poniżej 15:  
 - Zużywa cały licznik efektu [Ładunek]; moc monety +1 za każde 7 zużytego licznika efektu [Ładunek] (maks. 2)  
   
@@ -2801,7 +2801,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 Moneta 3: [Przy trafieniu] Nakłada: [Pęknięcie Wymiaru] 2  
 Moneta 3: [Przy trafieniu] Obrażenia od Cięcia równe (moc efektu [Ładunek] na sobie x 4)% końcowych obrażeń tej monety (maks. 20%)
 
-#### Umiejętność 4 (×0): Cięcie szeregu czasowego w czterowymiarowym zniekształceniu
+#### Umiejętność 4 (×0): Cięcie Szeregu Czasowego w Czterowymiarowym Zniekształceniu
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2852,21 +2852,21 @@ Moneta 4: [Przy trafieniu] Jeśli moc efektu [Ładunek] wynosi co najmniej 5: ta
 - Odzyskuje HP równe (zużyta wartość)%  
 - Zyskuje na następną turę: [Przyspieszenie] (wartość: zużyta wartość / 3) (z zaokrągleniem w dół)
 
-#### Pasywka bojowa: Otwarty zaułek
+#### Pasywka bojowa: Otwarty Zaułek
 
 *od ulepszenia 1*
 
 Za każde łącznie zużyte w walce 10 licznika efektu [Ładunek] zyskuje: [Ładunek] (moc 1)  
   
-Gdy umiejętność innego sojusznika trafia wroga, po tym ataku zużywa: [Dryf Wymiarowy] 1, wykonuje na celu ‘Przecięcie wymiaru’, a potem zyskuje: [Wymiar Kontemplacji] 1
+Gdy umiejętność innego sojusznika trafia wroga, po tym ataku zużywa: [Dryf Wymiarowy] 1, wykonuje na celu ‘Przecięcie Wymiaru’, a potem zyskuje: [Wymiar Kontemplacji] 1
 
-#### Pasywka bojowa: Otwarty zaułek
+#### Pasywka bojowa: Otwarty Zaułek
 
 *od ulepszenia 2*
 
 Za każde łącznie zużyte w walce 10 licznika efektu [Ładunek] zyskuje: [Ładunek] (moc 1)  
   
-Gdy umiejętność innego sojusznika trafia wroga, po tym ataku zużywa: [Dryf Wymiarowy] 1, wykonuje na celu ‘Przecięcie wymiaru’, a potem zyskuje: [Wymiar Kontemplacji] 1
+Gdy umiejętność innego sojusznika trafia wroga, po tym ataku zużywa: [Dryf Wymiarowy] 1, wykonuje na celu ‘Przecięcie Wymiaru’, a potem zyskuje: [Wymiar Kontemplacji] 1
 
 #### Pasywka bojowa: PrędkośćIWspółrzędneIPrędkość
 
@@ -2925,7 +2925,7 @@ Season 8: Punctum · Le Noir, Sisyphe
 | Słowa kluczowe            | Ładunek, Drżenie                                                           |
 | Data aktualizacji         | 20261126                                                                   |
 
-#### Umiejętność 1 (×3): Zdzieranie skóry
+#### Umiejętność 1 (×3): Zdzieranie Skóry
 
 | Ulepszenie | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2983,7 +2983,7 @@ Moneta 3: Zużywa: [Amunicja - Więzień] 3
 Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
 Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-#### Umiejętność 3 (×1): Tumbling w tłuszczu mózgowym: grzech pierworodny
+#### Umiejętność 3 (×1): Tumbling w Tłuszczu Mózgowym: Grzech Pierworodny
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |

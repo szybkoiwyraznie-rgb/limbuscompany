@@ -56,7 +56,7 @@
       "en_sha256": "aa5f80179d3ccb7f9cd992c7dc33ddf27e9213886341f810d334aa4a2937269a"
     },
     "dataList[id=131406].desc": {
-      "pl": "Gdy ‘Uczeń Kciuka - Lucio’ stanie się niezdolny do walki, aktywuje się pasywka ‘Godzina łowów’",
+      "pl": "Gdy ‘Uczeń Kciuka - Lucio’ stanie się niezdolny do walki, aktywuje się pasywka ‘Godzina Łowów’",
       "kr_sha256": "7f774de36d258a250d99c96ed3843f400b6b2f29fe0babd75c23363b417c23ba",
       "en_sha256": "ce12c62be7f84cd74837453d6908238df8f419bffc78de931eac21f43212c655"
     },
@@ -106,17 +106,17 @@
       "en_sha256": "6e710fd047ae9d6c2580e3eea6a276db301f6909ee62ed5e0df7369915238857"
     },
     "dataList[id=131410].name": {
-      "pl": "Godzina łowów",
+      "pl": "Godzina Łowów",
       "kr_sha256": "cd048aa740b0592e062e8781f80ac740f70dbe80db5ed830f786973d315903f7",
       "en_sha256": "7eeeed3010aee8788a7033c54c99ebab6c70976cfa663372f0b68cbb39769318"
     },
     "dataList[id=132214].desc": {
-      "pl": "W określonych turach używa umiejętności ‘Przesądzony przeciwnik’\n<color=#ff6000><mark=#ff000040><b><u>Starcie z tą umiejętnością może podjąć tylko cel wskazany do ataku</u></b></mark></color>\n\nJeśli własna umiejętność ‘Przesądzony przeciwnik’ przegra starcie, otrzymuje 36 ~ 60 stałych obrażeń\n\nJeśli na koniec walki <color=#ff6000><mark=#ff000040><b><u>wszystkie umiejętności ‘Przesądzony przeciwnik’ przegrały starcia</u></b></mark></color> spośród użytych w tej turze, zyskuje na następną turę: [Vulnerable] 1",
+      "pl": "W określonych turach używa umiejętności ‘Przesądzony Przeciwnik’\n<color=#ff6000><mark=#ff000040><b><u>Starcie z tą umiejętnością może podjąć tylko cel wskazany do ataku</u></b></mark></color>\n\nJeśli własna umiejętność ‘Przesądzony Przeciwnik’ przegra starcie, otrzymuje 36 ~ 60 stałych obrażeń\n\nJeśli na koniec walki <color=#ff6000><mark=#ff000040><b><u>wszystkie umiejętności ‘Przesądzony Przeciwnik’ przegrały starcia</u></b></mark></color> spośród użytych w tej turze, zyskuje na następną turę: [Vulnerable] 1",
       "kr_sha256": "ee55629ed317cb30a6875ad0a0b216da23299cfaf98a91b821d249b359e6ef2c",
       "en_sha256": "2965b4ba248841c37a85cef7d9458e268bf5d9b4a0201deb8a8f0d23eada0a8f"
     },
     "dataList[id=132214].name": {
-      "pl": "Powidok przyszłości",
+      "pl": "Powidok Przyszłości",
       "kr_sha256": "c2f3b8a3f132809e7be6353e0f7c90e634980ccdf765de0bb19d35efdc481a80",
       "en_sha256": "8c9d736b11b7fd0c3f4514f01d52d11f26f141b16c3aa719b35581cca3d30abb"
     },
@@ -161,7 +161,7 @@
       "en_sha256": "6ae986f6141d6bf3c4813082516cf37bca80f2f94ebb4dd396b795e681add99a"
     },
     "dataList[id=132222].name": {
-      "pl": "Od świtu do zmierzchu",
+      "pl": "Od Świtu do Zmierzchu",
       "kr_sha256": "676506b97fe75fe34dd27d3ec1be5af259122311bfac0ff9d62472b6f80da3cd",
       "en_sha256": "9611ee3730335ad7c1eef3b3a4d677d5aa01c7197fa92883d51b2b89bacc7eb9"
     },
@@ -176,7 +176,7 @@
       "en_sha256": "eb68cb2bae58ba68955b9462b4df44596ad72c1ed00fdc2213cb35805ba68575"
     },
     "dataList[id=132223].name": {
-      "pl": "Rozpad czasoprzestrzennego powidoku",
+      "pl": "Rozpad Czasoprzestrzennego Powidoku",
       "kr_sha256": "02a23e3460ee439323fe0fcb80a9985c5e06e96d20642439d2202a66e35402ef",
       "en_sha256": "e6e38e122b997a0c1350f4075165f05d465d9aa28535058e6da733c19d26bf5f"
     },
@@ -191,7 +191,7 @@
       "en_sha256": "24aa40339d7967d81f6dbff08836e4e5b03a1eb8cb417f1010480787ddcc503f"
     },
     "dataList[id=132224].name": {
-      "pl": "Ostatnia walka",
+      "pl": "Ostatnia Walka",
       "kr_sha256": "69d8a8bac3fdc70b6e463986101592990b3f98c6571deb1794d54272aaca74c5",
       "en_sha256": "70a5a4ea616d60b8d6a97327da4bfae343b84771413b3d862747e5791876aefa"
     },
@@ -206,7 +206,7 @@
       "en_sha256": "977784b6b4148011b908cbd08fee066337590faf554c5b4cd0b8a0aeddf8f153"
     },
     "dataList[id=132601].name": {
-      "pl": "Wyczerpująca walka",
+      "pl": "Wyczerpująca Walka",
       "kr_sha256": "297d6625a1c2955b2630f41399e955cd21ad2eff454b36d3c47f978cb61ed443",
       "en_sha256": "d3e92d5e6c0141435c894129b79cf20a6c7bffc185517efa8ad0269c6d5adfb1"
     },
@@ -216,12 +216,12 @@
       "en_sha256": "0fcbcc288af63200cc5e8dc0aa01181aece2cd7a7308df3aef052f035c10a5ae"
     },
     "dataList[id=132602].name": {
-      "pl": "Rozpadająca się postawa",
+      "pl": "Rozpadająca się Postawa",
       "kr_sha256": "082814bf77a768cd62546ca60ebe5ce11d89103c970374d27f7a2e43c078b9d1",
       "en_sha256": "7ac10e204419f0e813ab78a3e686cfdfac008df49b16499a81ab2868d8d1b9f6"
     },
     "dataList[id=132603].desc": {
-      "pl": "Po dołączeniu Ojca Kciuka do walki przestaje używać pasywki ‘Znak łowcy’ i zyskuje poniższe efekty\n- Jeśli Poczytalność jest poniżej 30, rośnie do 30\n- Na początku tury zyskuje: [SupportProtect] 3\n<color=#ff6000><mark=#ff000040><b><u>- Może podjąć starcie niezależnie od szybkości\n- W pierwszej kolejności toczy starcie z Vergiliusem</u></b></mark></color>\n- Gdy Ojciec Kciuka wygra starcie, po tym ataku atak jednostronny umiejętnością ‘Colpi Sottani’ (2 razy na turę)",
+      "pl": "Po dołączeniu Ojca Kciuka do walki przestaje używać pasywki ‘Znak Łowcy’ i zyskuje poniższe efekty\n- Jeśli Poczytalność jest poniżej 30, rośnie do 30\n- Na początku tury zyskuje: [SupportProtect] 3\n<color=#ff6000><mark=#ff000040><b><u>- Może podjąć starcie niezależnie od szybkości\n- W pierwszej kolejności toczy starcie z Vergiliusem</u></b></mark></color>\n- Gdy Ojciec Kciuka wygra starcie, po tym ataku atak jednostronny umiejętnością ‘Colpi Sottani’ (2 razy na turę)",
       "kr_sha256": "b57ced488f4101f95961f6b6b4a6837eacebaf1a33fa5f1c6ebed5acc42cfb07",
       "en_sha256": "6944b279c98ac1006cafc65f47373513a22d584d960dcfa32855645b2b528adf"
     },
@@ -231,7 +231,7 @@
       "en_sha256": "a736cc979c7478f5bbef3badd2ed3bd17d5508fadf1b2f45400ae46b6567e38f"
     },
     "dataList[id=132603].name": {
-      "pl": "Rozpaczliwa walka",
+      "pl": "Rozpaczliwa Walka",
       "kr_sha256": "3e2f230814aad6431449e4dace8a76d89889bed29b18e9a29f84c86d22588a02",
       "en_sha256": "ebac85778c3d90a6fe9c50c82dfbc69e978b0cf4713efad0b051b59326eeef10"
     },
@@ -241,7 +241,7 @@
       "en_sha256": "993b8a1a3e18fcf5e6b6fc8decc12388fb9b777d8fb855ab3235d16224dff259"
     },
     "dataList[id=132604].name": {
-      "pl": "Znak łowcy",
+      "pl": "Znak Łowcy",
       "kr_sha256": "d841bcceb7a98b800bba975002936a2b54faf73127be00493ab78850c74c4138",
       "en_sha256": "d3c050dcd5d3e90df06f42c2772e45b8e67b807196af064a26fcc5ce7007b678"
     },
@@ -281,7 +281,7 @@
       "en_sha256": "f163eee27a33e9acfde43486c8f2a729436fd2b620f0f4b9a35167145308e31e"
     },
     "dataList[id=132703].name": {
-      "pl": "Wychowanie córeczki",
+      "pl": "Wychowanie Córeczki",
       "kr_sha256": "70715ce4cd01455e62847b96da8e5b91ce7c7436f957b9d6fd48fc239584ceeb",
       "en_sha256": "bf31270ae2e2637e1e34c943afc63975a965d833da43258dacb74ba5ae9320a7"
     },
@@ -331,7 +331,7 @@
       "en_sha256": "50a3a836c4cc29b2521281ef89be840dd051eb2d63bf07cc020a591ca235c04e"
     },
     "dataList[id=132802].name": {
-      "pl": "Tatuaże w stylu Środkowego Palca",
+      "pl": "Tatuaże w Stylu Środkowego Palca",
       "kr_sha256": "861672e0b2bae3a738a92980289596fdccd6ea5acc40257bde31cafa9cc1aae0",
       "en_sha256": "a70b30aad9624bcb1c1f7a240c040d6a0672dd2f50825918382449046bc56c08"
     },
@@ -341,7 +341,7 @@
       "en_sha256": "f063650e830aa5b4713405717ca69061c023031ba4084a3af9ca287a7cca107c"
     },
     "dataList[id=132803].name": {
-      "pl": "Pochwała i Kirę porwie do tańca",
+      "pl": "Pochwała i Kirę Porwie do Tańca",
       "kr_sha256": "8ad24b38431823d75cf1f3a31ee1cc718a0d903a484707aff8752b4f771a762a",
       "en_sha256": "ec267d8c660489137e829196569cc06a753e8c0a4bd6f5f65d3fa0b56d72ddf9"
     },
@@ -361,7 +361,7 @@
       "en_sha256": "ca02d193128186979473d9aab7e62019c42a2c73c3b8f34c627ecdf8c2b3158b"
     },
     "dataList[id=133101].name": {
-      "pl": "Całe moje ciało należy już do Tibii",
+      "pl": "Całe Moje Ciało Należy Już do Tibii",
       "kr_sha256": "f906850f61410194e3c7666bd94b55131e6731ab20c101e63cf68c17159b93fa",
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f"
     },
@@ -376,7 +376,7 @@
       "en_sha256": "e30d91baa12f225034892a8a58356425e40efd4bcf60f46f8fa69a15f8be29c9"
     },
     "dataList[id=133102].name": {
-      "pl": "Sztuka skupiona na ciele",
+      "pl": "Sztuka Skupiona na Ciele",
       "kr_sha256": "9521f88cc1854f5f209b149df2b2fb862866dd60dface37853bef70dacc65465",
       "en_sha256": "43867108a0d03c7095d27107915645ea3c6dbd3145c253eb69ff7b1fa82737f9"
     },
@@ -386,7 +386,7 @@
       "en_sha256": "fdb27dfe355035e80ab62fd8a8eb588b25adfaff9888d9544e8eb9edc76e6dfb"
     },
     "dataList[id=133103].name": {
-      "pl": "Estetyka pozyskiwania i obróbki materiału na miejscu",
+      "pl": "Estetyka Pozyskiwania i Obróbki Materiału na Miejscu",
       "kr_sha256": "3a5faeb97cb7354ceafc6d142568f8c8b236aa375e55a805fc2190add3272d58",
       "en_sha256": "5e5ca9efd9dd1393543eac3d9f0774a78c29914f2aedefa657c04d31796d22ea"
     },
@@ -401,7 +401,7 @@
       "en_sha256": "e9f10a4a67bd8ab50e21579eed2581618ad8a41b012e6fad55a7e7f0e8aaf00a"
     },
     "dataList[id=133104].name": {
-      "pl": "Dzieło życia: Tibia",
+      "pl": "Dzieło Życia: Tibia",
       "kr_sha256": "9fb6da233497d83b8c80afc51497e688029f14da650321860ac6e7133704bdc9",
       "en_sha256": "6a9bfc3a18326a509099b901913795fccccb872fa5983b0733834cd42757684d"
     },
@@ -421,7 +421,7 @@
       "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066"
     },
     "dataList[id=133106].name": {
-      "pl": "Pozwolę sobie obejrzeć wystawę ucznia",
+      "pl": "Pozwolę Sobie Obejrzeć Wystawę Ucznia",
       "kr_sha256": "784b3e6b2f7540104e87f5d520a9468cc58810b231294b49640dfce557324461",
       "en_sha256": "0c878e28cc8cc8c002aedb5655f103be7c675136eec5d980d3771c2ffd2ac351"
     },
@@ -431,7 +431,7 @@
       "en_sha256": "a63129b84cf1389bf7cf16bd7a2dc5ad5a4f511d756d8d20144a567198bae831"
     },
     "dataList[id=133107].name": {
-      "pl": "Przekroczyć ciało",
+      "pl": "Przekroczyć Ciało",
       "kr_sha256": "6e4796e0047accfcf3a4d8a16ff6dc5568ad6e708e5be36336f1b2a282970b63",
       "en_sha256": "d8fc778b3b7a114faeb19f85957c3b6e61eedc922fabba7f83b091c796aa846b"
     },
@@ -441,7 +441,7 @@
       "en_sha256": "98addcc26ad9f789c6d635a066b5c01cd460e1e86d872e0e15ccc0636bd9f803"
     },
     "dataList[id=133109].name": {
-      "pl": "Biegających widzów prosimy o zajęcie miejsc",
+      "pl": "Biegających Widzów Prosimy o Zajęcie Miejsc",
       "kr_sha256": "9b7977a93b3b6b934fd24698183088d944d6b504c6609a5b084b13b85ac71c47",
       "en_sha256": "c84049809c0ed5553587181f3e92d6f1b8985f70880add7408cc7ede2287482e"
     },
@@ -461,7 +461,7 @@
       "en_sha256": "52116575efe989c450d23fa6cbd01413918bf78212e69a2efc7b8db618174f29"
     },
     "dataList[id=133202].name": {
-      "pl": "Zbiór materiału",
+      "pl": "Zbiór Materiału",
       "kr_sha256": "cf43ef643c70fa7de65560e0ce7917cd7333f551cad371e367872350e9d23f33",
       "en_sha256": "ed0b1687fbb937531e3bfffdc76bd27c4658fc55115a6715909207a285f3a559"
     },
@@ -471,7 +471,7 @@
       "en_sha256": "a4d61c46505f10878b7fc4ca67531f3eb25ded0324aed045a4b41c8f2d207a8b"
     },
     "dataList[id=133203].name": {
-      "pl": "Ocalenie przed sztuką",
+      "pl": "Ocalenie przed Sztuką",
       "kr_sha256": "b1fc8912d41945821cccc6819d67899e7888a6dcbe8cd4c35d9c0c7d930bc9e5",
       "en_sha256": "8a2ba296b273b8dd3f64f63e0a9f6f9f285ef33ae0f07d410775187707b72615"
     },
@@ -481,7 +481,7 @@
       "en_sha256": "de8b056c8398ae14a051d0d5e81f04d4b5c00baecf2c021104c89f4ce3b33f8d"
     },
     "dataList[id=133204].name": {
-      "pl": "Materiał łatwopalny",
+      "pl": "Materiał Łatwopalny",
       "kr_sha256": "84751675824388137ec4788c141dd5092974abe6d302b03d884a846fb74d98cf",
       "en_sha256": "3db93356689f0bb2b08985c70f0762362793ca85d0313efa56f7aae9c8f5abc0"
     },
@@ -536,7 +536,7 @@
       "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066"
     },
     "dataList[id=133604].name": {
-      "pl": "Galeria ma własne zasady zwiedzania",
+      "pl": "Galeria Ma Własne Zasady Zwiedzania",
       "kr_sha256": "5410e9f78b0b71ceffcf149d579495929dabe77415d1b35f93b8dd61caf6823f",
       "en_sha256": "d593d833270c7afa712d37bf98d667902e4a5907a4a8f6de7f796ef348d37622"
     },
@@ -546,7 +546,7 @@
       "en_sha256": "64879bc846c1340601077ea87a72e17e376de3713a5324ddc26b36daa9f3732c"
     },
     "dataList[id=133606].name": {
-      "pl": "Dziełem dowiodę swej wartości przed Maestro",
+      "pl": "Dziełem Dowiodę Swej Wartości przed Maestro",
       "kr_sha256": "ea3180772cb49b793a5eedd1e004dc8bec75d6da990a9311105675fa28ff190a",
       "en_sha256": "98bd07ae3c92e36c9644c24bd6e69180bcf6fa343787b0d8198e311c040e8e2c"
     },
@@ -606,7 +606,7 @@
       "en_sha256": "3a25b6abf713b0e0fc4bfe895219bd15bba27316bf7e49addce444a0e439173f"
     },
     "dataList[id=133801].name": {
-      "pl": "Ortodoksyjne ostrze",
+      "pl": "Ortodoksyjne Ostrze",
       "kr_sha256": "b4e4b7e866695e95dd41dc3235d53bf7811b60647dc219919854ec701428f408",
       "en_sha256": "be814813775c0ee7423d52acadfa5e8e50c096018dee202f68cafccd6da1e796"
     },
@@ -626,7 +626,7 @@
       "en_sha256": "080229563a5828b35b2cada7ec398eaf84734a7707df3cdce231d321b2baffe3"
     },
     "dataList[id=133803].name": {
-      "pl": "Umysł skupiony w jednym",
+      "pl": "Umysł Skupiony w Jednym",
       "kr_sha256": "4434a2949d1a331439b7d70693dad09f5427d3a8ccd0170c8754999d3284ba7b",
       "en_sha256": "f83f0045167f7c96175fb90d1eafd3632cef487d639ae15d6768b08effd1c854"
     },
@@ -636,7 +636,7 @@
       "en_sha256": "3a93cbc59563408e2e9792aead796be0ce511b64def6f5045896fe0e6d26eeb2"
     },
     "dataList[id=133804].name": {
-      "pl": "Spokój ducha",
+      "pl": "Spokój Ducha",
       "kr_sha256": "7c2839907392d176eb9ff0a4779f60571110f7259a81785d912a276b730d640c",
       "en_sha256": "8a95087b99633367957cd386355394dd660fb824e46749aedeaba1e3a8c73967"
     },
@@ -661,7 +661,7 @@
       "en_sha256": "83f07f5321d4a8ec6981c394e935820fcd2abf92c4e80065dc6a568cd4f5ebf9"
     },
     "dataList[id=133901].name": {
-      "pl": "Cesarscy poddani",
+      "pl": "Cesarscy Poddani",
       "kr_sha256": "acf6c347524479efa84380028d375f948f5393f705553a61dd25360c2f18b9e2",
       "en_sha256": "2f82c7833d382df9c0db5c9ac91e2baa56a2af1bf9ada90bad9a9b3cfec7fbd4"
     },
@@ -676,7 +676,7 @@
       "en_sha256": "cb1657800a6417e1f1b9493dad08b3675e32d0040d1c77328f9b0e364d1c23e7"
     },
     "dataList[id=133902].name": {
-      "pl": "Cesarski płaszcz",
+      "pl": "Cesarski Płaszcz",
       "kr_sha256": "2baf892e560a70cc40a3a6463713be4d62b2efa2fdceb11ce768bbb52d47e517",
       "en_sha256": "d7e5b32b02551912f53bd2814041ca9f07a5c362c35f9fe2446c5a551ea6cd5f"
     },
@@ -691,7 +691,7 @@
       "en_sha256": "10d6ee301b065035caa371777654b3d96879a488e08d31ef18190157e13ec0e9"
     },
     "dataList[id=133903].name": {
-      "pl": "Cesarskie zastępy",
+      "pl": "Cesarskie Zastępy",
       "kr_sha256": "54651b76bf95d7abfd173bd64a545e7286645452f3de15bb57e50f4e6e085fd8",
       "en_sha256": "173f9e4143a26a7672e51a7f6af484102b775c4c284e3c8b1d84707ffb59b300"
     },
@@ -706,7 +706,7 @@
       "en_sha256": "ef636456d836e62403ea7e18bc89024c25a79b5398d014ed51c38f9c1cd8fb7f"
     },
     "dataList[id=133904].name": {
-      "pl": "Cesarska krew",
+      "pl": "Cesarska Krew",
       "kr_sha256": "6c097c4380ad94707eae60fb5ac3031af9c564736e0328c4187ff353a5f29462",
       "en_sha256": "bed7aae1930d79f0c3e007bbaa993f1c3550481722ef94569875a2650b012f21"
     },
@@ -721,17 +721,17 @@
       "en_sha256": "f4cd61cf58300f8114fc6a2dff5c742d03a9eef306e7e5da88bb5bde54f7657e"
     },
     "dataList[id=133905].name": {
-      "pl": "Zerwane opakowanie",
+      "pl": "Zerwane Opakowanie",
       "kr_sha256": "2697e5da2aface420f2ac546eca33f412136b46ce40a3a13bd347a5fa395918a",
       "en_sha256": "a40ecf1b78f8f8663e8eb3bdbca9b106405fcfc349a65e077038e0406b1c8619"
     },
     "dataList[id=133906].desc": {
-      "pl": "Gdy HP spada do 50% lub następuje przełamanie, usuwa z siebie negatywne efekty i stan przełamania, a wzorzec się zmienia\nPotem działają poniższe efekty\n- Poczytalność wynosi 0\n- Zyskuje: [DefenseBug] 50\n- Wartość efektu [OffenseBug] nakładana przez pasywkę ‘Cesarskie zastępy’ rośnie dwukrotnie",
+      "pl": "Gdy HP spada do 50% lub następuje przełamanie, usuwa z siebie negatywne efekty i stan przełamania, a wzorzec się zmienia\nPotem działają poniższe efekty\n- Poczytalność wynosi 0\n- Zyskuje: [DefenseBug] 50\n- Wartość efektu [OffenseBug] nakładana przez pasywkę ‘Cesarskie Zastępy’ rośnie dwukrotnie",
       "kr_sha256": "10d7a8fd8dd8b872df5f2c1cbcbf2d42420464026d909eb54713fd4554d5a8ba",
       "en_sha256": "4832ffa64f2d3ccaac5faf6f38ffe329baced8abd256e4461e7fac49e8e1bae8"
     },
     "dataList[id=133906].name": {
-      "pl": "Cesarski gniew",
+      "pl": "Cesarski Gniew",
       "kr_sha256": "f2e90861f8dbf5969b2e9fd7cc0a6d975ef51bd96122eaa0de6d73fef847ccc9",
       "en_sha256": "5308b57ebc70a635a174003e18f14520ae4bd39aa9a20c4ca46dac88c2c91722"
     },
@@ -781,7 +781,7 @@
       "en_sha256": "f566edc4e82f582801d408b25388d4d22e6457297bdc9c6e4aeaace56693ad4a"
     },
     "dataList[id=134501].name": {
-      "pl": "Całe moje ciało należy już do Tibii",
+      "pl": "Całe Moje Ciało Należy Już do Tibii",
       "kr_sha256": "f906850f61410194e3c7666bd94b55131e6731ab20c101e63cf68c17159b93fa",
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f"
     },
@@ -801,7 +801,7 @@
       "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066"
     },
     "dataList[id=134506].name": {
-      "pl": "Pozwolę sobie obejrzeć wystawę ucznia",
+      "pl": "Pozwolę Sobie Obejrzeć Wystawę Ucznia",
       "kr_sha256": "784b3e6b2f7540104e87f5d520a9468cc58810b231294b49640dfce557324461",
       "en_sha256": "0c878e28cc8cc8c002aedb5655f103be7c675136eec5d980d3771c2ffd2ac351"
     },
@@ -816,7 +816,7 @@
       "en_sha256": "f84278ffd00adeb20abea566c43df109cee0094b0bcd996bc4da0682c40bc77a"
     },
     "dataList[id=134509].name": {
-      "pl": "Dobry materiał bierze się z dobrego ciała",
+      "pl": "Dobry Materiał Bierze się z Dobrego Ciała",
       "kr_sha256": "81e9668ba1f780f9dbf257bfa3b6f996bc19b3ec2a2e873c39480061b16ccea7",
       "en_sha256": "502eadd1d41091d2a7f8b300d11d3620c22470f119bb3e62c545dfcdc375bf18"
     },
@@ -831,7 +831,7 @@
       "en_sha256": "e9f10a4a67bd8ab50e21579eed2581618ad8a41b012e6fad55a7e7f0e8aaf00a"
     },
     "dataList[id=134510].name": {
-      "pl": "Dzieło życia: Tibia",
+      "pl": "Dzieło Życia: Tibia",
       "kr_sha256": "9fb6da233497d83b8c80afc51497e688029f14da650321860ac6e7133704bdc9",
       "en_sha256": "6a9bfc3a18326a509099b901913795fccccb872fa5983b0733834cd42757684d"
     },
@@ -841,7 +841,7 @@
       "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066"
     },
     "dataList[id=134604].name": {
-      "pl": "Galeria ma własne zasady zwiedzania",
+      "pl": "Galeria Ma Własne Zasady Zwiedzania",
       "kr_sha256": "5410e9f78b0b71ceffcf149d579495929dabe77415d1b35f93b8dd61caf6823f",
       "en_sha256": "d593d833270c7afa712d37bf98d667902e4a5907a4a8f6de7f796ef348d37622"
     },
@@ -856,7 +856,7 @@
       "en_sha256": "94c48d6296778bf77e95f1f14476640477d79a6e536bda90e717c3d475f3627f"
     },
     "dataList[id=134605].name": {
-      "pl": "Dobór materiału",
+      "pl": "Dobór Materiału",
       "kr_sha256": "bfd7b8133e8ccad6b5499a4c61b02ba53b0b85ffa156281710e571fe765c89ff",
       "en_sha256": "040b5f94d70ccc6fd90ca234e5133d2a2aa11695e71859df19edc646c3a1bd3c"
     },
@@ -1021,7 +1021,7 @@
       "en_sha256": "721e7203c09ced0bce17bf0d0fc886d04e3f8423dd202c556a94fa7a171c108c"
     },
     "dataList[id=137803].name": {
-      "pl": "Mechanizm obronny",
+      "pl": "Mechanizm Obronny",
       "kr_sha256": "10e672df4df49f6b171673f2f4c8adbec5e53c637f77d91dff76772d4c4bb5bf",
       "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08"
     },
@@ -1031,7 +1031,7 @@
       "en_sha256": "55dd050561480dbdf29904e8a115198e8ebf0a3fc8b780a645723706414846b5"
     },
     "dataList[id=137804].name": {
-      "pl": "Efekt potwierdzenia",
+      "pl": "Efekt Potwierdzenia",
       "kr_sha256": "e09382acf1e03eaf873d17af08d44db0a9b33a5f4846697d5c7e7239e3a373a3",
       "en_sha256": "0dc6e46745b9e1522c4a5e53869fac14e7b890db2986ca309d8ed8533459e114"
     },
@@ -1041,7 +1041,7 @@
       "en_sha256": "e4590acb8f351e9167fdef24890d3c66585ac2e94feac5dfbdfbcf98ef9670bd"
     },
     "dataList[id=137805].name": {
-      "pl": "Postawienie hipotezy",
+      "pl": "Postawienie Hipotezy",
       "kr_sha256": "d6140443d295aa2a13c64b0c86832f1bfe63aa739763f0e01a62a27005cc5e79",
       "en_sha256": "d0beebb8c52578d632fa87ed4eb764ea5add9bb8c9460bd576177e138e5990e3"
     },
@@ -1056,22 +1056,22 @@
       "en_sha256": "a6a01cef43c00296f9e54479a01ebed10790daa9b78854f627cb7e580b6cc9da"
     },
     "dataList[id=137807].desc": {
-      "pl": "Przy osłabieniu przez wybór pasywka ‘Mechanizm obronny’ działa w zmienionej postaci:\n\nNa początku tury zyskuje Tarczę równą 15% utraconego HP (nie więcej niż 5% maks. HP)\n- Przy efekcie [Combustion] wartość Tarczy mocno spada: o (licznik efektu [Combustion] x 2)%\n- Tarcza otrzymuje dodatkowe 150% obrażeń od efektu [Burst]\n\nJeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [DefenseDown] 2, proporcjonalnie do liczby zniszczeń (maks. 10)",
+      "pl": "Przy osłabieniu przez wybór pasywka ‘Mechanizm Obronny’ działa w zmienionej postaci:\n\nNa początku tury zyskuje Tarczę równą 15% utraconego HP (nie więcej niż 5% maks. HP)\n- Przy efekcie [Combustion] wartość Tarczy mocno spada: o (licznik efektu [Combustion] x 2)%\n- Tarcza otrzymuje dodatkowe 150% obrażeń od efektu [Burst]\n\nJeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [DefenseDown] 2, proporcjonalnie do liczby zniszczeń (maks. 10)",
       "kr_sha256": "4417e4f0434e4cb820df0ee0cccc07bc723b3e3d7f37d69fbe9d03a00f9e35d4",
       "en_sha256": "1b3846945b55be1aff8b0c8bf8214671142f7b6ef56cdec958e28aee41c5b6c6"
     },
     "dataList[id=137807].name": {
-      "pl": "Nieudolny mechanizm obronny",
+      "pl": "Nieudolny Mechanizm Obronny",
       "kr_sha256": "d20cde2ef034511108aeb17c5a41d9439a49c3513f64e358dc8b18988c3fa2cc",
       "en_sha256": "2b79e18b5cacd480a4d4d629b585587a03a279d023546dfafed90a25a338faa6"
     },
     "dataList[id=137808].desc": {
-      "pl": "Przy osłabieniu przez wybór pasywka ‘Efekt potwierdzenia’ działa w zmienionej postaci:\n\nNa początku tury <color=#ff6000><mark=#ff000040><b><u>zyskuje: [Vulnerable] 3</u></b></mark></color>, a Poczytalność spada o 15\nNa koniec tury odbiera po 5 pkt Poczytalności celom o wyższej Poczytalności niż własna (maks. 3, od najwyższej Poczytalności, bez kumulacji na tym samym celu)\n(nie aktywuje się, gdy Hohenheim jest w panice)",
+      "pl": "Przy osłabieniu przez wybór pasywka ‘Efekt Potwierdzenia’ działa w zmienionej postaci:\n\nNa początku tury <color=#ff6000><mark=#ff000040><b><u>zyskuje: [Vulnerable] 3</u></b></mark></color>, a Poczytalność spada o 15\nNa koniec tury odbiera po 5 pkt Poczytalności celom o wyższej Poczytalności niż własna (maks. 3, od najwyższej Poczytalności, bez kumulacji na tym samym celu)\n(nie aktywuje się, gdy Hohenheim jest w panice)",
       "kr_sha256": "b5577bd1eae77580e82c65374adcd2694ead71c6af800e858fb94e156b0f5637",
       "en_sha256": "2b5d5679676da909767bce4b5888a85e29b04ade5b21f51ef1bc6b38a761c91c"
     },
     "dataList[id=137808].name": {
-      "pl": "Zwątpienie w siebie",
+      "pl": "Zwątpienie w Siebie",
       "kr_sha256": "219e5318b2ca07443f21dd8a79d4fa5753b6da0fe4c909b7879cd84d08f14b3b",
       "en_sha256": "4e8454d28ad9000f135350641ce93bc5fc96c2b8bfd9cdddf1c08093373049d1"
     },
@@ -1091,7 +1091,7 @@
       "en_sha256": "721e7203c09ced0bce17bf0d0fc886d04e3f8423dd202c556a94fa7a171c108c"
     },
     "dataList[id=137810].name": {
-      "pl": "Mechanizm obronny",
+      "pl": "Mechanizm Obronny",
       "kr_sha256": "10e672df4df49f6b171673f2f4c8adbec5e53c637f77d91dff76772d4c4bb5bf",
       "en_sha256": "d79c1a27ae7ae561e0c20644233ba4839d7ee65e0bc8b5303dd82426119feb08"
     },

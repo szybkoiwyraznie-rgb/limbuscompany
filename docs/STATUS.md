@@ -1,16 +1,22 @@
 # Status
 
-Stan na **2026-12-24** (E-133…E-150).
+Stan na **2026-12-24** (E-133…E-151).
 
 ## Gdzie jesteśmy
 
+- **E-151 (2026-12-24): zwrotka zbiorcza Tłumacza `LC_PL14`–`LC_PL14.5`**
+  (zmienione formatowanie: wielkie litery w nazwach) zaimportowana;
+  **patch v62** (`196 573 / 196 573`), Czytanki PL **v67**. Magazyn:
+  4 679 wpisów zmienionych wyłącznie wielkością liter. **Następny krok:**
+  test v62 w grze. Do decyzji właściciela: piosenki (brak pliku w nowej
+  paczce Tłumacza, dotychczasowy przekład z `LC_PL12` zostaje).
 - **E-150 (2026-12-24): audyt PR #7** (scalony jako `8ac219b`) — kontrole
   czyste (158/158, magazyn bajt w bajt), patch v61 i Czytanki PL v66
   odtworzone z repozytorium bajt w bajt, Czytanki EN/KR bez różnic po
   przebudowie; wydanie `pl-build-40-8ac219b0` opublikowane po scaleniu.
   Pokrycie: Tłumacz 196 571 + AI 2 (same etykiety D-21), fabuła
   `88 336 / 88 336` w pełni Tłumacza (reszta `id=-1` wypełniona w
-  `LC_PL13`). **Następny krok:** test v61 w grze przez właściciela.
+  `LC_PL13`). **Następny krok:** test v61 w grze przez właściciela (zastąpiony przez v62, E-151).
 - **E-149 (2026-12-24): zwrotka `LC_PL13`** do pakietu przyrostowego `27565855`
   zaimportowana w całości; **patch v61** (`196 573 / 196 573`), Czytanki PL
   **v66**, Czytanki EN/KR przywrócone i przebudowane (D-22). Do ewentualnej
@@ -513,18 +519,20 @@ Stan na **2026-12-24** (E-133…E-150).
 ## Następny krok
 
 1. **Właściciel:**
-   - zainstalować i przetestować w grze patch v61 (build `27565855`,
-     `196 573 / 196 573`; wobec v60: zwrotka `LC_PL13` — nowe teksty builda
-     `27565855` po polsku, a `reszta-bez-tlumacza.md` wypełniona przez
-     Tłumacza, więc fabuła jest w 100% po Tłumaczu; krótkie etykiety menu
-     „Wydarzenia” / „Systemowe” z D-21 działają nadal) i przeczytać
-     Czytanki v66 (nowe teksty builda `27565855` po polsku; Czytanki EN/KR
-     są tylko pobocznie w repo — D-22);
-   - przekazywać kolejne zwrotki Tłumacza (`LC_PL14`…); pakiet przyrostowy
+   - zainstalować i przetestować w grze patch v62 (build `27565855`,
+     `196 573 / 196 573`; wobec v61: zwrotka zbiorcza `LC_PL14` — Tłumacz
+     zmienił formatowanie (wielkie litery w nazwach Umiejętności, pasywek,
+     E.G.O i statusów, 4 679 wpisów wyłącznie wielkością liter); fabuła
+     w 100% po Tłumaczu, etykiety D-21 działają nadal) i przeczytać
+     Czytanki v67 (Czytanki EN/KR są tylko pobocznie w repo — D-22);
+     zdecydować, co z piosenkami: w nowej paczce Tłumacza nie ma pliku
+     `05_muzyka_i_piosenki.md`, więc w paczce nadal jest dotychczasowy
+     przekład piosenek z `LC_PL12` (E-151);
+   - przekazywać kolejne zwrotki Tłumacza (`LC_PL15`…); pakiet przyrostowy
      `27436545 → 27565855` Tłumacz już zwrócił jako `LC_PL13` (E-149).
      Do ewentualnej poprawki Tłumacza: 3 teksty z `LC_PL13` nieznacznie
      ponad limit (elementy 68, 116 i 323 w
-     `widoki/04_wrogowie_dymki_i_umiejetnosci.md`, E-149);
+     `widoki/04_wrogowie_dymki_i_umiejetnosci.md`, E-149/E-151);
    - gdy zechce — zdecydować `O-08` (kwestie Tożsamości po Canto V).
 2. **Agenci:** po każdej zwrotce Tłumacza: `zwrotki/tlumacz/LC_PLn/` → wpis w
    `zwrotki/REJESTR.json` → `rebuild_store.py --write` → patch → Czytanki;

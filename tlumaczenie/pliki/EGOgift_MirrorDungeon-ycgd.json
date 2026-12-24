@@ -161,7 +161,7 @@
       "en_sha256": "b28d578cee5a5d9aa353b11a2578669466defe98de3ce66f019026fe351a1e6b"
     },
     "dataList[id=2035].desc": {
-      "pl": "Aktywuje się na początku tury, jeśli w składzie są co najmniej 3 Tożsamości Rodu Ostrza (liczy się skład wystawiony do walki).\n\nObrażenia od Cięcia zadawane przez sojuszników +50%\n\nDla należących do Rodu Ostrza: moc monety Umiejętności 1 +1; jeśli ta umiejętność ma jedną monetę, moc monety +3.\n\n[Efekt tylko dla Tożsamości Meursault - Przywódca Rodu Ostrza] ‘Poświęcić ciało’: moc końcowa w starciu -12; ‘Zmiażdżyć kości’: zadawane obrażenia +50%.",
+      "pl": "Aktywuje się na początku tury, jeśli w składzie są co najmniej 3 Tożsamości Rodu Ostrza (liczy się skład wystawiony do walki).\n\nObrażenia od Cięcia zadawane przez sojuszników +50%\n\nDla należących do Rodu Ostrza: moc monety Umiejętności 1 +1; jeśli ta umiejętność ma jedną monetę, moc monety +3.\n\n[Efekt tylko dla Tożsamości Meursault - Przywódca Rodu Ostrza] ‘Poświęcić Ciało’: moc końcowa w starciu -12; ‘Zmiażdżyć Kości’: zadawane obrażenia +50%.",
       "kr_sha256": "3fc755c3ebc3bf230e8ed1ab1fbf20fc6abeb64caeb9ef3533ca6f0006a6bbf5",
       "en_sha256": "fc055fe8aa13df1b66841753530252f812bdd983694e451d938d2c8e8c056405"
     },
@@ -176,7 +176,7 @@
       "en_sha256": "0bfeb412d100233b6bbb6f9d8553bc6ce8838994e11937ca5ab26dbea2e85233"
     },
     "dataList[id=2035].simpleDesc[abilityID=20352].simpleDesc": {
-      "pl": "‘Poświęcić ciało’: moc końcowa w starciu -12, ‘Zmiażdżyć kości’: obrażenia +50%",
+      "pl": "‘Poświęcić Ciało’: moc końcowa w starciu -12, ‘Zmiażdżyć Kości’: obrażenia +50%",
       "kr_sha256": "486130d721dab2eb8d136dc39c5f9d22026ebb37c877c672da63145dbbd9d39d",
       "en_sha256": "b2c275dc4eb885d9009854381b2d063493e4b02c6076d09b4aa69f1baace0ba7"
     },

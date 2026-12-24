@@ -16,7 +16,7 @@
       "en_sha256": "59495ae772636defecbac91921a63569f131ced6c518627cce822741854da3b4"
     },
     "dataList[id=9012801].levelList[level=1].name": {
-      "pl": "Powstrzymanie naruszycieli",
+      "pl": "Powstrzymanie Naruszycieli",
       "kr_sha256": "9e55f544888862e3b2a4bec05233e7d7750d44859dd4cc2a5019c064af5ff78e",
       "en_sha256": "01890896d22bf43c30c56c88cbddd24b27c1b8088af73cb55966fc0eddb3b57d"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "695ee3c72e5c15f59ea8694ca20271ae38d46f34f7b5373231033ec529e41034"
     },
     "dataList[id=9012802].levelList[level=1].name": {
-      "pl": "Egzekwowanie przepisów",
+      "pl": "Egzekwowanie Przepisów",
       "kr_sha256": "6fc04bb386da5bf52be9f2d4a7808e1c6246b8f85c2d9e0b9f102d6de2f5be7e",
       "en_sha256": "5698c4130a204d7468f2879e6e6e55b02ad30fcaf79c93b2f6131a551b745a51"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "a160877988306e0da76c8f4179b11a550c4e532b02fee11d3fa178daae7ab8f8"
     },
     "dataList[id=9012803].levelList[level=1].name": {
-      "pl": "Egzekucja naruszycieli",
+      "pl": "Egzekucja Naruszycieli",
       "kr_sha256": "63eb27ece8b17f62807218c39869f5ae57149c369374cd93d07464b40cea0881",
       "en_sha256": "a1ee9679654838c7dc0cfe697aa51e3ebed416cfc1c57d9ae938db1b61e6e2c4"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "59495ae772636defecbac91921a63569f131ced6c518627cce822741854da3b4"
     },
     "dataList[id=9012901].levelList[level=1].name": {
-      "pl": "Załatwienie naruszycieli",
+      "pl": "Załatwienie Naruszycieli",
       "kr_sha256": "41fd47daed6891fa3b71762c5c12ce61355f445302b9d6b9732f43ca7f51712a",
       "en_sha256": "d7d6447fc8b7cc6a6acbe405a2016820047f1e4bfdcfec165db412773e35a4ca"
     },
@@ -136,7 +136,7 @@
       "en_sha256": "f778077383fb6d56a20737eee54be8c599e31481a5c7897bfd9561bf28392dac"
     },
     "dataList[id=9012902].levelList[level=1].name": {
-      "pl": "Wypełnienie przepisów",
+      "pl": "Wypełnienie Przepisów",
       "kr_sha256": "f999051f8c37fbd5b69eaa1d1e7e8982a1da0b9fa3a415dd3bfd0013356b2553",
       "en_sha256": "c24e7c598e03265c3b7ceec8d0fde4493238d4699aab151a5fa48f9ffb1a1b8f"
     },
@@ -166,7 +166,7 @@
       "en_sha256": "a160877988306e0da76c8f4179b11a550c4e532b02fee11d3fa178daae7ab8f8"
     },
     "dataList[id=9012903].levelList[level=1].name": {
-      "pl": "Ukaranie naruszycieli",
+      "pl": "Ukaranie Naruszycieli",
       "kr_sha256": "45d6638af9ed5b93f9936cf895be08b5375151df61a239307f416f5dc812fecd",
       "en_sha256": "dd3b8583a7709de29476c729a5f149ae3755387099b73812a797b621be3659d3"
     },
@@ -191,7 +191,7 @@
       "en_sha256": "1465f740453d11514193e6c830d06d4205ef3b17c976e12f48d09b937a9cb9c6"
     },
     "dataList[id=9013001].levelList[level=1].name": {
-      "pl": "Wykonanie kary",
+      "pl": "Wykonanie Kary",
       "kr_sha256": "462042fe187ea8965bd4511c829a99c38764749eb530b757034018667c81c426",
       "en_sha256": "a4fdec4ce1b5489cf7481268b604dd22e19b370075d16b0eacbe1c137492bb52"
     },
@@ -221,7 +221,7 @@
       "en_sha256": "79d7dfee23282c7022c2eecd7ad0ac80f6959f8f2e1cbaf19526d7cb1f2f0234"
     },
     "dataList[id=9013002].levelList[level=1].name": {
-      "pl": "Rozprawa z naruszycielami",
+      "pl": "Rozprawa z Naruszycielami",
       "kr_sha256": "a982e3a761ca78ef13d07406b7ffd1177383dc0b1a5bbb328531d5d102c33fc0",
       "en_sha256": "9d0c1282a0bdcd79f24e47ef8688bba9bf64ab2591f8c3f35b11c1f3636773e8"
     },
@@ -256,7 +256,7 @@
       "en_sha256": "3d69c9eaf4ab0cc0936b201bd199a793f7f9dc01a58d9b0bd5ff592d83cda2f6"
     },
     "dataList[id=9013003].levelList[level=1].name": {
-      "pl": "Naruszony przepis",
+      "pl": "Naruszony Przepis",
       "kr_sha256": "7bd063f4256a5ae452a51f938a6bfbaa44c5fcbc69b2403da538c7eb14fca495",
       "en_sha256": "86368abba0e1d7f4d97d4c1d6aece16b24371dd9df3999e1d3f5bc71278026a2"
     },
@@ -321,7 +321,7 @@
       "en_sha256": "c302fab21806dfc0274b0b5ae4632d02cc76172beb698887ab7a6e251d2113ad"
     },
     "dataList[id=9013102].levelList[level=1].name": {
-      "pl": "Muśnięcie pędzlem",
+      "pl": "Muśnięcie Pędzlem",
       "kr_sha256": "d6a5279c4ac5864027135cc11bd7fbb06ea699d26024c7bf544185c4c8f3d5fc",
       "en_sha256": "7bf9f2fe3bbc27b7133233eaa24c7c41b38f8c77318366284350bb288ba9a1b1"
     },
@@ -361,7 +361,7 @@
       "en_sha256": "a160877988306e0da76c8f4179b11a550c4e532b02fee11d3fa178daae7ab8f8"
     },
     "dataList[id=9013103].levelList[level=1].name": {
-      "pl": "Krwawy obraz",
+      "pl": "Krwawy Obraz",
       "kr_sha256": "c09d223e5d41cedb6c6a587e7ba12df74eb246673e771a13e1887d6fdd9af539",
       "en_sha256": "ade3c32063293fb3b66dbb35cbeab967acfcdfb876b6804f8c6baf45d3107315"
     },
@@ -466,7 +466,7 @@
       "en_sha256": "a160877988306e0da76c8f4179b11a550c4e532b02fee11d3fa178daae7ab8f8"
     },
     "dataList[id=9013203].levelList[level=1].name": {
-      "pl": "Krwawe punkty",
+      "pl": "Krwawe Punkty",
       "kr_sha256": "5525ec90ec38892a545cb7977febd234bb6222ae3fc806d1a90e741e9078228d",
       "en_sha256": "7eada9af0cc9c808203989394fd8cbdda0386eb378fdf38edaf1713debc3a853"
     },
@@ -536,7 +536,7 @@
       "en_sha256": "79d7dfee23282c7022c2eecd7ad0ac80f6959f8f2e1cbaf19526d7cb1f2f0234"
     },
     "dataList[id=9013302].levelList[level=1].name": {
-      "pl": "Krwawy pointylizm",
+      "pl": "Krwawy Pointylizm",
       "kr_sha256": "81ad6f93af4a54819afa59a0f23814384a9506883f82d17f2ec14d475c9b267e",
       "en_sha256": "25157572eb5522ec273abfe9b5201c0ecf161a82c455940c1c0d055cd9b75a18"
     },
@@ -596,7 +596,7 @@
       "en_sha256": "1aedb2a51b874801439a3eac411c9b52c6e009519c76bbadbc3809a40ce62cd8"
     },
     "dataList[id=9013304].levelList[level=1].name": {
-      "pl": "Kwiat z kropel krwi",
+      "pl": "Kwiat z Kropel Krwi",
       "kr_sha256": "d0a08a593a2a2e7e1991fcf80e54bfedec00c7abac4ad26876bf8195277056e6",
       "en_sha256": "c845c33a74eba2b854caa607aad729dbdb83e2c1c0ca5a8ebcf9b73c4b328cf8"
     },
@@ -626,7 +626,7 @@
       "en_sha256": "5370702091a054f4bc5a0c4bee789900b0c853d2a2d5309b030d1b037c85f5dd"
     },
     "dataList[id=9013501].levelList[level=1].name": {
-      "pl": "Zwykły atak 1",
+      "pl": "Zwykły Atak 1",
       "kr_sha256": "4a4c9e31748c1b50482be2d045023788ba8173ce471bd66b27394eed88151c5a",
       "en_sha256": "204f1f419fe48b833a6e03a7994e955f3ea653138fb0b7b2e8d663f21e6451b9"
     },
@@ -651,7 +651,7 @@
       "en_sha256": "404f8f93970dcc5337a02712bce1b76a1bd28be96cb15cdfc8443ca19522dec5"
     },
     "dataList[id=9013502].levelList[level=1].name": {
-      "pl": "Zwykły atak 2",
+      "pl": "Zwykły Atak 2",
       "kr_sha256": "b618cb66d342a217bf2e37c39ba4d71daac5774f79769d5b1f285c564692e758",
       "en_sha256": "aa7eda13a43aeb3c261859c656491e21889ac143243ae4f054889c5339bde2c0"
     },
@@ -701,7 +701,7 @@
       "en_sha256": "704ba4145470fef14a2d4d9115c9c8220f3074c7ca037e1762ba1d15d924e4b4"
     },
     "dataList[id=9013503].levelList[level=1].name": {
-      "pl": "Zwykły atak 3",
+      "pl": "Zwykły Atak 3",
       "kr_sha256": "37fa4957551bff6b79b213b5934a251d6a0607186efbcb881aa6eaf4fd9af4e2",
       "en_sha256": "c864ebbb448a7a6be5e6d41907dad1f1f89da6a052ded7cfa26882f06d4b9cf4"
     },
@@ -736,7 +736,7 @@
       "en_sha256": "b15f13c83b3618c9f87d4bf69aaa946ff7f56a688cded5bd8cfa9b9eae829b9b"
     },
     "dataList[id=9013504].levelList[level=1].name": {
-      "pl": "Zwykły atak 4",
+      "pl": "Zwykły Atak 4",
       "kr_sha256": "039a4dea0a74ca06c7f6b84a86d94d1766da103f528870054043a01e33eb1486",
       "en_sha256": "6a79c8d35713c0b3b21d56383e60e7fee07aa749031374e8595f385897b22859"
     },
@@ -781,7 +781,7 @@
       "en_sha256": "ea52233cde08b3bd985b8d79140a158dfe0f8f417dc5fc9f6abf3e40ecc147cd"
     },
     "dataList[id=9101502].levelList[level=1].name": {
-      "pl": "Usunę cię",
+      "pl": "Usunę Cię",
       "kr_sha256": "652568722d33b12fd841b04c3c210727bb7a8f9585e518531f38ef178f95a347",
       "en_sha256": "15c7ba87e9c204abf6a91e9794da01237eb6b0f222c6e59571053716ac3cc2b6"
     },
@@ -806,7 +806,7 @@
       "en_sha256": "6f883fa2b07e946e59ad3e1d83eec0a4ea9dcc0d67ec73330e90494ddff94dae"
     },
     "dataList[id=9101503].levelList[level=1].name": {
-      "pl": "Trzeba dopiąć guziki",
+      "pl": "Trzeba Dopiąć Guziki",
       "kr_sha256": "8d8ce94a25e1298d89a39c15ae1f238a031fbb23319b87f643eeceb3898cbe0d",
       "en_sha256": "33b75ab5ee21f399f51faad0bd9524f115d94aa18b3a0a809c28ea988293eebf"
     },
@@ -841,7 +841,7 @@
       "en_sha256": "45ae5d982c00c639eeec63c49fe346bba694e829d8e26de45faa02015a778c8f"
     },
     "dataList[id=9101504].levelList[level=1].name": {
-      "pl": "Zmiażdżę cię",
+      "pl": "Zmiażdżę Cię",
       "kr_sha256": "2e3140ee3fcb86c88ca7cc0e00315c6f7c0fae282369721efb9ab10eb799ad89",
       "en_sha256": "9fc46afe6e2c7f7b04a0b9873d7b79761844e29dc476914f808c056ffa467d9c"
     },
@@ -866,7 +866,7 @@
       "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=9101601].levelList[level=1].name": {
-      "pl": "Cios kijem",
+      "pl": "Cios Kijem",
       "kr_sha256": "cc5219e563e3a17d8788a93b1210464eb1c7b98c913f5dfe27ea51730b5c7c29",
       "en_sha256": "c8221b191fd246a3530e654d9b2e412880ec37064a758a3e8eb165982638bb28"
     },
@@ -896,7 +896,7 @@
       "en_sha256": "fb7b17601342d6cf6e4ef0694440e5a25283daf818dfed41ad30771a39ac2257"
     },
     "dataList[id=9101602].levelList[level=1].name": {
-      "pl": "Przyłożenie z góry",
+      "pl": "Przyłożenie z Góry",
       "kr_sha256": "8585ce52ee1a4c51fec409d539ec62ea14d1c4e2baf5dd4d23ad97da74874794",
       "en_sha256": "d677cbad6cb2bced3cb2a3121e21deb9e5d3247690c2c2874aa7c63fa88ebccd"
     },
@@ -926,7 +926,7 @@
       "en_sha256": "7b569fa06fb5c480cb199918bdd1bd9d6ae3b44ed5e2f8c49f5e9df6f203d925"
     },
     "dataList[id=9101603].levelList[level=1].name": {
-      "pl": "Wyładowanie złości",
+      "pl": "Wyładowanie Złości",
       "kr_sha256": "320ae4808971d1b5e6c14753360d36bb9ab97e65446741e74f12a3aaf0d4c151",
       "en_sha256": "6eff9b83d41eaaea2306eb0a71526b9a937f2c14ba234b2da2ca318ab7937619"
     },

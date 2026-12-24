@@ -53,7 +53,7 @@ ZAYIN · Standard
 
 *Od ulepszenia 4:* Moneta 1: [Przy trafieniu] Nakłada 1 losowy efekt: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie 10
 
-#### Pasywka: Niekontrolowana przemiana
+#### Pasywka: Niekontrolowana Przemiana
 
 Jeśli na początku tury HP jest poniżej 25%, odzyskuje 15 pkt HP i zyskuje: Ochrona 2.  
 Gdy ten efekt zadziała, 1 losowy inny sojusznik i 1 losowy wróg: Skuteczność Utraty Poczytalności +2
@@ -154,7 +154,7 @@ Atakuje cel z najwyższym HP
 Moneta 1: [Przy trafieniu] Odzyskuje HP równe 30% zadanych obrażeń  
 Moneta 1: [Przy trafieniu orłem] Nakłada: Rozerwanie 5
 
-#### Pasywka: Wchłanianie składników odżywczych
+#### Pasywka: Wchłanianie Składników Odżywczych
 
 Po zabiciu wroga z efektem Rozerwanie odzyskuje HP równe (pełny rezonans Obżarstwa)% maks. HP
 
@@ -207,7 +207,7 @@ Atakuje najpierw losowy cel z efektem Ładunek
 [Przed atakiem] Zyskuje: Ładunek (licznik +10)  
 Moneta 1: [Przy trafieniu] Nakłada: Wyładowanie Prądu 15. Ładunek celu: licznik +7
 
-#### Pasywka: Wyładowanie przemienne
+#### Pasywka: Wyładowanie Przemienne
 
 Przy trafieniu orłem zużywa: Ładunek (licznik 2); 1 sojusznik z najniższym licznikiem Ładunku spośród mających ten efekt: licznik Ładunku +1
 
@@ -278,7 +278,7 @@ Moneta 1: [Przy trafieniu] Nakłada: Podatność i Spadek Mocy od typu o najwyż
 - Jeśli ten rezonans wynosi co najmniej 5, nakłada dodatkowo: Spadek Mocy tego typu 1  
 - Przy pełnym rezonansie tego typu 6 lub wyższym nakłada te same efekty także na następną turę
 
-#### Pasywka: Korona z róż
+#### Pasywka: Korona z Róż
 
 Na początku tury nakłada na 1 losowego wroga: moc Rozerwania 2. (W skupionej walce: na wszystkie części)  
 Jeśli uruchomiono pełny rezonans, na początku walki nakłada na wszystkich wrogów: moc Rozerwania 2.
@@ -504,7 +504,7 @@ Moneta 2: [Przy trafieniu] Odzyskuje (3 + najwyższy rezonans)% utraconego HP (m
 Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 4  
 Moneta 2: [Przy trafieniu] Cel w przełamaniu, niskim morale lub Panice: nakłada na następną turę: [Spadek Mocy Ataku] 1, Podatność na typ o najwyższym rezonansie 2
 
-#### Pasywka: Bezsenna noc
+#### Pasywka: Bezsenna Noc
 
 Na początku walki nakłada na wszystkich wrogów: [Spadek Poziomu Ataku] 1 lub [Spadek Poziomu Obrony] 1, tyle razy, ilu wrogów jest w stanie przełamania, niskiego morale lub Paniki. (maks. 2 razy na turę)  
 - Nie sumuje się z E.G.O Giftami o takim samym efekcie.
@@ -698,7 +698,7 @@ Moneta 4: [Przy trafieniu] Nakłada: [Oparzenie] 5
 Moneta 4: [Przy trafieniu] Nakłada: [Drżenie] 5  
 Moneta 4: [Przy trafieniu całą monetą] Jeśli [Drżenie] celu ma moc co najmniej 15, wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-#### Pasywka: Rycerski wojownik
+#### Pasywka: Rycerski Wojownik
 
 Zyskuje: [Człowiek w Pochwie], gdy spełniony jest warunek poniżej  
 - 1 za każde 3 pkt otrzymanych obrażeń HP  
@@ -813,7 +813,7 @@ Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1
 Moneta 2: [Przy rzucie monetą] Zużywa: [Ładunek] (licznik maks. 8)  
 Moneta 2: [Przy trafieniu] Jeśli ta moneta zużyła licznik efektu [Ładunek], zadaje obrażenia od Zazdrości równe (zużyty licznik x 5)% jej obrażeń końcowych (min. 5%, maks. 40%)
 
-#### Pasywka: Rozpatrzenie zgłoszenia meldunkowego
+#### Pasywka: Rozpatrzenie Zgłoszenia Meldunkowego
 
 Przy najwyższym rezonansie co najmniej 3: trafienie umiejętnością nakłada na główny cel na następną turę: [Spętanie] 1 (1 raz na turę)  
   

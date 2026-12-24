@@ -84,7 +84,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy gniew
+##### Umiejętność: Wybuchowy Gniew
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -126,13 +126,13 @@ TETH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Smagnięcie ogonem
+##### Umiejętność: Smagnięcie Ogonem
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Tchnięcie oddechu
+##### Umiejętność: Tchnięcie Oddechu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -174,13 +174,13 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rozszarpanie zębami (×3)
+##### Umiejętność: Rozszarpanie Zębami (×3)
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Zachłanny posiłek
+##### Umiejętność: Zachłanny Posiłek
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -222,7 +222,7 @@ ZAYIN
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuch przygnębienia
+##### Umiejętność: Wybuch Przygnębienia
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -264,7 +264,7 @@ ZAYIN
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Pyszne zmiażdżenie
+##### Umiejętność: Pyszne Zmiażdżenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -300,13 +300,13 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rąbnięcie z góry
+##### Umiejętność: Rąbnięcie z Góry
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przeszywająca żądza
+##### Umiejętność: Przeszywająca Żądza
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -366,7 +366,7 @@ TETH
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wybuch gniewu
+##### Umiejętność: Wybuch Gniewu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -420,7 +420,7 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         −1 |      1 |    1 |
 
-##### Umiejętność: Gnuśny uścisk
+##### Umiejętność: Gnuśny Uścisk
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -460,13 +460,13 @@ TETH
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Układanie kamieni
+##### Umiejętność: Układanie Kamieni
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Leniwe przygniecenie
+##### Umiejętność: Leniwe Przygniecenie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -509,19 +509,19 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Deszcz głazów
+##### Umiejętność: Deszcz Głazów
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zbieranie kamieni
+##### Umiejętność: Zbieranie Kamieni
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wzbierające lenistwo
+##### Umiejętność: Wzbierające Lenistwo
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -575,13 +575,13 @@ TETH
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Pora posiłku
+##### Umiejętność: Pora Posiłku
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          2 |         +3 |      4 |    1 |
 
-##### Umiejętność: Chciwa pora posiłku
+##### Umiejętność: Chciwa Pora Posiłku
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -629,13 +629,13 @@ TETH
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Ostra odpowiedź
+##### Umiejętność: Ostra Odpowiedź
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Bomba wodna
+##### Umiejętność: Bomba Wodna
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -694,7 +694,7 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Pochłaniające zderzenie
+##### Umiejętność: Pochłaniające Zderzenie
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -706,7 +706,7 @@ TETH
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Lawina przygnębienia
+##### Umiejętność: Lawina Przygnębienia
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -761,13 +761,13 @@ TETH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Przebite pożądanie
+##### Umiejętność: Przebite Pożądanie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Stłumione pożądanie
+##### Umiejętność: Stłumione Pożądanie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -821,7 +821,7 @@ TETH
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zmiażdżenie pychą
+##### Umiejętność: Zmiażdżenie Pychą
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1369,19 +1369,19 @@ Tyle mam do zameldowania. Yi Sang.
 
 *Opis:* Część
 
-##### Umiejętność: Deszcz głazów
+##### Umiejętność: Deszcz Głazów
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Zbieranie kamieni
+##### Umiejętność: Zbieranie Kamieni
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          5 |         +8 |      1 |    1 |
 
-##### Umiejętność: Wzbierające lenistwo
+##### Umiejętność: Wzbierające Lenistwo
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1424,7 +1424,7 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Pochłaniające zderzenie
+##### Umiejętność: Pochłaniające Zderzenie
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1436,7 +1436,7 @@ TETH
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Lawina przygnębienia
+##### Umiejętność: Lawina Przygnębienia
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1923,13 +1923,13 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          6 |         +3 |      1 |    1 |
 
-##### Umiejętność: Przeprowadzenie analizy
+##### Umiejętność: Przeprowadzenie Analizy
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          3 |         +8 |      1 |    3 |
 
-##### Umiejętność: Uruchomienie sekwencji anihilacji
+##### Umiejętność: Uruchomienie Sekwencji Anihilacji
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1943,7 +1943,7 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 ## Część: Część `91-24`
@@ -2430,7 +2430,7 @@ HE
 
 *Opis:* Część
 
-##### Umiejętność: Płomienne uderzenie
+##### Umiejętność: Płomienne Uderzenie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2448,7 +2448,7 @@ HE
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wybuch pyłu
+##### Umiejętność: Wybuch Pyłu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2466,7 +2466,7 @@ HE
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: Podsycanie ognia
+##### Umiejętność: Podsycanie Ognia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2474,10 +2474,10 @@ HE
 
 **Pasywki:**
 
-- **Płonąca iskra** — Tyle umiejętności innych typów, ile wynosi Iskra Płomienia, zmienia typ na Gniew.
-- **Zazębiające się płomienie kwiatu** — Po trafieniu nakłada: [Oparzenie] o wartości równej liczbie umiejętności typu Gniew, których Ćma Płomiennego Kwiatu użyje w tej turze.
+- **Płonąca Iskra** — Tyle umiejętności innych typów, ile wynosi Iskra Płomienia, zmienia typ na Gniew.
+- **Zazębiające się Płomienie Kwiatu** — Po trafieniu nakłada: [Oparzenie] o wartości równej liczbie umiejętności typu Gniew, których Ćma Płomiennego Kwiatu użyje w tej turze.
 Po trafieniu odzyskuje HP równe (liczba umiejętności typu Gniew, których Ćma Płomiennego Kwiatu użyje w tej turze X 2).
-- **Ostatnia iskra** — Gdy HP spadnie do 30% lub mniej, zyskiwany [Iskra Płomienia] +1
+- **Ostatnia Iskra** — Gdy HP spadnie do 30% lub mniej, zyskiwany [Iskra Płomienia] +1
 
 **Wydarzenie · Skolopendra Porażająca** (sektor 7; ścieżka 2 z 3) — *Wyobrażenia Hohenheima*
 
@@ -2603,31 +2603,31 @@ TETH
 
 *Opis:* Część
 
-##### Umiejętność: Połknięta przynęta
+##### Umiejętność: Połknięta Przynęta
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Wwiercające się korzenie
+##### Umiejętność: Wwiercające się Korzenie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Rozrastające się korzenie
+##### Umiejętność: Rozrastające się Korzenie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          6 |         +8 |      1 |    2 |
 
-##### Umiejętność: Wdzierające się łodygi
+##### Umiejętność: Wdzierające się Łodygi
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          7 |         +8 |      1 |    5 |
 
-##### Umiejętność: Odsłonięta otchłań
+##### Umiejętność: Odsłonięta Otchłań
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2635,9 +2635,9 @@ TETH
 
 **Pasywki:**
 
-- **Odsłonięta otchłań** — Po zniszczeniu części wróżki odsłania się tułów.
+- **Odsłonięta Otchłań** — Po zniszczeniu części wróżki odsłania się tułów.
 Gdy tułów znów się chowa, usuwa wszystkie posiadane wzmocnienia i osłabienia.
-- **Zniszczony pień** — Po zniszczeniu tułowia wróżka odradza się z 60% HP.
+- **Zniszczony Pień** — Po zniszczeniu tułowia wróżka odradza się z 60% HP.
 Po zniszczeniu tułowia leczenie HP korpusu z umiejętności +20
 
 **Spotkanie 6 · Trudna walka z Anomalią** (sektor 8; ścieżka 1 z 2) — *Wyobrażenia Hohenheima*
@@ -2748,7 +2748,7 @@ Użyliśmy ampułki i ruszyliśmy dalej, ale Grzesznicy mają nietęgie miny.
 
 **Wydarzenie · Po wyborze przy napisach** (sektor 10) — *Wyobrażenia Hohenheima*
 
-“Tu jest… napisane ‘Wstęp wzbroniony’?”
+“Tu jest… napisane ‘Wstęp Wzbroniony’?”
 
 Minęliśmy ścianę z chaotycznie wyrytymi napisami, a teraz trafiliśmy na kolejne drzwi.
 
@@ -3161,13 +3161,13 @@ nie wiedzieć czemu pomyślałem, że wyraz twarzy Hohenheima jest bezgranicznie
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          6 |         +3 |      1 |    1 |
 
-##### Umiejętność: Przeprowadzenie analizy
+##### Umiejętność: Przeprowadzenie Analizy
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          3 |         +8 |      1 |    4 |
 
-##### Umiejętność: Uruchomienie sekwencji anihilacji
+##### Umiejętność: Uruchomienie Sekwencji Anihilacji
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3187,7 +3187,7 @@ zyskuje moc efektu [Oddech] równą liczbie osób z efektem [Obiekt Obserwacji] 
 Na początku tury nakłada na cele bez efektu [Obiekt Obserwacji]: [Obiekt Obserwacji] 1
 
 Za każde 10 punktów efektu [Obiekt Obserwacji] celu umiejętności nakładają o 1 więcej mocy i licznika efektu [Drżenie] (maks. 3)
-- **Postawienie hipotezy** — W trzeciej turze wzorzec się zmienia i zaczynają się przygotowania do potężnej umiejętności.
+- **Postawienie Hipotezy** — W trzeciej turze wzorzec się zmienia i zaczynają się przygotowania do potężnej umiejętności.
 Potem powyższy efekt aktywuje się, gdy na koniec tury [Oddech] ma licznik co najmniej 30
 
 Jeśli w fazie przygotowań do potężnej umiejętności nie otrzyma obrażeń HP, niszczycielska siła tej umiejętności mocno rośnie (obrażenia Tarczy się nie liczą)
@@ -3208,26 +3208,26 @@ Za każdym razem, gdy otrzymuje obrażenia od efektu umiejętności ataku Grzesz
 - Jeśli [Obiekt Obserwacji] celu wynosi co najmniej 15, kosztem 3 punktów efektu [Obiekt Obserwacji] celu zyskuje dodatkowo: [Oddech] (licznik +1)
 
 Obrażenia krytyczne nie rosną ani nie maleją
-- **Mechanizm obronny** — Na początku tury **zyskuje Tarczę równą 30% utraconego HP (nie więcej niż 25% maks. HP)**
+- **Mechanizm Obronny** — Na początku tury **zyskuje Tarczę równą 30% utraconego HP (nie więcej niż 25% maks. HP)**
 - Przy efekcie [Oparzenie] wartość Tarczy mocno spada: o (licznik efektu [Oparzenie] x 1,5)%
 - Tarcza otrzymuje dodatkowe 100% obrażeń od efektu [Rozerwanie]
 
 Jeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [Spadek Poziomu Obrony] 1, proporcjonalnie do liczby zniszczeń (maks. 5)
-- **Nieudolny mechanizm obronny** — Przy osłabieniu przez wybór pasywka ‘Mechanizm obronny’ działa w zmienionej postaci:
+- **Nieudolny Mechanizm Obronny** — Przy osłabieniu przez wybór pasywka ‘Mechanizm Obronny’ działa w zmienionej postaci:
 
 Na początku tury zyskuje Tarczę równą 15% utraconego HP (nie więcej niż 5% maks. HP)
 - Przy efekcie [Oparzenie] wartość Tarczy mocno spada: o (licznik efektu [Oparzenie] x 2)%
 - Tarcza otrzymuje dodatkowe 150% obrażeń od efektu [Rozerwanie]
 
 Jeśli na koniec tury Tarcza z tego efektu została zniszczona, do końca tej walki na początku tury zyskuje: [Spadek Poziomu Obrony] 2, proporcjonalnie do liczby zniszczeń (maks. 10)
-- **Efekt potwierdzenia** — Na koniec tury **odbiera Grzesznikom po 10 pkt Poczytalności** (maks. 3, od najwyższej Poczytalności, bez kumulacji na tym samym celu)
+- **Efekt Potwierdzenia** — Na koniec tury **odbiera Grzesznikom po 10 pkt Poczytalności** (maks. 3, od najwyższej Poczytalności, bez kumulacji na tym samym celu)
 (nie aktywuje się, gdy Hohenheim jest w panice)
 
 **Własna Poczytalność nie spada poniżej 15**
-- **Zwątpienie w siebie** — Przy osłabieniu przez wybór pasywka ‘Efekt potwierdzenia’ działa w zmienionej postaci:
+- **Zwątpienie w Siebie** — Przy osłabieniu przez wybór pasywka ‘Efekt Potwierdzenia’ działa w zmienionej postaci:
 
 Na początku tury **zyskuje: [Podatność] 3**, a Poczytalność spada o 15
 Na koniec tury odbiera po 5 pkt Poczytalności celom o wyższej Poczytalności niż własna (maks. 3, od najwyższej Poczytalności, bez kumulacji na tym samym celu)
 (nie aktywuje się, gdy Hohenheim jest w panice)
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności

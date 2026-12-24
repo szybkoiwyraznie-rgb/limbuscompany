@@ -26,7 +26,7 @@
       "en_sha256": "7ee52a531e6e6ef4d21b7797d62e643b61ea2eb936028e50d7c3d83959ae7662"
     },
     "dataList[id=158001].levelList[level=1].name": {
-      "pl": "Załatwienie zlecenia",
+      "pl": "Załatwienie Zlecenia",
       "kr_sha256": "1569b0ba76cc52290f184cdd9ef14da9d3e9e65fa3217b20365dc7e0b844b3f7",
       "en_sha256": "607e594d1fdba911db4b75926575453b16a21da016092fc1843f18b5983f45fb"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "5351032f790ee3b5fad08cfb9c1c9534a164e2b4266ef88b081193b5b81f2d02"
     },
     "dataList[id=158002].levelList[level=1].name": {
-      "pl": "Błysk świtu",
+      "pl": "Błysk Świtu",
       "kr_sha256": "f6b0036e03ce14229f1bfb263a87df763f248ee72ac6dcd35665408777ebb6ed",
       "en_sha256": "e78794746e8ac712f3ae13960feaeb29f85f2c3373dd2bcf09caf124a800294e"
     },
@@ -91,7 +91,7 @@
       "en_sha256": "7593173add89ba6aec10f86003c2f62c7dd3bec7b2a9e4ae3ded1f6c8f7223e5"
     },
     "dataList[id=158003].levelList[level=1].name": {
-      "pl": "Ostrze barwy zachodu",
+      "pl": "Ostrze Barwy Zachodu",
       "kr_sha256": "7e65285d59aef270a5334ca41b3a08f8af9d5cc9b50b96f1d0d1b3a358be62b6",
       "en_sha256": "ecca231404bf9e98ee48be04d37547e1487583c8bea41533f350b1f29ce06d4d"
     },
@@ -126,7 +126,7 @@
       "en_sha256": "14ab55132ca229baa713e028873ed4e8dae945dd40583a269fa676dd1171290f"
     },
     "dataList[id=158004].levelList[level=1].name": {
-      "pl": "Ostrze rozcinające świt",
+      "pl": "Ostrze Rozcinające Świt",
       "kr_sha256": "1f9fbaf3a96207c84e90b50ca57faed795972317b9bfc1f23b7f2c6ec2dfd1b4",
       "en_sha256": "5c5273217d0be7c1cbb8dbcaa326fadbe1caf24f7f9935696b9fddf4ce870e5a"
     },
@@ -211,7 +211,7 @@
       "en_sha256": "c83066b321d315042c4b103cb36035d950ce815236535dfd1f638505743d2149"
     },
     "dataList[id=158007].levelList[level=1].name": {
-      "pl": "Drżenie powietrza",
+      "pl": "Drżenie Powietrza",
       "kr_sha256": "543e6718e9044b8c1cd95890f9ab360bbbd069a4f07fa9f768f345d0df13c62c",
       "en_sha256": "476248322c56d7b714b6215529ecbe10cd15227920dc8656f65b131fa0d225df"
     },
@@ -241,7 +241,7 @@
       "en_sha256": "7ee52a531e6e6ef4d21b7797d62e643b61ea2eb936028e50d7c3d83959ae7662"
     },
     "dataList[id=158101].levelList[level=1].name": {
-      "pl": "Załatwienie zlecenia",
+      "pl": "Załatwienie Zlecenia",
       "kr_sha256": "1569b0ba76cc52290f184cdd9ef14da9d3e9e65fa3217b20365dc7e0b844b3f7",
       "en_sha256": "607e594d1fdba911db4b75926575453b16a21da016092fc1843f18b5983f45fb"
     },
@@ -286,7 +286,7 @@
       "en_sha256": "1fc31a8bd6f09fab2c71ae17c14657b252ca4d787c7cc1459367bceada0d5d81"
     },
     "dataList[id=158102].levelList[level=1].name": {
-      "pl": "Cięcie motyla",
+      "pl": "Cięcie Motyla",
       "kr_sha256": "97ed14e080cc968fcfc9ef9b62d09ffd5e13e5db1680b8ba066de28056480be4",
       "en_sha256": "c082842acc5d4ce7d69787eba55cf2cee4649ea17a85c72e19ce0723108757b8"
     },
@@ -456,7 +456,7 @@
       "en_sha256": "aa39829c03c9c4b7d5314ffcb90700dab641e9758ef1fde8e9eb6272f9c560c6"
     },
     "dataList[id=158106].levelList[level=1].name": {
-      "pl": "Wspólne natarcie",
+      "pl": "Wspólne Natarcie",
       "kr_sha256": "b37ff377b518e4a064c0258f06b1eeacd9d54f147983986aa327737bf1bd98cc",
       "en_sha256": "2b1e6911aa8b366e4c4b51208782f9d14d0188cb9d034b045757706ed3d4166c"
     },
@@ -486,7 +486,7 @@
       "en_sha256": "7234a3c54dd4be71cff89216f69c5405134646645efcf5c8b6e338992a361f5f"
     },
     "dataList[id=158201].levelList[level=1].name": {
-      "pl": "Załatwienie zlecenia",
+      "pl": "Załatwienie Zlecenia",
       "kr_sha256": "1569b0ba76cc52290f184cdd9ef14da9d3e9e65fa3217b20365dc7e0b844b3f7",
       "en_sha256": "607e594d1fdba911db4b75926575453b16a21da016092fc1843f18b5983f45fb"
     },
@@ -511,7 +511,7 @@
       "en_sha256": "216802c7347f2ffb31d4a8a13a0d437889326da496aa4cf29fbe42d664d75a50"
     },
     "dataList[id=158202].levelList[level=1].name": {
-      "pl": "Ostrze barwy zachodu",
+      "pl": "Ostrze Barwy Zachodu",
       "kr_sha256": "7e65285d59aef270a5334ca41b3a08f8af9d5cc9b50b96f1d0d1b3a358be62b6",
       "en_sha256": "ecca231404bf9e98ee48be04d37547e1487583c8bea41533f350b1f29ce06d4d"
     },
@@ -576,7 +576,7 @@
       "en_sha256": "abf4ee22db4afd6b8fc07eaf85a8c7bad0db2c1b150a5bd12e2074c246cb43df"
     },
     "dataList[id=158301].levelList[level=1].name": {
-      "pl": "Błyskawiczne pchnięcia",
+      "pl": "Błyskawiczne Pchnięcia",
       "kr_sha256": "15f3b20f947a9514b1d9e027d9adbc940d683c5355b96ecf8c3159a674bbcd2e",
       "en_sha256": "78210761804fac66a387babd3446e1442e3179d6458a4068e55ce3b24d784933"
     },
@@ -601,7 +601,7 @@
       "en_sha256": "50d806471c01043e48b3d7967ea1120d2eca467937fd6f8b4a68a827650db5f4"
     },
     "dataList[id=158302].levelList[level=1].name": {
-      "pl": "Iskrząca włócznia",
+      "pl": "Iskrząca Włócznia",
       "kr_sha256": "c7c2609ae05aed8fbba0adc253194c5d237c35863ba2b16521377fb514668841",
       "en_sha256": "349342cbaa4af860ddf796533c1c59408092fc319fc5d54ddb951ce89fde6530"
     },
@@ -706,7 +706,7 @@
       "en_sha256": "cda14831645283bba95f63970ec644a5c7639c3ca77fa0f10d5309f7ba5c61d4"
     },
     "dataList[id=158304].levelList[level=1].name": {
-      "pl": "Szyk klina",
+      "pl": "Szyk Klina",
       "kr_sha256": "efbc918599767a465df441fcccd3bbd1a4b7f3f959a04a85d46da4cd27c34d89",
       "en_sha256": "039573caab78b14fc5155cb37c12fd0dcb90589dd64d0ee87cce57008aed2812"
     },
@@ -716,7 +716,7 @@
       "en_sha256": "84d1775624d28f0c09b3c1fdbf44cd8525bdeb8e5ff90fa587fc0c618c23c434"
     },
     "dataList[id=158305].levelList[level=1].name": {
-      "pl": "Złapanie oddechu",
+      "pl": "Złapanie Oddechu",
       "kr_sha256": "6dd4145c381afd979668e63ec96a196a6d3d739aedd6e9b49624772be8cf2497",
       "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27"
     },
@@ -816,7 +816,7 @@
       "en_sha256": "01cf675b7b2184d0c7d17bbae3fe97e2dcd15a46d399ae03f42470ff31789250"
     },
     "dataList[id=158402].levelList[level=1].name": {
-      "pl": "Na fali natarcia",
+      "pl": "Na Fali Natarcia",
       "kr_sha256": "8942a20f6448dd8758a544fdda3ebbc926858652ad2bcbc89304edb5a58564f6",
       "en_sha256": "d21eb22f0d7634fba4e91ea9e1c21a2661ef01e3d1bf37ca4ee4149766acde97"
     },
@@ -861,7 +861,7 @@
       "en_sha256": "2457e848d021facdd25a41f77e2d5b0ba51c85313da1e30991d762c6aaa7a09d"
     },
     "dataList[id=158403].levelList[level=1].name": {
-      "pl": "Zamach włócznią",
+      "pl": "Zamach Włócznią",
       "kr_sha256": "240e28117cec0530102170f627771b15dcfb638f7178d354a54a1318b25956c3",
       "en_sha256": "6966ddd42e4e667d26c4a319e20c1a793e4c5eebc24fb150aba6174cec5d489f"
     },
@@ -916,7 +916,7 @@
       "en_sha256": "a9492a7717208d97254bd1e90eef38dce0c879fc0477c5cae0ba6a8ef2ab497a"
     },
     "dataList[id=158404].levelList[level=1].name": {
-      "pl": "Przebiję cię szybko i pewnie",
+      "pl": "Przebiję Cię Szybko i Pewnie",
       "kr_sha256": "7cb8d96e59cc1d7f86b813e26dd7022dbf9a41246d02a4c4bc29f08ffe9620fa",
       "en_sha256": "fb346f106df28e480fd12d9a4d646ed8c26dcf81357aa08be9954eb3f96391f9"
     },
@@ -926,7 +926,7 @@
       "en_sha256": "0c11fcdd836a509c319372a5c99c8fdf653347925648c91e216ca9d994acc31f"
     },
     "dataList[id=158405].levelList[level=1].name": {
-      "pl": "Złapanie oddechu",
+      "pl": "Złapanie Oddechu",
       "kr_sha256": "6dd4145c381afd979668e63ec96a196a6d3d739aedd6e9b49624772be8cf2497",
       "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27"
     },
@@ -966,7 +966,7 @@
       "en_sha256": "4ed462c6592475c942d95db7c80e0806498335ff5b5069af0220312a91969bdb"
     },
     "dataList[id=158502].levelList[level=1].name": {
-      "pl": "Cios w lukę",
+      "pl": "Cios w Lukę",
       "kr_sha256": "22a8bc6fab8dcf69d29778b76d0289488ab84a6b1a8bd62021765af23997457d",
       "en_sha256": "4487cccadc7fe3df182b4530919ae75b5930cff99967f148577ec147510969fc"
     },
@@ -1006,7 +1006,7 @@
       "en_sha256": "5521e7c18128355363efd7fbac4f834fb544b35884b742c07e9b99f531c308db"
     },
     "dataList[id=158503].levelList[level=1].name": {
-      "pl": "Zamach włócznią",
+      "pl": "Zamach Włócznią",
       "kr_sha256": "240e28117cec0530102170f627771b15dcfb638f7178d354a54a1318b25956c3",
       "en_sha256": "6966ddd42e4e667d26c4a319e20c1a793e4c5eebc24fb150aba6174cec5d489f"
     },
@@ -1056,7 +1056,7 @@
       "en_sha256": "1b408be9b134a0bf877837ccf751902dca07e6f94332db1ac97b5e1bb401c7f6"
     },
     "dataList[id=158505].levelList[level=1].name": {
-      "pl": "Złapanie oddechu",
+      "pl": "Złapanie Oddechu",
       "kr_sha256": "6dd4145c381afd979668e63ec96a196a6d3d739aedd6e9b49624772be8cf2497",
       "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27"
     },
@@ -1116,7 +1116,7 @@
       "en_sha256": "461a03cfaf45d92d7baa6b7a04d16b8e18a771aac9a1727bfd724cd1b80b22df"
     },
     "dataList[id=158701].levelList[level=1].name": {
-      "pl": "Smętna zorza wieczorna",
+      "pl": "Smętna Zorza Wieczorna",
       "kr_sha256": "2e5ffd48e95f4f593601a057dfaac7e128b0e0c8e4cc40f7abe6338bb4750a7d",
       "en_sha256": "dbfd9b443abb5f2ff005a16647f6b611465fb258def7b0c715b14fda8fd40e75"
     },
@@ -1136,7 +1136,7 @@
       "en_sha256": "2438294c735353b397a4a22d0e08bb464914e415d5c723e0af88fc2520a187a0"
     },
     "dataList[id=158702].levelList[level=1].name": {
-      "pl": "Tarcza z piór",
+      "pl": "Tarcza z Piór",
       "kr_sha256": "e0923cede4ff3dba1b1de5f8c84194d951579937cfeb4832b5a5fe2fe801551c",
       "en_sha256": "40af1e78298d9004902a2b26a2367c7d4eead99fdca1c362553d710d5e8530b7"
     },
@@ -1176,7 +1176,7 @@
       "en_sha256": "4414ea83fc490976bcbf31d12cc77005e248a3ff816c66bfa03c6e2a4666f1a5"
     },
     "dataList[id=158703].levelList[level=1].name": {
-      "pl": "Rozżarzone ostrze",
+      "pl": "Rozżarzone Ostrze",
       "kr_sha256": "98e6af74e44bb4e65a193a0149dca879354e0501ba5b9c84af48f76d4da67bc3",
       "en_sha256": "97df7cba2dab046cd90056a5777a3bb74792b44d3a239089f832b1e987c29fcf"
     },
@@ -1206,7 +1206,7 @@
       "en_sha256": "ca77c43e41c2ad0d9105354edab769985bdd3b1f2f6ec2e7723388ca81ef6931"
     },
     "dataList[id=158704].levelList[level=1].name": {
-      "pl": "Zaciekła szarża",
+      "pl": "Zaciekła Szarża",
       "kr_sha256": "f9173ef84d3e35472e3e45281e509f16dae00698897627734435b1ce17a9d13c",
       "en_sha256": "320169cba778901b1d191c94f67e49db6dafbf6a43645e1392a648f3d7358385"
     },
@@ -1231,7 +1231,7 @@
       "en_sha256": "353bb87a0d738eb4a1d7d87a1dd786d49b38f44b64a93a2c56b0ace63a8163d8"
     },
     "dataList[id=158705].levelList[level=1].name": {
-      "pl": "Płonący cios",
+      "pl": "Płonący Cios",
       "kr_sha256": "26245c1b98856c34d776fa341b423d334b4a8ce63143bbfaa56a69b5773e5bdb",
       "en_sha256": "ad350a0ad4140280b8f750afe461fe0d9cafdda9c91ca1862aa35311449005c2"
     }
