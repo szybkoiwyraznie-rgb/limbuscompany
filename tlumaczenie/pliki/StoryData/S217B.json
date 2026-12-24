@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=-1].content": {
-      "pl": "[KOMENTARZ DEWELOPERA — NIE WYŚWIETLAĆ]",
+      "pl": "Tu trzęsienie kamery nie trafia w moment, macie jakiś lepszy pomysł…",
       "kr_sha256": "31b726034686fa01948ac50bbebe04f4690907f10cf79aacb1ee0c4201f000ff",
-      "en_sha256": "31cfc82000a8838ff400d3c2151d12913b24e8ab7404142c7a881cc2c4ac75d3",
-      "origin": "ai"
+      "en_sha256": "31cfc82000a8838ff400d3c2151d12913b24e8ab7404142c7a881cc2c4ac75d3"
     },
     "dataList[id=0].content": {
       "pl": "No i ostatnia partia. Wszyscy pilnują, ile mają żetonów przed sobą?",

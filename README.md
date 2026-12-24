@@ -6,10 +6,10 @@ fabuły i lore. Projekt fanowski, niepowiązany z Project Moon. Tłumaczenie
 korzysta wyłącznie z oficjalnego mechanizmu *Custom Language* gry: nie
 modyfikuje plików gry, a odinstalowanie to usunięcie folderu.
 
-**Stan:** paczka produkcyjna `LCB_PL_Polski_27565855_v60.zip` (patch **v60**,
-build `27565855`, **`195 592 / 196 573` = `99,50%`** tekstów gry po polsku;
-reszta to nowości z aktualizacji, do czasu zwrotki po angielsku) i Czytanki PL
-v65 (6 serii) są zbudowane z repozytorium — [docs/STATUS.md](docs/STATUS.md).
+**Stan:** paczka produkcyjna `LCB_PL_Polski_27565855_v61.zip` (patch **v61**,
+build `27565855`, **`196 573 / 196 573` = `100%`** tekstów gry po polsku) i
+Czytanki PL v66 (6 serii) są zbudowane z repozytorium —
+[docs/STATUS.md](docs/STATUS.md).
 
 ## Pobierz tłumaczenie
 
@@ -44,7 +44,7 @@ gra właściciela ──URUCHOM.bat──▶ LCB_DANE_*.zip ──Dysk──▶ 
      tłumacz ◀── Pakiet dla Tłumacza (sceny w kolejności, mówcy, tokeny) ◀┘
         │
         └─ zwrotka PL ──▶ zwrotki/ + REJESTR.json ──▶ import ──▶ tlumaczenie/ ──▶ Lang/Polski/ (paczka do gry)
-     agenci AI ─ zwrotka AI (D-11/D-13) ──┘                                 └──▶ Czytanki (PL)
+     agenci AI ─ zwrotka AI (D-11/D-13) ──┘                                 └──▶ Czytanki (PL, pobocznie EN/KR)
 ```
 
 Podział ról: agenci robią całą technikę, zewnętrzny tłumacz tłumaczy z
@@ -72,7 +72,7 @@ Pakietów, właściciel decyduje i testuje w grze — [docs/WORKFLOW.md](docs/WO
 | [docs/EXPERIMENT_LOG.md](docs/EXPERIMENT_LOG.md) | dziennik badań z liczbami i hashami |
 | [docs/PRIOR_ART.md](docs/PRIOR_ART.md) | projekty społeczności: lustra plików, narzędzia, co przejmujemy |
 | [docs/INDEX_FORMAT.md](docs/INDEX_FORMAT.md) | `index/`: teksty gry (JSON: Localize kr/en, tabele StaticData) z manifestem — bez binariów |
-| [czytanki/](czytanki/fabula_PL/00_spis_PL.md) | Czytanki PL w Markdown |
+| [czytanki/](czytanki/fabula_PL/00_spis_PL.md) | Czytanki PL w Markdown (poboczne EN/KR: fabuła i pliki ID) |
 | [wiedza/indeks_fabuly.json](wiedza/indeks_fabuly.json) | kolejność rozdziałów i scen z danych gry (identyfikatory) |
 | [wiedza/kolejnosc_fabuly.json](wiedza/kolejnosc_fabuly.json) | wcześniejsza kolejność heurystyczna (kontrola) |
 | [docs/ROADMAP.md](docs/ROADMAP.md) | etapy |

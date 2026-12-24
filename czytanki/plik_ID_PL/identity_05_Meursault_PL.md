@@ -2207,13 +2207,13 @@ Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)
 *Od ulepszenia 3:* Obrażenia +5% za każde 5 punktów efektu [Zarodniki] celu (maks. 15%)  
 [Przy użyciu] Za każde 6 punktów sumy efektów [Oparzenie] i [Krwawienie] głównego celu: moc monety +1 (maks. 2)  
 [Po ataku] Wywołuje: [Przeładowanie [Uzupełnienie Zarodników]]  
-Moneta 1: This Coin attacks only a single Target (prioritizes the main target)  
+Moneta 1: Ta moneta atakuje tylko 1 cel (najpierw główny)  
 Moneta 1: Zużywa: [Nabój z Zarodnikami [Zwykły]] 1  
 Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2  
-Moneta 2: This Coin attacks only a single Target (prioritizes the main target)  
+Moneta 2: Ta moneta atakuje tylko 1 cel (najpierw główny)  
 Moneta 2: Zużywa: [Nabój z Zarodnikami [Zwykły]] 1  
 Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 2  
-Moneta 3: This Coin attacks only a single Target (prioritizes the main target)  
+Moneta 3: Ta moneta atakuje tylko 1 cel (najpierw główny)  
 Moneta 3: Zużywa: [Nabój z Zarodnikami [Zwykły]] 1  
 Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 1  
 Moneta 4: [Niezniszczalna Moneta]  
@@ -2234,13 +2234,13 @@ Obrażenia za każde 5 pkt efektu [Zarodniki] celu: +10% (maks. 30%)
 [Przy użyciu] Począwszy od 3. monety, monety w liczbie równej wartości efektu [Feromon Lojalności] na sobie zmieniają się: [Niezniszczalna Moneta]  
 [Przy użyciu] Jeśli [Feromon Lojalności] na sobie wynosi 3: waga ataku +1  
 [Po ataku] Wywołuje: [Przeładowanie [Uzupełnienie Zarodników]]  
-Moneta 1: This Coin attacks only a single Target (prioritizes the main target)  
+Moneta 1: Ta moneta atakuje tylko 1 cel (najpierw główny)  
 Moneta 1: Zużywa: [Nabój z Zarodnikami [Zwykły]] 1  
 Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 3  
-Moneta 2: This Coin attacks only a single Target (prioritizes the main target)  
+Moneta 2: Ta moneta atakuje tylko 1 cel (najpierw główny)  
 Moneta 2: Zużywa: [Nabój z Zarodnikami [Zwykły]] 1  
 Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 2  
-Moneta 3: This Coin attacks only a single Target (prioritizes the main target)  
+Moneta 3: Ta moneta atakuje tylko 1 cel (najpierw główny)  
 Moneta 3: Zużywa: [Nabój z Zarodnikami [Zwykły]] 1  
 Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 2  
 Moneta 4: [Niezniszczalna Moneta]  

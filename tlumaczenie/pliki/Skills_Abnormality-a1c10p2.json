@@ -80,6 +80,11 @@
       "kr_sha256": "0fa61528f5003deca82968fc3708b87a1e900351d78dd3965c9bb5ba49f97f6a",
       "en_sha256": "48b5e40796067692a432102d53d0e2be87f15153c46a93a80ef431054a764bf6"
     },
+    "dataList[id=148803].levelList[level=1].desc": {
+      "pl": "[CantChangeTarget]\nTa umiejętność w pierwszej kolejności wskazuje sojusznika z najniższym HP\n\nJeśli nie uda się zaatakować wskazanego celu, umiejętność zostaje anulowana",
+      "kr_sha256": "c6f5a714999644966ea56f03ae9a6d0a79e9c1059f5373b964f2e9466a5eba15",
+      "en_sha256": "c8ddfa2777a6a2f627dc7de294ec93e1b59cf2db659df9cb40c62a0888923fdc"
+    },
     "dataList[id=148803].levelList[level=1].flavor": {
       "pl": "Garbowanie tłuszczem z mózgów oprawionych skór. Sekretny sos z poziomu -3.",
       "kr_sha256": "6bc77713ebe40ae4608ab082ece6c4271f00d33b66c3ff2a6d7dc3ede0950348",
@@ -634,6 +639,11 @@
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=150104].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
+      "pl": "Ta moneta atakuje wszystkie cele ataku",
+      "kr_sha256": "5167c3c2d3d22d0958d8c85fdd801b49c3f8c15bb5bddcdc7fc6b9d5734f7b86",
+      "en_sha256": "a969b48b1ad9115d2b5ca6f57744db21b1cd22463cddd34717db21f993237030"
     },
     "dataList[id=150104].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Vibration] 1",
@@ -1799,6 +1809,11 @@
       "pl": "[SuperCoin]",
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=151905].levelList[level=1].coinlist[#3].coindescs[#1].desc": {
+      "pl": "Ta moneta atakuje wszystkie cele",
+      "kr_sha256": "3f7ca3c74a4e85680f3286206b8915e5f0d287c962d22896a7b583c9f71c0e2c",
+      "en_sha256": "bafaf4422971b7091c21e06314e803400987e927059894e1e8cc62706103b491"
     },
     "dataList[id=151905].levelList[level=1].coinlist[#3].coindescs[#2].desc": {
       "pl": "[UnBrokenCoinOnSucceedAttack] Wywołuje efekt [Laceration] celu (1 raz) (licznik [Laceration] -1)",

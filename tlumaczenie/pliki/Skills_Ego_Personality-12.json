@@ -300,6 +300,11 @@
       "kr_sha256": "9f8c6cb9c4630b2ec65371a353e52d3b4cb218670388de438f812d9222de5e01",
       "en_sha256": "e1327889cb15df36628d0501e13d08594e1b38c6a6c0ebc11e230336cbd5beba"
     },
+    "dataList[id=2120711].levelList[level=1].desc": {
+      "pl": "Przy rzucie monetami tej umiejętności atakuje losowo wybrany jeden z celów ataku.\n- Pierwsza moneta zawsze atakuje główny cel.\n- Wszystkie efekty przy trafieniu i obrażenia danej monety dotyczą tylko wybranego wyżej celu.\nGdy efekt tej umiejętności nakłada [SinkingWhite], z szansą równą szansie na orła nakłada Martwy Motyl, w przeciwnym razie Żywy Motyl. (Osobny rzut za każdy punkt [SinkingWhite])",
+      "kr_sha256": "7cce4945256c095635be48df45a0a3fabc7d014b65ba5de865877ecb330672aa",
+      "en_sha256": "16ec972b7e1cb31d79c8eee02b8dba20507d12302c71444adae55db8d236a7b3"
+    },
     "dataList[id=2120711].levelList[level=1].name": {
       "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
@@ -335,6 +340,11 @@
       "kr_sha256": "f9589eb5741f9830cad0b68d4eeedb201ce28c0dd8713c090b8446455cd1b78e",
       "en_sha256": "a9a2474b6a6dc925adf349569303e8a4205fb9726a48a79545fd631263b0234a"
     },
+    "dataList[id=2120711].levelList[level=3].desc": {
+      "pl": "Przy rzucie monetami tej umiejętności atakuje losowo wybrany jeden z celów ataku.\n- Pierwsza moneta zawsze atakuje główny cel.\n- Wszystkie efekty przy trafieniu i obrażenia danej monety dotyczą tylko wybranego wyżej celu.\nGdy efekt tej umiejętności nakłada [SinkingWhite], z szansą równą szansie na orła nakłada Martwy Motyl, w przeciwnym razie Żywy Motyl. (Osobny rzut za każdy punkt [SinkingWhite])\n<style=\"highlight\">[EndSkill] Odzyskuje Poczytalność równą (liczba trafień monetą 3 x 2)</style>",
+      "kr_sha256": "44becc134651cf7eeb01c5be11b8a725da8ef3f96b2849aeb685078fa4bf2168",
+      "en_sha256": "b945f431445861a2d37321494c0e23b440d33289aed6ff0cf67ed72fafa93b93"
+    },
     "dataList[id=2120711].levelList[level=3].name": {
       "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
@@ -369,6 +379,11 @@
       "pl": "[OnSucceedAttack] Jeśli własna Poczytalność wynosi co najmniej 0, ponowne użycie tej monety (maks. 5 na umiejętność)<style=\"highlight\"></style>",
       "kr_sha256": "f9589eb5741f9830cad0b68d4eeedb201ce28c0dd8713c090b8446455cd1b78e",
       "en_sha256": "a9a2474b6a6dc925adf349569303e8a4205fb9726a48a79545fd631263b0234a"
+    },
+    "dataList[id=2120711].levelList[level=4].desc": {
+      "pl": "Przy rzucie monetami tej umiejętności atakuje losowo wybrany jeden z celów ataku.\n- Pierwsza moneta zawsze atakuje główny cel.\n- Wszystkie efekty przy trafieniu i obrażenia danej monety dotyczą tylko wybranego wyżej celu.\nGdy efekt tej umiejętności nakłada [SinkingWhite], z szansą równą szansie na orła nakłada Martwy Motyl, w przeciwnym razie Żywy Motyl. (Osobny rzut za każdy punkt [SinkingWhite])\n[EndSkill] Odzyskuje Poczytalność równą <style=\"highlight\">(liczba trafień monetą 3 x 3)</style>",
+      "kr_sha256": "f283be985af0802bfb2496a87f911bd5e180d5aebd572e2e139ea43ab8177b9a",
+      "en_sha256": "9585097ee1081b3c0fc8ee9890bcbd2ffa5036fb80e67dfa461839c3a0750126"
     },
     "dataList[id=2120711].levelList[level=4].name": {
       "pl": "Uroczysta Żałoba",

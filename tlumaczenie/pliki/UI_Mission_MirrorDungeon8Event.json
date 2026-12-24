@@ -109,6 +109,61 @@
       "pl": "Ukończ piętro {0} lub wyższe Lochu Lustra bez E.G.O Giftów z fuzji",
       "kr_sha256": "ecc7a2a8ca96cc83ea119fdfc1db2879bf7ca28aaa92a18428c8b42d36267cd0",
       "en_sha256": "99ce3171e4a61c46ba427d98d0d3912d9ddb5da243ba3758350a2ce8096145d6"
+    },
+    "dataList[id=mission_ui_condition_tags_201100015].content": {
+      "pl": "Mając w składzie co najmniej 6 Tożsamości z Sisyphe oraz Meursaulta “Grzesznik LCB” (bez rezerwowych), pokonaj 4 bossów Theme Packów “Szturm na otwarcie”, “Zgiełk barw”, “Wiara w zachowanie” i “Powrót obżarstwa” (nie liczy się skład wypożyczony)",
+      "kr_sha256": "544e505ed15d3bb8cd770a206de968bf4afcd9a7109acdbc59fc1ee79e0c6623",
+      "en_sha256": "a8e5d5cae2f0e2109c1c81f7ee07b913f004e285c2eecb4e078217d71cabb179"
+    },
+    "dataList[id=ui_condition_clear_201100014_CLEAR].content": {
+      "pl": "Oczyść przeklęty E.G.O Gift i odblokuj “Duma rycerza” w Kompendium E.G.O Giftów",
+      "kr_sha256": "f86f0033baab44f599fd28e65c6e6b1075af29c810b470001655a41dc7c59c7c",
+      "en_sha256": "7a5d86d1e4283663c09bc25e6e57be2c4d731d950d4a5a686b2870e620c3d59a"
+    },
+    "dataList[id=ui_condition_clear_201100014_NONE].content": {
+      "pl": "Oczyść przeklęty E.G.O Gift i odblokuj “???” w Kompendium E.G.O Giftów",
+      "kr_sha256": "0c6128f5c3f0d07b8aef957c7f7f4986325dc7b92636f893de915efa69e49a45",
+      "en_sha256": "513c3636782973ad55ca54de642ee92dad4f853e0383c18f8079a489f85b9932"
+    },
+    "dataList[id=ui_condition_clear_201100020_CLEAR].content": {
+      "pl": "Ukończ ukryty węzeł - Szkarłatny Bóg [Dojrzały]",
+      "kr_sha256": "a528187babb6beb0bf645f92e47ab6b8bcecbdcd64540c637fd8c4ded6df3ad6",
+      "en_sha256": "1700fa5e647a5587979605455dbc17b0ff676a9f60e722b2c5c93e29cd61e573"
+    },
+    "dataList[id=ui_condition_clear_201100020_NONE].content": {
+      "pl": "Ukończ ukryty węzeł - ???",
+      "kr_sha256": "116371dfad7b23f5da700454444636b601a6d600335b70d9feba205faa8859b1",
+      "en_sha256": "f33f989a389f1856c606f4760492f636343f5b7f75e535c0b2fc15f8ebccb175"
+    },
+    "dataList[id=ui_condition_clear_201100021_CLEAR].content": {
+      "pl": "Ukończ ukryty węzeł - Kapelan",
+      "kr_sha256": "380105cae2a1648a9d95c0292425f2216078cfdeefaea307d32bd20b14242109",
+      "en_sha256": "19bfb0fb95b367be2bb520bd5a897610956a9cabf6cc815accbe656c36cfd47a"
+    },
+    "dataList[id=ui_condition_clear_201100021_NONE].content": {
+      "pl": "Ukończ ukryty węzeł - ???",
+      "kr_sha256": "116371dfad7b23f5da700454444636b601a6d600335b70d9feba205faa8859b1",
+      "en_sha256": "f33f989a389f1856c606f4760492f636343f5b7f75e535c0b2fc15f8ebccb175"
+    },
+    "dataList[id=ui_condition_clear_201100022_CLEAR].content": {
+      "pl": "Ukończ ukryty węzeł - Nadzorca",
+      "kr_sha256": "4beb29009a322bd2f1b88f61848d0a75d8ed4c8ffce464c5b45fb478e8037ce4",
+      "en_sha256": "46f95f56182d7ece0f1b6ffddc4bd484bf32d7e3669da2baf7232587e5caeeba"
+    },
+    "dataList[id=ui_condition_clear_201100022_NONE].content": {
+      "pl": "Ukończ ukryty węzeł - ???",
+      "kr_sha256": "116371dfad7b23f5da700454444636b601a6d600335b70d9feba205faa8859b1",
+      "en_sha256": "f33f989a389f1856c606f4760492f636343f5b7f75e535c0b2fc15f8ebccb175"
+    },
+    "dataList[id=ui_condition_clear_201100023_CLEAR].content": {
+      "pl": "Ukończ ukryty węzeł - Menedżer 3. piętra",
+      "kr_sha256": "31395a059dced9790d748c559b93bc34b977cd51df540bdc881100264306a973",
+      "en_sha256": "13bdba347438d741409e7774fcb8077475bac71886ce28d09b210a4c5179b00d"
+    },
+    "dataList[id=ui_condition_clear_201100023_NONE].content": {
+      "pl": "Ukończ ukryty węzeł - ???",
+      "kr_sha256": "116371dfad7b23f5da700454444636b601a6d600335b70d9feba205faa8859b1",
+      "en_sha256": "f33f989a389f1856c606f4760492f636343f5b7f75e535c0b2fc15f8ebccb175"
     }
   }
 }

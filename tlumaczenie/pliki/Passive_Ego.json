@@ -365,6 +365,16 @@
       "kr_sha256": "198ce537574f40315d494961e176ff375a96b3e0cb9cbef5b152f20fcaed2a65",
       "en_sha256": "9331b82cd3f46055888592c9554310c5b9b7763810205d445280fc676a05c9f1"
     },
+    "dataList[id=2031111].desc": {
+      "pl": "Na początku walki 3 sojusznicze Tożsamości z tej samej frakcji, najwcześniejsze w składzie, zyskują:\n- [Breath] (moc 2, licznik +1) i Tarczę równą 10% maks. HP każdej\n- Przy najwyższym rezonansie co najmniej 3: [OvertimePayDonQuixote] 1, [IndigoResultUp] 1\n- Przy pierwszym przełamaniu w tej walce: Tarcza równa 40% maks. HP (nie dotyczy przełamania wymuszonego)",
+      "kr_sha256": "78a714056a6dc4c999a8d0af8fc02d4ebb1b0513cfcfc151687bf13e96c714f3",
+      "en_sha256": "ff5691ccb99f5d950f02ae1586eb80b09005dd352d353dea0bd3aab6170048f4"
+    },
+    "dataList[id=2031111].name": {
+      "pl": "Nawykowe przeżuwanie niezbędne w nadgodzinach",
+      "kr_sha256": "135a59cc0bb13b726abb1298d1d30884db2db2efff38cc1bf51138442a91d6f4",
+      "en_sha256": "f09d4a6b6924b02479005725eab4a8459134bad49bfe53e837e17dd301232a09"
+    },
     "dataList[id=2040111].desc": {
       "pl": "Za każdego wroga zabitego w poprzedniej turze: zadawane obrażenia +5%, otrzymywane obrażenia +5%",
       "kr_sha256": "c570f59ce4a53a0fd7f0fef310598cacf2e144df3d69acdef8573f4fe7e303d0",
@@ -1439,6 +1449,51 @@
       "pl": "Fale zrodzone ze smoczych łez",
       "kr_sha256": "a72a60edf56e885508576b8d1fe75fa2153838f31cad765d7ab567e6b980901f",
       "en_sha256": "ed2328b4dd4b8cdede027afc53e7dedf98f4bc32604e913571349634f10f9e9c"
+    },
+    "dataList[id=50011].desc": {
+      "pl": "[SynergyActivationConditions]\nPoniższe efekty zależą od liczby wystawionych E.G.O Holiday, E.G.O Świąteczny Koszmar i E.G.O Wydanie specjalne: Praca w Święta spełniających [SynergyActivationConditions_OvertimeReindeer] (także Tożsamości niebiorące udziału w walce)\n\n[SynergyActivationEffect]\n(2)\nZa każde wystawione E.G.O spełniające [SynergyActivationConditions_OvertimeReindeer] obrażenia zadawane głównemu celowi jego umiejętnością E.G.O +(40/liczba monet)% (maks. (200/liczba monet)%, z zaokrągleniem w dół)",
+      "kr_sha256": "a0d1764ca9d5812e5e4b2b70c78345b98b92c55e1829ac737b3f4075f219dac8",
+      "en_sha256": "d69f250d0741496d69caf1fa1d3698d34a69fcdbe204a2611f53595a471b0794"
+    },
+    "dataList[id=50011].name": {
+      "pl": "Świąteczne prezenty, choinka i płaczące dziecko",
+      "kr_sha256": "7c1da32aace477ced2c7a700020b30b0037253fc4a7a0a27a4352ee8d38ebaab",
+      "en_sha256": "f6b0b118ea04ae56705939c231576be7710480fafc32903c5c8945859f1c3e45"
+    },
+    "dataList[id=50011].summary": {
+      "pl": "(2) Większe obrażenia umiejętności E.G.O spełniających [SynergyActivationConditions_OvertimeReindeer][TabExplain]",
+      "kr_sha256": "2f5a8897b03111014a0827eb6e0be5a24f404dbe8f49e3694b53ebd6a48c7ce3",
+      "en_sha256": "0f873dab6be0ec3ada7c24a5114ff5fb3c8e7a62c5656ed1610bb48a44af05f7"
+    },
+    "dataList[id=50012].desc": {
+      "pl": "(3)\nPo ataku umiejętnością E.G.O spełniającą [SynergyActivationConditions_OvertimeReindeer] sojusznicza Tożsamość, która jej użyła, na początku następnej tury zyskuje: [ChristmasGiftBox] 1 (1 raz na turę na Tożsamość)\n\nJeśli na początku tury sojusznik ma efekt [ChristmasGiftBox], nakłada na 1 wroga z najwyższym maks. HP, którego można namierzyć: [ChristmasCryingChild] (1 raz na turę, w skupionej walce: na część)",
+      "kr_sha256": "386d17c6c85a26d8e5464762832d91be78da5326e12a86471332a9fb0d08cf8e",
+      "en_sha256": "dedd7a9c8767460d6fd02cad069dcfe8aa02a092a5f2ca0383b1ee20cfffd332"
+    },
+    "dataList[id=50012].name": {
+      "pl": "Świąteczne prezenty, choinka i płaczące dziecko",
+      "kr_sha256": "7c1da32aace477ced2c7a700020b30b0037253fc4a7a0a27a4352ee8d38ebaab",
+      "en_sha256": "f6b0b118ea04ae56705939c231576be7710480fafc32903c5c8945859f1c3e45"
+    },
+    "dataList[id=50012].summary": {
+      "pl": "(3) Po ataku umiejętnością E.G.O spełniającą [SynergyActivationConditions_OvertimeReindeer] użytkownik na początku następnej tury zyskuje: [ChristmasGiftBox]; jeśli na początku tury sojusznik ma efekt [ChristmasGiftBox], wróg z najwyższym maks. HP zyskuje: [ChristmasCryingChild]",
+      "kr_sha256": "20efbdb30cb353efbe5fbbdc749741ae39146dbd284d38a5b45b152ea6243f9d",
+      "en_sha256": "fac93192f117d2960904475707e4153bc6ddba201d0be64186b80a9fce1d1638"
+    },
+    "dataList[id=50013].desc": {
+      "pl": "(5)\nSynergia (3) daje [ChristmasGiftBox] 2 zamiast 1\n\nObrażenia zadawane umiejętnością 3 (także E.G.O) przez sojuszniczą Tożsamość z efektem [ChristmasGiftBox] celom z efektem [ChristmasCryingChild] +(60/liczba monet)% (z zaokrągleniem w dół)\n- Jeśli ta Tożsamość to [PersonalityVibration], [PersonalitySinking] lub [PersonalityBreath], zamiast tego +(120/liczba monet)% (z zaokrągleniem w dół)\n\nPrzy pierwszym w walce użyciu umiejętności Przebudzenia E.G.O spełniającej [SynergyActivationConditions_OvertimeReindeer] zużycie Poczytalności i potrzebne zasoby E.G.O są o połowę mniejsze (z zaokrągleniem w dół)",
+      "kr_sha256": "c5d25ff15ff1d9597985e70779965b50582dd83391bc91a253b000f5cf6a3581",
+      "en_sha256": "fb94b919367c5ff61be5043f39ea2dc9bfbe3274f5a16f3e385a46d83e3a1dd1"
+    },
+    "dataList[id=50013].name": {
+      "pl": "Świąteczne prezenty, choinka i płaczące dziecko",
+      "kr_sha256": "7c1da32aace477ced2c7a700020b30b0037253fc4a7a0a27a4352ee8d38ebaab",
+      "en_sha256": "f6b0b118ea04ae56705939c231576be7710480fafc32903c5c8945859f1c3e45"
+    },
+    "dataList[id=50013].summary": {
+      "pl": "(5) Większe obrażenia umiejętności 3 (także E.G.O) przeciw celom z efektem [ChristmasCryingChild][TabExplain]; przy pierwszym użyciu Przebudzenia E.G.O koszt Poczytalności i zasobów mniejszy o połowę",
+      "kr_sha256": "1b129721005e97d536bdf7b8eb35f2ee3e099d057f8731091164c8a5cc1b3873",
+      "en_sha256": "2e52c74387a156212a18bed48f07d84ee4714174900f7f37057b61b6b1e56314"
     }
   }
 }

@@ -1,5 +1,25 @@
 {
   "entries": {
+    "dataList[id=100].desc": {
+      "pl": "Do zdobycia w wydarzeniu świątecznym 2026",
+      "kr_sha256": "e27760a7a73cef9b074810d64a80ebdfa88ee93e6bca7dcdb17de004dbba9f4c",
+      "en_sha256": "4f8f1556871e21cbc1f49559d81afcf31842a52059fab6491d199ac1803f2b0a"
+    },
+    "dataList[id=100].name": {
+      "pl": "Baner wydarzenia świątecznego 2026",
+      "kr_sha256": "a00f59f15e252c8e5f7d7a9b21b8ed0425990f061ea89c62c8e3586c036be723",
+      "en_sha256": "1b9e99901ead10ae4b78c3116acaa6e542a8feb3201645d0cb50cf7a1d05df86"
+    },
+    "dataList[id=101].desc": {
+      "pl": "Do zdobycia w wydarzeniu świątecznym 2026",
+      "kr_sha256": "e27760a7a73cef9b074810d64a80ebdfa88ee93e6bca7dcdb17de004dbba9f4c",
+      "en_sha256": "4f8f1556871e21cbc1f49559d81afcf31842a52059fab6491d199ac1803f2b0a"
+    },
+    "dataList[id=101].name": {
+      "pl": "Specjalny baner wydarzenia świątecznego 2026",
+      "kr_sha256": "38c6983278f2a3cb57d56b66925dd7242a015962d53787e059cc785a8f29f64e",
+      "en_sha256": "14a54ea833520742ca3ae58e69ac30efd3672b4e22b5fb8e33f5c8c8844c9825"
+    },
     "dataList[id=10].desc": {
       "pl": "Do zdobycia na 1. poziomie darmowych nagród Sezonu 2: Reminiscence",
       "kr_sha256": "6b65bca149f95d955ce27b8f896a0ace5376a21e310a1f5c94dccc6befb6f6da",

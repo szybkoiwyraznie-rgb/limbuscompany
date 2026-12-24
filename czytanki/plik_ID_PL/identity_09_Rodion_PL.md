@@ -2414,7 +2414,7 @@ Moneta 3: [Niezniszczalna Moneta]
 Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 3  
 Moneta 3: [Przy trafieniu] Nakłada: [Rozdarta Barwa [Bleu]] 4  
 Moneta 4: [Niezniszczalna Moneta]  
-Moneta 4: This Coin attacks all targets of the attack  
+Moneta 4: Ta moneta atakuje wszystkie cele ataku  
 Moneta 4: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)  
 Moneta 4: [Przy trafieniu] Nakłada: [Touche Hardie] 2
 
@@ -2432,7 +2432,7 @@ Moneta 3: [Niezniszczalna Moneta]
 Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 3  
 Moneta 3: [Przy trafieniu] Nakłada: [Rozdarta Barwa [Bleu]] 4  
 Moneta 4: [Niezniszczalna Moneta]  
-Moneta 4: This Coin attacks all targets of the attack  
+Moneta 4: Ta moneta atakuje wszystkie cele ataku  
 Moneta 4: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)  
 Moneta 4: [Przy trafieniu] Nakłada: [Touche Hardie] 2
 

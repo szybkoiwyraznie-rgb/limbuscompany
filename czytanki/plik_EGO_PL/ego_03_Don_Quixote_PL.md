@@ -16,19 +16,19 @@
 
 ## Katalog E.G.O
 
-| Karta                       | Podtytuł                  |
-| --------------------------- | ------------------------- |
-| La Sangre de Sancho         | Bazowe E.G.O: Don Quixote |
-| Wodny Pęcherz               | E.G.O: Don Quixote        |
-| Słup Telegraficzny          | E.G.O: Don Quixote        |
-| Dożywotni Gulasz            | E.G.O: Don Quixote        |
-| Kamień Życzeń               | E.G.O: Don Quixote        |
-| Elektryczny Wrzask          | E.G.O: Don Quixote        |
-| Pragnienie-Mircalla         | E.G.O: Don Quixote        |
-| Czerwony Arkusz             | E.G.O: Don Quixote        |
-| W Imię Miłości i Nienawiści | E.G.O: Don Quixote        |
-| Ja pokażę nożyce, a ty?     | E.G.O: Don Quixote        |
-| TV Special: Christmas Shift | Don Quixote’s E.G.O Gear  |
+| Karta                             | Podtytuł                  |
+| --------------------------------- | ------------------------- |
+| La Sangre de Sancho               | Bazowe E.G.O: Don Quixote |
+| Wodny Pęcherz                     | E.G.O: Don Quixote        |
+| Słup Telegraficzny                | E.G.O: Don Quixote        |
+| Dożywotni Gulasz                  | E.G.O: Don Quixote        |
+| Kamień Życzeń                     | E.G.O: Don Quixote        |
+| Elektryczny Wrzask                | E.G.O: Don Quixote        |
+| Pragnienie-Mircalla               | E.G.O: Don Quixote        |
+| Czerwony Arkusz                   | E.G.O: Don Quixote        |
+| W Imię Miłości i Nienawiści       | E.G.O: Don Quixote        |
+| Ja pokażę nożyce, a ty?           | E.G.O: Don Quixote        |
+| Wydanie specjalne: Praca w Święta | E.G.O: Don Quixote        |
 
 ## Karty
 
@@ -792,15 +792,15 @@ Na początku tury zyskuje: [Wzrost Poziomu Ataku] w liczbie (obrażenia HP otrzy
   
 Jeśli na początku walki nastąpił pełny rezonans Zazdrości, nakłada na wszystkich wrogów: [Igła] 1 (w skupionej walce liczy się część)
 
-### TV Special: Christmas Shift
-— · The Tenth Reindeer · —
+### Wydanie specjalne: Praca w Święta
+— · Dziesiąty renifer · —
 
-*Don Quixote’s E.G.O Gear*
+*E.G.O: Don Quixote*
 
 *Kwestie bojowe tej karty:*
 
-- **Aktywacja E.G.O:** Phew...! I'faith, what an unrelentingly busy day it is! Ah, is that yet another gift to box? A wrapping here, a ribbon there...! And lo, 'tis done!
-- **Aktywacja E.G.O:** Phew...! I'faith, what an unrelentingly busy day it is! Ah, is that yet another gift to box?
-- **Aktywacja E.G.O:** A wrapping here, a ribbon there...! And lo, 'tis done!
-- **Erozja E.G.O:** Kegh... Yay... *choke* no... more... overtime...
-- **Erozja E.G.O:** ... Fie! FIE!! I could have perished and taken time off this holiday!!!
+- **Aktywacja E.G.O:** Fuu…! Roboty huk, huk roboty! Ooo, czyżby i to było pakowaniem prezentu? Tak o, i tak o…! Proszę, gotowe!
+- **Aktywacja E.G.O:** Fuu…! Roboty huk, huk roboty! Ooo, czyżby i to było pakowaniem prezentu?
+- **Aktywacja E.G.O:** Tak o, i tak o…! Proszę, gotowe!
+- **Erozja E.G.O:** Khe… nadgodziny… kh… nie cier…
+- **Erozja E.G.O:** …Czemu, czemu! Gdybym umarła, mogłabym odpocząć w święto!!!

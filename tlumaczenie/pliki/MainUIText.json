@@ -120,6 +120,11 @@
       "kr_sha256": "6c30c9d37e9f170debcf2f85fd3a32945931615e427979523720165b6dc039fd",
       "en_sha256": "2c5c66d3a71638dd529ffac8a15fba68b1f7a712fdd8b1c6581d27d96805fa9c"
     },
+    "dataList[id=buy_skin].content": {
+      "pl": "Kup projekcję wyglądu",
+      "kr_sha256": "e120c1b2c4477ecea05803ec3847b4e7ee00695dc37431f486bac3abe34ecaa5",
+      "en_sha256": "c2a0ee9b69ac04636021ca4d5554bd7931fe7a80542bd8623c999a37a6e4c31a"
+    },
     "dataList[id=cannot_enter].content": {
       "pl": "Brak wejścia",
       "kr_sha256": "a3357ac545fd72f9a86b21705adf550c113a63270695178955c7535dca69ad8e",
@@ -1365,6 +1370,11 @@
       "kr_sha256": "5954a4b2ae5f810fb23e0746920288d923a6cba5d5d0864cd34aa47467028d99",
       "en_sha256": "c18c80d7bbacba4aae7485aba6ea867f9e7d9cd92c3eb2218c140c0c7a07e5c8"
     },
+    "dataList[id=mainui_lobby_illust_skin_empty].content": {
+      "pl": "Brak posiadanych projekcji wyglądu.",
+      "kr_sha256": "b1fa073ab1c9b96c5418ccf44bdc6d87d0797993c6d43c037955dafdfa4afecd",
+      "en_sha256": "59a2d3dc84b74ea7d710a79b6f991ed6c6579d661c2af678638ee220b7d710a0"
+    },
     "dataList[id=mainui_mail_remains_count].content": {
       "pl": "Poczta w skrzynce",
       "kr_sha256": "db8aa02cae47016069ff06b3e980ae0ca66c38567d827ae1545ddbfc94fb060d",
@@ -1714,6 +1724,16 @@
       "pl": "Zostało dni: {0}",
       "kr_sha256": "897fa3e4cc5bf2f16d193a9b945e95e5aab90875047eb59e979a5a712173fc38",
       "en_sha256": "07c29541c6414ea0c2e9bad11f67d7b0a027dc6f67d64f2346e7d29df6d7e4f7"
+    },
+    "dataList[id=mainui_replace_if_owned_reward_desc].content": {
+      "pl": "Jeśli masz już tę nagrodę, zamiast niej otrzymasz poniższą.",
+      "kr_sha256": "29b5b6c7dc85731ac5b48bdaed2eed19ff3952a3c170293e6814aa2a7fbea96b",
+      "en_sha256": "5f5ad2709c70a7b3ce28626802543ddd94e83616a13affa3b5b41d9ebea92680"
+    },
+    "dataList[id=mainui_replace_if_owned_reward_title].content": {
+      "pl": "Nagroda zamienna za duplikat",
+      "kr_sha256": "2304cdd1e600a71f9cb744cabe18d8b4793c7f10f9704f39b85426218c40d7f4",
+      "en_sha256": "73fac24e4a3a425ebe124bb4fcf00a5a50dce18d5fb20c1e43f71661e4d6579a"
     },
     "dataList[id=mainui_result_of_purchased_twine].content": {
       "pl": "Kupiono nić ({0}).",
@@ -2634,6 +2654,36 @@
       "pl": "Od {0}.{1} {2} ({3}) do wymiany w automacie",
       "kr_sha256": "920bd3def647b38a9f20ce5bf7ef9c1202f7370aef776a6a63622020e2c9538f",
       "en_sha256": "6059ff86fd7aea1715575210645a8613533cd07bb642a2a7a575851fe6114b01"
+    },
+    "dataList[id=xmas26_attendance_desc].content": {
+      "pl": "W czasie wydarzenia otrzymujesz nagrody za łączną liczbę dni logowania.\nCodziennie o 06:00 (KST) otwiera się uzupełnianie obecności,\na każdą odblokowaną tak nagrodę można kupić za 130 płatnego Szaleństwa.",
+      "kr_sha256": "a701e3651a7d3da658bba2dcaa4612c49a1de7440066db9377b244e77ad2a3d1",
+      "en_sha256": "87adfde603dc220dcfd4a2c2dda7414f3b86dd90cf6328e847293d14a28a53e5"
+    },
+    "dataList[id=xmas26_attendance_makeup_consume].content": {
+      "pl": "(Koszt: {0})",
+      "kr_sha256": "84c5afde8832e961446a5871a22b0389ce8a4a874f6cb6e21a69480cfa21b96c",
+      "en_sha256": "937127dc23e52de6309e8cae0fd26ec3f0482fcc53a506f6252330a8f4105870"
+    },
+    "dataList[id=xmas26_attendance_makeup_desc].content": {
+      "pl": "Odblokowane nagrody możesz kupić za <color=#E5452F>{0} płatnego Szaleństwa</color>. (Odblokowanie zakupu codziennie o 06:00 (KST))",
+      "kr_sha256": "993c19b33ae700bec1c78c77232895e8d20ad5368b3761f74e6c40ccb1968b86",
+      "en_sha256": "12bfe885b2e6a5f272de4949a16af6e6420a2ef4f1b012cc9a703da1a4d22659"
+    },
+    "dataList[id=xmas26_attendance_makeup_title].content": {
+      "pl": "Uzupełnianie obecności",
+      "kr_sha256": "6dc6cf87186a5373122a763ecee462e293ddf4751b04ffec41bfb5d0c69a9a8f",
+      "en_sha256": "4c0b6f22e3f5409441172871c0399403970f1249cedc2fa1153161923a5d0a97"
+    },
+    "dataList[id=xmas26_attendance_title].content": {
+      "pl": "Świąteczna lista obecności",
+      "kr_sha256": "1439fe3214438b12ff752bb0c23952191ea3086f04756643e19cf70cb7cee9d2",
+      "en_sha256": "dd7cc0a82c16082a05acde03ab0d3925db3b2396a8c9fcdd486977217f1eee0c"
+    },
+    "dataList[id=xmas26_vending_skin_package_desc].content": {
+      "pl": "Pakiet upamiętniający wydarzenie świąteczne 2026. Zawiera:\n\n· Projekcja wyglądu: Wigilia, w którą szykowano prezenty dla sąsiadów z Peryferii\n· Baner użytkownika: Baner wydarzenia świątecznego 2026\n· Ozdoba biletu: Wydarzenie świąteczne 2026\n\n※ Posiadany już baner lub ozdoba biletu zamienia się przy ponownym zdobyciu w 25 skrzyń nici.",
+      "kr_sha256": "5d61e22af64dde1cceeeb622c84fc234617b5a79f174c5e5698409571c2cbe31",
+      "en_sha256": "a55aa6522f4fdea03ec475d775958ef2c41a56b45c4b409b5a65251a54c5befb"
     }
   }
 }

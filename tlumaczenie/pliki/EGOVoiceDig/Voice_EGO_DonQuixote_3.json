@@ -160,6 +160,36 @@
       "kr_sha256": "a35a42f6840dfd7676612afec53b910c0fd11590064ef415c58a6d83f662ec8c",
       "en_sha256": "2b726446946cc6dbb4e5d7e566a86bcd9a8ace3681e4df70ef2e524012018212"
     },
+    "dataList[id=battle_awaken_20311_1].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
+    },
+    "dataList[id=battle_awaken_20311_1].dlg": {
+      "pl": "Fuu…! Roboty huk, huk roboty! Ooo, czyżby i to było pakowaniem prezentu? Tak o, i tak o…! Proszę, gotowe!",
+      "kr_sha256": "c1f64f91bb91b3f22857a3ecf4001223c896f5ac9cc267cd2376ce059b556470",
+      "en_sha256": "969fbe04ace5f21fab6a7650abcf034bcb8970a2028206b3235ae1ffabcbb895"
+    },
+    "dataList[id=battle_awaken_20311_2].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
+    },
+    "dataList[id=battle_awaken_20311_2].dlg": {
+      "pl": "Fuu…! Roboty huk, huk roboty! Ooo, czyżby i to było pakowaniem prezentu?",
+      "kr_sha256": "01e77feb760fdb6dde8d2f7549a9b6b1c210ffda8e08816906d328a459fb5a2e",
+      "en_sha256": "12f94981fc4b7fc17dc85c75d1eee3cb3359e6fc543ad8e7ebcbad0cdad790cd"
+    },
+    "dataList[id=battle_awaken_20311_3].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
+    },
+    "dataList[id=battle_awaken_20311_3].dlg": {
+      "pl": "Tak o, i tak o…! Proszę, gotowe!",
+      "kr_sha256": "1c1910ced65e23362e4f399c66a31810a62a54a627baad8da26ad297b1309dec",
+      "en_sha256": "c433e4e134735aad4e32cacc4453babcce0afa3bd7f36261ce5489608f9800e1"
+    },
     "dataList[id=battle_erosion_20302_1].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
@@ -294,6 +324,46 @@
       "pl": "Przyjaciel! Przyjaciel przyszedł! No, to… p-pokażę nożyce…!\nA ty co pokażesz?!",
       "kr_sha256": "77a8a26cafc7487016e98dbca1605af0405a3898dfa2ac0ce191f1568a2f6389",
       "en_sha256": "45fdaeaa651d0b46c2d9a1b90da7d0d4d180565a87ab4edb1194750f23aad663"
+    },
+    "dataList[id=battle_erosion_20311_1-01].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
+    },
+    "dataList[id=battle_erosion_20311_1-01].dlg": {
+      "pl": "…Czemu, czemu! Gdybym umarła, mogłabym odpocząć w święto!!!",
+      "kr_sha256": "b1c25ea51ff3c3ba3104034f9dca116405ad704f8cf443f6c25e685c619e1586",
+      "en_sha256": "fa9557f8081d9be65518d4e44e1d0787bd7f88a7584df5afe2b36c93d44592e6"
+    },
+    "dataList[id=battle_erosion_20311_1].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
+    },
+    "dataList[id=battle_erosion_20311_1].dlg": {
+      "pl": "Khe… nadgodziny… kh… nie cier…",
+      "kr_sha256": "b54c13645521a332bc2a1e87ab261c136a7afd975e5ad2e354fb0ce3e7b4ac2d",
+      "en_sha256": "acc9c71a663a70819740c4959bf82f24d827b220f345c90a11bdfc62c90223ae"
+    },
+    "dataList[id=battle_erosion_20311_2-01].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
+    },
+    "dataList[id=battle_erosion_20311_2-01].dlg": {
+      "pl": "…Czemu, czemu! Gdybym umarła, mogłabym odpocząć w święto!!!",
+      "kr_sha256": "b1c25ea51ff3c3ba3104034f9dca116405ad704f8cf443f6c25e685c619e1586",
+      "en_sha256": "fa9557f8081d9be65518d4e44e1d0787bd7f88a7584df5afe2b36c93d44592e6"
+    },
+    "dataList[id=battle_erosion_20311_2].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "a80bd6dd79cdc4404079cfba50eb53bd362ffcdedb0e064fe2e8b68356d823e8",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
+    },
+    "dataList[id=battle_erosion_20311_2].dlg": {
+      "pl": "Khe… nadgodziny… kh… nie cier…",
+      "kr_sha256": "b54c13645521a332bc2a1e87ab261c136a7afd975e5ad2e354fb0ce3e7b4ac2d",
+      "en_sha256": "acc9c71a663a70819740c4959bf82f24d827b220f345c90a11bdfc62c90223ae"
     }
   }
 }

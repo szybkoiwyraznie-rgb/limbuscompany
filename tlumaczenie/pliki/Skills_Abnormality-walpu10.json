@@ -375,6 +375,11 @@
       "kr_sha256": "5925609fb0b05370f4f43d645cfb8617dae63db97a15af8a88af573b6ccc0ace",
       "en_sha256": "8b026eb7dcfd5d178af0072dc1ccd0e859c58070658b103f4c29e09c17e25687"
     },
+    "dataList[id=158104].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
+      "pl": "- Przy ponownym użyciu ta moneta atakuje wszystkie cele ataku",
+      "kr_sha256": "bbbf48a2861cfc06d8ed027ff813e889827642612b08c90764049654e44a63b0",
+      "en_sha256": "4fa2a9829599a732b92fe13eb66249f9fcf240e42f0fefac2cdf6443f6d25812"
+    },
     "dataList[id=158104].levelList[level=1].coinlist[#2].coindescs[#3].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Combustion] 1",
       "kr_sha256": "ef9190bec7964b69bd9bd80b0cd455264f6eec2f0cd124b483c47e0eeb13249e",

@@ -1244,6 +1244,306 @@
       "pl": "Ja pokażę nożyce, a ty?",
       "kr_sha256": "8701c9ba41bc14b5b3c96827d95da940bd231386314a9479cd27aa46bd010cd7",
       "en_sha256": "5720c328ea58799cae76ef1f70a8b93bc9c71b18baf403ece9f86f08abdbf81c"
+    },
+    "dataList[id=2031111].levelList[level=1].abName": {
+      "pl": "Dziesiąty renifer",
+      "kr_sha256": "ffa17c389ac3d824581374fdafa1795455da3c69695359a4ab9fc82208d3fb1d",
+      "en_sha256": "f4d3c796a1783be504a28ab37183cc4f92e618311ada93a3047120aa070a058a"
+    },
+    "dataList[id=2031111].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +1)",
+      "kr_sha256": "447909511d108a3121b24fb725027dc1f702a795ee04bd2741bba2fd983ecc69",
+      "en_sha256": "55021c0ada408fdef0763113302297d6a9acf21ac8ab23b5bf8c3930fa2a9e07"
+    },
+    "dataList[id=2031111].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
+      "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
+    },
+    "dataList[id=2031111].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "Obrażenia zadawane głównemu celowi +(łączna liczba tur tej jednostki na polu walki x 5)% (maks. 40%)",
+      "kr_sha256": "f75d4bee66b9beda828dfebfd4bdcb46108387a9960beb255868c96b43cd4b40",
+      "en_sha256": "55baf499f9ec14badfc769b61dc029c9e1ba270d177c2cc062986c8095b223da"
+    },
+    "dataList[id=2031111].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
+      "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
+    },
+    "dataList[id=2031111].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Nakłada w tej i następnej turze: [IndigoTakeDamageUp] 1, [AmberTakeDamageUp] 1",
+      "kr_sha256": "12fd0904900a763be6beed67086c6fa7172f5d7d9e8bf3f194bea2b370fa429e",
+      "en_sha256": "c1439fac25f4b4d5dee60dfcc6773ad72bff4e5a02ba0f925cf6480e5e6dc870"
+    },
+    "dataList[id=2031111].levelList[level=1].desc": {
+      "pl": "[BeforeAttack] (najwyższy rezonans) sojuszniczych Tożsamości najwcześniejszych w składzie: [Breath] (licznik +4)\n\n[EndSkill] Nakłada na wszystkie sojusznicze Tożsamości i wszystkich wrogów, których można namierzyć: [OvertimePayDonQuixote] 2 (w skupionej walce: na części)",
+      "kr_sha256": "26bf6c7415c5369b1c3bdc73b5772f3f9452f137c0efe51cf05b377289479d5e",
+      "en_sha256": "de7f54bae5a95c91a72c0261733a15ae9c8a583b34eaa00e966582cd1afa3c97"
+    },
+    "dataList[id=2031111].levelList[level=1].name": {
+      "pl": "Wydanie specjalne: Praca w Święta",
+      "kr_sha256": "744552913a77bf19ae56a21d97cd5a2458ccfc8d760a69d1b976c746dd766af0",
+      "en_sha256": "0e1a0b32e6693f1699f93d38854931610324c68342831e87a26878ff322d4851"
+    },
+    "dataList[id=2031111].levelList[level=3].abName": {
+      "pl": "Dziesiąty renifer",
+      "kr_sha256": "ffa17c389ac3d824581374fdafa1795455da3c69695359a4ab9fc82208d3fb1d",
+      "en_sha256": "f4d3c796a1783be504a28ab37183cc4f92e618311ada93a3047120aa070a058a"
+    },
+    "dataList[id=2031111].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +<style=\"highlight\">2</style>)",
+      "kr_sha256": "09abf6079df7bb5b49a25d6bc68893aae8c7f40a239f10e71c8c2692f82f7176",
+      "en_sha256": "a933867a24d7aac0c6289adabccb72dcf716fb87d458099f8f2e800fec9f3744"
+    },
+    "dataList[id=2031111].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
+      "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
+    },
+    "dataList[id=2031111].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
+      "pl": "Obrażenia w główny cel +(suma tur na polu walki x <style=\"highlight\">10</style>)% (maks. <style=\"highlight\">80</style>%)",
+      "kr_sha256": "2046159bd03cfaba570adae827509ba0b975fe77c19da2c7b35cb0b98cac2ac5",
+      "en_sha256": "9d6f8bb18f910ca192dddcc3863125deb13ea91026cb24b46f07936a6d028948"
+    },
+    "dataList[id=2031111].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
+      "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
+    },
+    "dataList[id=2031111].levelList[level=3].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Nakłada w tej i następnej turze: [IndigoTakeDamageUp] 1, [AmberTakeDamageUp] 1",
+      "kr_sha256": "12fd0904900a763be6beed67086c6fa7172f5d7d9e8bf3f194bea2b370fa429e",
+      "en_sha256": "c1439fac25f4b4d5dee60dfcc6773ad72bff4e5a02ba0f925cf6480e5e6dc870"
+    },
+    "dataList[id=2031111].levelList[level=3].desc": {
+      "pl": "<style=\"highlight\">Siła starcia +1 za każde 6 sumy mocy efektu [Breath] na sobie i mocy efektu [Vibration] wszystkich celów (maks. 3)</style>\n\n[BeforeAttack] (najwyższy rezonans) sojuszniczych Tożsamości najwcześniejszych w składzie: [Breath] (licznik +4)\n<style=\"highlight\">[BeforeAttack] Zyskuje: [Breath] równy łącznej liczbie tur tej jednostki na polu walki (maks. 10)</style>\n\n[EndSkill] Nakłada na wszystkie sojusznicze Tożsamości i wszystkich wrogów, których można namierzyć: [OvertimePayDonQuixote] 2 (w skupionej walce: na części)",
+      "kr_sha256": "706257d28af4d3a97d62a740b4396adf33680cad07e2be1ac7461402378c57fd",
+      "en_sha256": "b6301e415469ffba3582bab3a415f96a7e1705eed87bd884a88f6f3592b818a5"
+    },
+    "dataList[id=2031111].levelList[level=3].name": {
+      "pl": "Wydanie specjalne: Praca w Święta",
+      "kr_sha256": "744552913a77bf19ae56a21d97cd5a2458ccfc8d760a69d1b976c746dd766af0",
+      "en_sha256": "0e1a0b32e6693f1699f93d38854931610324c68342831e87a26878ff322d4851"
+    },
+    "dataList[id=2031111].levelList[level=4].abName": {
+      "pl": "Dziesiąty renifer",
+      "kr_sha256": "ffa17c389ac3d824581374fdafa1795455da3c69695359a4ab9fc82208d3fb1d",
+      "en_sha256": "f4d3c796a1783be504a28ab37183cc4f92e618311ada93a3047120aa070a058a"
+    },
+    "dataList[id=2031111].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +<style=\"highlight\">3</style>)",
+      "kr_sha256": "7d98730c3e14d7508c3d9473e63d92b72678049e231adafe1506cd3b6883394f",
+      "en_sha256": "ecf6eaf56827deaee401e7b5b3ff5bc07a7c3e0d11a5c84362424224beacd200"
+    },
+    "dataList[id=2031111].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
+      "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
+    },
+    "dataList[id=2031111].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
+      "pl": "Obrażenia w główny cel +(suma tur na polu walki x <style=\"highlight\">20</style>)% (maks. <style=\"highlight\">120</style>%)",
+      "kr_sha256": "cf9d511edd83327070b3816e1b7151fce1567c6d5dac36df21925023bca75227",
+      "en_sha256": "dbaa04cf4cee19cd3a57b1fedf7e2dc6451f54cd014c39c906b52d59d2204896"
+    },
+    "dataList[id=2031111].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
+      "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
+    },
+    "dataList[id=2031111].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Nakłada w tej i następnej turze: [IndigoTakeDamageUp] 1, [AmberTakeDamageUp] 1",
+      "kr_sha256": "12fd0904900a763be6beed67086c6fa7172f5d7d9e8bf3f194bea2b370fa429e",
+      "en_sha256": "c1439fac25f4b4d5dee60dfcc6773ad72bff4e5a02ba0f925cf6480e5e6dc870"
+    },
+    "dataList[id=2031111].levelList[level=4].desc": {
+      "pl": "Siła starcia +1 za każde 6 sumy mocy efektu [Breath] na sobie i mocy efektu [Vibration] wszystkich celów (maks. <style=\"highlight\">4</style>)\n\n[BeforeAttack] (<style=\"highlight\">3 +</style> najwyższy rezonans) sojuszniczych Tożsamości najwcześniejszych w składzie: [Breath] (licznik +4)\n[BeforeAttack] Zyskuje: [Breath] równy (<style=\"highlight\">4 +</style> łączna liczba tur na polu walki) (maks. 10)\n\n[EndSkill] Nakłada na wszystkie sojusznicze Tożsamości i wszystkich wrogów, których można namierzyć: [OvertimePayDonQuixote] 2 (w skupionej walce: na części)",
+      "kr_sha256": "59ffa0d5d5f11675fbd332b505765d42e0b2cf22fb7919481e09d57c2a85b102",
+      "en_sha256": "3f792bbebcb358d7ef5b78f48820dc5b5286fb3840ae8ae61c567518e2337411"
+    },
+    "dataList[id=2031111].levelList[level=4].name": {
+      "pl": "Wydanie specjalne: Praca w Święta",
+      "kr_sha256": "744552913a77bf19ae56a21d97cd5a2458ccfc8d760a69d1b976c746dd766af0",
+      "en_sha256": "0e1a0b32e6693f1699f93d38854931610324c68342831e87a26878ff322d4851"
+    },
+    "dataList[id=2031121].levelList[level=1].abName": {
+      "pl": "Dziesiąty renifer",
+      "kr_sha256": "ffa17c389ac3d824581374fdafa1795455da3c69695359a4ab9fc82208d3fb1d",
+      "en_sha256": "f4d3c796a1783be504a28ab37183cc4f92e618311ada93a3047120aa070a058a"
+    },
+    "dataList[id=2031121].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=2031121].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +1)",
+      "kr_sha256": "447909511d108a3121b24fb725027dc1f702a795ee04bd2741bba2fd983ecc69",
+      "en_sha256": "55021c0ada408fdef0763113302297d6a9acf21ac8ab23b5bf8c3930fa2a9e07"
+    },
+    "dataList[id=2031121].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=2031121].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
+      "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
+    },
+    "dataList[id=2031121].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=2031121].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
+      "pl": "Obrażenia zadawane głównemu celowi +(łączna liczba tur tej jednostki na polu walki x 5)% (maks. 40%)",
+      "kr_sha256": "f75d4bee66b9beda828dfebfd4bdcb46108387a9960beb255868c96b43cd4b40",
+      "en_sha256": "55baf499f9ec14badfc769b61dc029c9e1ba270d177c2cc062986c8095b223da"
+    },
+    "dataList[id=2031121].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
+      "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
+    },
+    "dataList[id=2031121].levelList[level=1].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [OvertimePayDonQuixote] 1",
+      "kr_sha256": "c79859ab65b6a950f97bfce143fbd293dd64fc7810326b7d38c67fed47dc18aa",
+      "en_sha256": "f3dea1c5560a3542a650cc5bcc5e37095060eab5f49b09667157d6801ab41cbd"
+    },
+    "dataList[id=2031121].levelList[level=1].coinlist[#2].coindescs[#4].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada w tej i następnej turze: [IndigoTakeDamageUp] 1, [AmberTakeDamageUp] 1",
+      "kr_sha256": "3f0d6f04bb106b25f0f71642b37b92d89df6aa617c30ffb9ad1eb63abbfbd47e",
+      "en_sha256": "1443926d8546446e556fdfe2ae9062057c5dae71d09cf646db4f4d4477e22f54"
+    },
+    "dataList[id=2031121].levelList[level=1].desc": {
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] Moc bazowa -4 za każdą pękniętą monetę (maks. -12)\n[BeforeAttack] Wszystkie sojusznicze Tożsamości: [Breath] (licznik +4)\n\n[EndSkill] Nakłada na wszystkie sojusznicze Tożsamości i wszystkich wrogów, których można namierzyć: [OvertimePayDonQuixote] 2 (w skupionej walce: na części)",
+      "kr_sha256": "91da5ccf816b92dd8a800206cbc5fb27a7d4f7dcd90594352e02662cf420e4c5",
+      "en_sha256": "4466bbe479dec1240d61e25741574a409d03a0c134a561d094d1f144659e89f8"
+    },
+    "dataList[id=2031121].levelList[level=1].name": {
+      "pl": "Wydanie specjalne: Praca w Święta",
+      "kr_sha256": "744552913a77bf19ae56a21d97cd5a2458ccfc8d760a69d1b976c746dd766af0",
+      "en_sha256": "0e1a0b32e6693f1699f93d38854931610324c68342831e87a26878ff322d4851"
+    },
+    "dataList[id=2031121].levelList[level=3].abName": {
+      "pl": "Dziesiąty renifer",
+      "kr_sha256": "ffa17c389ac3d824581374fdafa1795455da3c69695359a4ab9fc82208d3fb1d",
+      "en_sha256": "f4d3c796a1783be504a28ab37183cc4f92e618311ada93a3047120aa070a058a"
+    },
+    "dataList[id=2031121].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=2031121].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +<style=\"highlight\">2</style>)",
+      "kr_sha256": "09abf6079df7bb5b49a25d6bc68893aae8c7f40a239f10e71c8c2692f82f7176",
+      "en_sha256": "a933867a24d7aac0c6289adabccb72dcf716fb87d458099f8f2e800fec9f3744"
+    },
+    "dataList[id=2031121].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=2031121].levelList[level=3].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
+      "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
+    },
+    "dataList[id=2031121].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=2031121].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
+      "pl": "Obrażenia w główny cel +(suma tur na polu walki x <style=\"highlight\">10</style>)% (maks. <style=\"highlight\">80</style>%)",
+      "kr_sha256": "2046159bd03cfaba570adae827509ba0b975fe77c19da2c7b35cb0b98cac2ac5",
+      "en_sha256": "9d6f8bb18f910ca192dddcc3863125deb13ea91026cb24b46f07936a6d028948"
+    },
+    "dataList[id=2031121].levelList[level=3].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
+      "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
+    },
+    "dataList[id=2031121].levelList[level=3].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [OvertimePayDonQuixote] 1",
+      "kr_sha256": "c79859ab65b6a950f97bfce143fbd293dd64fc7810326b7d38c67fed47dc18aa",
+      "en_sha256": "f3dea1c5560a3542a650cc5bcc5e37095060eab5f49b09667157d6801ab41cbd"
+    },
+    "dataList[id=2031121].levelList[level=3].coinlist[#2].coindescs[#4].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada w tej i następnej turze: [IndigoTakeDamageUp] 1, [AmberTakeDamageUp] 1",
+      "kr_sha256": "3f0d6f04bb106b25f0f71642b37b92d89df6aa617c30ffb9ad1eb63abbfbd47e",
+      "en_sha256": "1443926d8546446e556fdfe2ae9062057c5dae71d09cf646db4f4d4477e22f54"
+    },
+    "dataList[id=2031121].levelList[level=3].desc": {
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n<style=\"highlight\">Siła starcia +1 za każde 6 sumy mocy efektu [Breath] na sobie i mocy efektu [Vibration] wszystkich celów (maks. 3)</style>\n\n[BeforeAttack] Moc bazowa -4 za każdą pękniętą monetę (maks. -12)\n[BeforeAttack] Wszystkie sojusznicze Tożsamości: [Breath] (licznik +4)\n<style=\"highlight\">[BeforeAttack] Jeśli moc efektu [Breath] na sobie wynosi co najmniej 30, zużywa 10 mocy [Breath]: obrażenia +20%</style>\n\n[EndSkill] Nakłada na wszystkie sojusznicze Tożsamości i wszystkich namierzalnych wrogów: [OvertimePayDonQuixote] 2 (w skupionej walce: na części)",
+      "kr_sha256": "f1088e6f5b5de0526403119a78ad673d0e45ec1fde6bbab27057340c068873c4",
+      "en_sha256": "88c089ac0a92a2992f6bec8d2e4ac120a3718c1748d79dcbaed58a00e8f65cfe"
+    },
+    "dataList[id=2031121].levelList[level=3].name": {
+      "pl": "Wydanie specjalne: Praca w Święta",
+      "kr_sha256": "744552913a77bf19ae56a21d97cd5a2458ccfc8d760a69d1b976c746dd766af0",
+      "en_sha256": "0e1a0b32e6693f1699f93d38854931610324c68342831e87a26878ff322d4851"
+    },
+    "dataList[id=2031121].levelList[level=4].abName": {
+      "pl": "Dziesiąty renifer",
+      "kr_sha256": "ffa17c389ac3d824581374fdafa1795455da3c69695359a4ab9fc82208d3fb1d",
+      "en_sha256": "f4d3c796a1783be504a28ab37183cc4f92e618311ada93a3047120aa070a058a"
+    },
+    "dataList[id=2031121].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=2031121].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +<style=\"highlight\">3</style>)",
+      "kr_sha256": "7d98730c3e14d7508c3d9473e63d92b72678049e231adafe1506cd3b6883394f",
+      "en_sha256": "ecf6eaf56827deaee401e7b5b3ff5bc07a7c3e0d11a5c84362424224beacd200"
+    },
+    "dataList[id=2031121].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=2031121].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
+      "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
+    },
+    "dataList[id=2031121].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
+    },
+    "dataList[id=2031121].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
+      "pl": "Obrażenia w główny cel +(suma tur na polu walki x <style=\"highlight\">20</style>)% (maks. <style=\"highlight\">120</style>%)",
+      "kr_sha256": "cf9d511edd83327070b3816e1b7151fce1567c6d5dac36df21925023bca75227",
+      "en_sha256": "dbaa04cf4cee19cd3a57b1fedf7e2dc6451f54cd014c39c906b52d59d2204896"
+    },
+    "dataList[id=2031121].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
+      "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
+    },
+    "dataList[id=2031121].levelList[level=4].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada: [OvertimePayDonQuixote] 1",
+      "kr_sha256": "c79859ab65b6a950f97bfce143fbd293dd64fc7810326b7d38c67fed47dc18aa",
+      "en_sha256": "f3dea1c5560a3542a650cc5bcc5e37095060eab5f49b09667157d6801ab41cbd"
+    },
+    "dataList[id=2031121].levelList[level=4].coinlist[#2].coindescs[#4].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] Nakłada w tej i następnej turze: [IndigoTakeDamageUp] 1, [AmberTakeDamageUp] 1",
+      "kr_sha256": "3f0d6f04bb106b25f0f71642b37b92d89df6aa617c30ffb9ad1eb63abbfbd47e",
+      "en_sha256": "1443926d8546446e556fdfe2ae9062057c5dae71d09cf646db4f4d4477e22f54"
+    },
+    "dataList[id=2031121].levelList[level=4].desc": {
+      "pl": "[CantIdentify]\nAtakuje losowy cel\nSiła starcia +1 za każde 6 sumy mocy efektu [Breath] na sobie i mocy efektu [Vibration] wszystkich celów (maks. <style=\"highlight\">4</style>)\n\n[BeforeAttack] Moc bazowa -4 za każdą pękniętą monetę (maks. -12)\n[BeforeAttack] Wszystkie sojusznicze Tożsamości: [Breath] (licznik +4)\n[BeforeAttack] Jeśli moc efektu [Breath] na sobie wynosi co najmniej 30, zużywa 10 mocy [Breath]: obrażenia +20%\n\n[EndSkill] Nakłada na wszystkie sojusznicze Tożsamości i wszystkich wrogów, których można namierzyć: [OvertimePayDonQuixote] 2 (w skupionej walce: na części)",
+      "kr_sha256": "9cf8ba6ba2a5c8c5b223980caa7cbdd08595a94f619e64f2b0dc44d5dcc6be37",
+      "en_sha256": "77c645cacea03ee9feeeef58158db5b3acd4daa2d1447a9b83071a92e7a1795e"
+    },
+    "dataList[id=2031121].levelList[level=4].name": {
+      "pl": "Wydanie specjalne: Praca w Święta",
+      "kr_sha256": "744552913a77bf19ae56a21d97cd5a2458ccfc8d760a69d1b976c746dd766af0",
+      "en_sha256": "0e1a0b32e6693f1699f93d38854931610324c68342831e87a26878ff322d4851"
     }
   }
 }

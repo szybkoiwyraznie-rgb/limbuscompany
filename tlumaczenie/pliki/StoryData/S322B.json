@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=-1#2].content": {
-      "pl": "Łup",
+      "pl": "Bęc",
       "kr_sha256": "e11d4924886600e8638254ddd221614c2a9b20f7a194a3ca9bc9c70ab8a3bf91",
-      "en_sha256": "e11d4924886600e8638254ddd221614c2a9b20f7a194a3ca9bc9c70ab8a3bf91",
-      "origin": "ai"
+      "en_sha256": "e11d4924886600e8638254ddd221614c2a9b20f7a194a3ca9bc9c70ab8a3bf91"
     },
     "dataList[id=0].content": {
       "pl": "Filia Lobotomy, do której dotarliśmy, nie zachowała się w całości, jak ta, którą widzieliśmy ostatnio w Dystrykcie 4.",

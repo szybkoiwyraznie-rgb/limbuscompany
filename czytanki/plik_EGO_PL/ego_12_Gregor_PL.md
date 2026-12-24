@@ -359,32 +359,32 @@ HE · Pogrzeb Martwych Motyli · Walpurgisnacht - IV
 |          1 | Przygnębienie | Hit |          8 |         +1 |      3 |           +2 |    3 |
 |          4 | Przygnębienie | Hit |          8 |         +2 |      3 |           +2 |    3 |
 
-*Od ulepszenia 1:* When this Skill flips Coins, each Coin flips against a random enemy among its targets.  
-- The first Coin always attacks the main target  
-- All 'On Hit' effects and all damage dealt by each Coin are inflicted only against the random target the Coin selected  
-When inflicting [Motyl] using this Skill's effects: (Chance to flip Heads)% chance to inflict The Departed. If this unit did not inflict The Departed, inflict The Living instead. (calculates every [Motyl] Stack independently)  
+*Od ulepszenia 1:* Przy rzucie monetami tej umiejętności atakuje losowo wybrany jeden z celów ataku.  
+- Pierwsza moneta zawsze atakuje główny cel.  
+- Wszystkie efekty przy trafieniu i obrażenia danej monety dotyczą tylko wybranego wyżej celu.  
+Gdy efekt tej umiejętności nakłada [Motyl], z szansą równą szansie na orła nakłada Martwy Motyl, w przeciwnym razie Żywy Motyl. (Osobny rzut za każdy punkt [Motyl])  
 Moneta 1: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
 Moneta 2: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
 Moneta 3: [Przy trafieniu] Nakłada losowo: [Motyl] 1 ~ 2  
 Moneta 3: [Przy trafieniu] Poczytalność -2 ~ 6  
 Moneta 3: [Przy trafieniu] Jeśli własna Poczytalność wynosi co najmniej 0, ponowne użycie tej monety (maks. 5 na umiejętność)
 
-*Od ulepszenia 3:* When this Skill flips Coins, each Coin flips against a random enemy among its targets.  
-- The first Coin always attacks the main target  
-- All 'On Hit' effects and all damage dealt by each Coin are inflicted only against the random target the Coin selected  
-When inflicting [Motyl] using this Skill's effects: (Chance to flip Heads)% chance to inflict The Departed. If this unit did not inflict The Departed, inflict The Living instead. (calculates every [Motyl] Stack independently)  
-[Po ataku] Heal (# of Coin 3 hits x 2) SP  
+*Od ulepszenia 3:* Przy rzucie monetami tej umiejętności atakuje losowo wybrany jeden z celów ataku.  
+- Pierwsza moneta zawsze atakuje główny cel.  
+- Wszystkie efekty przy trafieniu i obrażenia danej monety dotyczą tylko wybranego wyżej celu.  
+Gdy efekt tej umiejętności nakłada [Motyl], z szansą równą szansie na orła nakłada Martwy Motyl, w przeciwnym razie Żywy Motyl. (Osobny rzut za każdy punkt [Motyl])  
+[Po ataku] Odzyskuje Poczytalność równą (liczba trafień monetą 3 x 2)  
 Moneta 1: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
 Moneta 2: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
 Moneta 3: [Przy trafieniu] Nakłada losowo: [Motyl] 1 ~ 2  
 Moneta 3: [Przy trafieniu] Poczytalność -2 ~ 6  
 Moneta 3: [Przy trafieniu] Jeśli własna Poczytalność wynosi co najmniej 0, ponowne użycie tej monety (maks. 5 na umiejętność)
 
-*Od ulepszenia 4:* When this Skill flips Coins, each Coin flips against a random enemy among its targets.  
-- The first Coin always attacks the main target  
-- All 'On Hit' effects and all damage dealt by each Coin are inflicted only against the random target the Coin selected  
-When inflicting [Motyl] using this Skill's effects: (Chance to flip Heads)% chance to inflict The Departed. If this unit did not inflict The Departed, inflict The Living instead. (calculates every [Motyl] Stack independently)  
-[Po ataku] Heal (# of Coin 3 hits x 3) SP  
+*Od ulepszenia 4:* Przy rzucie monetami tej umiejętności atakuje losowo wybrany jeden z celów ataku.  
+- Pierwsza moneta zawsze atakuje główny cel.  
+- Wszystkie efekty przy trafieniu i obrażenia danej monety dotyczą tylko wybranego wyżej celu.  
+Gdy efekt tej umiejętności nakłada [Motyl], z szansą równą szansie na orła nakłada Martwy Motyl, w przeciwnym razie Żywy Motyl. (Osobny rzut za każdy punkt [Motyl])  
+[Po ataku] Odzyskuje Poczytalność równą (liczba trafień monetą 3 x 3)  
 Moneta 1: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
 Moneta 2: [Przy trafieniu] Nakłada losowo: [Motyl] 1  
 Moneta 3: [Przy trafieniu] Nakłada losowo: [Motyl] 1 ~ 2  

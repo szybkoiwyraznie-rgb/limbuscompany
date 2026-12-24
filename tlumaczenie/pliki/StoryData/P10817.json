@@ -1,0 +1,504 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…Ach.",
+      "kr_sha256": "69a52d6452685e9d4a2590df9b0cd4f074465a5a8e6e347d0b4bc10652bfd80a",
+      "en_sha256": "8b271aeb94dcb67efe4d0035b6c198d802131868a587e888e52dfe3db8036372"
+    },
+    "dataList[id=10].content": {
+      "pl": "To da się poznać, dotykając go czubkiem języka…? A myślałem, że pani sprawdza smak.",
+      "kr_sha256": "252baac738d590fb4724f59899969573260b8ca5962ffe17a820e23f23fb6235",
+      "en_sha256": "8b9855d8d519fd68b912e9f47cf282e9fb50ac1fb8efc223ea1d848944f052fb"
+    },
+    "dataList[id=11].content": {
+      "pl": "No… skoro pieczenie też jest smakiem, to pewnie i to jest smak. Gdzie indziej już nie czuję bólu, więc żeby poznać barwnik albo pigment, nie ma nic lepszego.",
+      "kr_sha256": "5258d46f3095e0eed91ff2b6310bd4019867616356efd148d43ddd50e7a8579b",
+      "en_sha256": "19cbca1f9d87ee36ac1c5b591f07117fb909437a23ae2bf5a7eaca2738ea40b8"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ojej, to boli, jak się tego dotknie?",
+      "kr_sha256": "ceaf52d773202d9df80862f5c25c069961aa67afcd8605339fb93e24990639dd",
+      "en_sha256": "cf6657cc2878b3c6d1fa06a5d255ca23c5777d9b4361c8a9632615c647279d5a"
+    },
+    "dataList[id=13].content": {
+      "pl": "Oj, lepiej by pan tego nie ruszał…",
+      "kr_sha256": "19332ba6fb3206e836b786627bf3b876195a327813d1205d14a7a8f500a55f60",
+      "en_sha256": "94dc3d7ff8b935c040e07487dba2ada6019453aaedbc7c67515666bc83b77384"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tak jak istnieje anatomiczny schemat ludzkiego ciała, to drzewo było schematem ludzkiego umysłu.",
+      "kr_sha256": "423aa331c496f98841e04a23ecaff06756d7ed0b60bfa9e2d33dc12582cf154a",
+      "en_sha256": "d2ddd1ee837f5c8428888b90ac09bfe36c5369569d2eecfb5d2a873e11c7920e"
+    },
+    "dataList[id=15].content": {
+      "pl": "Aby leczyć chorych, trzeba rozumieć ciało.",
+      "kr_sha256": "44ea9fcbda1146f2cde6b490051962851d544d4a363ac2dd215e3f0313d5ef33",
+      "en_sha256": "0c5106b2ce49463578b5a7dcfb2b4f88c843c422e8f4e983518b07329c3986ed"
+    },
+    "dataList[id=16].content": {
+      "pl": "Nic ci nie jest? Krwawisz!",
+      "kr_sha256": "09d21010d800f2f3c3e5c971aba02cbd6d7f03fcc310fdcec6e5606489046fe1",
+      "en_sha256": "dc047622eae53af9873b07cfbcbb16dc4570be051e96f7266023754b220d24c9"
+    },
+    "dataList[id=17].content": {
+      "pl": "Szybko, wołajcie zespół medyczny…",
+      "kr_sha256": "cee87240b6e06a43f17165850777bf6dbd1522db2bc0ff3081515003f170fa71",
+      "en_sha256": "c4cc4f6080a05d977b70767496d0c87b6f77656d2c4a980fe10b9e59259724c3"
+    },
+    "dataList[id=18].content": {
+      "pl": "Nie, nie ma co robić rabanu.",
+      "kr_sha256": "ab0496232dc872db4f389078408a07c8a379d0cd72240cb401c48bcb49a230ce",
+      "en_sha256": "274a32582eeae9f08ca749eaf331d2e86f3208e901f7f6e9b47128d8fee9f6f9"
+    },
+    "dataList[id=19].content": {
+      "pl": "To nie żaden raban, twój palec…",
+      "kr_sha256": "176d51f73bb906daaa07bbd8ec3ffb34d731e50ecfb3042caf343a31a020fcd5",
+      "en_sha256": "7504ab276483d083785f0f873407ccca6cb2a8fcfd21c51550e0c094bdee03da"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wilgotne, lepkie pomieszczenie, a w nim na wszystkie strony rozkwitały kolorowe plamy.",
+      "kr_sha256": "96c44db5eb804d76b8c29a34917dab8d86f5bd3e86cd423a434e0279086a91a4",
+      "en_sha256": "1d78fb08f60b44f8678113f341a95cad9e9c941786b30eb88bb93ec5fb444776"
+    },
+    "dataList[id=20].content": {
+      "pl": "Spójrz na moją twarz. Kiedy chlusnęło mi w nią tym wrzątkiem, też nic mi nie było.",
+      "kr_sha256": "a67f149268cfd61e030bdd1ea14990ac80388a35f0b368a472172933fd93844d",
+      "en_sha256": "ff6b8c84dde9fed2c345f28c0ee10301831d70339d516f5fd2d21f4dfacb09f5"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ważne jest raczej to, że zdobyłem doświadczenie, jakiego nigdy nie miałem. Teraz potrafię zrozumieć kogoś, komu ucięto palec.",
+      "kr_sha256": "9914c21bca959c56d633b3096433ade63daee5fb0d601afcbef103c635033957",
+      "en_sha256": "e745804eb24d40350358300a9b6aad32a7af4def463d3503f44e42bf7ae665b0"
+    },
+    "dataList[id=22].content": {
+      "pl": "Więc daj mi notes i pióro…",
+      "kr_sha256": "f94d5ec5a1c616c7440d09ac30ad0cad261306eec769436cc6af9fd88f992910",
+      "en_sha256": "62bb2301bc6ca1f56aca70dfeaa3e18068a50ca89ff0a822b93929d4c51fbf1f"
+    },
+    "dataList[id=23].content": {
+      "pl": "Uch, uuch…",
+      "kr_sha256": "ae3440e7e0eb881b7559647fe717eb5dc02f9751d64ae351c4b8953b674ebce5",
+      "en_sha256": "52daa95dbc8703d1bb4c671cea620245bf7586be7935dcd54a3b02e9f1de7618"
+    },
+    "dataList[id=24].content": {
+      "pl": "Za bardzo w gorącej wodzie kąpany pan jest. A chciałam wyjaśnić, że te barwniki potwornie bolą przy dotyku.",
+      "kr_sha256": "6d3b08f1b73c2a00b89a0e399e049a7c43848875b76d0d507061f393f59293f2",
+      "en_sha256": "6a582c2b480c3550e13e9fe02f098a4d3716888593890cbee504547b029ba3e9"
+    },
+    "dataList[id=25].content": {
+      "pl": "Co… się ze mną stało?",
+      "kr_sha256": "245a400fcdc1972ebf66988cc0af2f4b3e6af7f856b69dd42026f18c8885e8cc",
+      "en_sha256": "b488768c176e289affb36e15b51fa3316dc570dd013b1f8ca4e867a6ec047ce0"
+    },
+    "dataList[id=26].content": {
+      "pl": "Czemu leżę na podłodze… cały zlany potem?",
+      "kr_sha256": "808c975d23bbdcf841d51e79b6842a3f38d2a17cafede4e3e26aaec02256507e",
+      "en_sha256": "83fb0c0078c08d62e2633d4b707f98f80fb51ac7155206216c2d2fabe0790e2e"
+    },
+    "dataList[id=27].content": {
+      "pl": "To oczywiste. Ból, którego się pan nie spodziewał, wywołał wstrząs i pan zemdlał. Myślałam, że pan tak umrze i wróci do początku, ale widać miał pan szczęście.",
+      "kr_sha256": "34a1db6001020ca8b2f99840862e3bf9b2dec9146d86b55c8c7bb67eb3dbc6f6",
+      "en_sha256": "6f85edfc37b5298e6a09be112603bb97f61812f0ee6d6ef186d653d26caa09dc"
+    },
+    "dataList[id=28].content": {
+      "pl": "Czy miałem jakieś przywidzenia, kiedy straciłem przytomność…?",
+      "kr_sha256": "49cd2b698e3ea1be3faf0f0698b53d40351ef1f5bca287ef3e74e50a2aebd74b",
+      "en_sha256": "266105eac7790a9dcbeea40924d3269009bc6188d7dcb53c6238d47c6eac2370"
+    },
+    "dataList[id=29].content": {
+      "pl": "Przypomniały mi się słowa wplecione we wzór wyryty na ścianie przed wejściem do Farbiarni… A potem jakiś ja, którego nie pamiętam, z kimś rozmawiał.",
+      "kr_sha256": "6c635504e4bd43b3c5af58e1e3f5e4b1a47348d60d2f11d4daf6c2aa5f1b8916",
+      "en_sha256": "8e107be0be956809c551098a80f843821a2234971fd1e46628cbc840b6d350bf"
+    },
+    "dataList[id=2].content": {
+      "pl": "A pośrodku ktoś, kto uwijał się przy pracy, poruszając tu i tam aż sześcioma rękami, patrzył na mnie uporczywie z kamienną twarzą.",
+      "kr_sha256": "ac4532f5965347c0fc587d6df2378a3b59e79a9d69774427c07b5133077423e0",
+      "en_sha256": "c2f2c2aa2c774a653040a1b679d5f36348e6b3db82edd30edbd54a2e9b28a991"
+    },
+    "dataList[id=30].content": {
+      "pl": "…Czyżbym naprawdę działał tu, utraciwszy jakąś część wspomnień?",
+      "kr_sha256": "39a26a0fe4cc57f952d259a17b3a8d62597049d800c16d3a5ff2cf1f8e4fb83c",
+      "en_sha256": "8bd11ae642d00cea347f038cf206a3389b9bb79d06b9ab7771f4cd699e4dc3ac"
+    },
+    "dataList[id=31].content": {
+      "pl": "Czy prawdziwy ja żył z takimi myślami? Spokojny, a przy tym… zapatrzony w doświadczenie…",
+      "kr_sha256": "6b0c75e4c0a655106917a801766cb7fbab07ae8821bd7c858c9830fc4c757f43",
+      "en_sha256": "36682520bb6750856fdd213a77ac5fa6f30bef7074607d3f849e680fe389e7b9"
+    },
+    "dataList[id=32].content": {
+      "pl": "…Jeśli coś cię ciekawi, trzeba tego doświadczyć na własnej skórze.",
+      "kr_sha256": "b9848efe3e599c46b915e99edbca379c8932263ab1811f92ac53c76db27e2a93",
+      "en_sha256": "43876be6ffb632f428ebde5402c6603efd7590ff389677b3d61d3c667ed34cbe"
+    },
+    "dataList[id=33].content": {
+      "pl": "…Chyba nie różnię się od niego aż tak bardzo.",
+      "kr_sha256": "92bc38e60233c5c96a0b320534159dea631807eac2c51336052d9f886bf086d8",
+      "en_sha256": "5cd55a3756fa0e49fbc4e7df93e61e337c489c65252a0e7841b5c2ee9a0de650"
+    },
+    "dataList[id=34].content": {
+      "pl": "To dlatego…? No… przyznam, że ma pan odwagę. Czy to dobrze, tego nie wiem.",
+      "kr_sha256": "ad2752392b672067a171697ec214dfd546d1a541b417746018619a62af3fedc5",
+      "en_sha256": "ee215f53c189463c3b73ad667864b68354b3daaef5ec8ab638813bac387660e8"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ja też nie wiem, czy to dobrze… Ale zna pani to uczucie? Taki popęd, którego powodu samemu się nie rozumie.",
+      "kr_sha256": "dc2390810d5e1ee019331852d78c48bffbc28cb069a746a1316bc53d2f60b699",
+      "en_sha256": "4943e801b830cb3bea11933f772e926fb31f76ae3ea080a6516b54a73d5dc71c"
+    },
+    "dataList[id=36].content": {
+      "pl": "To chyba rozumiem. Ja też nie wiem, od kiedy, ale ciągle mam taki popęd, żeby uszyć jedno ubranie. Pięknie ufarbowane na błękitny kolor nieba…",
+      "kr_sha256": "cab0085fdfb3e360089f3f18e44c2ab359472cd5b04aaaa5d4611ad1e2617d8f",
+      "en_sha256": "f7afc362c3dc3a3bebe11769d4d1a0740d728ec548c907b85c7942123f122783"
+    },
+    "dataList[id=37].content": {
+      "pl": "…O, to by było śliczne. Myślała pani o kostiumie two-piece?",
+      "kr_sha256": "6ce8fd4d530fa8c28ea84b7739978dea11ec36198b49da4d5464a0308f036bfe",
+      "en_sha256": "617ea44a890eaf90f1f9c4ff8b119297fd3707a123624e407257693568fadf84"
+    },
+    "dataList[id=38].content": {
+      "pl": "Nie, o sukience… Ojej, niech pan nie podchodzi za blisko.",
+      "kr_sha256": "2ca15e54df74de7f8cb9fed0f38f38795df96361f30afdebaa89a67722e72565",
+      "en_sha256": "07a62ccdcdb69fd4d3dd57ee621f20a9f0803d83e336cd73b2a1d66307021718"
+    },
+    "dataList[id=39].content": {
+      "pl": "A, nie o to chodzi, po prostu pomyślałem, że mógłbym rzucić okiem na projekt… Tu, gdzie chyba trzeba wyciąć trzy otwory na rękawy… Aaa?!",
+      "kr_sha256": "890426b81670a22b9288796307b744cb0d022f3d30c104242e998d4a586eb186",
+      "en_sha256": "a54ecba9c3ec7ad85115e9f49773cecba341e38d76a29fed658836ff5d03f2f0"
+    },
+    "dataList[id=3].content": {
+      "pl": "Znowu pan?",
+      "kr_sha256": "00f358f8dddbbcbb58973e0ca05a9f286d117db93a83dbcd3a298d09dd9df08d",
+      "en_sha256": "53ca70e25fc42870593aa5bff9aeb5feccf01996668aaef13f4d18f6d3fa19cf"
+    },
+    "dataList[id=40].content": {
+      "pl": "Zrobiłem tylko jeden krok naprzód, a w okamgnieniu przed mój kark śmignęła ostra noga i znieruchomiała.",
+      "kr_sha256": "bbbc95b10540340d774307dbff84da4ad50bbd65c49c6bca3824658f88f73468",
+      "en_sha256": "6f3c1f209ca693ed6cc7b19ccda665418c7090c62d98cf33e8fe77856cd02735"
+    },
+    "dataList[id=41].content": {
+      "pl": "…Gdybym zrobił dwa kroki, chyba przebiłaby mi szyję.",
+      "kr_sha256": "7b8a9af53d07267fcc8dc3666aff6ee740615231c933398f70a91e05a10205e0",
+      "en_sha256": "6cf86d8864d0ba01980c8e38abf16ef81617d723206e04725e5bc035bb751748"
+    },
+    "dataList[id=42].content": {
+      "pl": "Od razu mówię, nie robię tego celowo. Moja noga rusza się, jak chce.",
+      "kr_sha256": "87960d568fa518ec2e918ea06fc7a50ab38742f7484159272e24dc7bbe6a6e0c",
+      "en_sha256": "3856f969d4d6a0cde917a0568733993a045aaccdf7b72599424380fdf5ce8681"
+    },
+    "dataList[id=43].content": {
+      "pl": "Jak… chce?",
+      "kr_sha256": "504444364e7eb4d354185bd399aa01ab646a24000bbb241b43b24fba84b841c2",
+      "en_sha256": "432cf7e8b343b94f1b3824822133f6f92d48738615f129fed6185ebdc79d454a"
+    },
+    "dataList[id=44].content": {
+      "pl": "Tak. Można by rzec, że jakby chciała mnie chronić… No, skoro tylu ludzi robi się agresywnych przez numerki, to nawet trudno się dziwić.",
+      "kr_sha256": "7ce2eb6bc3e53060f41a503ccf87fb78817ea9b51a065313f33befd722f329ca",
+      "en_sha256": "1b66f307727809fd7acc580e211bf6298b9248e1610b61cde2d4454345f51d1b"
+    },
+    "dataList[id=45].content": {
+      "pl": "Jak się pan trochę cofnie, nic się nie stanie.",
+      "kr_sha256": "5bc4322311e83b86ff26a10725b5b035e2a7e9ff86ab4ae41dd7712f4e84c696",
+      "en_sha256": "4880e13b2bf45e1a79322fe0cd235be9b8c8aad9a36c065e11d89bf56bfd7330"
+    },
+    "dataList[id=46].content": {
+      "pl": "A-aha… Uff.",
+      "kr_sha256": "d331cabaabcb84680d894a49800c989e7cfe4e937859fd2135366f31bf822537",
+      "en_sha256": "668a2dc7d990db10e23c6aadcdbd5a1412db34aa225134355a304f64b28791ca"
+    },
+    "dataList[id=47].content": {
+      "pl": "W domu towarowym widziałem sporo osób, które zapomniały dawne wspomnienia… ale chyba pierwszy raz widzę kogoś, kto rusza się bez własnej woli.",
+      "kr_sha256": "9c74e8ece23060d3c6b527d70dfce01e5a0bc4d2ce3beca7308a797383519753",
+      "en_sha256": "b096a1a4a7fc7c36e8b8035b66b3bd446553e7c810cd852690b68494a32b1880"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ściśle biorąc, ruszam się zgodnie z własną wolą. Dzieje się tak tylko wtedy, kiedy sytuacja wymaga, żebym się chroniła. Nie bardzo pamiętam, czemu tak się stało… A.",
+      "kr_sha256": "88736888f3a73c0ea37d37812eeac383ab53720960712e911ce7dd74a3c92494",
+      "en_sha256": "5a38ad9d3ba6d521eccd9b157355c6819af4299f05efb2fd1da545650d72b626"
+    },
+    "dataList[id=49].content": {
+      "pl": "…?",
+      "kr_sha256": "be0c3978e6706e92c5ae017b61691752b2e2d218df5380fbfdf01dd020fa5704",
+      "en_sha256": "8169830f63907329bbd1b0996f91032b9e9c08b44d0f6194fc3f224de7aa5b7e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nawet kiedy zadawała mi pytanie i patrzyła mi w oczy, te ręce krążyły między dwiema czy trzema kadziami z barwnikiem: potrząsały nimi, zamieniały je miejscami, zanurzały cienką nić i wyciągały ją z powrotem. A nawet maczały palec w odrobinie barwnika i… próbowały go.",
+      "kr_sha256": "b50e1fc926fa5f1d28b45314bed9b71150daecb225905e2e6e836121e7a36a71",
+      "en_sha256": "c8afab960104de177cef0972cf6285110a0db9d1d5a05019372732aeb7a1429c"
+    },
+    "dataList[id=50].content": {
+      "pl": "Teraz sobie przypominam, że było coś takiego. Nie wiem z jakiego powodu, ale kiedyś było mi strasznie smutno.",
+      "kr_sha256": "ce2dbcdb861b51a6ebfb9d3d1373c97d791bb503087b65b96889c5884b1fe801",
+      "en_sha256": "f4c3bfd5ce35a34a8365a32a6b3502c8b57263db04f5f13943b354b1fdfd7433"
+    },
+    "dataList[id=51].content": {
+      "pl": "Łzy nie chciały przestać płynąć… i chyba coś bardzo mnie bolało.",
+      "kr_sha256": "87435d686062e8c4a080dca68556795a9ec634a6986ee3b3880efac33aea6fe5",
+      "en_sha256": "69c8e6d2629a0ca45894013312df461a9642e171195705fd67604da6b8921cb5"
+    },
+    "dataList[id=52].content": {
+      "pl": "Chyba wtedy powtarzałam sobie w kółko, że nie chcę, żeby bolało… że nie chcę płakać.",
+      "kr_sha256": "5feef30aa8160a06d04eaeceed008ece22286426ed9c03fe6bbff5cfd5af12f0",
+      "en_sha256": "a4ddc08410c7cba1223940499458d7e86143f9ff622bef481e68ee14465b232e"
+    },
+    "dataList[id=53].content": {
+      "pl": "Od tamtej pory te barwniki przestały mnie boleć, więc może to dlatego?",
+      "kr_sha256": "2be967581f6067e31dfe1f9128bf9226e0bcba632afabd0d525ee7d1da848039",
+      "en_sha256": "720b423a71c5f0b4737c4a93a0a0f7704e557fda823571bb82af4317aaf5fa66"
+    },
+    "dataList[id=54].content": {
+      "pl": "Eee… chce pani powiedzieć, że wypowiedziała pani życzenie i ono się spełniło?",
+      "kr_sha256": "8eafe04ab88b7d13c7a28731a7cdf6aaf38d9bde075dca7579315e9feb6319e3",
+      "en_sha256": "65f4af9e0c784e2c49630f4a51b56792877500f8d3fe13aade48a202b4dda3a4"
+    },
+    "dataList[id=55].content": {
+      "pl": "Wiem, że to brzmi niedorzecznie. Ale inaczej nie da się tego wytłumaczyć, prawda?",
+      "kr_sha256": "da3db11598bea9ccd1583922db008853df1d1c55bfd7675832c18a63653beced",
+      "en_sha256": "62455d26f3f9fde78dbef9a48dedf68e9aa32e1e17419498c90d7fb9c71f65d3"
+    },
+    "dataList[id=56].content": {
+      "pl": "To… prawda, ale jednak.",
+      "kr_sha256": "4cebb3c9cdbb3961fd553e7f1e45d41b8e6a32613aa557d79cce77b1b7d00623",
+      "en_sha256": "d22748ef0e9799f6f2cb599f2712ffff72c4847cf1c412c56a23b0fccf557133"
+    },
+    "dataList[id=57].content": {
+      "pl": "Moje wspomnienia też są niewyraźne, więc to oczywiste, że są ludzie w podobnej sytuacji.",
+      "kr_sha256": "b8d94d7fccb00a5268f472c35d38238001194a85a7fd859c89fc5dc0b3f729e8",
+      "en_sha256": "4c286436201aa448c9def2bc95c1225ea83e443275098bc953722365a6e993c0"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Tylko że ja jeszcze przed chwilą żyłem, nie wiedząc, że moje wspomnienia są niewyraźne, a ona już wiedziała, że jej wspomnienia są niewyraźne… tak?",
+      "kr_sha256": "d2b50e1ac7f805f239c75f9b548f06132153694d9a7ebd0b2b1beb6f09a9aedf",
+      "en_sha256": "78c69a691078a1c6de5b8063528de9c36778aed34f9b5fc6563fa9367ea64f47"
+    },
+    "dataList[id=59].content": {
+      "pl": "Wróćmy lepiej do barwnika. No to po co pan przyszedł? Pan chyba też po Barwnik z Wody Jeziora o Zachodzie Słońca.",
+      "kr_sha256": "5b79f29cc1baff11738be8ea66aef28c35ccc753569f3c0a59e48c30b409298b",
+      "en_sha256": "9c8ccaecdcd76d44fc011e61055bbef495c98f2931161af838806afa25b67450"
+    },
+    "dataList[id=5].content": {
+      "pl": "Pamięta mnie pani…?",
+      "kr_sha256": "cabbce657754ef7bbe30a04ee0ea253dac422dc5fc3173654f95eb5e9a4198ba",
+      "en_sha256": "3a6b56cb7d0930226133f91c92d4bcfe0f5bfd011896bf5cdec4611356c43e31"
+    },
+    "dataList[id=60].content": {
+      "pl": "A, a! No tak…",
+      "kr_sha256": "21d588a8a28ac90e75349f5f246c5482ea4e9c10621a1e4dada7fa52975490f0",
+      "en_sha256": "e9e3533f24bc17734bf353b57ebe607da7691e8cf18f727011f9f3a53fb610c0"
+    },
+    "dataList[id=61].content": {
+      "pl": "Te sezonowe mody są strasznie męczące… Nagle tylu klientów tego szuka, że padam ze zmęczenia.",
+      "kr_sha256": "f52ccade07a75ff82986e70aa35bc9aa06af282c45aac1f83869333cf5f4705f",
+      "en_sha256": "0978f4aaeb002fa24ba6143e025dc6296f1e66bd80542803d2d3db35dd8ea38c"
+    },
+    "dataList[id=62].content": {
+      "pl": "Dla twórców to też kłopot… Mnie ten kolor był po prostu potrzebny do mojego dzieła, a tu nagle zrobił się modny i ukończenie strasznie się opóźnia.",
+      "kr_sha256": "3d9bec2c901fbd8867164d862ada3aa85d721c5a8510e6c538e37cd3448a943c",
+      "en_sha256": "44e2f389b837813a9874c6afe16db4acf181a38dfc4777379572d25204f3fd93"
+    },
+    "dataList[id=63].content": {
+      "pl": "To też racja… Proszę, oto pana przydział.",
+      "kr_sha256": "2cc6da4dd3a878b33c2f88428a75e1bdb104ebb367564d403515df300ad441a9",
+      "en_sha256": "f7b6c8085d97f8eb1f54df6a597a166ea036a66541815cbd156cd79fe4b9d59e"
+    },
+    "dataList[id=64].content": {
+      "pl": "…Że co?! T-tylko tyle?",
+      "kr_sha256": "8d82d4c4a106facae8b72ded93eba5e787b3b1f7e55439cde5b81c2ab5ce27be",
+      "en_sha256": "4863def23cb34c8078757668514a81ef0b35dfd14b07f555000ac6cc8fc09d8b"
+    },
+    "dataList[id=65].content": {
+      "pl": "Bo chętnych jest wielu. Siłą rzeczy każdy dostaje mniej… Hm, ale tego powinno starczyć na kilka ubrań…",
+      "kr_sha256": "bc43073a3f61c7d95a036f72239ad5b43acf9f86e34dcb07003d895b13ad906e",
+      "en_sha256": "841cf04eb249fc9fb21b5711ed2e04c443fafca986fee927a7b549f402086e1b"
+    },
+    "dataList[id=66].content": {
+      "pl": "A, bo moje dzieło jest dość duże…",
+      "kr_sha256": "02d68548e0f9d7355da36c9388c33bb2aec7dfc86335da857ba96997de9bb6c6",
+      "en_sha256": "885c73f6fdcf4dcebc42b9ae1c7d1a1f8ef9036b131491086317691b63bb9d29"
+    },
+    "dataList[id=67].content": {
+      "pl": "Hm… Ostatnio na poziomie -3 obchodziłem się z nim brutalnie, więc przybyło mnóstwo rys i chyba trzeba je będzie pomalować od nowa… Czy teraz mam szukać zamiennika…?",
+      "kr_sha256": "bdf7d12e5f5dc1a9b11f451cc7dfbde68c69a4589c321b0f47bc737acb4b6a87",
+      "en_sha256": "f4395b29fd4ad2e483ea4f87a85d844e3060df0d641ca56fb50d29fbc6eeca82"
+    },
+    "dataList[id=68].content": {
+      "pl": "…Dobrze. No, skoro wysłuchał pan moich błahych historyjek, to raz okażę serce.",
+      "kr_sha256": "fda9cd0e9a3799f6ebbb9016558d360e69a063493d79df3570ae243d7f40d6ed",
+      "en_sha256": "06d4d4a50cc71555c16be440f3c587f010ffaab7abac54f5d3e6e983e866e1df"
+    },
+    "dataList[id=69].content": {
+      "pl": "O…?",
+      "kr_sha256": "9151d96248dbee50c29d02dad2c818e0ce3ddda2f1f4a4ad5c61d44dc65714df",
+      "en_sha256": "b58c944781d226b1adc0d11a8ff94247431de44de2028d242de08402ef29a6ca"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jak się tu długo rozdaje numerki, to twarze zapamiętuje się w mig.",
+      "kr_sha256": "0060a19f852cd0fef91352dfbeca6eff0ac7ee77631a6eb80762999cf1ac4d4c",
+      "en_sha256": "1cb5fb99eed52557772eb7f72a9dba7cebadcffac6ffdf1fbf50c86dba283414"
+    },
+    "dataList[id=70].content": {
+      "pl": "Niech mi pan pomoże, ale tylko przez wczesny sezon. Poprzenosi pan kadzie z barwnikiem, trochę popomaga w mieszaniu.",
+      "kr_sha256": "666a5c261a820115af4f65a9070141fbb8d8177a37a661b14daa0e1ddf727034",
+      "en_sha256": "56e106d143f8ee12ae461d473f61f609bd975318afc1adad246e213850a51a0e"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ma pani aż sześć rąk, a brakuje pani rąk do pracy…?",
+      "kr_sha256": "62035ea194c7df98a9d3d1b44479c184bf41ac806a2570983b9f78ca54091a22",
+      "en_sha256": "faaa542dcb430397322419bbbf13ff9495202e01b835e5136cbe71c1ecba0c85"
+    },
+    "dataList[id=72].content": {
+      "pl": "Sześć to nic. Nawet sześćdziesięciu by chyba zabrakło. Żeby ta Farbiarnia porządnie działała, potrzeba z założenia co najmniej dwóch osób, i nie wiem, czemu robię to sama…",
+      "kr_sha256": "8287ce938b9a909deaefb5b4a4d5d0399332492bcca911275d200bb88803b63a",
+      "en_sha256": "d3a7268e818e400de88061b487bd9b7028c2ad0034713d1de0c7980e6ed1a89a"
+    },
+    "dataList[id=73].content": {
+      "pl": "Na razie nie mam jakiegoś wielkiego pośpiechu, więc w sumie…",
+      "kr_sha256": "08bbf1ec6f0e2109b01d54a44d2f68ad2fca8621c108ea28626e72c312f89e69",
+      "en_sha256": "89813e629642dda7ab50266733081ae1aa381b37f0e3b1690f311be838bc60f4"
+    },
+    "dataList[id=74].content": {
+      "pl": "A, i skoro mówił pan, że jest projektantem… dobrze by było, gdyby pomógł mi pan też trochę z projektem tamtej sukienki.",
+      "kr_sha256": "8201143a6d1280dce931297c5d33672f7ee340426f901d7f7bae3c1563a2f6be",
+      "en_sha256": "be7681c3882d798976e10546c85923cf0a5e12e051f08e24ce46b404136aa0bf"
+    },
+    "dataList[id=75].content": {
+      "pl": "I poprzewracał razem ze mną tych bezczelnych drani z Le Rouge.",
+      "kr_sha256": "ae761fb86c6372488dc10e13ba315fbe66f73b5a2ca298af2d448fc8bc4e8dfb",
+      "en_sha256": "54409abd8a7c47faf9b3396654a724a8b19948f602e41a291a4eb741bf0b84c4"
+    },
+    "dataList[id=76].content": {
+      "pl": "T-trochę dużo tych próśb… A co jest nie tak z Le Rouge?",
+      "kr_sha256": "c0fc15db491841443a9f19dba8950a7c07682ca13023c64f6e5139ff0c05d57e",
+      "en_sha256": "a2dd7e3a871c77deca171c430f9929a6270c3c5dd8359d249a975c94482f37fc"
+    },
+    "dataList[id=77].content": {
+      "pl": "Nie wiem. Ach, czemu sama myśl o nich tak mnie irytuje i budzi niesmak… Już od jakiegoś czasu nie robię z nimi interesów. Chyba nie należy pan do Le Rouge?",
+      "kr_sha256": "36fb65d253d229f9fc156f0251445090148a7fe98bfe852a9d0740294624b245",
+      "en_sha256": "81a9d499a0b0588e6a84eb7381994410e97fe010acd53ec959d0d727c716269c"
+    },
+    "dataList[id=78].content": {
+      "pl": "A-aha… Ja tam do nikogo nie należę…",
+      "kr_sha256": "2384775262edefca67fb82c0e20062c8febbc75222cb4046e785e48eeb28c539",
+      "en_sha256": "470691fc3f9608405b1c020597d86611ee68f3f2c33ee797f60750acc43398a2"
+    },
+    "dataList[id=79].content": {
+      "pl": "Za pomoc pięć kadzi barwnika.",
+      "kr_sha256": "81245b21ae2d198d43f7eb6a7ade68e1b20710db73bc2e73c87d000c987f2832",
+      "en_sha256": "f51198a1648e0b9ed9ad512002d761738deebd29441a19171c448ec11430a7e0"
+    },
+    "dataList[id=7].content": {
+      "pl": "Bo za każdym razem cała chmara klientów próbuje oszukać z numerkiem i wepchnąć się poza kolejką… Hm, to jeszcze nie gotowe.",
+      "kr_sha256": "3e6eadb6712031b318b3fcbb865e52268469dd65050caeaecafbf89b0a80162c",
+      "en_sha256": "b209b0ee4a7dfb8e3ba5508482ee0f6d155928f092ec66d29ccae33673112e6c"
+    },
+    "dataList[id=80].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=81].content": {
+      "pl": "Do tego w gratisie dorzucę barwniki i pigmenty, o które mało kto już pyta, ale które kiedyś były całkiem popularne. Pewnie i tak chciał pan to i owo wypróbować, prawda?",
+      "kr_sha256": "8ce13fad935b38591612e28b76a348a4c2dc24aa77d64703a84bcbbdae70978f",
+      "en_sha256": "a73b8677392f29847591a570bf4b5cc2a3c7d436677a110c41661425bb0f4699"
+    },
+    "dataList[id=82].content": {
+      "pl": "T-to oczywiście, że to zrobię!",
+      "kr_sha256": "a329c76e6847b7c1a5a07d1f25618b374490b4987f08e8a8285580d5b8159edf",
+      "en_sha256": "9646581080aad09b0ce2181e8ec9e9ab53a93e5a657e07328c2c5a9fa37a097e"
+    },
+    "dataList[id=83].content": {
+      "pl": "Dobrze, to proszę zacząć od tamtej strony.",
+      "kr_sha256": "50e1a35036986890b5d18a59613240aefd6209fdc9ca95796f5d0f18feb14132",
+      "en_sha256": "0ddfea60349f5b4250126db528d6acead351f6003773f87b67482b979ea194a3"
+    },
+    "dataList[id=84].content": {
+      "pl": "Tak oto zgodziłem się na krótką pracę dorywczą.",
+      "kr_sha256": "cba55bc948a336d43820549623977efd5a52fc474a5a745b282a7980bb8b509f",
+      "en_sha256": "e24ae698366fe4c8b2629a0934e921dfcf8bcd32b21f7f672bb88c1cec623ad2"
+    },
+    "dataList[id=85].content": {
+      "pl": "Krótki termin i możliwość zdobycia ogromnej ilości barwnika już same w sobie były dość kuszącą propozycją, ale…",
+      "kr_sha256": "f2ccd7d059e2f253a246cf3dd5ded5478ef675da03e98225a29e2551925087e4",
+      "en_sha256": "1a009c42fb41b1096af3560acae59ac24e238b72ca4a4bcbe13badccabc6b63c"
+    },
+    "dataList[id=86].content": {
+      "pl": "Prawdę mówiąc, zostało jednak jeszcze coś, co nie dawało mi spokoju.",
+      "kr_sha256": "4f4d55ba0c2c4b078ced13d3793c41aa914f5d88a9d8de522172ad1de15a707f",
+      "en_sha256": "3a33a19a04740c49ba98e8bc75eb00be551358900a4bb4a6183bfca6d3e11cb2"
+    },
+    "dataList[id=87].content": {
+      "pl": "Niewyraźne wspomnienia i ich mglisty zasięg.",
+      "kr_sha256": "ba6b5cec6b134fe362ece2d3454584ceda64555e87c4071bbfcf972e7cbe31bf",
+      "en_sha256": "d9fc8cf60db5243cabc0fdfe7c8cc0c93e72421d25f6b8696fccab60a0c5c140"
+    },
+    "dataList[id=88].content": {
+      "pl": "Powód tej niewyraźności wspomnień, nazywany życzeniem: mglisty… a jednak, jak się zdawało, potężny.",
+      "kr_sha256": "6e6e4ce56fa3b817faf9eb948df7fed7de7989da45b64b61c46496d559481137",
+      "en_sha256": "28b1cb75ee9bbef23d7d1a6bd745d14e5243015e789ce88edbe719d334721362"
+    },
+    "dataList[id=89].content": {
+      "pl": "Zaciekawiło mnie, czy ten powód nie przypomina przypadkiem tego, co i mnie po trochu się przytrafia.",
+      "kr_sha256": "df07cb60410fbfc4ec3f7d7f630e563eb1dd33197d5ead85a8fb14a4e04544e7",
+      "en_sha256": "cec9511e0f15dd1f2fd836b65240dd29f0863736a52892b4919c748244321f67"
+    },
+    "dataList[id=8].content": {
+      "pl": "Eee… pewnie chodzi o barwnik, ale co… nie jest gotowe?",
+      "kr_sha256": "4eb695b6d9f1f4a01e0269eccc4975580828530b81dc431109974497d25dd625",
+      "en_sha256": "ca63329b2cb43053092c65541cb1c3f2d57bd07235b4ec7ef197ac42254a3d27"
+    },
+    "dataList[id=90].content": {
+      "pl": "I już niedługo potem znalazłem odpowiedź na to pytanie.",
+      "kr_sha256": "4d61c87575d2b92588e1d7b7fc69f7cf74927e12e917fa893231ce2880e3d87f",
+      "en_sha256": "73805d6ceadf4fcd8717c580d08de509608dd08228b376df5ea8bb5e205635e6"
+    },
+    "dataList[id=91].content": {
+      "pl": "Dawne zapiski z dziennika, pozostawione na dnie kadzi, w kątach ścian i we wszystkich zakamarkach, do których zapracowana właścicielka Farbiarni nie zdążyła zajrzeć.",
+      "kr_sha256": "3a1e404f58b7492ffddf0c9d70c921c4b12cb775ef28ac6138bef55e0999813f",
+      "en_sha256": "e9cd789bda32cf13d807890605af9076ac70515887a7022deadfb4a93a855995"
+    },
+    "dataList[id=92].content": {
+      "pl": "[…Siostra nie żyje. To przez Le Rouge, przez tych sukinsynów. Nagle tak urośli w siłę…]",
+      "kr_sha256": "f8d64636b2920308c92873a6e7735eed1433ff2085c959ff519d09088ac65bb8",
+      "en_sha256": "2a62d6c7dd7b3d3f59681242f1df72b1e338485c68dabdc071db1a73a6933f78"
+    },
+    "dataList[id=93].content": {
+      "pl": "[Nie mogę w to uwierzyć… Nie, to nie może być prawda…]",
+      "kr_sha256": "acabaeb68990d09ff5d71637bb697a4cdbaa5c60029cb7802ba7037ee067bfa1",
+      "en_sha256": "c4e8c4494e25ce46a2b9fa407bde14537aea2cf426ddcad565b43b9078e4f856"
+    },
+    "dataList[id=94].content": {
+      "pl": "[A jeszcze nie zdążyłam jej uszyć tej sukienki… Na błękitny kolor nieba, na błękit nieba…]",
+      "kr_sha256": "ebb233859f9b2bd6bb80195c1bddc8e96d0641d912b702b677cee40814b6b2a0",
+      "en_sha256": "cacd1268412ad2e30a8c6156d1b67015ca6bd5328ff2572eb2da4de2a68b70fb"
+    },
+    "dataList[id=95].content": {
+      "pl": "[Napływa ciepłe światło…]",
+      "kr_sha256": "646b2b6160ec1b0f0887f43a1dd7762051b6055595b0cd4ea12313c4068d9f06",
+      "en_sha256": "22d74df866ac5b025f2880fd1911220084472582d784d42b624e7545c4a3dc88"
+    },
+    "dataList[id=96].content": {
+      "pl": "[Czemu muszę tak cierpieć?]",
+      "kr_sha256": "f63dcc83502c92d83184f375ef8ff8153f77023f7edcda79c190a6061af8d2fa",
+      "en_sha256": "0e9cde2d148f618de8312fc724518a1271e343d1fedc5a82c3e7b1fc3850cfa5"
+    },
+    "dataList[id=97].content": {
+      "pl": "[Jeśli zapomnę o wszystkim, przestanie boleć? Przestanę też płakać?]",
+      "kr_sha256": "cd482f1b5a7f5ab62a302684a5595184c9c9ea83baaf49f7cc6f213fa11e9e28",
+      "en_sha256": "f20734e29d3440d97499da57242ac53ea58e34c1da31f4581278671cfd8c7b7d"
+    },
+    "dataList[id=98].content": {
+      "pl": "…Przeczytałem je w milczeniu i postanowiłem wsunąć je do kieszeni.",
+      "kr_sha256": "7d4529027d3bb4fb3d7bf3383e95a892287b8937ee091cc846c2f1d3bf600601",
+      "en_sha256": "04062635ebbc5df72e21c34a9751edc20609d7f0177650cc222e72553ea91e3f"
+    },
+    "dataList[id=99].content": {
+      "pl": "Bo nie chciałem zepsuć skutku życzenia, które z takim trudem się spełniło.",
+      "kr_sha256": "5cbd24e5b4af719d8516f17bddcd7d79925b139c0d3c045610bdaad14a56647d",
+      "en_sha256": "a40f9926005b451080463babc689ebe746d212574759b71b005cf00641f102b8"
+    },
+    "dataList[id=9].content": {
+      "pl": "Przyczepność, a jakże. Dopóki ten pigment jej nie nabierze, do niczego się nie przyklei.",
+      "kr_sha256": "6cd04732b850eec297344c830b0a0eb8910391aa92b0d72c9b28bdb5f1ba2b6e",
+      "en_sha256": "fc91744f615692be040f6f9443b2c6e5f26a5060312ba59f72cab108010adee9"
+    }
+  }
+}

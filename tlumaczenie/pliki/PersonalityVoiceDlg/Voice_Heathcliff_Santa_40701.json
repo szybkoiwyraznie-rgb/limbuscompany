@@ -1,0 +1,194 @@
+{
+  "entries": {
+    "dataList[id=battle_break_40701_1].desc": {
+      "pl": "Przełamanie",
+      "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
+      "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
+    },
+    "dataList[id=battle_break_40701_1].dlg": {
+      "pl": "Au, k-krzyż…",
+      "kr_sha256": "2ae5f569e75f9b1e01dc3837dea96edaa4e3ffcf8aa2e492f5215b65d8793e4b",
+      "en_sha256": "f306f418978d64f8e9d8ca90fe3471eed26142bd568d74d16c7de80f394e28a4"
+    },
+    "dataList[id=battle_clear_40701_1].desc": {
+      "pl": "Zwycięstwo",
+      "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
+      "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_40701_1].dlg": {
+      "pl": "Ostatnie sanie… pojechały…? Uff… No, jakoś i w tym roku daliśmy radę… Ej, dobra robota. Koniecznie przyłóżcie sobie coś ciepłego na krzyż.",
+      "kr_sha256": "4bfa3104dcff20af09c616bc82bb2df83a19804dc3bf027b72c3865db1dee2b7",
+      "en_sha256": "df2842cd9dcaf76393f9ee53d4925f24eba166752dc378fc1178786651ca8227"
+    },
+    "dataList[id=battle_clear_ex_40701_1].desc": {
+      "pl": "Zwycięstwo EX CLEAR",
+      "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
+      "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
+    },
+    "dataList[id=battle_clear_ex_40701_1].dlg": {
+      "pl": "He? To już koniec? Ha… Słońce jeszcze nie wstało, a można iść do domu…? Nie do wiary… O, a to co znowu? Prezent gwiazdkowy…? Ej, to nawet mnie trochę, no, wzruszyło…",
+      "kr_sha256": "881e0551256823ee99508f955e4fd9e7bd7ac8a256626ad30bb77fed94c33228",
+      "en_sha256": "df695e71845e06bf7e4e868fc1ece54b0c22bb4fdb0dcafb920a32a95ec3d2d2"
+    },
+    "dataList[id=battle_dead_40701_1].desc": {
+      "pl": "Własna śmierć",
+      "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_40701_1].dlg": {
+      "pl": "Aa… a słońce jeszcze nie wzeszło… I tu się kładę…",
+      "kr_sha256": "bb514336a156fcde1e54a54e6dbd07ee14e64fc3daff7f3dd2e43888219e2cc5",
+      "en_sha256": "33341712171a91071614e82aec4ef550c3f6583f8d9c46633ffa7f32c4fcb667"
+    },
+    "dataList[id=battle_defeat_40701_1].desc": {
+      "pl": "Porażka",
+      "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
+      "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
+    },
+    "dataList[id=battle_defeat_40701_1].dlg": {
+      "pl": "No tak, robota się opóźniła. I słońce wstało. A my i tak nie pójdziemy do domu… Czemu? Kh, khe… Bo Święta się jeszcze ‘nie skończyły’.",
+      "kr_sha256": "c45586d202bb024ebe06d98a276852c6fd916aef5f862f32873deaea43dcdfa3",
+      "en_sha256": "df4a51bd6f629a729e14010d1c66f0965660a1ee83d5722e2a25e0f887425bda"
+    },
+    "dataList[id=battle_endcommand_40701_1].desc": {
+      "pl": "Rozpoczęcie ataku",
+      "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
+      "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_40701_1].dlg": {
+      "pl": "A co, złodziej prezentów?!",
+      "kr_sha256": "1269aab9b2eeea037cbc7c5c1b57f9b0d357651392423b235f5645d4a45fee33",
+      "en_sha256": "2c1e34a19ad3be4cff4a6e020dba348dd3a6f56dda0e15c5b5fe25da37d03575"
+    },
+    "dataList[id=battle_enemy_break_40701_1].desc": {
+      "pl": "Przełamanie wroga",
+      "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
+      "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
+    },
+    "dataList[id=battle_enemy_break_40701_1].dlg": {
+      "pl": "Ty w tym roku prezentu nie dostaniesz.",
+      "kr_sha256": "f3c1c1ede8a360b668aa1b7781141cd64d3b322a40207d971e7fc327fad6e3b6",
+      "en_sha256": "b42cc920a56b98bf7a2c08c2b7e6f41b2a5573343b56c3ba07c4693e86048f20"
+    },
+    "dataList[id=battle_kill_40701_1].desc": {
+      "pl": "Pokonanie wroga",
+      "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
+      "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_40701_1].dlg": {
+      "pl": "Załatwiony! Teraz ładować!",
+      "kr_sha256": "0271ca269ee8a9ad2917841b1aef989e829e6e8bbc2f1507647465893e8bfee2",
+      "en_sha256": "589a08eddd0030fc813274ddd8deba1c958ca3d7e1f9f8e7aa052e4ca382f3f2"
+    },
+    "dataList[id=battle_select_40701_1].desc": {
+      "pl": "Wybór w walce",
+      "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
+      "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
+    },
+    "dataList[id=battle_select_40701_1].dlg": {
+      "pl": "Masz czas na pogaduchy?!",
+      "kr_sha256": "a8a99ff700ac82674d395d7b159071573fa30b8d4755ac761b8d286b3b7e84e8",
+      "en_sha256": "62ae0eb7ec8ee735f9b85b7fb6be5d28f8bc269ba75969b0ba5253acbf02dd64"
+    },
+    "dataList[id=battleentry_40701_1].desc": {
+      "pl": "Wejście na etap",
+      "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
+      "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_40701_1].dlg": {
+      "pl": "Sanie podjeżdżają…!",
+      "kr_sha256": "b46863093dc6e53a86277397389fd7daf206d5ce450dd2509e38af8bd6e0219e",
+      "en_sha256": "07ff23c395cb98ba030e3edff98b18e40c013556c26a5d780637730fbca8c598"
+    },
+    "dataList[id=formation_40701_1].desc": {
+      "pl": "Wybór do składu",
+      "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
+      "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
+    },
+    "dataList[id=formation_40701_1].dlg": {
+      "pl": "Dobra, wszyscy do mnie! Tor numer 3!",
+      "kr_sha256": "4cb03fe4b6d4b9b24394f17e6ea4beef201ead73054b60954a3987836506a34d",
+      "en_sha256": "4fb463c1e566e69302e525e8e3d219ae4af00f09eeddce09d98aea16f908b9ca"
+    },
+    "dataList[id=get_40701_1].desc": {
+      "pl": "Zdobycie projekcji wyglądu",
+      "kr_sha256": "177d52fc9a1a8b398cca8277de92ea4ea02c6f8577e4f6e9d602ae173a1692a6",
+      "en_sha256": "815b541bc8b05e16c63e8ebb43af9558ac0236c5dfc75578b48915a7c408416b"
+    },
+    "dataList[id=get_40701_1].dlg": {
+      "pl": "Znowu przylazł… Ten dzień… Haa… Dobra, zebrać się do kupy! Parę dni ostrej, kurwa, harówki i po sprawie, więc skupić się i jazda! Hę? No to Wesołych Świąt, nie?!",
+      "kr_sha256": "79c355215763520575fef7a7ad44b7f673f0a89a059d0badf794d4a79a31bbbc",
+      "en_sha256": "64be14460e9cfb1f14d9b807a3f9ab5eb0685ba966081805b7217167678d7664"
+    },
+    "dataList[id=lobby_morning_40701_1].desc": {
+      "pl": "Poranne powitanie",
+      "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
+      "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_40701_1].dlg": {
+      "pl": "Masz czas zaglądać do fabryki…? Skoro już rano, to nie snuj się po innych zespołach, tylko chodź tu i szykuj, co idzie na załadunek. I rozruszaj plecy zawczasu.\nNie chce ci się rozciągać, to ci krzyż strzeli, jasne?",
+      "kr_sha256": "8619c7ee00bb3d64aff90a9ad47c5cc74c9084450ff55b4086d483b987bacb3c",
+      "en_sha256": "5908fcd4afddb2932e5ed016c5f6d5c87964994568a8a09852b84d57a3f2183a"
+    },
+    "dataList[id=lobby_night_40701_1].desc": {
+      "pl": "Wieczorne powitanie",
+      "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
+      "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
+    },
+    "dataList[id=lobby_night_40701_1].dlg": {
+      "pl": "Zmiana wieczorna…? A ty co, z byka spadłeś? Na Święta nie ma zmian. Nikt nie idzie do domu, przerzucamy pudła, aż słońce wzejdzie. Wszystkie inne fabryki robią teraz to samo, myślisz, że ktoś ma ludzi na zbyciu?",
+      "kr_sha256": "278ff80463d3164de101483956bd44ea69d4a717f7406754a427e7918b6c6d67",
+      "en_sha256": "d88eb91c163407411e124ebbd1c4a7bc4a10a90873ed5783fb50c13de56f8a4d"
+    },
+    "dataList[id=lobby_noon_40701_1].desc": {
+      "pl": "Popołudniowe powitanie",
+      "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
+      "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_40701_1].dlg": {
+      "pl": "Nie no, ej! Nie tam, mówię, że masz czekać przy taśmie! Jak będziesz tak latać w tę i we w tę cały dzień, to kiedy my zjemy obiad?!",
+      "kr_sha256": "b0320f3af901b81a3d5cdb41c33f89d205476fa24cc3b9f5925199bfc588a6bf",
+      "en_sha256": "357d0fb6e587f0a94a63cc0aa6cde27ab97e65119787c4c636172da1e7a5097c"
+    },
+    "dataList[id=neglect_40701_1].desc": {
+      "pl": "Bezczynność",
+      "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
+      "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
+    },
+    "dataList[id=neglect_40701_1].dlg": {
+      "pl": "…Uch, panie kierowniku… c-co właściwie jest w tym worku…?",
+      "kr_sha256": "8d5de020a72d31f2731af15a4c2af695f5b6a6178618a8b44fcc580e3ff97cbe",
+      "en_sha256": "0d3ef90195fb7b36714f3b213969547269add2edf1c626ea98249b273303265e"
+    },
+    "dataList[id=smalltalk_40701_1].desc": {
+      "pl": "Rozmowa 1",
+      "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
+      "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_40701_1].dlg": {
+      "pl": "Zamiast roznosić prezenty po jednym, trzeba wycelować w chałupę, co ma dostać, i walnąć z armaty, mówię ci! Bo kiedy… kiedy to wszystko rozwieźć?!",
+      "kr_sha256": "c435eb9cab1e24128da101bd35ec1699e750131af615278d26da569f5748e496",
+      "en_sha256": "e9bb62392f8c9aa0c9c1a401e88890714e1fe072cac2ccb21fda1f448ef4f958"
+    },
+    "dataList[id=smalltalk_40701_2].desc": {
+      "pl": "Rozmowa 2",
+      "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
+      "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
+    },
+    "dataList[id=smalltalk_40701_2].dlg": {
+      "pl": "Taa… nic dziwnego, że od dzieciaka działali mi na nerwy ci, co gadali, że budzili się z prezentem przy łóżku.\n…Widać czułem, że żeby ten prezent tam leżał, ktoś musi się przy nim zajechać. No bo nie ma, żeby tak po prostu wyskoczył z powietrza.",
+      "kr_sha256": "3a3447d1c3010ffd403d8d6d113000cf860cc212cef7e75e10f4bae76537e2f9",
+      "en_sha256": "654a09adcc869cb58f7ae45b3af51d3ee15d898d0dddd97fbc68f93d98d5918e"
+    },
+    "dataList[id=smalltalk_40701_3].desc": {
+      "pl": "Rozmowa 3",
+      "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
+      "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_40701_3].dlg": {
+      "pl": "Co? Potrząsnąłeś pudłem i coś tam chlupocze…? Dawaj… Ej, to… …A! P-przecież nie wolno się ciekawić, co jest w prezentach… R-rusz się i rób swoje! Ja się tym… zajmę.",
+      "kr_sha256": "b2e7d098592656c90feb00db93e66a86083b7dc28f50a504d90665de257c6a22",
+      "en_sha256": "7723fa3ff6e196153120fe38f9cfc108f4f0ef5913198b6ea69f0b523f8c99ce"
+    }
+  }
+}

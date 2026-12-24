@@ -2998,7 +2998,7 @@ Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: liczni
 Moneta 1: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +4)  
 Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 4  
 Moneta 3: Zużywa: [Amunicja - Więzień] 6  
-Moneta 3: This Coin attacks all targets of the attack  
+Moneta 3: Ta moneta atakuje wszystkie cele ataku  
 Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)  
 Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
@@ -3011,7 +3011,7 @@ Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: liczni
 Moneta 1: [Przy trafieniu] Zyskuje: [Zachowanie] (licznik +4)  
 Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 4  
 Moneta 3: Zużywa: [Amunicja - Więzień] 6  
-Moneta 3: This Coin attacks all targets of the attack  
+Moneta 3: Ta moneta atakuje wszystkie cele ataku  
 Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)  
 Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 

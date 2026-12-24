@@ -980,6 +980,11 @@
       "kr_sha256": "13ac89ce7269ecfbcfe1d9fa5bdf5b8ba3f16b1a0c1aaac26c8b72165b915316",
       "en_sha256": "b3e1327f8cd1692bb40fd9d96d4ad4a6bdef2249bdb3105157be88f47891cbaf"
     },
+    "dataList[id=limtochess_defense_identity_condition_10817].content": {
+      "pl": "Używa obrony, gdy nie ma Medium Nabłyszczającego i przychodzi kolej na Umiejętność 1 lub 2 albo, atakowana, ma Przyspieszenie Regulatora Gęstości Ściegu co najmniej 12",
+      "kr_sha256": "db14aec5d09db948b23e6c358527df66f403ae1de3d2880f67d656abfec52ff0",
+      "en_sha256": "e7944d57471c2b77a47097da02e61a2d7ebb76cc1bc02047e47ffb8bf7fdd204"
+    },
     "dataList[id=limtochess_defense_identity_condition_10902].content": {
       "pl": "Używa obrony, gdy jest atakowany, Oddech wynosi co najmniej 5 i pasywka Kokuuntō pozwala na wzmocniony kontratak",
       "kr_sha256": "a16fe4564c3f48e48260fb0d33ec9363d97a9f7677daf33dbcb8ccdbfac39848",
@@ -5830,6 +5835,11 @@
       "kr_sha256": "6a6b24828127792f01c8c50375a4f7e05ee2ad922c6a65b6c168678cf721b5de",
       "en_sha256": "166d0e5bf4041f428d8eb868a3d6795675150ed9443cae225eba7e35b23438ad"
     },
+    "dataList[id=mission_ui_condition_tags_401005016].content": {
+      "pl": "Ukończ walkę z bossem schematu 5, ani razu nie odświeżając pakietów w jednej rozgrywce",
+      "kr_sha256": "a8702103832672585e44bc74bf15bfde8912e14796619c32e1d9d3da5010d663",
+      "en_sha256": "9161d632dd51942ce8f5e8a36de652f8d7761c25a69922f603a2b11f1c3bae2b"
+    },
     "dataList[id=mission_ui_condition_tags_401005017].content": {
       "pl": "Ukończ walkę z bossem schematu 5, odświeżając Tożsamości co najmniej 5 razy w jednej rozgrywce",
       "kr_sha256": "4561f508cd82a71406f486554b88e469c0948d22059e78ee32d24c18a682b970",
@@ -5849,6 +5859,21 @@
       "pl": "Ukończ walkę z bossem schematu 5, ani razu nie odświeżając Tożsamości w jednej rozgrywce",
       "kr_sha256": "078bacb0a56a21973049ca010976d2b28e0e49c10fd14758d008176cd9979df6",
       "en_sha256": "cba70f9d879f733ca7afc1ab847fe00ce323c34cba9178c60152818e2c005de7"
+    },
+    "dataList[id=mission_ui_condition_tags_401005021].content": {
+      "pl": "Ukończ walkę z bossem schematu 5 po co najmniej 1 pokusie",
+      "kr_sha256": "f7ea006980be7e0d81d6d3b73b0fa2e9996e8e881c801f1fca2c8160b50caf61",
+      "en_sha256": "dcfd61529e83014b94928a22b1a5be33392aa34a23b6a781fd473673252d1f98"
+    },
+    "dataList[id=mission_ui_condition_tags_401005022].content": {
+      "pl": "Ukończ walkę z bossem schematu 5 po co najmniej 2 pokusach",
+      "kr_sha256": "412e1f944f85128b5fe9fbf0760002c4f93e8cb16ec54a817064c051ffe2a1ca",
+      "en_sha256": "24f19facd53f63b7bd99a29efdbd06d6ff572120d5c59d0f21e31b7e669da7fc"
+    },
+    "dataList[id=mission_ui_condition_tags_401005023].content": {
+      "pl": "Ukończ walkę z bossem schematu 5, odwiedzając co najmniej 2 zwykłe opcje wyboru (bez opcji zmiany komnaty bossa)",
+      "kr_sha256": "03d3eda44792ee42989c384b826d7eef6320c673ac3211019faa54eed6792922",
+      "en_sha256": "24ee85c5b520575c2e42c6bbc1650c2af358fbc5678afdf48ff8ce7702620642"
     },
     "dataList[id=mission_ui_condition_tags_401005025].content": {
       "pl": "Ukończ walkę z bossem schematu 5, wystawiając wszystkie Tożsamości z początkowego składu automatycznego, bez ich wymiany",
@@ -5880,6 +5905,21 @@
       "kr_sha256": "78da53f223788e0cf384e821925a9d82f34e078aa36848ea5f14f70e28d21968",
       "en_sha256": "f06116f968d76e83836999c8cf0558d5611628a1ae11687804b0a932d936122b"
     },
+    "dataList[id=mission_ui_condition_tags_401006005].content": {
+      "pl": "Ukończ walkę z bossem schematu 5, mając co najmniej 2 wypaczenia schematu w schemacie 5",
+      "kr_sha256": "707047d7e588f48d2ec1f1e5dd2eba1b8dccac315cf55c258fd0bfe28686d66b",
+      "en_sha256": "f709e717be88b35555fcd36606f647da9d9457134b0482ff5f21e849eaef1d9d"
+    },
+    "dataList[id=mission_ui_condition_tags_401006006].content": {
+      "pl": "Ukończ walkę z bossem schematu 5 bez ani jednego wypaczenia schematu",
+      "kr_sha256": "4ece668dcaeb12c88b2108a2d237513ad98715ab3756833a9967339c1547c9fd",
+      "en_sha256": "f5f7b05d380a11ba663249f5c3c31b78479693a9d387a7f656c94c09b36ffe42"
+    },
+    "dataList[id=mission_ui_condition_tags_401007001].content": {
+      "pl": "W jednej walce pokonaj co najmniej 5 wrogów 1 Tożsamością",
+      "kr_sha256": "4171ded15430ab4a8a2b519f9303c28b57eda4cf99826a4bf8293b86ba804514",
+      "en_sha256": "fe641c480408ad35ecc2e2f034303d4b677dece9e6c7a1e8a4fb273559512b04"
+    },
     "dataList[id=mission_ui_condition_tags_401007002].content": {
       "pl": "W jednej rozgrywce pokonaj co najmniej 30 wrogów 1 Tożsamością",
       "kr_sha256": "ea743ea1ce721b5a3ddf720f8cc0209291c543ba1ca93c4d8604a07420f9df99",
@@ -5899,6 +5939,21 @@
       "pl": "Ukończ walkę z bossem schematu 5, używając E.G.O co najmniej 5 razy",
       "kr_sha256": "4b97b5156abc9f73e4bf99c2ba6f8068d6f30ed11fce861a6d319710c135e5cc",
       "en_sha256": "2c24367dbe4654fe0b826880ae39297c44952f530614296c35ab48b9fb0e1582"
+    },
+    "dataList[id=mission_ui_condition_tags_401007006].content": {
+      "pl": "Ukończ walkę z bossem schematu bez śmierci sojuszników",
+      "kr_sha256": "3b38192e292c12904a4472ee823b67d2fa28af0882b38e2f2d3fae2b730348ad",
+      "en_sha256": "695ee41684fa8057126cc016c2ddfbd27cf98cad09db5ab1f92c7c6baaa122d5"
+    },
+    "dataList[id=mission_ui_condition_tags_401007007].content": {
+      "pl": "W jednej rozgrywce ukończ wszystko do walki z bossem schematu 5 z łącznie najwyżej 2 śmierciami sojuszników",
+      "kr_sha256": "3feba25b9fabb534165fb5275fb5a91f02c4c8f83e5bf4c1ba8e9ecd61f64f16",
+      "en_sha256": "36e6a8795bf3a0c4e4d6428d06ada70ee894ad97ab325e5ce59419f7391b7d26"
+    },
+    "dataList[id=mission_ui_condition_tags_401007008].content": {
+      "pl": "Co najmniej 2 razy przerwij ‘Postawę dobycia’ Mine, dowódcy 3. Oddziału Klanu Kurokumo, i ukończ walkę z bossem",
+      "kr_sha256": "5305e9e6a1ab1d41ef006205f8c4481ad00c8e5cc4ce03a2b79023d476bcc424",
+      "en_sha256": "657049b5145a332e0256c9e76ea861b8998f92c24c8993304fe9e0399a7bc748"
     }
   }
 }

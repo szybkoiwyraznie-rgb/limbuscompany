@@ -519,6 +519,301 @@
       "pl": "Nieobeschnięta wilgoć",
       "kr_sha256": "5ac923bbf00e7f736f339bbab2efd8e4c41fb172ddaaa573c812f8174bc11847",
       "en_sha256": "aadf2b04e175bd149885bcfb30cad72550c31851b14b0e1895769f25f3a96f10"
+    },
+    "dataList[id=164101].desc": {
+      "pl": "Zaczyna etap z 45 pkt Poczytalności",
+      "kr_sha256": "b8c76ab294c01120990f12e6c0664658026b7b33b7eab90dfee0bec1f1ed722d",
+      "en_sha256": "5180a56fbca4c9c91fb66b34d47d0d0d35a67b00042447eeac09371b7e6b49f2"
+    },
+    "dataList[id=164101].name": {
+      "pl": "Walka trwa dalej",
+      "kr_sha256": "96a971aed2ec52a975a74a09b03ec3cc2fa277fb9c061e6814c931f7b9f9f410",
+      "en_sha256": "7aade3c684dd2ebdeff1ba4cd0f913427a4ca253c4e3047d3e8a3bbde738c817"
+    },
+    "dataList[id=164102].desc": {
+      "pl": "Jeśli na początku tury na polu walki są najwyżej 2 jednostki Wygarbowanych Więźniów, powstaje dodatkowy slot\nNa koniec tury za każdą <color=#ff6000><mark=#ff000040><b><u>jednostkę Wygarbowanego Więźnia na polu walki</u></b></mark></color> zyskuje na następną turę: [AttackDmgUp] 1",
+      "kr_sha256": "ccd1addb55e1a7fb29b9a2edcb0cef99e9bad947b5b59813c69dc03ceae47e5b",
+      "en_sha256": "b6113b1be69094125d66eb0042a218f191c37079cda152f8f48dd19ec6fde3e9"
+    },
+    "dataList[id=164102].flavor": {
+      "pl": "Zdziera skórę z grzeszników i zeskrobuje przywarte grzechy, by pozyskać surowiec.",
+      "kr_sha256": "16dc142437e38cbab09b0a3af90c2cb8e8c440b042a6e81dbb46e2b6c4e95f91",
+      "en_sha256": "c6b697d0008bd9fd5e35fb49cf494391a425e2ca2c8a533485735e80c73636ef"
+    },
+    "dataList[id=164102].name": {
+      "pl": "Pozyskiwanie surowej skóry: grzech pierworodny",
+      "kr_sha256": "90ec32f837c4597766bf698bab4af502a1c921299959be9ee11684f25775ab47",
+      "en_sha256": "7ca3353c0bdd5499ba762b51d6d2c23d3f3c3dab42ec9fcd78d12cf44736d2de"
+    },
+    "dataList[id=164302].desc": {
+      "pl": "Na początku etapu nakłada na wszystkich wrogów: [BuffetScruple] (wliczając oczekujących)\n\nGdy przy użyciu umiejętności cel <color=#ff6000><mark=#ff000040><b><u>ma efekt [BuffetScruple]</u></b></mark></color>, traci 10 pkt Poczytalności",
+      "kr_sha256": "44ac6796bdc7a5fd9449fd3d5010d4ee4c4a01f994a66b2db91f515df351c690",
+      "en_sha256": "704403a758b192495b7b778f03228a13203c2c011f88b51b5adc4e1177237e3b"
+    },
+    "dataList[id=164302].flavor": {
+      "pl": "…Jesteście na samym zewnątrz mojego ciała, a zarazem zajmujecie miejsce w najgłębszym moim wnętrzu.",
+      "kr_sha256": "18e291c017264076b83899b658fb7832ee71e503deaf28f1445afc12b5952966",
+      "en_sha256": "85bfec432ee1953b3e8dd2fa1c510fd434a83ab68d43bf14396571f35525fb9f"
+    },
+    "dataList[id=164302].name": {
+      "pl": "L'Extimité",
+      "kr_sha256": "bfa2eb47735bfd4f48dbdfbf8da5b8f58f4a11fde7912c4f4dec70a556695bb5",
+      "en_sha256": "b5d3d693c4a5aaeb9c5578d509f4cfe483fcc96053143cba686a6afb75e7a7ba"
+    },
+    "dataList[id=164302].summary": {
+      "pl": "Spadek Poczytalności",
+      "kr_sha256": "499d96e4cde46c4a1d27304542110900cdc225d3037959bdd512758cc7ef88de",
+      "en_sha256": "301f6a3218ae0e375c084421d33d832f385b1ea641c6b43a75b6a6310f7e5981"
+    },
+    "dataList[id=164303].desc": {
+      "pl": "Gdy Grzesznik z efektem [BuffetScruple] wygra starcie z określoną umiejętnością,\n<color=#ff6000><mark=#ff000040><b><u>Szkarłatny Bóg zyskuje: [BuffetDream] 1</u></b></mark></color>\nGdy [BuffetDream] osiągnie 5, zmienia się schemat ataku, a wygrane starcie z umiejętnością z nowego schematu wygrywa walkę\n\nMoc efektów [Combustion], [Laceration], [Vibration], [Burst], [Sinking] kumuluje się maks. do 50, a licznik maks. do 15\nObrażenia HP i Poczytalności otrzymywane od efektów [Combustion], [Laceration], [Vibration], [Burst], [Sinking] -50%\nStała Panika\nJeśli na koniec tury panikuje, Poczytalność wynosi 0\n\nOtrzymywane końcowe obrażenia -70%. Za każdy punkt [BuffetDream] redukcja maleje o 8%",
+      "kr_sha256": "517700306abc0d30a15c92cdbb057b15f704a27f6f3c6230f1523e16f11d0fb6",
+      "en_sha256": "7390437728f650bffbec86b2863d420fd3a07e5ffc6b8eef5d54d2898e09aee8"
+    },
+    "dataList[id=164303].flavor": {
+      "pl": "Ja. Zobaczyłam swoje odbicie w wodzie. Mam pełne ciało…",
+      "kr_sha256": "0ae42f072c7094db0df5630e8351f335a6c5061df0eae6cc5dc3c0cb4b3916b1",
+      "en_sha256": "43c72d112cebef26cd913bc232ebc88597313fa2d713b286c4dc8cdf2ae7b9ce"
+    },
+    "dataList[id=164303].name": {
+      "pl": "Le Moi",
+      "kr_sha256": "c16f55122357b702f62c103fc3037e35d564c93003b9716a9ccf1dff8a7edbe2",
+      "en_sha256": "925a636f7b07186593ee2607c8fe4fd4bc63d8645d74c158297bc90de143a876"
+    },
+    "dataList[id=164305].desc": {
+      "pl": "Jeśli na początku tury nie jest w stanie [BuffetRouge],\na licznik efektu [ChargeRouge] na sobie to min. 15,\nzużywa cały licznik efektu [ChargeRouge] i zyskuje maksimum efektu [BuffetRouge].\nOdzyskuje 2 pkt Poczytalności za każdy zużyty punkt licznika efektu [ChargeRouge]\n\nJeśli przy użyciu umiejętności nie jest w stanie [BuffetRouge],\na licznik efektu [ChargeRouge] na sobie to min. 10,\nzużywa 10 licznika efektu [ChargeRouge]: moc monety +2",
+      "kr_sha256": "60d77c2d46e9e6e016efdffd07ddba19653ecfb88a8234b96c4154e2188718de",
+      "en_sha256": "b9b0a62a19d48ee8a5e01822b0b9ba8c239d6b8ed5d4a3a0001242f07e4300e3"
+    },
+    "dataList[id=164305].flavor": {
+      "pl": "Na czerpanie rozkoszy z życia nałożone są warunki. A skoro są warunki, cielesna przyjemność ma granice i koniec, i z konieczności zawodzi.",
+      "kr_sha256": "134d0060af205c03a3adef08932d3d4585ec64179419b4549204be525f138963",
+      "en_sha256": "5958e212fb10b8743b821e5272fe6cf14a693a93b210717194c5c7936fbde7e9"
+    },
+    "dataList[id=164305].name": {
+      "pl": "La Jouissance phallique",
+      "kr_sha256": "8d9495620a556a10e3b3afc49bbd9dadbf9c59897180a33c962342aea1013a5f",
+      "en_sha256": "b3901451ba8627b6a79e0c689b236fe20c62623a40889e47ce6af6f2a1fee931"
+    },
+    "dataList[id=164305].summary": {
+      "pl": "Zużywa licznik Pulsowania, zwiększając moc monety",
+      "kr_sha256": "4ac707a47761b6cd62673b9e9bc872f1cd6eee5b20035eb2bfd6a8afba9d4973",
+      "en_sha256": "282ef25e374db642ba45e50196753acbd6030cf94db2c90805b947e2b28e16dd"
+    },
+    "dataList[id=164610].desc": {
+      "pl": "Za każdy punkt [UnresolvedFeelings] na sobie otrzymywane końcowe obrażenia -2% (maks. -60%)",
+      "kr_sha256": "dac90b83ed64286a6b5ede34a86d8d023b035b1d5787176d7a4096f91b4b52ed",
+      "en_sha256": "2999070091ce0e9e1ba7b01e369d7fc5fd53b418bdfe1184f03a52e376593450"
+    },
+    "dataList[id=164610].name": {
+      "pl": "Przytłaczające cielsko",
+      "kr_sha256": "45c772f0d63486818ea5acf474d0e82c25a1817400e669cade9c43c0fe611a0f",
+      "en_sha256": "ced3c93afd1af1e393b68f4087b81d239668fb09a5b1c91ded4f5ee714a2bbcc"
+    },
+    "dataList[id=164701].desc": {
+      "pl": "Obrażenia od [Combustion], [Laceration], [Vibration], [Burst], [Sinking] -50%\n\nDziała efekt [PanicChangeLock],\na na koniec tury w stanie paniki Poczytalność zmienia się na 30\n\nNa początku etapu:\n- Poczytalność zmienia się na 30\n- Zyskuje: [UnstableConnection] 2\n\nCo 3 tury używa potężnej umiejętności\n- Po przyjęciu w tej turze ciosu od Grzesznika zyskuje: [ParryingResultDown] 1 (1 raz na Grzesznika)\n\nGdy HP wynosi 1 lub mniej, zmienia się faza",
+      "kr_sha256": "75ddcbd1c61704dd19596fe09f781aed06e0bfa76f97d3aeb660b35792ffa419",
+      "en_sha256": "b03ffa754a86c849e092e4071b1bb9726eb3ac0de46205472a487e9eca8109e5"
+    },
+    "dataList[id=164701].flavor": {
+      "pl": "Namiestnik Czarnego Boga, który potępia zbłąkanych.",
+      "kr_sha256": "a386a52610aee62d67417752e818dc554f27096d4df062835ac8ccda12b9650b",
+      "en_sha256": "229a35d141dd43b76081d110db4d8b2e3c03dd398eb69f454a161c0497d9b1f6"
+    },
+    "dataList[id=164701].name": {
+      "pl": "Namiestnik Boga",
+      "kr_sha256": "2eb70fee7fdea8611ce3ae1a32b79f606fab06fd8004dc3c2080c23f29c60efc",
+      "en_sha256": "da7d988f46c31982c87cb26515d7c626ee003cbc4f1bbee5e1c5bf2401e1a1a7"
+    },
+    "dataList[id=164701].summary": {
+      "pl": "Co 3 tury używa potężnej umiejętności\nGdy HP spadnie do 1 lub mniej, zmienia się faza\nOtrzymuje mniejsze obrażenia od [Combustion], [Laceration], [Vibration], [Burst], [Sinking]",
+      "kr_sha256": "b7bb4bc835323fd4894131874079c2acbfd167157e242353a7bd86098daa1b96",
+      "en_sha256": "c8f6c7326043150fa6e2b543b67a7c0f95e8b6c48b003fcaccb95b439c723d28"
+    },
+    "dataList[id=164702].desc": {
+      "pl": "Na początku tury <color=#ff6000><mark=#ff000040><b><u>przywołuje dwa Świeczniki Kary</u></b></mark></color>\n- Z każdą turą <color=#ff6000><mark=#ff000040><b><u>liczba przywoływanych na początku tury Świeczników Kary +1</u></b></mark></color>\n- Na polu walki mogą być najwyżej 4 Świeczniki Kary\n\nZa każdym razem, gdy zostaje zniszczony Świecznik Kary na polu walki, Strażnik Więzienny zyskuje: [Vulnerable] 1\n\nPrzy użyciu umiejętności:\n- Jeśli główny cel ma <color=#ff6000><mark=#ff000040><b><u>szybkość 1</u></b></mark></color>, <color=#ff6000><mark=#ff000040><b><u>wszystkie monety tej umiejętności\nzmieniają się w: [SuperCoin], moc końcowa +2, obrażenia +100%</u></b></mark></color>\n- Jeśli na polu walki nie ma Świeczników Kary: siła starcia -1",
+      "kr_sha256": "4b62a6835521dca609fe210b8d63323878a5e14c9726be7ea87c4b0fb4d44263",
+      "en_sha256": "b47edcab2dcced9240186934997542d9201a4c24997e37dc0ed1e5d324315f08"
+    },
+    "dataList[id=164702].flavor": {
+      "pl": "Świece spadające na grzeszników, którzy sprzeciwiają się przeznaczeniu domu towarowego.",
+      "kr_sha256": "87b676e2d6824bfc01d65584ac8d6f847437d160208fbbd3c296429c49e650ca",
+      "en_sha256": "b71cbcca3a208a099eb5dd44617d23bb8bf1e70a8d278427ce32eb6792be4e9e"
+    },
+    "dataList[id=164702].name": {
+      "pl": "Święte świece kary",
+      "kr_sha256": "6514233c06fe671fb5ae0d15915ab6fd0b04f4690a5cd94e6ed7b24eec56144d",
+      "en_sha256": "87e24428f60ac3848813351c79f6264ba6010a992724db0e6240a3aec5fd4f1f"
+    },
+    "dataList[id=164702].summary": {
+      "pl": "Co turę przywołuje Świeczniki Kary, po ich zniszczeniu zyskuje: [Vulnerable]\nJeśli główny cel ma szybkość 1, umiejętność zostaje wzmocniona",
+      "kr_sha256": "65915a112395c0a46198bc6a3047bd256b0575ec2c2574b1433a1be0e4ec9637",
+      "en_sha256": "59daf0eb5da45a06c777fe5c3e40854fb7348b9ebd82a928bc72249d68991fdb"
+    },
+    "dataList[id=164704].desc": {
+      "pl": "Na początku etapu <color=#ff6000><mark=#ff000040><b><u>moc [ChargeNoir] na sobie +3</u></b></mark></color>\n\nZa każde łącznie zużyte w walce\n10 pkt licznika [ChargeNoir] na sobie zyskuje: [ChargeNoir] (moc 1)\n\nGdy na początku tury licznik [ChargeNoir] na sobie wynosi mniej niż 10,\nlicznik [ChargeNoir] na sobie +5\n\nEfekt [ChargeNoir] ‘na koniec tury licznik -1’ nie działa",
+      "kr_sha256": "1a46998e05206615a3d9451c86dee8e26af0f08087e1af36a8e4c8aea99fe820",
+      "en_sha256": "c945ab82998f59cfc95ac1c189072c9f634cd5a5c608b62c67323a67541834a6"
+    },
+    "dataList[id=164704].flavor": {
+      "pl": "W Systemie Sisyphe to zachowanie jest zachowane doskonale.",
+      "kr_sha256": "ea5dcfc5ea7c14964ee74d194316ee5d7de3a9d58f8a055b97c533a89c0f5074",
+      "en_sha256": "bd482746bca1a83cb537f00fe6f35df171c9cdd80bfb16311bee24a045f660ad"
+    },
+    "dataList[id=164704].name": {
+      "pl": "Doskonałe zachowanie",
+      "kr_sha256": "3158b6e1fe0733a1f5fa9c0572780d8e50b13ef47f29513e95a63515c402be35",
+      "en_sha256": "470b9bd63f5531b0e7ec57642081ae3f5066b23ee224f3d9a933be5b0059f5b0"
+    },
+    "dataList[id=164704].summary": {
+      "pl": "Łącznie zużywany licznik efektu [ChargeNoir] daje moc efektu [ChargeNoir]\nLicznik efektu [ChargeNoir] nie maleje na koniec tury\nNa początku etapu moc efektu [ChargeNoir] rośnie",
+      "kr_sha256": "265248bce22cf8b840f7796f715dec156d950fc500f849be2c0b0c563b2d9396",
+      "en_sha256": "44651864a2b503e4a0fddce568f00062c3c62fa9d1073b2acaa5df83b34e916d"
+    },
+    "dataList[id=164711].desc": {
+      "pl": "Na początku tury losowi Grzesznicy otrzymują: [GoldenHideWarderFirstPhase] i [GoldenFabricWarderFirstPhase]",
+      "kr_sha256": "793ce87561cf232aaa7cc26309573dbe268d3cabdc5ad1803177fe0dd81617b6",
+      "en_sha256": "fb1efb73936fa643ad9716a6081f10ddfd944fba0fa4ce27030f72c7d5a5d1f9"
+    },
+    "dataList[id=164711].flavor": {
+      "pl": "“Te uosobienia bezruchu i przemiany… to z pewnością potęga Boga…!”",
+      "kr_sha256": "94db580bce7771d44132cfb518340bd87bb67fede8ca81ed518363713be61ed4",
+      "en_sha256": "84a9498162e0c705e52e08374bef23c5f3283e29cd4e8c56220e487d84f58eb5"
+    },
+    "dataList[id=164711].name": {
+      "pl": "…Niemożliwe!",
+      "kr_sha256": "758e61edf9a05f1f1c09102a4c164cdb47bf92ba5ba8c3bec116f4c8df77c74b",
+      "en_sha256": "4da0dc23a8ab789ab3acacf6ace75a1b965f8173bd9f60838d4c1aa143d6f6d4"
+    },
+    "dataList[id=164711].summary": {
+      "pl": "Co turę nakłada na losowych Grzeszników: [GoldenHideWarderFirstPhase], [GoldenFabricWarderFirstPhase]",
+      "kr_sha256": "afd42be1425b74abee0db575415a1cd53496f115565504befd174ddde22e107f",
+      "en_sha256": "b92c0a58ec78ace575a228aad6fece7abfbc456b8c4267dd463420d5f6804fa9"
+    },
+    "dataList[id=164801].desc": {
+      "pl": "Obrażenia od [Combustion], [Laceration], [Vibration], [Burst], [Sinking] -50%\n\nDziała efekt [PanicChangeLock],\na na koniec tury w stanie paniki Poczytalność zmienia się na 30\n\nNa początku pierwszej tury po pojawieniu się:\n- Poczytalność zmienia się na 45\n- Zyskuje: [SpreadingVoiceSecondPhase] 100, [LeaderVoiceSecondPhase] 3\n- Moc i licznik efektu [ChargeNoir] z poprzedniej fazy zostają zachowane",
+      "kr_sha256": "d66748fd754e19e5df83b391cd44c3f52526928225ea2844aa4fd5d5c114549e",
+      "en_sha256": "bafff2da6a8f6b55d2508c5e082bf549e470ea563fa36d9715acf55acc69e453"
+    },
+    "dataList[id=164801].name": {
+      "pl": "Zgodnie z regułą zachowania",
+      "kr_sha256": "ed015bcce3f518c6cd72420b1fe0ad7fc5e866b27a5db2e1f102fcfb81d7133c",
+      "en_sha256": "47117fbc040793f030cce6f8e4459d58172aa006d259e4f773c89dd121d29cec"
+    },
+    "dataList[id=164801].summary": {
+      "pl": "[PanicChangeLock]\nZachowuje moc i licznik efektu [ChargeNoir] z poprzedniej fazy\nOtrzymuje mniejsze obrażenia od [Combustion], [Laceration], [Vibration], [Burst], [Sinking]",
+      "kr_sha256": "9a9e192af3d5b5ce5debe733ffd5eae3ca9260e5fd6be61c29179ae6b60f10a0",
+      "en_sha256": "696de1f67e90c7c5508d70785b802345a7d976a68a9610904f1634a0852b5579"
+    },
+    "dataList[id=164802].desc": {
+      "pl": "Gdy na początku tury ma efekt [SpreadingVoiceSecondPhase],\nzmienia schemat i używa <color=#ff6000><mark=#ff000040><b><u>mocnej umiejętności ‘Sąd…! Wyrok…! Potępienie…!’</u></b></mark></color>\n- W tej turze minimalna i maksymalna szybkość +20\n- <color=#ff6000><mark=#ff000040><b><u>Gdy w tym schemacie Strażnik Więzienny przegra starcie</u></b></mark></color>,\nw kolejnej turze znów zmienia schemat i używa <color=#ff6000><mark=#ff000040><b><u>mocnej umiejętności ‘Wykonanie wyroku’</u></b></mark></color>\n\nZa każdą zmianę [SpreadingVoiceSecondPhase]/[EncompassingVoiceSecondPhase]\n<color=#ff6000><mark=#ff000040><b><u>odzyskuje 45 pkt Poczytalności</u></b></mark></color> i <color=#ff6000><mark=#ff000040><b><u>zyskuje: [LeaderVoiceSecondPhase] 1</u></b></mark></color>\n\nHP 1 lub mniej: zmiana fazy",
+      "kr_sha256": "be103273ad61057152ae8e388a4b8837514628140185bf5ea025995e679ff8c3",
+      "en_sha256": "f5aa843f704d7a5dfe85f839ef06ba78f7a310e05ed3ebcdf4087ab18971ca18"
+    },
+    "dataList[id=164802].flavor": {
+      "pl": "Ci, których grzechów nie odkupiła nawet kara… umrą w dniu sądu.",
+      "kr_sha256": "0419feb2a0d10c75f332f8be5cb9d8c4c5286929a64a2c57a71ccf18528eea0a",
+      "en_sha256": "552bbb02a81077674739d4964647f86a0fc91956314c7613ce4a4eb1abc4c7a9"
+    },
+    "dataList[id=164802].name": {
+      "pl": "Dzień Sądu",
+      "kr_sha256": "040fb6f7a1b5591d4125d82035a4486395d071952f2d97a5c7e10afbb59eab72",
+      "en_sha256": "b8d36270d4ad358e44adcc64a900b7f7938d8cc7fac30035105384b8806b8617"
+    },
+    "dataList[id=164802].summary": {
+      "pl": "Z efektem [SpreadingVoiceSecondPhase] używa potężnej umiejętności\nPo przegranym wtedy starciu w następnej turze używa ‘Wykonanie wyroku’",
+      "kr_sha256": "fef8dd6746fe71172a5b2dd19639f602def30726210581c48b74c9e3fe213ff6",
+      "en_sha256": "d33dc00b1ccf1bd5206856208f71bcc025dc10699b61b87ba581f9591be3312c"
+    },
+    "dataList[id=164804].desc": {
+      "pl": "Za każde łącznie zużyte w walce\n10 pkt licznika [ChargeNoir] na sobie zyskuje: [ChargeNoir] (moc 1)\n\nGdy na początku pierwszej tury po zmianie fazy moc [ChargeNoir] na sobie wynosi mniej niż 5,\n<color=#ff6000><mark=#ff000040><b><u>moc [ChargeNoir] rośnie do 5</u></b></mark></color> i na tę fazę <color=#ff6000><mark=#ff000040><b><u>zyskuje: [Vulnerable]</u></b></mark></color> w liczbie równej wzrostowi\n\nGdy na początku tury licznik [ChargeNoir] na sobie wynosi mniej niż 10,\nlicznik [ChargeNoir] na sobie +5\n\nEfekt [ChargeNoir] ‘na koniec tury licznik -1’ nie działa\n\nMaks. licznik [ChargeNoir] na sobie +5\n- Gdy moc [ChargeNoir] na sobie to min. 10, zamiast tego maks. licznik +10",
+      "kr_sha256": "f55a89f8da3e7f9369861acc3c5967f06121cb13ab1d55614b42482e93eb793b",
+      "en_sha256": "96723c5dfbf8ef5f626aad43516604876d2b8ca376e791b2fc8cba2a8c13eea4"
+    },
+    "dataList[id=164804].flavor": {
+      "pl": "W Systemie Sisyphe to zachowanie jest zachowane doskonale.",
+      "kr_sha256": "ea5dcfc5ea7c14964ee74d194316ee5d7de3a9d58f8a055b97c533a89c0f5074",
+      "en_sha256": "bd482746bca1a83cb537f00fe6f35df171c9cdd80bfb16311bee24a045f660ad"
+    },
+    "dataList[id=164804].name": {
+      "pl": "Doskonałe zachowanie",
+      "kr_sha256": "3158b6e1fe0733a1f5fa9c0572780d8e50b13ef47f29513e95a63515c402be35",
+      "en_sha256": "470b9bd63f5531b0e7ec57642081ae3f5066b23ee224f3d9a933be5b0059f5b0"
+    },
+    "dataList[id=164804].summary": {
+      "pl": "Łącznie zużywany licznik efektu [ChargeNoir] daje moc efektu [ChargeNoir]\nLicznik efektu [ChargeNoir] nie maleje na koniec tury\nW 1. turze po zmianie fazy moc [ChargeNoir] to min. 5; za wzrost zyskuje: [Vulnerable]",
+      "kr_sha256": "9da7193c5760888a3491a79769dff36b2f02604c49813efbfc180abacbda1d91",
+      "en_sha256": "9129f1c01a1eaed44315a998599ba3b90e650dd232306c8e1939d0faceb4e19c"
+    },
+    "dataList[id=164901].desc": {
+      "pl": "Od <color=#ff6000><mark=#ff000040><b><u>10 starć</u></b></mark></color>: <color=#ff6000><mark=#ff000040><b><u>siła starcia +(liczba starć)</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>Moc efektów [Combustion], [Laceration], [Vibration], [Burst], [Sinking] kumuluje się maks. do 50</u></b></mark></color>, a <color=#ff6000><mark=#ff000040><b><u>licznik maks. do 15</u></b></mark></color>\nObrażenia od [Combustion], [Laceration], [Vibration], [Burst], [Sinking] -75%\n\nDziała efekt [PanicChangeLock],\n<color=#ff6000><mark=#ff000040><b><u>Poczytalność nie spada poniżej 0</u></b></mark></color>\n\n1. tura po pojawieniu się:\n- Poczytalność zmienia się na 45\n- Zyskuje: [SpreadingVoiceThirdPhase] 100, [LeaderVoiceThirdPhase] 3 (1 raz na walkę)\n- Zachowuje moc i licznik [ChargeNoir] z poprzedniej fazy",
+      "kr_sha256": "91d619c7cb9bc4bb26397dd69bb6c41808bc3e414ecd722b791d3e9db1c20500",
+      "en_sha256": "19268a3c8d30b9c6d4fa7cb6133844ea0b005add566d9960e0f89c6a80f1029f"
+    },
+    "dataList[id=164901].name": {
+      "pl": "“Zgodnie z regułą zachowania”",
+      "kr_sha256": "f8e606ee8cccb1e05f88ecf69c9f84912ed74fb677f4cbada91c3a20608d1123",
+      "en_sha256": "0e3d94456d751c86d17467b79624f768311eb848a3e0c5022ddb1b295495f8bd"
+    },
+    "dataList[id=164901].summary": {
+      "pl": "Od 10 starć rośnie siła starcia\nOtrzymuje mniejsze obrażenia od [Combustion], [Laceration], [Vibration], [Burst], [Sinking]",
+      "kr_sha256": "fd0f5a7cc0eebecaac5e283cc7153bac521293f3a444d8b72e6da8be9e52b959",
+      "en_sha256": "32ea8bcbcfd858a2d928daeb85b234a7135e0887f78a5c2d5272b32434edf420"
+    },
+    "dataList[id=164902].desc": {
+      "pl": "Jeśli na początku tury ma efekt [SpreadingVoiceThirdPhase], zmienia się schemat\ni używa <color=#ff6000><mark=#ff000040><b><u>potężnej umiejętności ‘Naprawdę chcesz zepsuć System Sisyphe?’</u></b></mark></color>\n- W tej turze minimalna i maksymalna szybkość +20\n- Jeśli <color=#ff6000><mark=#ff000040><b><u>w tym schemacie Kapelan przegra starcie</u></b></mark></color>,\nw następnej turze schemat zmienia się ponownie i używa <color=#ff6000><mark=#ff000040><b><u>potężnej umiejętności ‘Przymusowe usunięcie’</u></b></mark></color>\n\nPrzy każdej zamianie efektu [SpreadingVoiceThirdPhase]/[EncompassingVoiceThirdPhase]\n<color=#ff6000><mark=#ff000040><b><u>odzyskuje 45 pkt Poczytalności</u></b></mark></color> i <color=#ff6000><mark=#ff000040><b><u>zyskuje: [LeaderVoiceThirdPhase] 1</u></b></mark></color>",
+      "kr_sha256": "2e404545dbf49315be2842787c022887a5c74630af9d11308b45cd40862ad847",
+      "en_sha256": "e5fac50e9f09c1c874ff2f9d1412796cfd54acc58626c117fa7e2b559c91d4b5"
+    },
+    "dataList[id=164902].flavor": {
+      "pl": "Skoro kara nie nauczyła was skruchy, trzeba was osądzić. Na śmierć.",
+      "kr_sha256": "a173b15b60b6b78aaaf52cc659ffdc972dd9c998d83f055fb57b4b40804d50e7",
+      "en_sha256": "fd4a805d98ed26c9730dc228dd8f8b72aa98603f34d2759ac6efb8f5ac113727"
+    },
+    "dataList[id=164902].name": {
+      "pl": "“Dzień Sądu”",
+      "kr_sha256": "e120f00923a19bf15837e63b1b9a3b9c8697c0d7b3097cb8637f34ea875db2bc",
+      "en_sha256": "87e84c8a0c06cbcdbf573495523071b2fc7fbbeb896e04d1d130da1308dc1214"
+    },
+    "dataList[id=164902].summary": {
+      "pl": "Z efektem [SpreadingVoiceThirdPhase] używa potężnej umiejętności\nPo przegranym starciu w następnej turze używa ‘Przymusowego usunięcia’",
+      "kr_sha256": "c40cb353f7d12562c83ea9e0c8074651e5f58124920e0a1039d61720ba63bbf3",
+      "en_sha256": "8f152dbc1b00d834287213b719155cd9c6d21b03ccc72194696b3e7a528199a5"
+    },
+    "dataList[id=164904].desc": {
+      "pl": "Za każde łącznie zużyte w walce\n10 pkt licznika [ChargeNoir] na sobie zyskuje: [ChargeNoir] (moc 1)\n\nGdy na początku pierwszej tury po zmianie fazy moc [ChargeNoir] na sobie wynosi mniej niż 10,\n<color=#ff6000><mark=#ff000040><b><u>moc [ChargeNoir] rośnie do 10</u></b></mark></color> i na tę fazę <color=#ff6000><mark=#ff000040><b><u>zyskuje: [Vulnerable]</u></b></mark></color> w liczbie równej wzrostowi (1 raz na walkę)\n\nGdy na początku tury licznik [ChargeNoir] na sobie wynosi mniej niż 10,\nlicznik [ChargeNoir] na sobie +5\n\nEfekt [ChargeNoir] ‘na koniec tury licznik -1’ nie działa\n\nMaks. licznik [ChargeNoir] na sobie +10",
+      "kr_sha256": "b42ba50445cabddf91d34de411f862fae77b3f47351b7f04627347f5554229bd",
+      "en_sha256": "7f2266b779ddc1afe9d5bc7421a3a1ded6ca43efe4429940be3ca68993b343c7"
+    },
+    "dataList[id=164904].flavor": {
+      "pl": "W Systemie Sisyphe to zachowanie jest zachowane doskonale.",
+      "kr_sha256": "ea5dcfc5ea7c14964ee74d194316ee5d7de3a9d58f8a055b97c533a89c0f5074",
+      "en_sha256": "bd482746bca1a83cb537f00fe6f35df171c9cdd80bfb16311bee24a045f660ad"
+    },
+    "dataList[id=164904].name": {
+      "pl": "Doskonałe zachowanie",
+      "kr_sha256": "3158b6e1fe0733a1f5fa9c0572780d8e50b13ef47f29513e95a63515c402be35",
+      "en_sha256": "470b9bd63f5531b0e7ec57642081ae3f5066b23ee224f3d9a933be5b0059f5b0"
+    },
+    "dataList[id=164904].summary": {
+      "pl": "Łącznie zużywany licznik efektu [ChargeNoir] daje moc efektu [ChargeNoir]\nLicznik efektu [ChargeNoir] nie maleje na koniec tury\nW 1. turze po zmianie fazy moc [ChargeNoir] to min. 10; za wzrost zyskuje: [Vulnerable] (1 raz na walkę)",
+      "kr_sha256": "1af6ff859cc909bdf7f7c38befe37fdea177beabdca5fc0fcee5566e0df05963",
+      "en_sha256": "579cb755530443464e4f3405865654271fe073994312cecf7b6627629e3d4acf"
+    },
+    "dataList[id=165002].desc": {
+      "pl": "Maks. HP rośnie o 1% maks. HP Strażnika Więziennego\n\nGdy umiejętność Grzesznika wskazuje tę jednostkę jako cel poboczny,\nobrażenia otrzymywane od tej umiejętności -50%\n\nPo śmierci:\n- Zasoby E.G.O wszystkich typów +1\n- Grzesznik, który ostatni zaatakował tę jednostkę, odzyskuje 5 pkt Poczytalności\n· Jeśli ma efekt [Binding], odzyskuje zamiast tego 10\n· Jeśli nie da się ustalić celu efektu, działa on na Grzesznika z najniższą Poczytalnością",
+      "kr_sha256": "0c19d28dbb781a1bf0c5062cb0cd310994e60443b0462860ac1bb44bbf4949f5",
+      "en_sha256": "93d60d05b6d8b88b1f8d309065eff4fb4c0fae041dcf3886335f21b156bdc894"
+    },
+    "dataList[id=165002].name": {
+      "pl": "Wzbierający grzech",
+      "kr_sha256": "689558e74d23395d205c2792cb984a9791b465f994d0e13baf84bd94a7d516f3",
+      "en_sha256": "6bd45647d366dfeaef4d480ab82f259c91bb60f83f91341911d433869cfe60a6"
+    },
+    "dataList[id=165002].summary": {
+      "pl": "Jako cel poboczny otrzymuje mniejsze obrażenia\nPo śmierci daje zasoby E.G.O i przywraca atakującemu Poczytalność\nMaks. HP rośnie proporcjonalnie do maks. HP Strażnika Więziennego",
+      "kr_sha256": "35f5fb86e5471af8fc07793d89e591ee6a6ace207fc6671d8b8b6a63119d4a26",
+      "en_sha256": "176accbdd02b2d5c10fdd6cd40ee12f76d12e43902f1ad6c9d57aa4bd456072e"
     }
   }
 }

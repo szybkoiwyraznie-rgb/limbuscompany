@@ -2055,6 +2055,11 @@
       "kr_sha256": "f59b7a4e28354e4373579b5da9d98696ef96aa0bfedafb30c3e3866872473c04",
       "en_sha256": "e9075c03a25f024a3ea46b5fec5f7d1debab91ec1134aa893696ad1910bf6290"
     },
+    "dataList[id=1051403].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
+      "pl": "Ta moneta atakuje tylko 1 cel (najpierw główny)",
+      "kr_sha256": "1d6f9514ad301d966f9d213d5c14ff2b97c58235545efb59fa70995ee47f81e3",
+      "en_sha256": "8636490f1834df8573975e55dfdf060a5f320b397e9ad5b46d5f3b673f9ecbc3"
+    },
     "dataList[id=1051403].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
       "pl": "Zużywa: [MeursaultSporeBulletLong] 1",
       "kr_sha256": "c5ab58d03bea0c476ef301afdc4269aff92bb1b156e6e3c16f623f19c1d5d10a",
@@ -2065,6 +2070,11 @@
       "kr_sha256": "030de122b5e406a0818bf7cac3af7062454349b2021ecf73f6ce73004bd9b5e1",
       "en_sha256": "6372616ad39f0d18794dce9b9956c66376ce1773d6aed2f2145e43ec43585c45"
     },
+    "dataList[id=1051403].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
+      "pl": "Ta moneta atakuje tylko 1 cel (najpierw główny)",
+      "kr_sha256": "1d6f9514ad301d966f9d213d5c14ff2b97c58235545efb59fa70995ee47f81e3",
+      "en_sha256": "8636490f1834df8573975e55dfdf060a5f320b397e9ad5b46d5f3b673f9ecbc3"
+    },
     "dataList[id=1051403].levelList[level=3].coinlist[#1].coindescs[#1].desc": {
       "pl": "Zużywa: [MeursaultSporeBulletLong] 1",
       "kr_sha256": "c5ab58d03bea0c476ef301afdc4269aff92bb1b156e6e3c16f623f19c1d5d10a",
@@ -2074,6 +2084,11 @@
       "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
       "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
       "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=1051403].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
+      "pl": "Ta moneta atakuje tylko 1 cel (najpierw główny)",
+      "kr_sha256": "1d6f9514ad301d966f9d213d5c14ff2b97c58235545efb59fa70995ee47f81e3",
+      "en_sha256": "8636490f1834df8573975e55dfdf060a5f320b397e9ad5b46d5f3b673f9ecbc3"
     },
     "dataList[id=1051403].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
       "pl": "Zużywa: [MeursaultSporeBulletLong] 1",
@@ -2125,6 +2140,11 @@
       "kr_sha256": "12cf411612e7f6e86f5b5e01b4c262c99f10eee2dd48f7595981f55fbcae5a26",
       "en_sha256": "bad5380b5d63a16ec1546e43b2558689cf75ad9dc5df24e0d4d2b1cf440b0e05"
     },
+    "dataList[id=1051403].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "Ta moneta atakuje tylko 1 cel (najpierw główny)",
+      "kr_sha256": "1d6f9514ad301d966f9d213d5c14ff2b97c58235545efb59fa70995ee47f81e3",
+      "en_sha256": "8636490f1834df8573975e55dfdf060a5f320b397e9ad5b46d5f3b673f9ecbc3"
+    },
     "dataList[id=1051403].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
       "pl": "Zużywa: [MeursaultSporeBulletLong] 1",
       "kr_sha256": "c5ab58d03bea0c476ef301afdc4269aff92bb1b156e6e3c16f623f19c1d5d10a",
@@ -2135,6 +2155,11 @@
       "kr_sha256": "9fca55b3f4c75eca42f7748df59002760509da0547c06631b66f860422b5a8b3",
       "en_sha256": "307edd036adceaa9ed9cf4bb2637847025de2c1a8f3ca02914b66bb7f51665a8"
     },
+    "dataList[id=1051403].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "Ta moneta atakuje tylko 1 cel (najpierw główny)",
+      "kr_sha256": "1d6f9514ad301d966f9d213d5c14ff2b97c58235545efb59fa70995ee47f81e3",
+      "en_sha256": "8636490f1834df8573975e55dfdf060a5f320b397e9ad5b46d5f3b673f9ecbc3"
+    },
     "dataList[id=1051403].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
       "pl": "Zużywa: [MeursaultSporeBulletLong] 1",
       "kr_sha256": "c5ab58d03bea0c476ef301afdc4269aff92bb1b156e6e3c16f623f19c1d5d10a",
@@ -2144,6 +2169,11 @@
       "pl": "[OnSucceedAttack] Nakłada: [Laceration] 2",
       "kr_sha256": "21b99775ca61d4445ccdd6565942c137abd4935a700e640b1bef5162158a5b9f",
       "en_sha256": "100e5315b44955581e33bf9d76af14ff46a90f82ebab6cb2b95285a3cc3cd6f9"
+    },
+    "dataList[id=1051403].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
+      "pl": "Ta moneta atakuje tylko 1 cel (najpierw główny)",
+      "kr_sha256": "1d6f9514ad301d966f9d213d5c14ff2b97c58235545efb59fa70995ee47f81e3",
+      "en_sha256": "8636490f1834df8573975e55dfdf060a5f320b397e9ad5b46d5f3b673f9ecbc3"
     },
     "dataList[id=1051403].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
       "pl": "Zużywa: [MeursaultSporeBulletLong] 1",

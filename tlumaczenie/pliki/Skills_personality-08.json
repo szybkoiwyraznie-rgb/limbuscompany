@@ -2934,6 +2934,281 @@
       "pl": "Jak każe głos, chętnie zamykam się w sobie",
       "kr_sha256": "f307d91aee52432aa0078981b89b9907186df073e1626c864e3417ce519c4f0f",
       "en_sha256": "14460e56a9ca6428074632d4046e52f4a5c610647f179a736f5111c0a7abff7f"
+    },
+    "dataList[id=1081701].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 1",
+      "kr_sha256": "db4c17ca433d4914ff21b0b602a19dbed9bcf1903e96de2f4501943c4d5796e7",
+      "en_sha256": "d796d2692d92c21a2286cd9ab316923482e77c8259482c3fe4ba3f5efef455e8"
+    },
+    "dataList[id=1081701].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [ThreadDyeAlly] 1",
+      "kr_sha256": "5ecdc4bf27f9fca4e7d390d4cb1c3b6edc8fd7db07cedc0b49bf17a4ba24270b",
+      "en_sha256": "3e437e394adc90b36de9fd89fba78275ec514ec6c3d512ad9ac2a249e9e01690"
+    },
+    "dataList[id=1081701].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Zużywa: [Agility] 4, by użyć tej monety ponownie (1 raz na umiejętność)",
+      "kr_sha256": "3be52a0be6cc60bd158d32f148c48849e95ae108913735078a38db7eb3e4e6b8",
+      "en_sha256": "e55a25ec67480943e7e20c00374b4aaa44f6104b83ab5fb32a88afbb1faaf549"
+    },
+    "dataList[id=1081701].levelList[level=1].desc": {
+      "pl": "[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +1\n[WhenUse] Zyskuje: [ChargeNoirAlly] (licznik +6) (2 razy na turę)",
+      "kr_sha256": "5bc570e644aca11e3a19b7db4e0a02eba1a18acfcd07424b77b2bd47ae2ac19a",
+      "en_sha256": "24a450c0ba2e2a3d3aa21f544b7411f5b9bda1f2ea08f875ad00f0f8e5a01600"
+    },
+    "dataList[id=1081701].levelList[level=1].name": {
+      "pl": "Nawlekanie",
+      "kr_sha256": "d09668cf4ab69759f54ad9eaad792f9f34953f51179a6d17533fe71b315b564a",
+      "en_sha256": "9178d6c961808769629581eda6e7ab98a21606043ee8228842ccdbef16e5a1aa"
+    },
+    "dataList[id=1081701].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] <style=\"highlight\">2</style>",
+      "kr_sha256": "d31d5262b6c63d3db8a8f7fd7c8b2ff1fe0752b4c10c2d1e260b7a6875c8d02f",
+      "en_sha256": "4f215f1f26ac5089cfd06898901b04b5321a6eadfdaf61c0138c1355173b7d0f"
+    },
+    "dataList[id=1081701].levelList[level=2].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [ThreadDyeAlly] 1",
+      "kr_sha256": "5ecdc4bf27f9fca4e7d390d4cb1c3b6edc8fd7db07cedc0b49bf17a4ba24270b",
+      "en_sha256": "3e437e394adc90b36de9fd89fba78275ec514ec6c3d512ad9ac2a249e9e01690"
+    },
+    "dataList[id=1081701].levelList[level=2].coinlist[#1].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Zużywa: [Agility] 4, by użyć tej monety ponownie (1 raz na umiejętność)",
+      "kr_sha256": "3be52a0be6cc60bd158d32f148c48849e95ae108913735078a38db7eb3e4e6b8",
+      "en_sha256": "e55a25ec67480943e7e20c00374b4aaa44f6104b83ab5fb32a88afbb1faaf549"
+    },
+    "dataList[id=1081701].levelList[level=2].desc": {
+      "pl": "<style=\"highlight\">Jeśli jest szybsza od celu: siła starcia +(różnica szybkości/2) (maks. 3, z zaokrągleniem w dół)</style>\n\n[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +1\n[WhenUse] Zyskuje: [ChargeNoirAlly] (licznik +6) (2 razy na turę)",
+      "kr_sha256": "52af3baa0cfb4eec4371c4523afe2a876349dd4f842b9342c7c2a733741a30f5",
+      "en_sha256": "d4736e9bfa4d81c767b35b7416bb589fe6c650739458a418de00c7e259d3a517"
+    },
+    "dataList[id=1081701].levelList[level=2].name": {
+      "pl": "Nawlekanie",
+      "kr_sha256": "d09668cf4ab69759f54ad9eaad792f9f34953f51179a6d17533fe71b315b564a",
+      "en_sha256": "9178d6c961808769629581eda6e7ab98a21606043ee8228842ccdbef16e5a1aa"
+    },
+    "dataList[id=1081701].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2<style=\"highlight\"></style>",
+      "kr_sha256": "28b1cc2b9c59cff0f4da5cb0cd732721f9e757e7d8c2717c7fad0a3061fcd586",
+      "en_sha256": "2e26e12797945ca5857e520966cfb7672c2304e2fe8c484b0858397b6271adbe"
+    },
+    "dataList[id=1081701].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [ThreadDyeAlly] 1",
+      "kr_sha256": "5ecdc4bf27f9fca4e7d390d4cb1c3b6edc8fd7db07cedc0b49bf17a4ba24270b",
+      "en_sha256": "3e437e394adc90b36de9fd89fba78275ec514ec6c3d512ad9ac2a249e9e01690"
+    },
+    "dataList[id=1081701].levelList[level=4].coinlist[#1].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Zużywa: [Agility] 4, by użyć tej monety ponownie (1 raz na umiejętność)",
+      "kr_sha256": "3be52a0be6cc60bd158d32f148c48849e95ae108913735078a38db7eb3e4e6b8",
+      "en_sha256": "e55a25ec67480943e7e20c00374b4aaa44f6104b83ab5fb32a88afbb1faaf549"
+    },
+    "dataList[id=1081701].levelList[level=4].desc": {
+      "pl": "Jeśli jest szybsza od celu: siła starcia +<style=\"highlight\">(różnica szybkości)</style> (maks. 3)\n\n[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +1\n<style=\"highlight\">[WhenUse] Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3: moc końcowa +1, obrażenia +20%</style>\n[WhenUse] Zyskuje: [ChargeNoirAlly] (licznik +6) (2 razy na turę)",
+      "kr_sha256": "3fb0a8378845f1898a15a90e36b720e1cfc69805b6174c8b19a4347c6488d64c",
+      "en_sha256": "b04616f93b4d265d3f07980b9a823124442c85a86d137500559bdba278a6de61"
+    },
+    "dataList[id=1081701].levelList[level=4].name": {
+      "pl": "Nawlekanie",
+      "kr_sha256": "d09668cf4ab69759f54ad9eaad792f9f34953f51179a6d17533fe71b315b564a",
+      "en_sha256": "9178d6c961808769629581eda6e7ab98a21606043ee8228842ccdbef16e5a1aa"
+    },
+    "dataList[id=1081702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +8)",
+      "kr_sha256": "f89f3d2d845125aabf9b61905bf4d20fdedb6f72218571ede9eb09fdab91b071",
+      "en_sha256": "8b568ecd39f8931ad5ed71e3e4348938b1d5b406119fbe4d0a0f480e95318940"
+    },
+    "dataList[id=1081702].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Jeśli [Agility] na sobie wynosi co najmniej 2: [VibrationExplosion]. Licznik [Vibration] celu -1",
+      "kr_sha256": "ae754488227955359bd3626f14008b6e665239f16167ed40bd125452f0a1c144",
+      "en_sha256": "292c492b6cbfb7c5ac095c5266b630ebd930b8dd48025930a90c91d82aa7c99e"
+    },
+    "dataList[id=1081702].levelList[level=1].desc": {
+      "pl": "[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +1\n\n[WinDuel] Zyskuje na następną turę: [Agility] 1",
+      "kr_sha256": "3f99092718ceb094a50a8a85227a286a33a0c6d6bc5bc8474bdbad9e5c315d7f",
+      "en_sha256": "22491bdb373127d6d8c8ba46790d94b21609d4c99fe4a304c29c5ca8a1be09fe"
+    },
+    "dataList[id=1081702].levelList[level=1].name": {
+      "pl": "Ścieg łańcuszkowy i stębnowy",
+      "kr_sha256": "38ed7dc654c87a12fd32b5e99fe3d1e8997512b3cd699687e424966e98de2e3d",
+      "en_sha256": "2549c1340b8f1276b9b87be5ad1486f6098b1e871a1d4e00f946cc45198a4ce1"
+    },
+    "dataList[id=1081702].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +8)",
+      "kr_sha256": "f89f3d2d845125aabf9b61905bf4d20fdedb6f72218571ede9eb09fdab91b071",
+      "en_sha256": "8b568ecd39f8931ad5ed71e3e4348938b1d5b406119fbe4d0a0f480e95318940"
+    },
+    "dataList[id=1081702].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
+      "pl": "<style=\"highlight\">[OnSucceedAttack] Nakłada: [Vibration] (licznik +1)</style>",
+      "kr_sha256": "ca7fab4e768b11841c3cfa68fd6348bd59ed972c4255a5772f056679c94de614",
+      "en_sha256": "7d5e27a79345f2e35c6201d3e94e9a0d6ff46aae09a00b4940a8338615e7c7f9"
+    },
+    "dataList[id=1081702].levelList[level=2].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Jeśli [Agility] na sobie wynosi co najmniej 2: [VibrationExplosion]. Licznik [Vibration] celu -1",
+      "kr_sha256": "ae754488227955359bd3626f14008b6e665239f16167ed40bd125452f0a1c144",
+      "en_sha256": "292c492b6cbfb7c5ac095c5266b630ebd930b8dd48025930a90c91d82aa7c99e"
+    },
+    "dataList[id=1081702].levelList[level=2].desc": {
+      "pl": "<style=\"highlight\">Jeśli własna szybkość jest o co najmniej 2 większa niż szybkość celu: moc monety +1</style>\n\n[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +1\n\n[WinDuel] Zyskuje na następną turę: [Agility] 1",
+      "kr_sha256": "7d5c808e68634dd4916c5f9847615d26aedc0124bf2537ae686e062277b1f1e4",
+      "en_sha256": "017be43d7ebdfaf511cd00aa1405121ba5b9a3802caef81497cd2a5c7c1aa858"
+    },
+    "dataList[id=1081702].levelList[level=2].name": {
+      "pl": "Ścieg łańcuszkowy i stębnowy",
+      "kr_sha256": "38ed7dc654c87a12fd32b5e99fe3d1e8997512b3cd699687e424966e98de2e3d",
+      "en_sha256": "2549c1340b8f1276b9b87be5ad1486f6098b1e871a1d4e00f946cc45198a4ce1"
+    },
+    "dataList[id=1081702].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +8)",
+      "kr_sha256": "f89f3d2d845125aabf9b61905bf4d20fdedb6f72218571ede9eb09fdab91b071",
+      "en_sha256": "8b568ecd39f8931ad5ed71e3e4348938b1d5b406119fbe4d0a0f480e95318940"
+    },
+    "dataList[id=1081702].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +<style=\"highlight\">2</style>)",
+      "kr_sha256": "09abf6079df7bb5b49a25d6bc68893aae8c7f40a239f10e71c8c2692f82f7176",
+      "en_sha256": "a933867a24d7aac0c6289adabccb72dcf716fb87d458099f8f2e800fec9f3744"
+    },
+    "dataList[id=1081702].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Jeśli [Agility] na sobie wynosi co najmniej 2: [VibrationExplosion]. Licznik [Vibration] celu -1",
+      "kr_sha256": "ae754488227955359bd3626f14008b6e665239f16167ed40bd125452f0a1c144",
+      "en_sha256": "292c492b6cbfb7c5ac095c5266b630ebd930b8dd48025930a90c91d82aa7c99e"
+    },
+    "dataList[id=1081702].levelList[level=4].desc": {
+      "pl": "Jeśli własna szybkość jest co najmniej o 2 wyższa niż u celu: moc monety +1\n\n[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 3), by zyskać moc końcową +1\n<style=\"highlight\">[WhenUse] Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3: moc monety +1, obrażenia +40%</style>\n\n[WinDuel] Zyskuje na następną turę: [Agility] 1",
+      "kr_sha256": "e423b7b527c3ab035441fa906376e46a4f86904a642658e903ffbdf020646585",
+      "en_sha256": "9e8fca24aeecb92cc90b5c63a7d98ca23d12e12842d778c1954d9ce20b6395ef"
+    },
+    "dataList[id=1081702].levelList[level=4].name": {
+      "pl": "Ścieg łańcuszkowy i stębnowy",
+      "kr_sha256": "38ed7dc654c87a12fd32b5e99fe3d1e8997512b3cd699687e424966e98de2e3d",
+      "en_sha256": "2549c1340b8f1276b9b87be5ad1486f6098b1e871a1d4e00f946cc45198a4ce1"
+    },
+    "dataList[id=1081703].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +4)",
+      "kr_sha256": "a86c344a28cb7cf744d0062e783d6c2b11990b4bb3628766220c966b866ec605",
+      "en_sha256": "e749edb2d1e729c6692598b73b4ef113f2f1e0c72c849f4dd3bb0b4875b29c6b"
+    },
+    "dataList[id=1081703].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
+      "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
+    },
+    "dataList[id=1081703].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
+      "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
+    },
+    "dataList[id=1081703].levelList[level=3].coinlist[#3].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +1)",
+      "kr_sha256": "447909511d108a3121b24fb725027dc1f702a795ee04bd2741bba2fd983ecc69",
+      "en_sha256": "55021c0ada408fdef0763113302297d6a9acf21ac8ab23b5bf8c3930fa2a9e07"
+    },
+    "dataList[id=1081703].levelList[level=3].coinlist[#3].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
+      "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
+    },
+    "dataList[id=1081703].levelList[level=3].coinlist[#3].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Jeśli [Agility] na sobie wynosi co najmniej 2: [VibrationExplosion]. Licznik [Vibration] celu -1",
+      "kr_sha256": "ae754488227955359bd3626f14008b6e665239f16167ed40bd125452f0a1c144",
+      "en_sha256": "292c492b6cbfb7c5ac095c5266b630ebd930b8dd48025930a90c91d82aa7c99e"
+    },
+    "dataList[id=1081703].levelList[level=3].desc": {
+      "pl": "[WideAreaRampage]\n\n[StartBattle] Zyskuje: [SpreadingDyeAlly] 3 (1 raz na turę)\n\n[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 5), by zyskać: moc monety +1\n[WhenUse] Jeśli moc efektu [ChargeNoirAlly] na sobie wynosi co najmniej 2: moc monety +1, obrażenia +10%\n[WhenUse] Zyskuje na następną turę: [Agility] 1 (1 raz na turę)\n[WhenUse] Jeśli [CompressedCylinderIgnition] na sobie wynosi co najmniej 12, działają poniższe efekty (1 raz na turę)\n- Obrażenia +30% za każdy cel brakujący do wagi ataku tej umiejętności (w Walce skupionej liczone części)\n- Moc końcowa +1\n- Wszystkie monety zmieniają się: [SuperCoin]\n- Moc końcowa ostatniej monety +4\n- Ostatnia moneta atakuje wszystkie cele ataku\n- [EndSkill] Zużywa: [CompressedCylinderIgnition] 12",
+      "kr_sha256": "68fb8bb209b2f692850fa34a8a83e2c04dd0894a2fe5f8b0b92a3331fd3a3e5d",
+      "en_sha256": "959b32adec26d84e95ca9fb3f4014e3ad458468f1f793b7fc3098b949de1646e"
+    },
+    "dataList[id=1081703].levelList[level=3].name": {
+      "pl": "Trzyigłowy Rainbow Overlock",
+      "kr_sha256": "72f8f9fda67dc5beb4686c934d50d95f4f8da69f921b7ff293fe4bde6cdb3a41",
+      "en_sha256": "ddd71f187b9caa87b4a399da13be6b9a6aa9ba3734049efa1728da424205fa12"
+    },
+    "dataList[id=1081703].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +4)",
+      "kr_sha256": "a86c344a28cb7cf744d0062e783d6c2b11990b4bb3628766220c966b866ec605",
+      "en_sha256": "e749edb2d1e729c6692598b73b4ef113f2f1e0c72c849f4dd3bb0b4875b29c6b"
+    },
+    "dataList[id=1081703].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
+      "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
+    },
+    "dataList[id=1081703].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] 2",
+      "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
+    },
+    "dataList[id=1081703].levelList[level=4].coinlist[#3].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +<style=\"highlight\">2</style>)",
+      "kr_sha256": "09abf6079df7bb5b49a25d6bc68893aae8c7f40a239f10e71c8c2692f82f7176",
+      "en_sha256": "a933867a24d7aac0c6289adabccb72dcf716fb87d458099f8f2e800fec9f3744"
+    },
+    "dataList[id=1081703].levelList[level=4].coinlist[#3].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1",
+      "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723"
+    },
+    "dataList[id=1081703].levelList[level=4].coinlist[#3].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Jeśli [Agility] na sobie wynosi co najmniej 2: [VibrationExplosion]. Licznik [Vibration] celu -1",
+      "kr_sha256": "ae754488227955359bd3626f14008b6e665239f16167ed40bd125452f0a1c144",
+      "en_sha256": "292c492b6cbfb7c5ac095c5266b630ebd930b8dd48025930a90c91d82aa7c99e"
+    },
+    "dataList[id=1081703].levelList[level=4].desc": {
+      "pl": "[WideAreaRampage]\n\n[StartBattle] Zyskuje: [SpreadingDyeAlly] 3 (1 raz na turę)\n\n[WhenUse] Zużywa: [ChargeNoirAlly] (licznik 5), by zyskać: moc monety +1\n[WhenUse] Za <style=\"highlight\">każde 2</style> punkty mocy [ChargeNoirAlly] na sobie: moc monety +1, obrażenia +10% <style=\"highlight\">(maks. odpowiednio 2 i 20%)</style>\n[WhenUse] Zyskuje na następną turę: [Agility] 1 (1 raz na turę)\n[WhenUse] Jeśli [CompressedCylinderIgnition] na sobie wynosi co najmniej 12, działają poniższe efekty (1 raz na turę)\n- Obrażenia +30% za każdy cel brakujący do wagi ataku tej umiejętności (w Walce skupionej liczone części)\n- Moc końcowa +1\n- Wszystkie monety zmieniają się: [SuperCoin]\n- Moc końcowa ostatniej monety +4\n- Ostatnia moneta atakuje wszystkie cele ataku\n- [EndSkill] Zużywa: [CompressedCylinderIgnition] 12",
+      "kr_sha256": "4513af76c9bb6aebc02e0f0087aee3132d26a532398252f997fe9c77ddb433ca",
+      "en_sha256": "9b994c53cd816291cdfcbf22752af8278e867c6e32fbe4c4d66a7a4de72a6a44"
+    },
+    "dataList[id=1081703].levelList[level=4].name": {
+      "pl": "Trzyigłowy Rainbow Overlock",
+      "kr_sha256": "72f8f9fda67dc5beb4686c934d50d95f4f8da69f921b7ff293fe4bde6cdb3a41",
+      "en_sha256": "ddd71f187b9caa87b4a399da13be6b9a6aa9ba3734049efa1728da424205fa12"
+    },
+    "dataList[id=1081704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +2)",
+      "kr_sha256": "96457a2a2e87e31d498d570ecf62908aa8ad038ca8c2745c392ecab0301479ce",
+      "en_sha256": "23a65a15ee8db1ccbf1c58b4171e380561a0fbb95cefcc9d1617bc1aa62031e8"
+    },
+    "dataList[id=1081704].levelList[level=1].desc": {
+      "pl": "[DuelCounter]\n\n[StartBattle] Zyskuje: [SpreadingDyeAlly] 3 (1 raz na turę)\n[StartBattle] Zyskuje: [ChargeNoirAlly] (licznik +4) (1 raz na turę)\n[StartBattle] Zyskuje na następną turę: [Agility] 1 (1 raz na turę)",
+      "kr_sha256": "c3c6c30fc9faa4b1c9bdebb9f7eb0624faaed96d86245e7eda77bff37913995a",
+      "en_sha256": "5a12fe826599387165e3a8d7f0e852e360366ca2fc832fcc2bae8d7fd47246c1"
+    },
+    "dataList[id=1081704].levelList[level=1].name": {
+      "pl": "Rozruch",
+      "kr_sha256": "48143d7a0153344191924367b83825e6846025a01c39e084150f85910e62f6da",
+      "en_sha256": "70b62231074ec4f63c0ba28e726c34e1febdd365ee6ce494799d27bd11b7e5e5"
+    },
+    "dataList[id=1081704].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +2)",
+      "kr_sha256": "96457a2a2e87e31d498d570ecf62908aa8ad038ca8c2745c392ecab0301479ce",
+      "en_sha256": "23a65a15ee8db1ccbf1c58b4171e380561a0fbb95cefcc9d1617bc1aa62031e8"
+    },
+    "dataList[id=1081704].levelList[level=3].desc": {
+      "pl": "[DuelCounter]\n<style=\"highlight\">Jeśli własna szybkość jest o co najmniej 2 większa niż szybkość celu: moc monety +1</style>\n\n[StartBattle] Zyskuje: [SpreadingDyeAlly] 3 (1 raz na turę)\n[StartBattle] Zyskuje: [ChargeNoirAlly] (licznik +4) (1 raz na turę)\n[StartBattle] Zyskuje na następną turę: [Agility] 1 (1 raz na turę)\n<style=\"highlight\">[BeforeUse] Jeśli [CompressedCylinderIgnition] na sobie to min. 12, zamiast niej działa ‘Trzyigłowy Rainbow Overlock’ (1 raz na turę)</style>",
+      "kr_sha256": "6a92c1548384a4829c98b40796f1372db84bf72b3f07b423c999b1e2009ec949",
+      "en_sha256": "7497c9c0cea94808e1dbf08176b6de778ff5155de13fb7fcfe8b8d7a8208661f"
+    },
+    "dataList[id=1081704].levelList[level=3].name": {
+      "pl": "Rozruch",
+      "kr_sha256": "48143d7a0153344191924367b83825e6846025a01c39e084150f85910e62f6da",
+      "en_sha256": "70b62231074ec4f63c0ba28e726c34e1febdd365ee6ce494799d27bd11b7e5e5"
+    },
+    "dataList[id=1081704].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje: [ChargeNoirAlly] (licznik +2)",
+      "kr_sha256": "96457a2a2e87e31d498d570ecf62908aa8ad038ca8c2745c392ecab0301479ce",
+      "en_sha256": "23a65a15ee8db1ccbf1c58b4171e380561a0fbb95cefcc9d1617bc1aa62031e8"
+    },
+    "dataList[id=1081704].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "<style=\"highlight\">[OnSucceedAttack] Nakłada: [Vibration] (licznik +1)</style>",
+      "kr_sha256": "ca7fab4e768b11841c3cfa68fd6348bd59ed972c4255a5772f056679c94de614",
+      "en_sha256": "7d5e27a79345f2e35c6201d3e94e9a0d6ff46aae09a00b4940a8338615e7c7f9"
+    },
+    "dataList[id=1081704].levelList[level=4].desc": {
+      "pl": "[DuelCounter]\nJeśli własna szybkość jest co najmniej o 2 wyższa niż u celu: moc monety +1\n\n[StartBattle] Zyskuje: [SpreadingDyeAlly] 3 (1 raz na turę)\n[StartBattle] Zyskuje: [ChargeNoirAlly] (licznik +4) (1 raz na turę)\n[StartBattle] Zyskuje na następną turę: [Agility] 1 (1 raz na turę)\n[BeforeUse] Jeśli [CompressedCylinderIgnition] na sobie to min. 12, zamiast niej działa ‘Trzyigłowy Rainbow Overlock’ (1 raz na turę)\n\n<style=\"highlight\">[WhenUse] Jeśli [ChargeNoirAlly] na sobie ma moc co najmniej 3: moc monety +1</style>",
+      "kr_sha256": "de3f41af6864fe66a4d25c053f546a832a256290d307566f29a42d580c8f14b1",
+      "en_sha256": "fde9ec13ee1f9ea8a276dbbba478815e377b42a194e424c42efb4437b792523f"
+    },
+    "dataList[id=1081704].levelList[level=4].name": {
+      "pl": "Rozruch",
+      "kr_sha256": "48143d7a0153344191924367b83825e6846025a01c39e084150f85910e62f6da",
+      "en_sha256": "70b62231074ec4f63c0ba28e726c34e1febdd365ee6ce494799d27bd11b7e5e5"
     }
   }
 }

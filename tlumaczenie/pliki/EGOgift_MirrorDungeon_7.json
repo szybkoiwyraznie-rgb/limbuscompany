@@ -640,10 +640,20 @@
       "kr_sha256": "9424fb4ca87edf9e3d454471faeba29cad95e25c4f67bb90d49e26d483abc123",
       "en_sha256": "49dd47e389f7beeb64ddc8bf47bd2f790c3f17322a50435f749018c3dc53d6a6"
     },
+    "dataList[id=9256].desc": {
+      "pl": "[Efekt tylko dla Tożsamości z 1. miejsca]\n- W starciu przy każdym jego rozstrzygnięciu zyskuje: [LookingFutureMirror] 1. Nakłada na cel: [Vibration] i [Combustion] 2 (maks. 10 razy na umiejętność)\n- Po wygranym starciu [Switch_Vibration] głównego celu na [VibrationIgnition] i [VibrationExplosion]. Licznik [Vibration] celu -1\n- Jeśli przy trafieniu umiejętnością cel jest przełamany, zadawane obrażenia +30%\n- Przy trafieniu krytycznym [VibrationExplosion]. Licznik [Vibration] celu -1 (2 razy na umiejętność)",
+      "kr_sha256": "572f0f4cae5d904ba42abdb321782b656568d2b3554c5cd983d5048eea03c940",
+      "en_sha256": "d298793020da4ad639e4295812f3ca8249826b7b5d42cb2136efb9b50f47da7c"
+    },
     "dataList[id=9256].name": {
       "pl": "Niedoskonałe oko przewidywania",
       "kr_sha256": "82ed609a5d7a46d7696b00092392db109f4f349a1830ed19f7f3888771ebd1cc",
       "en_sha256": "c80e21eba4d84d6e31c0184fc48f4993ffa36f57022a2be61d7755f959c1b4d0"
+    },
+    "dataList[id=9257].desc": {
+      "pl": "W starciu: siła starcia +1 za każde 30 pkt sumy [Sinking] celu i [Breath] na sobie (maks. 5)\n\n[SuperCoin]: obrażenia +25%\nObrażenia otrzymywane od efektu [SuperCoin] -25%,\n\n[Efekt tylko dla Tożsamości Wskaziciela]\n- Po pierwszym wejściu na pole bitwy zyskuje: [BlessingOfIndexPrescriptAlly] 6\n· Jeśli Tożsamość może zyskać [UnlockBuff_Base], dodatkowo zyskuje: [UnlockBuffAlly_2]\n- Obrażenia zadawane wrogom z efektem [IndexPrescriptTargetToEnemy] +50%",
+      "kr_sha256": "2a5521b3a411ae8954997b713e7f27684595e6b041bcf8597c155095a0ab5a5a",
+      "en_sha256": "7e8630b55984f5c6c2532d6a5540679e195deb2303339f12f8cc42376ef2249d"
     },
     "dataList[id=9257].name": {
       "pl": "Pozostawiona wyrocznia",
@@ -655,10 +665,30 @@
       "kr_sha256": "a5ec56002ed5c3e78f0edd8b2180d481beb28d6281c107054f1381464679faee",
       "en_sha256": "90860c3ef8c29bec45705387a6c9a71b0ea1b0d2034ec8844f1067d54851dabc"
     },
+    "dataList[id=9257].simpleDesc[abilityID=92572].simpleDesc": {
+      "pl": "Obrażenia zadawane wrogom z efektem [IndexPrescriptTargetToEnemy] +50%",
+      "kr_sha256": "eb6f86a7fff0c27d8b14ac66f764b957956646f49ec8a63e6fa358c0e68a1dee",
+      "en_sha256": "899942b4b7c2d1ec5e144c0e7219ce5c81dd0ceb2b620b674bebcbf26974a0be"
+    },
+    "dataList[id=9257].simpleDesc[abilityID=9257].simpleDesc": {
+      "pl": "Siła starcia rośnie proporcjonalnie do sumy [Sinking] celu i [Breath] na sobie",
+      "kr_sha256": "74e0e15f435137baa1d6ca347920d565560b3be966b77a8a9c018a965f930218",
+      "en_sha256": "72150363d6ff467832ebae5efca13b32713e7440ddddb8811307174fee6d1e67"
+    },
+    "dataList[id=9258].desc": {
+      "pl": "Na początku etapu za każdego sojusznika Środkowego Palca na polu walki wszyscy sojusznicy zyskują 50 pkt Tarczy (bez rezerwowych; ta Tarcza nie znika na koniec tury)\n\n Po ataku bazową umiejętnością typu Zazdrość lub Uderzenie sojusznik ze Środkowego Palca odzyskuje HP równe 10% obrażeń zadanych umiejętnością\n- Jeśli była to Kontra, odzyskuje zamiast tego 20%\n- Nadmiar leczenia staje się Tarczą (ta Tarcza nie znika na koniec tury)\n\nNa początku walki poziom ataku sojuszników ze Środkowego Palca rośnie w tej turze o liczbę wystawionych umiejętności obronnych (maks. 12)\n- Przy co najmniej 6 umiejętnościach obronnych obrażenia bazowych umiejętności typu Zazdrość +30%, i jeszcze +10% za każdą ponad 6 (dodatkowo maks. 60%)",
+      "kr_sha256": "1f00b5dba86bf78db772aa8c0c6a75ef28cb15d121f908dd5fa07d44c63933bb",
+      "en_sha256": "dbf19c67acba62e1bb8fc4f041ce7e349ed80c547f8228f219f5e1164e762bb5"
+    },
     "dataList[id=9258].name": {
       "pl": "Księga zemsty: aneks",
       "kr_sha256": "7e154825c359255d41f74e3824c1c77e67806213b75b236befe66194892e10d7",
       "en_sha256": "263a97bdddd7acf9388013c9fee167618a7c9ca347c5c4b598c312fad2d1003d"
+    },
+    "dataList[id=9259].desc": {
+      "pl": "Gdy Tożsamość Serdecznego Palca używa bazowej umiejętności ataku, umiejętność zyskuje efekty zależnie od liczby negatywnych efektów na celu:\n- od 2: siła starcia +2\n- od 4: obrażenia +15%\n- od 6: moc i licznik negatywnych efektów nakładanych monetami +1\n- od 7: moc bazowa +2\n- od 8: obrażenia +35%",
+      "kr_sha256": "aa5929b62240375998eef1efaff1ecacfaeb2ae7a415492e701bde3488e2fdc7",
+      "en_sha256": "d15f076e52d9fa101eb950db02f8363151356811294c9beebac36f54cac3608b"
     },
     "dataList[id=9259].name": {
       "pl": "Pierścień Maestra przemieniony w dzieło",

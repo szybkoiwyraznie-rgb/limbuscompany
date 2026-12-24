@@ -1430,10 +1430,20 @@
       "kr_sha256": "df6b3110e8363c6221db3ee86f83e477bb16f3f9edbe693aaeaf775d8b7c8883",
       "en_sha256": "f2ef4e14a20adc52b0580d8af6660d489893f640c97d0c2d5f3f14992f5089cc"
     },
+    "dataList[id=502305].levelList[level=1].desc": {
+      "pl": "<color=#ff6000><mark color=#ff000040><b><u>Ta umiejętność najpierw celuje w Jia Xichun</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>W turze z tą umiejętnością, po przyjęciu ciosu umiejętnością ataku zyskuje: [ResultReduction] 1 (maks. 7)</color></mark></b></u>\n[WhenUse] Jeśli ma efekt [DrunkIntoxication]: moc końcowa +1, obrażenia +30%\n[DefeatDuel] Obrażenia maleją o 80%, i nie przełamuje celu\n[EndSkill] Usuwa z siebie [DrunkIntoxication] i kończy tę turę",
+      "kr_sha256": "bf7d0522f752722efb67c150d7fdb76a8de7865bf8c4e9fe70f35ca370d15064",
+      "en_sha256": "47418f92701180b25e701321ce2214a6fe48468df1fcb2989f234c23fcc10040"
+    },
     "dataList[id=502305].levelList[level=1].name": {
       "pl": "Prawda - Ostateczne ścięcie",
       "kr_sha256": "39596bd326c9550fd89f53e3b2ca430d43578da8a70e5fa58c12986fdffdc41b",
       "en_sha256": "da751bbaa4bdbecb8fbc8089bd6c33a46415aa5e92f33b2804e859c834835702"
+    },
+    "dataList[id=502306].levelList[level=1].desc": {
+      "pl": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>Zyskuje 1300 pkt Tarczy</color></mark></b></u> i usuwa [DrunkShieldTurn]\n(Tarcza z tego efektu nie znika na koniec tury)\n[WhenUse] Zyskuje: [Breath] 6, licznik [Breath] +6",
+      "kr_sha256": "49b00a50de20805091c24ffdcdffbc65a7276b976cbbc4b08e619feade17c6b4",
+      "en_sha256": "3b1e9dba3b2c27253852abec14d242133be3c5676c6dd8ff5b6d38ab4d4c6873"
     },
     "dataList[id=502306].levelList[level=1].name": {
       "pl": "Pijackie oparcie",

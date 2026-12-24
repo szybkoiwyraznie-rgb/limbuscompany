@@ -230,6 +230,36 @@
       "kr_sha256": "ff1ccd346010490ffe8a52e2728716b4f285cf92682e57acd83e3b55b6f86fd2",
       "en_sha256": "23524eeaca8d04a4df2f010929f9de34e6089df00e82fd8136de1313e0e49576"
     },
+    "dataList[id=522].desc": {
+      "pl": "Pakiet z okazji premiery: ‘Haute Couture: Ishmael (Farbiarnia Le Noir, poziom -2) · Don Quixote (Praca w Święta)’. Zawiera:\n\n· Los na 10 wydobyć x 4",
+      "kr_sha256": "56aa0f7e456ebbed06c96e500c39e40de0acd0da102d95db06abb8cade7cb352",
+      "en_sha256": "27509b62de1ac8f4bcf9c323238ea622e3352c95b876eea5f01a7e3f4a4db9d0"
+    },
+    "dataList[id=522].name": {
+      "pl": "Pakiet wyróżnionego wydobycia",
+      "kr_sha256": "e8447b16ea8bd9c3524a77310aef7d92be52236b14a000d7452285d6fee9dede",
+      "en_sha256": "8edc985ca2503215e4af8c865b1d95d1f4789dfffbdc4018808a1cef607d31b6"
+    },
+    "dataList[id=523].desc": {
+      "pl": "Pakiet z okazji premiery: ‘Haute Couture: Ishmael (Farbiarnia Le Noir, poziom -2) · Don Quixote (Praca w Święta)’. Zawiera:\n\n· Moduł skoku - synchronizacja Tożsamości x 1\n· Bilet szkoleniowy Tożsamości IV x 90\n· Bilet szkoleniowy Tożsamości III x 40",
+      "kr_sha256": "dcce2e2d4aa3572fe42c43a2d70536e429c964f4b0cdd25491d26d6fd60e4177",
+      "en_sha256": "deefaf1a2894f0b0727692aba7dc1d2a014e305f526e9a98069b478f1c19b885"
+    },
+    "dataList[id=523].name": {
+      "pl": "Pakiet rozwoju Tożsamości",
+      "kr_sha256": "a12f2207cc0978a578736e81d66b050cc256d1e04795eda5acc6d51d9fc8532a",
+      "en_sha256": "4a27cf83a2b6223e793f1972ec16f13fd524a857c13daa7ab963abac23add60f"
+    },
+    "dataList[id=524].desc": {
+      "pl": "Pakiet z okazji premiery: ‘Haute Couture: Ishmael (Farbiarnia Le Noir, poziom -2) · Don Quixote (Praca w Święta)’. Zawiera:\n\n· Moduł skoku - interpretacja E.G.O [HE] x 1",
+      "kr_sha256": "9afa3d31e9edc9d8a9902da81694641411761b9aadd29fb6ac305f5f4d381e57",
+      "en_sha256": "602744c9b53b6556fb2ee97efd8e06a8a447c57fe9ae78a8a68a0b22dcb3121c"
+    },
+    "dataList[id=524].name": {
+      "pl": "Pakiet rozwoju E.G.O",
+      "kr_sha256": "ff1ccd346010490ffe8a52e2728716b4f285cf92682e57acd83e3b55b6f86fd2",
+      "en_sha256": "23524eeaca8d04a4df2f010929f9de34e6089df00e82fd8136de1313e0e49576"
+    },
     "dataList[id=607].desc": {
       "pl": "Oferta odnawiana co sezon. Zawiera:\n\n· Płatne Szaleństwo x 1300",
       "kr_sha256": "84b947ff24ce1d575a5acd4ea4ddef938b4f7cb2978550c41517332fba77758b",

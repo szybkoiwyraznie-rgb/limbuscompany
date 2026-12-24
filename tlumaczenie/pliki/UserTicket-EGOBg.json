@@ -810,6 +810,16 @@
       "kr_sha256": "5767b43cf46d6e7b96ede8472a8378f7fed089b42b6cbf1e914fa675e647f1d4",
       "en_sha256": "c8f47ce05cabfec2d40ce025d561439fc7650f7f37fc7eb94f35f8821145757b"
     },
+    "dataList[id=89].desc": {
+      "pl": "Do zdobycia w wydarzeniu świątecznym 2026",
+      "kr_sha256": "e27760a7a73cef9b074810d64a80ebdfa88ee93e6bca7dcdb17de004dbba9f4c",
+      "en_sha256": "4f8f1556871e21cbc1f49559d81afcf31842a52059fab6491d199ac1803f2b0a"
+    },
+    "dataList[id=89].name": {
+      "pl": "Wydarzenie świąteczne 2026",
+      "kr_sha256": "58570a274d17f4a7915271a1d3ecee517b875a312f4b184ebede8390bf84764e",
+      "en_sha256": "3ccfe46ae30ba06b9fa8ec7c74c035485612536cebcbc9f63cbea5ab624f0682"
+    },
     "dataList[id=8].desc": {
       "pl": "Do zdobycia na 40. poziomie darmowych nagród Sezonu 2: Reminiscence",
       "kr_sha256": "8ef36fd12c1e384a392a59dfd0845274d132cddd1b73436c02d8c9d935cbc4ad",
@@ -819,6 +829,16 @@
       "pl": "Łzy K Corp.",
       "kr_sha256": "f90e8a1c1215e187845251912cd5f1fbe505db60eb7e5e681ef2daa42c8c5e36",
       "en_sha256": "60659a1a7791f368cc961161c339f9578e387d3bb22d3cb57d02e22e4e42e8dc"
+    },
+    "dataList[id=90].desc": {
+      "pl": "Do zdobycia w wydarzeniu świątecznym 2026",
+      "kr_sha256": "e27760a7a73cef9b074810d64a80ebdfa88ee93e6bca7dcdb17de004dbba9f4c",
+      "en_sha256": "4f8f1556871e21cbc1f49559d81afcf31842a52059fab6491d199ac1803f2b0a"
+    },
+    "dataList[id=90].name": {
+      "pl": "Wydarzenie świąteczne 2026 - bilet specjalny",
+      "kr_sha256": "a490fd1a71e0407ad12abe3342bfe8b909e6571fbc7954ef073fbfc6f2f063e8",
+      "en_sha256": "1cde06ce10130a59870f6469027d8d85aac3bad81da39f8d5492fdfbe84a51a0"
     },
     "dataList[id=9].desc": {
       "pl": "Do zdobycia na 45. poziomie nagród Przepustki Limbus Sezonu 2: Reminiscence",

@@ -995,6 +995,26 @@
       "kr_sha256": "b8ff039586bc237b2da8e820d6bcd7540994ed2d9dec0c282d31e6db625e5c09",
       "en_sha256": "bde6d3e2adb8d2fc0c3bf77d60a1f5bb4f02c683df341d93ecbfcf07b61b7bd1"
     },
+    "dataList[id=introduce_sentence_280].content": {
+      "pl": "{0} podjeżdżają…!",
+      "kr_sha256": "b5a4867e5cbc8aea7d773bfa4fc24c1395e27bb2469b6469d5417d81ed3cc3da",
+      "en_sha256": "f42799085b7f1175e5862b31ed3e80008cf1d884d555f1aa2d1d837e6be3e1f4"
+    },
+    "dataList[id=introduce_sentence_281].content": {
+      "pl": "{0} do utylizacji.",
+      "kr_sha256": "d65bec70bcaea81f5e93f650ca2ed734da3684cbff5e498508e4ba81a4be1c1d",
+      "en_sha256": "cbe3182483750f3444813a5d41dc44e9a1a974c72659e370f000da3b89fef38c"
+    },
+    "dataList[id=introduce_sentence_282].content": {
+      "pl": "Jak się spóźni, to będzie {0}…",
+      "kr_sha256": "e161415f42f8e8b039a76a6c0e567c6fcdf852a6d8321482fb7a34600dbf2584",
+      "en_sha256": "d92eab074d46a1073529930aea77709ba05dc5a9fc87434314e0eeec55bc89be"
+    },
+    "dataList[id=introduce_sentence_283].content": {
+      "pl": "Ooo, czyżby i to było {0} prezentu?",
+      "kr_sha256": "238df9ffaf3d2e3bcfe0e6912a0a203425616ccb85598db40077b8bdf3700712",
+      "en_sha256": "1fe927742a9279fdbbe56409580d27ef5d7117e139d10682bfb51b0b1f3d0619"
+    },
     "dataList[id=introduce_sentence_28].content": {
       "pl": "Za późno, doliczyłem do tego: {0}, a was dalej nie ma.",
       "kr_sha256": "23d1c2e5a7bbbd911b0574e2be8489e1079dc1ce852758a86792d252db1acfb2",
@@ -2384,6 +2404,26 @@
       "pl": "Don Quixote",
       "kr_sha256": "8fd85ab396aeecdb6f5c344277292bd6d0b0ffdc3568cf41e2df889e76f41bfc",
       "en_sha256": "20ca82105a33e01a508a42c5fe4af89a6e16c5a1f3c99e15af3becf39282e08e"
+    },
+    "dataList[id=introduce_word_280].content": {
+      "pl": "sanie",
+      "kr_sha256": "c63b2d3dd5aab064e8695fd60223e46f3dd7697232b637df2f511126118495ca",
+      "en_sha256": "823c87977ed0920d7e9f6e3f309aa258203f7a179d5460564ccf5164c9ecd34b"
+    },
+    "dataList[id=introduce_word_281].content": {
+      "pl": "wybrakowany towar",
+      "kr_sha256": "2dd08b189210ba59ce6a12c22abd01de0d1ba60e48d5d6878f95c13d2727b1fe",
+      "en_sha256": "62d6a33902ed29fda9e9d2d43fa93c8396e134d7e048b7650ceceb7ca16e9b72"
+    },
+    "dataList[id=introduce_word_282].content": {
+      "pl": "odbarwienie",
+      "kr_sha256": "f252a0259f9f992c104ceffa80e6d0a0444660fff6ec4afe1069fd1828d84390",
+      "en_sha256": "b86fddb5683c267a93207ea1b4dedeaafc60ed2912118cb6e5531c607320391e"
+    },
+    "dataList[id=introduce_word_283].content": {
+      "pl": "pakowanie",
+      "kr_sha256": "2bafb453d96b372577751d0924cd3cfe71d96d987251ad9512bd382f689affd5",
+      "en_sha256": "512fd3c6042cd1d9150d46fa59b5911a1f97b8275d73eb0a841daa31e93bd349"
     },
     "dataList[id=introduce_word_28].content": {
       "pl": "Outis",

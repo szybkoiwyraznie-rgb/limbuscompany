@@ -1,16 +1,14 @@
 {
   "entries": {
     "dataList[id=-1#2].content": {
-      "pl": "Siegfried robi sobie selfie, mordując więźniów",
+      "pl": "Siegfried robi sobie selfie, zabijając Grzeszników",
       "kr_sha256": "2a713d823eb97b76e69deb3a9d3cee6322747ba621dba125f045297485ca54c6",
-      "en_sha256": "2a713d823eb97b76e69deb3a9d3cee6322747ba621dba125f045297485ca54c6",
-      "origin": "ai"
+      "en_sha256": "2a713d823eb97b76e69deb3a9d3cee6322747ba621dba125f045297485ca54c6"
     },
     "dataList[id=-1].content": {
-      "pl": "Trzask—klik!",
+      "pl": "Pstryk!",
       "kr_sha256": "5339b9932722c87c85e985a62b9d1a3e6fbacc197abf409ce6471ab9d66639fc",
-      "en_sha256": "5339b9932722c87c85e985a62b9d1a3e6fbacc197abf409ce6471ab9d66639fc",
-      "origin": "ai"
+      "en_sha256": "5339b9932722c87c85e985a62b9d1a3e6fbacc197abf409ce6471ab9d66639fc"
     },
     "dataList[id=0].content": {
       "pl": "Pędził z taką siłą, że można było odnieść wrażenie, iż szarżuje oszalała bestia.",

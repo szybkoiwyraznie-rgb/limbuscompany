@@ -14,7 +14,7 @@
    znaczniki do zachowania i słowniczek ([PAKIET_TLUMACZA.md](PAKIET_TLUMACZA.md)).
 3. **Czytanki** — do czytania przez właściciela jako gracza: fabuła (Canto,
    Intervallo, wydarzenia) w kolejności, profile i historie Sinnerów/Identity,
-   E.G.O, lore Miasta. Wyłącznie po polsku, z fallbackiem EN (D-22)
+   E.G.O, lore Miasta. Najpierw z tekstu angielskiego, później z polskiego
    ([CZYTANKI.md](CZYTANKI.md)).
 
 ## Kryteria odbioru

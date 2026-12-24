@@ -25,6 +25,16 @@
       "kr_sha256": "6ce792a5f988f1d8ee7c1570a3f7436f8c7c1524fa3778150349de10c69936bf",
       "en_sha256": "6c902bd8c379992589c2ea65d631f0acb5f7c4fba79a84ad387d4d3f11f796d3"
     },
+    "dataList[id=BirdFree].desc": {
+      "pl": "- Maks. wartość: 1\n- Przy użyciu umiejętności obronnej zyskuje (poziom obrony x 3) pkt Tarczy i na następną turę Wdzięczność za Wysłuchanie 1 (1 raz na turę)\n- Po ataku umiejętnością ataku lub gdy zginie sojusznik z tym efektem, na początku następnej tury nakłada ‘Wolny Głos’ na 1 innego losowego sojusznika",
+      "kr_sha256": "b4e140a4f79e32f8fe473392db075900d339ed328db32810244a39830cefaa61",
+      "en_sha256": "cb834eed87a164b1d235ba12c9e97f3e3c42654b4628df6ef2566fbfe1f604df"
+    },
+    "dataList[id=BirdFree].name": {
+      "pl": "Wolny Głos",
+      "kr_sha256": "f61d6fba50f099d1f53d35c7f3266de5dcedd29ae727cade0ebb477fad4176de",
+      "en_sha256": "e201190c29704cdbe5368f3eeb9fb7d7ea27dc65c249584268683e125268e431"
+    },
     "dataList[id=BlackYarnEX_LowMorale].desc": {
       "pl": "- Niskie morale\n- Po przyjęciu ciosu nakłada na atakującego Zaplątanie 1 (3 razy na umiejętność)\n- Jeśli przy użyciu umiejętności główny cel ma najwcześniejszą pozycję w składzie, siła starcia +1",
       "kr_sha256": "d9e469f420dfbea45e4b01833e7ac7eb0c1812ebddc339bbc604448df13d731b",
@@ -44,6 +54,16 @@
       "pl": "To, co straciło dziecko",
       "kr_sha256": "5672d688023ccf2ab90cec249748d959082c1285763fab960155beada1b213c7",
       "en_sha256": "94d5c6ff576310bf4521502a375effdf65ec66054090c3a2ddbf0605665cc81d"
+    },
+    "dataList[id=BuffetSwordMirror].desc": {
+      "pl": "- Maks. wartość: 10\n- Obrażenia od Krwawienia +5% za każdy punkt wartości\n- Za każde 5 pkt wartości zyskuje Podatność na Przebicie 1",
+      "kr_sha256": "bc6f062ca6708bfeead26bf5fb0ee3954e12d127d1678775dde9223ab5e1676b",
+      "en_sha256": "292602738fdfe4d46a52a34835b1d8fefdba2024e27f194da860d0f007acfeb2"
+    },
+    "dataList[id=BuffetSwordMirror].name": {
+      "pl": "Le Corps Morcelé",
+      "kr_sha256": "e8c34cf6f380d7cd5330f98f3377e69c26655dcc1f94cc586f4aba54c848614c",
+      "en_sha256": "d1bba916badd67e801bb6fc8c88efc1622006bcd2903cb2702a5ece7d1f8f7c0"
     },
     "dataList[id=FlowerLaurelWreathMirror].desc": {
       "pl": "- Brak progów przełamania\n- Siła starcia +2\n- Obrażenia Poczytalności od Zatonięcia -50%\n- Na koniec tury +10 Poczytalności, potem Przyspieszenie 5\n- <color=#ff6000><mark color=#ff000040><b><u>Po wygranym starciu sojusznicy i wsparcie: +5 Poczytalności</color></mark></b></u>\n- Znika przy zmianie fali",
@@ -70,6 +90,26 @@
       "kr_sha256": "f16e733fcdca8685bc98265e29c79191e9f336ec1b9391d271541d6769d9dd0d",
       "en_sha256": "518653530449cca8e2fb27b7d3c3d3c10394feac2cfa74769e6c125206477d81"
     },
+    "dataList[id=ReliefSenseMirror].desc": {
+      "pl": "- Maks. wartość: 3\n- Na koniec tury +1\n- Umiejętności 3 i wzmocnione kontry, które zyskują lub zużywają moc albo licznik Ładunku bądź specjalny Ładunek, zyskują:\n· Zadawane obrażenia +(wartość x 25)%\n· Przy trafieniu ostatnią monetą: Wybuch Drżenia tyle razy, ile wynosi wartość, a licznik Drżenia -1\n- Po trafieniu taką umiejętnością efekt znika po niej",
+      "kr_sha256": "f8b0103f3d0a6110d11e988d21023af2abc4b1e394f8250df2375e8e05a61d3f",
+      "en_sha256": "0c7a76e46325bd4d99a8e35f8c1e34b32a1fe83eb51f539da1b265f9568c55b8"
+    },
+    "dataList[id=ReliefSenseMirror].name": {
+      "pl": "Wdzięczność za Wysłuchanie",
+      "kr_sha256": "ea102d356df78fee0a026258ee39bb3ad1b039b7f5804e606fe30876a01664c9",
+      "en_sha256": "dfbd772bfe850612eed10fbd57dba62b198a16fe0364b47c27212fc05c395412"
+    },
+    "dataList[id=RestrictDeniedExtreme].desc": {
+      "pl": "- Maks. wartość: 3\n- Obrażenia otrzymywane od umiejętności +5% za każdy punkt wartości",
+      "kr_sha256": "d67a991d31965636e7b5eead09daf0c8677f05147aa9bde55e5827aed46b59b4",
+      "en_sha256": "0c70acc1b238a5d925cae750f014fa233b418f807948398081913350369cdb1e"
+    },
+    "dataList[id=RestrictDeniedExtreme].name": {
+      "pl": "Naruszenie zasad: Uszkodzona skóra",
+      "kr_sha256": "1f7546935a10c4067e6ea33c91138d7c7bffead9ec3030e4fc35f992fa518eb0",
+      "en_sha256": "ebd2b4b14e65da1dccc6bd5251617acbc18ce87178961d2f71419527dc9b7740"
+    },
     "dataList[id=SoundOfStorm].desc": {
       "pl": "- Maks. wartość: 3\n- Za każdy punkt wartości moc monety +1, obrażenia podstawowych umiejętności zadawane wrogom +15%\n- Znika, gdy Wild Hunt Heathcliff wycofa się lub zginie",
       "kr_sha256": "961b21da875b6466acd8c37c40307107fb04d4e2fa00514b4e316378c03dc51e",
@@ -79,6 +119,26 @@
       "pl": "Grom",
       "kr_sha256": "b556aac493e21658cc5f43f98a0093fad78c6e8888e9101d8faca3c4247164a0",
       "en_sha256": "ada8fdda594e59a9b83252dc66306b5c337334df8d4b37eedc20538e38aba9af"
+    },
+    "dataList[id=UnresolvedFeelingsMirror].desc": {
+      "pl": "- Maks. wartość: 30\n- Poziom obrony rośnie o wartość efektu\n- Po trafieniu lub przyjęciu ciosu wartość -1\n- Na koniec tury wartość -5",
+      "kr_sha256": "4741c170a0fab1f55be7b0f7ff6e75b7c5fcad09d10a1eb31614c73a4564c5c1",
+      "en_sha256": "f8e8c6e35d4ba9b55aad830271c948c55a726772f9c0fdcc50f85e8844fd031f"
+    },
+    "dataList[id=UnresolvedFeelingsMirror].name": {
+      "pl": "Patchwork w Nowej Odsłonie",
+      "kr_sha256": "c3155b13599641888ea64452377b50abe77c535ab39a9eca7bf5c73ce9a18cc8",
+      "en_sha256": "e67d7534b8a85a6fdfbd7d449e8c504a77085257cc46c5c0bed578b6a93c5a9f"
+    },
+    "dataList[id=WarinessMirror].desc": {
+      "pl": "- Maks. wartość: 10\n- Poziom ataku i poziom obrony maleją o wartość efektu\n- Po przegranym starciu wartość -3",
+      "kr_sha256": "c3e83687ffae3c9e6ea5a4463e74c4ceda1df056f7f99133dcf6d19f2d00f224",
+      "en_sha256": "9444e8e033b8e0b53f2e74f70c68f712b9362fa152680e9cf2c063374991bd62"
+    },
+    "dataList[id=WarinessMirror].name": {
+      "pl": "Czujność",
+      "kr_sha256": "35befb34b093b38e5da367e77b6f0bcff75b2d84b702c7595d028d056aa07fa9",
+      "en_sha256": "ced8d25b375f6ab5dfdeca6eb41f39236b0010659bd09e19722a682fff5e75bb"
     },
     "dataList[id=YesDragonGift].desc": {
       "pl": "- Maks. wartość: 1\n- Pierwsza od lewej podstawowa umiejętność ataku na panelu sterowania zyskuje Niezniszczalne Monety\n- Na początku tury zyskuje Wzrost Poziomu Ataku 6 i Spadek Poziomu Obrony 6\n- Znika po śmierci lub odwrocie",

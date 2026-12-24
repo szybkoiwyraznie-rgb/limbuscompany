@@ -4139,3 +4139,21 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Czytanki PL v65:** 112 plików, `3 030 231` B, SHA-256 `8578a63e…893f`;
   8 plików zmienionych. EN/KR usunięte (D-22).
 - **Testy:** `run_tests.py` 158/158. Testu w grze nie było.
+
+## E-149 · 2026-12-24 · Zwrotka `LC_PL13`, patch v61, Czytanki v66 i przywrócone EN/KR
+
+- **Wejście:** `PL_delta_27565855.zip` z Dysku (`133 631` B, SHA-256
+  `caf6d192…e0b5`), 20 plików → `zwrotki/tlumacz/LC_PL13/`.
+- **Import:** `passed`, 752 przełożone + 198 powtórzeń = `1 010` adresów,
+  0 pustych, 0 błędów; `rebuild_store --write` i `--check` bajt w bajt.
+- **Ostrzeżenia (3, limit długości; przekładu nie zmieniano),**
+  `widoki/04_wrogowie_dymki_i_umiejetnosci.md`: element 68
+  (`Passives_Abnormality-mr8` `165002.summary`, 178/170), element 116
+  (`Skills_Abnormality_Mirror8-extreme` `164105` opis, 331/310), element 323
+  (152/150).
+- **Patch v61:** `7 448 044` B, SHA-256 `d8b295f8…7158`, 2 456 plików JSON,
+  `196 573 / 196 573`; krótkie etykiety menu nadal z D-21.
+- **Czytanki PL v66:** 112 plików, `3 028 907` B, SHA-256 `ce9ab60c…4bc`.
+- **Czytanki EN/KR (D-22):** przywrócone i przebudowane — 25 plików
+  (`+1 339` / `−1 793`), co zamyka ustalenie 2 z E-147.
+- Testu w grze nie było.

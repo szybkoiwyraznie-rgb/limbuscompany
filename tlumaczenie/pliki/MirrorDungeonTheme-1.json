@@ -615,6 +615,26 @@
       "kr_sha256": "e5e500ac054f2286512fe176b23c09e179895a12348e5b1ce5f590c5f0099707",
       "en_sha256": "736d41ab30981e4f970cdca4e96063007fbec5fccb26f886a68690290eeb1c2c"
     },
+    "dataList[id=1521].name": {
+      "pl": "Dom Pająków: Kciuk",
+      "kr_sha256": "06a09a146b8d07d080c6b88e263d8c89541194bfd84b3c8d4e804aeee453e113",
+      "en_sha256": "ce87874048379b932b08d67b8f859f1b25380061b243d819c77b70cf094cf01b"
+    },
+    "dataList[id=1522].name": {
+      "pl": "Dom Pająków: Wskaziciel",
+      "kr_sha256": "d60846307ae6c81d94300dd963c091e07c8c723a806b44dbb133aca4cf717dbe",
+      "en_sha256": "af2d038e6c1a3d90bf5edfd47019abd3bdd6b421a1aeff9c24cf3d0c66c6819d"
+    },
+    "dataList[id=1523].name": {
+      "pl": "Dom Pająków: Środkowy Palec",
+      "kr_sha256": "127b85a14666ec826febcdb713a4eb3b58f88a3da6ca0535ba3dc42aa5dda89b",
+      "en_sha256": "d660ade1df4c5c125a0ca027cae0f184db52245620debe5f6a745648c92bd746"
+    },
+    "dataList[id=1524].name": {
+      "pl": "Dom Pająków: Serdeczny Palec",
+      "kr_sha256": "11dcc791bc72fb8b65acfc974f485692567aa79c21dc94ffe54371115f7335ec",
+      "en_sha256": "73e956e8a2440fa973968d31a9594d1ad87afe2c53fd563c2da33f4715866bd9"
+    },
     "dataList[id=1525].name": {
       "pl": "Linia 6 - Obrzydzenie",
       "kr_sha256": "8783cb2ae65a2f0d963cb74de2ad9b202d66af955cf8bdac8261f13c3333fd02",

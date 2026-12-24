@@ -901,108 +901,108 @@ Za same gałki zebrane tutaj chyba kupiłbym tamten płaszcz.
 **Ishmael:** Wracajmy powoli do Boutique. Nowy Głos na pewno się ucieszy.
 **Ishmael:** A pan, kiedy włoży nowy płaszcz… z pewnością też będzie zadowolony.
 
-## P10817 — Haute Couture:: Le Noir B2F Dyehouse
+## P10817 — Haute Couture:: Farbiarnia Le Noir, poziom -2
 
-**Ishmael** (*Le Noir*): ... Ah.
-The room was damp and sticky, and everywhere I looked, another stain had bloomed in some wild new color.
-A woman stood in the middle of it all, up to her elbows in work. All six hands going at once... and there she was, staring straight at me without so much as a flicker of an expression.
-**Ishmael:** You again?
-Even though she looked me right in the eye the whole time, those six hands of hers kept tending to vats of dye. She shook them up, swapped them around, dipped a fine thread in before fishing it back out. And then she dabbed a little dye on one finger and brought it to her mouth... Did she just taste it?
-**Dubois** (*Le Kaki*): Wait, you actually remember me...?
-**Ishmael:** Hand out numbered tickets here long enough and you get pretty good at remembering faces.
-**Ishmael:** Which comes in handy—you have no idea how many customers try to sneak ahead in line with a number that isn't theirs... Hmm. Still needs some more time.
-**Dubois:** Um... I'm going to assume you're talking about the dye, but what's—uh... why does it need more time?
-**Ishmael:** It's not sticky yet. This pigment has to develop a little tack first, or it won't hold on to anything you put it on.
-**Dubois:** You get all that from the tip of your tongue...? I honestly thought you were checking the flavor.
-**Ishmael:** Well... if you'd call that little sting a flavor, I suppose I was. My tongue's the only place I can still feel pain—so if I want to know how a dye or a pigment's coming along, that's where I test it.
-**Dubois:** Wait, you mean it hurts just to touch this stuff?
-**Ishmael:** Ah. I'd keep my fingers out of that if I were you...
-*Just as the human body has an anatomical diagram, this tree is a diagram of the human mind.*
-*To treat the afflicted, one must first understand the body.*
-**???:** Hey! Are you okay? You're bleeding!
-**???:** Somebody call the medical team, quick! We need to—
-**Dubois:** No, I'm fine. Don't make such a fuss over this.
-**???:** A fuss?! Look at your finger, it's...
-**Dubois:** Look at my *face*. Remember how hot that stuff was when it hit me? I was all right then, too.
-**Dubois:** What matters is I've just had an experience I've never had before. If someone tells me they've had a finger cut off... well, now I know what that's like for them.
-**Dubois:** So if you'd just get me my notebook and a pen—
-**Dubois:** *gasp* *groan*
-**Ishmael:** You might want to get in the habit of listening to the full warning before jumping to action. I was about to tell you those dyes hurt like hell if you so much as touch them.
-**Dubois:** I... What just happened to me?
-Why am I lying on the floor...? How'd I get so drenched in sweat?
-**Ishmael:** Isn't it obvious? You weren't prepared for that kind of pain. You went into shock and passed out. I had you down for a death and a trip back to square one, but... looks like you got lucky.
-So... what was that? Some kind of hallucination I had while I was out?
-I saw those words again. The ones worked into that pattern carved on the wall just outside the Dyehouse... And then I heard myself talking to someone. Only... I had no memory of ever being that version of me.
-... Had I really been going about my business here all this time with whole pieces of my memory missing?
-I really can't be sure. That was me? Lost a finger, and... all I cared about was the experience of it?
-**Dubois:** ... I mean, if you really want to know what something's like, you've gotta experience it yourself, right?
-... Okay. Maybe the old me and I had a thing or two in common.
-**Ishmael:** That's why you did it...? Well... you've got guts, I'll give you that. Not sure if that's something that works in your favor.
-**Dubois:** I'm not sure it's a good thing, either... But you know how sometimes you get this urge to do something? You couldn't explain it to anybody, even yourself.
-**Ishmael:** I think I get what you're saying. I can't even remember when it started, but I've been getting this urge to make this one outfit. And when I do, I know I'd dye it a very pretty shade of sky blue...
-**Dubois:** ... Oh, that'd be gorgeous. Did you have a two-piece in mind?
-**Ishmael:** No, a dress. All one piece... Hey, would you mind not coming any closer?
-**Dubois:** Oh! I just thought... I'm a designer, actually. I could help you with whatever you have in mind. Like here, for example. You'd probably need to cut three armholes on this sid—AAAH!!
-Just a single step. That was all I'd taken before one of her legs darted up to me so fast I didn't even see it until the sharp point stopped at my throat.
-... Another step and I don't think it would've stopped until it was through the other side.
-**Ishmael:** For the record, that wasn't me. My leg just... does that on its own.
-**Dubois:** Wait, it does that by itself...?
-**Ishmael:** Yeah. It's almost like it's trying to look out for me...? I suppose that makes sense. You'd be surprised how nasty people can get over a number on a ticket.
-**Ishmael:** Just back up a little and you should be fine.
-**Dubois:** R-right. There we go... Whew.
-**Dubois:** I mean, half the people I meet at the Grand Magasin can't tell me a thing about their past... But having your own legs go off and do stuff without asking you first is a new one.
-**Ishmael:** That's not quite it. My body does what I want it to do. It's only when it thinks I might get hurt that it moves like that. How it got that way, I can't quite remember... Oh.
-**Dubois:** ...?
-**Ishmael:** Now that I think about it, I do remember this one time. I was just... terribly sad. I couldn't tell you what about, though...
-**Ishmael:** I was crying my eyes out. Couldn't stop... And something hurt like you wouldn't believe. An awful lot, yeah...
-**Ishmael:** And all I could think, over and over again, was... I want it to stop hurting. I want to stop crying.
-**Ishmael:** That was when I stopped feeling the sting of the dyes. So... I guess that might've had something to do with it?
-**Dubois:** Wait, so you made a wish? And it actually came true?
-**Ishmael:** It sounds absurd, I know. But how else am I supposed to make sense of what happened to me?
-**Dubois:** Well... you've got me there. Still...
-It wasn't as if I had a clear picture of my own past. Of course there'd be other people like me.
-... Then again, I'd gone all this time without even starting to doubt my own memories. Had she known how threadbare her memory was... all this time?
-**Ishmael:** Anyway. The dye. Let's get you what you came for. What was it again? You wanted Sunset Lakewater Dye too, right?
-**Dubois:** Oh, right! Right, that's what I came for...
-**Ishmael:** I get so tired of these seasonal trends... All of a sudden everybody's got to have that one shade, and I'm running myself into the ground trying to keep up.
-**Dubois:** It's a pain on my end, too... I picked that shade because it was just what my piece needed. And the next thing I know, I'm stuck waiting forever to finish it because everybody else wants it, too...
-**Ishmael:** Hm. I suppose you wouldn't be too happy about it either... Here you are.
-**Dubois:** ... Huh?! Th-that's it? That's all I get?
-**Ishmael:** More customers, less dye to go around. That's how it works... Although, honestly, that should still cover several outfits.
-**Dubois:** Right. Well, mine's... a little bigger than your average outfit.
-And last time I was down on B3F, I wasn't too gentle with it. There are so many more scratches now, and I really have to give it a fresh coat. Where am I supposed to find a replacement dye now?
-**Ishmael:** ... All right. You did stand there and listen to me go on about my little problems. I suppose I can afford to be generous for once.
-**Dubois:** Oh, really...?
-**Ishmael:** Give me a hand here through the start of the season. Help me move the vats, mix a few batches... Nothing you can't handle.
-**Dubois:** And here I thought six arms would be enough... You still need another pair?
-**Ishmael:** You could put a zero on the end of that six, and I'd still need help. This place needs at least two people to keep it running... Sometimes I look around the Dyehouse and wonder what I'm doing here all on my own.
-**Dubois:** Well, I guess I could... I'm not on a really tight schedule just yet, so—
-**Ishmael:** Oh, and you did say you were a designer, so... if you wouldn't mind, I could use some help working out the design of that dress.
-**Ishmael:** While you're at it, you can help me put those bastards from Le Rouge on the floor. They've got no manners at all.
-**Dubois:** Th-that's quite a list of favors... What happened between you and Le Rouge?
-**Ishmael:** Beats me. I don't even know why I get so irritated just thinking about them. Ugh, it really makes me sick... I stopped taking their orders a while ago. You're not with them, I hope?
-**Dubois:** N-no, I don't belong to any of the brands...
-**Ishmael:** I can give you five vats of dye for your trouble.
-**Dubois:** ...!
-**Ishmael:** I'll throw in a few of the previous seasons' best sellers, too. Dyes, pigments... Nobody's asking for them anymore, but you can still get your hands on a few samples to experiment with—play around with the colors a little?
-**Dubois:** W-well, when you put it that way... When do I start?!
-**Ishmael:** Perfect. Start over there.
-And that was how I ended up signing on for a little part-time work at the Dyehouse.
-A short stint in the Dyehouse for five whole vats of dye, plus all those extras... She pretty much had me sold on that alone.
-But if I'm being honest, there was something else I wanted to get to the bottom of.
-The holes in her memory, for one thing. Where did the missing bits start, and where did they end?
-And then there was the reason for those gaps. A "wish"... If that was what caused those lapses, it had to be pretty powerful.
-What if a wish was behind what was happening to me, too? Little by little...
-It wasn't long before I got my answer.
-I found the answer in old diary entries tucked away under the dye vats, in the corners where the walls met. All the little places the woman who ran the Dyehouse was too busy to look.
-[... Big Sis is dead. Those Rouge bastards did this. They grew so strong, so quickly...]
-[I can't believe it... No... This can't be happening...]
-[I never got to make her that dress... Sky blue. I was going to dye it sky blue...]
-[The light comes flooding in. It's warm...]
-[Why do I have to be in so much pain?]
-[If I let myself forget it all... will the pain go, too? And the tears?]
-... I read the pages without saying a word. Then I slipped them into my pocket.
-She'd gotten her wish, after all. I didn't want to be the one to take it away from her.
+**Ishmael** (*Le Noir*): …Ach.
+Wilgotne, lepkie pomieszczenie, a w nim na wszystkie strony rozkwitały kolorowe plamy.
+A pośrodku ktoś, kto uwijał się przy pracy, poruszając tu i tam aż sześcioma rękami, patrzył na mnie uporczywie z kamienną twarzą.
+**Ishmael:** Znowu pan?
+Nawet kiedy zadawała mi pytanie i patrzyła mi w oczy, te ręce krążyły między dwiema czy trzema kadziami z barwnikiem: potrząsały nimi, zamieniały je miejscami, zanurzały cienką nić i wyciągały ją z powrotem. A nawet maczały palec w odrobinie barwnika i… próbowały go.
+**Dubois** (*Le Kaki*): Pamięta mnie pani…?
+**Ishmael:** Jak się tu długo rozdaje numerki, to twarze zapamiętuje się w mig.
+**Ishmael:** Bo za każdym razem cała chmara klientów próbuje oszukać z numerkiem i wepchnąć się poza kolejką… Hm, to jeszcze nie gotowe.
+**Dubois:** Eee… pewnie chodzi o barwnik, ale co… nie jest gotowe?
+**Ishmael:** Przyczepność, a jakże. Dopóki ten pigment jej nie nabierze, do niczego się nie przyklei.
+**Dubois:** To da się poznać, dotykając go czubkiem języka…? A myślałem, że pani sprawdza smak.
+**Ishmael:** No… skoro pieczenie też jest smakiem, to pewnie i to jest smak. Gdzie indziej już nie czuję bólu, więc żeby poznać barwnik albo pigment, nie ma nic lepszego.
+**Dubois:** Ojej, to boli, jak się tego dotknie?
+**Ishmael:** Oj, lepiej by pan tego nie ruszał…
+Tak jak istnieje anatomiczny schemat ludzkiego ciała, to drzewo było schematem ludzkiego umysłu.
+Aby leczyć chorych, trzeba rozumieć ciało.
+**???:** Nic ci nie jest? Krwawisz!
+**???:** Szybko, wołajcie zespół medyczny…
+**Dubois:** Nie, nie ma co robić rabanu.
+**???:** To nie żaden raban, twój palec…
+**Dubois:** Spójrz na moją twarz. Kiedy chlusnęło mi w nią tym wrzątkiem, też nic mi nie było.
+**Dubois:** Ważne jest raczej to, że zdobyłem doświadczenie, jakiego nigdy nie miałem. Teraz potrafię zrozumieć kogoś, komu ucięto palec.
+**Dubois:** Więc daj mi notes i pióro…
+**Dubois:** Uch, uuch…
+**Ishmael:** Za bardzo w gorącej wodzie kąpany pan jest. A chciałam wyjaśnić, że te barwniki potwornie bolą przy dotyku.
+**Dubois:** Co… się ze mną stało?
+Czemu leżę na podłodze… cały zlany potem?
+**Ishmael:** To oczywiste. Ból, którego się pan nie spodziewał, wywołał wstrząs i pan zemdlał. Myślałam, że pan tak umrze i wróci do początku, ale widać miał pan szczęście.
+Czy miałem jakieś przywidzenia, kiedy straciłem przytomność…?
+Przypomniały mi się słowa wplecione we wzór wyryty na ścianie przed wejściem do Farbiarni… A potem jakiś ja, którego nie pamiętam, z kimś rozmawiał.
+…Czyżbym naprawdę działał tu, utraciwszy jakąś część wspomnień?
+Czy prawdziwy ja żył z takimi myślami? Spokojny, a przy tym… zapatrzony w doświadczenie…
+**Dubois:** …Jeśli coś cię ciekawi, trzeba tego doświadczyć na własnej skórze.
+…Chyba nie różnię się od niego aż tak bardzo.
+**Ishmael:** To dlatego…? No… przyznam, że ma pan odwagę. Czy to dobrze, tego nie wiem.
+**Dubois:** Ja też nie wiem, czy to dobrze… Ale zna pani to uczucie? Taki popęd, którego powodu samemu się nie rozumie.
+**Ishmael:** To chyba rozumiem. Ja też nie wiem, od kiedy, ale ciągle mam taki popęd, żeby uszyć jedno ubranie. Pięknie ufarbowane na błękitny kolor nieba…
+**Dubois:** …O, to by było śliczne. Myślała pani o kostiumie two-piece?
+**Ishmael:** Nie, o sukience… Ojej, niech pan nie podchodzi za blisko.
+**Dubois:** A, nie o to chodzi, po prostu pomyślałem, że mógłbym rzucić okiem na projekt… Tu, gdzie chyba trzeba wyciąć trzy otwory na rękawy… Aaa?!
+Zrobiłem tylko jeden krok naprzód, a w okamgnieniu przed mój kark śmignęła ostra noga i znieruchomiała.
+…Gdybym zrobił dwa kroki, chyba przebiłaby mi szyję.
+**Ishmael:** Od razu mówię, nie robię tego celowo. Moja noga rusza się, jak chce.
+**Dubois:** Jak… chce?
+**Ishmael:** Tak. Można by rzec, że jakby chciała mnie chronić… No, skoro tylu ludzi robi się agresywnych przez numerki, to nawet trudno się dziwić.
+**Ishmael:** Jak się pan trochę cofnie, nic się nie stanie.
+**Dubois:** A-aha… Uff.
+**Dubois:** W domu towarowym widziałem sporo osób, które zapomniały dawne wspomnienia… ale chyba pierwszy raz widzę kogoś, kto rusza się bez własnej woli.
+**Ishmael:** Ściśle biorąc, ruszam się zgodnie z własną wolą. Dzieje się tak tylko wtedy, kiedy sytuacja wymaga, żebym się chroniła. Nie bardzo pamiętam, czemu tak się stało… A.
+**Dubois:** …?
+**Ishmael:** Teraz sobie przypominam, że było coś takiego. Nie wiem z jakiego powodu, ale kiedyś było mi strasznie smutno.
+**Ishmael:** Łzy nie chciały przestać płynąć… i chyba coś bardzo mnie bolało.
+**Ishmael:** Chyba wtedy powtarzałam sobie w kółko, że nie chcę, żeby bolało… że nie chcę płakać.
+**Ishmael:** Od tamtej pory te barwniki przestały mnie boleć, więc może to dlatego?
+**Dubois:** Eee… chce pani powiedzieć, że wypowiedziała pani życzenie i ono się spełniło?
+**Ishmael:** Wiem, że to brzmi niedorzecznie. Ale inaczej nie da się tego wytłumaczyć, prawda?
+**Dubois:** To… prawda, ale jednak.
+Moje wspomnienia też są niewyraźne, więc to oczywiste, że są ludzie w podobnej sytuacji.
+…Tylko że ja jeszcze przed chwilą żyłem, nie wiedząc, że moje wspomnienia są niewyraźne, a ona już wiedziała, że jej wspomnienia są niewyraźne… tak?
+**Ishmael:** Wróćmy lepiej do barwnika. No to po co pan przyszedł? Pan chyba też po Barwnik z Wody Jeziora o Zachodzie Słońca.
+**Dubois:** A, a! No tak…
+**Ishmael:** Te sezonowe mody są strasznie męczące… Nagle tylu klientów tego szuka, że padam ze zmęczenia.
+**Dubois:** Dla twórców to też kłopot… Mnie ten kolor był po prostu potrzebny do mojego dzieła, a tu nagle zrobił się modny i ukończenie strasznie się opóźnia.
+**Ishmael:** To też racja… Proszę, oto pana przydział.
+**Dubois:** …Że co?! T-tylko tyle?
+**Ishmael:** Bo chętnych jest wielu. Siłą rzeczy każdy dostaje mniej… Hm, ale tego powinno starczyć na kilka ubrań…
+**Dubois:** A, bo moje dzieło jest dość duże…
+Hm… Ostatnio na poziomie -3 obchodziłem się z nim brutalnie, więc przybyło mnóstwo rys i chyba trzeba je będzie pomalować od nowa… Czy teraz mam szukać zamiennika…?
+**Ishmael:** …Dobrze. No, skoro wysłuchał pan moich błahych historyjek, to raz okażę serce.
+**Dubois:** O…?
+**Ishmael:** Niech mi pan pomoże, ale tylko przez wczesny sezon. Poprzenosi pan kadzie z barwnikiem, trochę popomaga w mieszaniu.
+**Dubois:** Ma pani aż sześć rąk, a brakuje pani rąk do pracy…?
+**Ishmael:** Sześć to nic. Nawet sześćdziesięciu by chyba zabrakło. Żeby ta Farbiarnia porządnie działała, potrzeba z założenia co najmniej dwóch osób, i nie wiem, czemu robię to sama…
+**Dubois:** Na razie nie mam jakiegoś wielkiego pośpiechu, więc w sumie…
+**Ishmael:** A, i skoro mówił pan, że jest projektantem… dobrze by było, gdyby pomógł mi pan też trochę z projektem tamtej sukienki.
+**Ishmael:** I poprzewracał razem ze mną tych bezczelnych drani z Le Rouge.
+**Dubois:** T-trochę dużo tych próśb… A co jest nie tak z Le Rouge?
+**Ishmael:** Nie wiem. Ach, czemu sama myśl o nich tak mnie irytuje i budzi niesmak… Już od jakiegoś czasu nie robię z nimi interesów. Chyba nie należy pan do Le Rouge?
+**Dubois:** A-aha… Ja tam do nikogo nie należę…
+**Ishmael:** Za pomoc pięć kadzi barwnika.
+**Dubois:** …!
+**Ishmael:** Do tego w gratisie dorzucę barwniki i pigmenty, o które mało kto już pyta, ale które kiedyś były całkiem popularne. Pewnie i tak chciał pan to i owo wypróbować, prawda?
+**Dubois:** T-to oczywiście, że to zrobię!
+**Ishmael:** Dobrze, to proszę zacząć od tamtej strony.
+Tak oto zgodziłem się na krótką pracę dorywczą.
+Krótki termin i możliwość zdobycia ogromnej ilości barwnika już same w sobie były dość kuszącą propozycją, ale…
+Prawdę mówiąc, zostało jednak jeszcze coś, co nie dawało mi spokoju.
+Niewyraźne wspomnienia i ich mglisty zasięg.
+Powód tej niewyraźności wspomnień, nazywany życzeniem: mglisty… a jednak, jak się zdawało, potężny.
+Zaciekawiło mnie, czy ten powód nie przypomina przypadkiem tego, co i mnie po trochu się przytrafia.
+I już niedługo potem znalazłem odpowiedź na to pytanie.
+Dawne zapiski z dziennika, pozostawione na dnie kadzi, w kątach ścian i we wszystkich zakamarkach, do których zapracowana właścicielka Farbiarni nie zdążyła zajrzeć.
+[…Siostra nie żyje. To przez Le Rouge, przez tych sukinsynów. Nagle tak urośli w siłę…]
+[Nie mogę w to uwierzyć… Nie, to nie może być prawda…]
+[A jeszcze nie zdążyłam jej uszyć tej sukienki… Na błękitny kolor nieba, na błękit nieba…]
+[Napływa ciepłe światło…]
+[Czemu muszę tak cierpieć?]
+[Jeśli zapomnę o wszystkim, przestanie boleć? Przestanę też płakać?]
+…Przeczytałem je w milczeniu i postanowiłem wsunąć je do kieszeni.
+Bo nie chciałem zepsuć skutku życzenia, które z takim trudem się spełniło.
 
 
 ---
@@ -1026,4 +1026,4 @@ She'd gotten her wish, after all. I didn't want to be the one to take it away fr
 | 10814 | P10814 | PL |
 | 10815 | P10815 | PL |
 | 10816 | P10816 | PL |
-| 10817 | P10817 | EN (fallback) |
+| 10817 | P10817 | PL |

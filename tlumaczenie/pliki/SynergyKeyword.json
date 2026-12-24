@@ -10,6 +10,11 @@
       "kr_sha256": "7ae0464e45f26ddc85a5954cec581bcfca46bc7ce4babc30734fbbe342e56ede",
       "en_sha256": "7a637b1aff315a0c274f1b7e7efd27455285b7083eb134acf7195d1aac8a77a6"
     },
+    "dataList[id=OVERTIME_REINDEER].name": {
+      "pl": "Świąteczne prezenty, choinka i płaczące dziecko",
+      "kr_sha256": "7c1da32aace477ced2c7a700020b30b0037253fc4a7a0a27a4352ee8d38ebaab",
+      "en_sha256": "f6b0b118ea04ae56705939c231576be7710480fafc32903c5c8945859f1c3e45"
+    },
     "dataList[id=TEARS_OF_THE_TARNISHED_BLOOD].name": {
       "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",

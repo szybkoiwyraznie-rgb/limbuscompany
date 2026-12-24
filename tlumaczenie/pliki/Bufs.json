@@ -1865,6 +1865,26 @@
       "kr_sha256": "c17077b00a5a644d4206e262cf10cacf01be4137b5eea236c0f406e83c401984",
       "en_sha256": "2ddb8c07eb5ae09b825ffac9ffea8c91afb7e968868104fd73a011ceb5d78338"
     },
+    "dataList[id=ChristmasCryingChild].desc": {
+      "pl": "- Po przyjęciu ciosu od wroga z efektem Pudełko z Prezentem: licznik Oparzenia na sobie +2 (1 raz na umiejętność, 2 razy na turę)\n- W stanie przełamania, przy Poczytalności poniżej 0 lub z efektem zmieniającym rodzaj paniki: otrzymywane obrażenia +10%\n- Na koniec tury za każde Pudełko z Prezentem na sobie zyskuje w następnej turze 1 losowy efekt i zużywa wszystkie Pudełka:\n· Spadek Poziomu Ataku 1\n· Spadek Poziomu Obrony 1\n· Oparzenie 3 (moc)\n· Krwawienie 3 (moc)\n· Drżenie 3 (moc)\n· Rozerwanie 3 (moc)\n· Zatonięcie 3 (moc)\n\n- Znika na koniec tury",
+      "kr_sha256": "dbda15c7bbeaa6ce6b6833b71027983bca1d395d6ec62d9504da7105ff2105b9",
+      "en_sha256": "3549b97ba54ed85ea25e750862be5a63c25d9076f4451c5bdd73c05ee19c113c"
+    },
+    "dataList[id=ChristmasCryingChild].name": {
+      "pl": "Beksa",
+      "kr_sha256": "d701f249f2748a24acd92dd3aadca6d6abb59d03adf47addfd5ae3c13aff98c3",
+      "en_sha256": "c763790dd4dc441d76d9137c83c0e75c9495040abd7759cc84406f272e792bd8"
+    },
+    "dataList[id=ChristmasGiftBox].desc": {
+      "pl": "- Maks. wartość: 10\n- Przy użyciu umiejętności 3 (także E.G.O) na głównym celu z efektem Beksa działa (1 raz na turę):\n· Siła starcia +(wartość) (maks. 2)\n· Przy monetach dodatnich odzyskuje 15 pkt Poczytalności\n· Przy monetach ujemnych Poczytalność -15 (ten efekt nie zbija jej poniżej -40)\n\n- Po ataku, w którym umiejętność 3 (także E.G.O) trafiła cel z efektem Beksa, zużywa cały ten efekt i nakłada na cel Pudełko z Prezentem o zużytej wartości",
+      "kr_sha256": "2fb1d5288d7895db48457ea6570364b4050ca930b3e860e6506f267cdce44235",
+      "en_sha256": "0faf9d15d443cb1c20e5f02775328e801c48a29008f9783bfa2a99dc0c586418"
+    },
+    "dataList[id=ChristmasGiftBox].name": {
+      "pl": "Pudełko z Prezentem",
+      "kr_sha256": "ec67e8afee57fec51bf0afd70a8b2489f324c203f600a7acdc3ae353440ac124",
+      "en_sha256": "add09629e18f77172f56917562543b1f9026a2a5c7399bcf1ea5005a1b3ff32d"
+    },
     "dataList[id=Cianjing].desc": {
       "pl": "- Na początku tury zyskuje Wzrost Poziomu Ataku 1 i Wzrost Poziomu Obrony 1\n- Na koniec tury maleje o 1\n- Maks. 5",
       "kr_sha256": "b808fca0e35e148a0ed746917fd1166df47a1f2ad7474e6fd1543fecb0bf2e17",
@@ -1974,6 +1994,16 @@
       "pl": "Ucieczka z Pola Bitwy",
       "kr_sha256": "221b5179ff86836eda48b8c5dcdb3c4757df2e9dc10ed0b4c0fb5522c8dc6dfb",
       "en_sha256": "e7d685d7fdd4dfc1d79a22e0ecfb0e1bf9dee02d9a30f8e826cd82f87f833d66"
+    },
+    "dataList[id=CompressedCylinderIgnition].desc": {
+      "pl": "- Maks. wartość: 20\n- Poziom ataku +(wartość/10) (maks. 2, z zaokrągleniem w dół)\n- Można zyskać najwyżej 4 na turę",
+      "kr_sha256": "79060c4b6cf486702021a80ad274a891e2e027a995452f953042ab1ac9c001bb",
+      "en_sha256": "c512cd582ab55f217b93b936247d71aa9805057073c82293c094d83a5dda00a4"
+    },
+    "dataList[id=CompressedCylinderIgnition].name": {
+      "pl": "Przyspieszenie Regulatora Gęstości Ściegu",
+      "kr_sha256": "329fa3d373544a359ce1abe9fb0aaf7becfeb427978cc3d6ff26d275ee91edad",
+      "en_sha256": "9a9d8d704fc527a73985ab5a3558f3d4bba2f83f20feeb7bc9ca10a48a5ff1e9"
     },
     "dataList[id=ConcussionYisang].desc": {
       "pl": "- Maks. wartość: 2\n- Dopóki działa ten efekt, obrażenia od Rozerwania i obrażenia przełamania od Wybuchu Drżenia są mnożone x 1,2. (z zaokrągleniem w dół)\n- Na koniec tury maleje o 1",
@@ -5525,6 +5555,16 @@
       "kr_sha256": "df972069d3aed55be268bdb2c0a95707cd4c7af7eb503dd13171a6bac8774b2f",
       "en_sha256": "a3794644e5f289a121c1bf31919730474b28f6102605e71e9ece235dfa9819bc"
     },
+    "dataList[id=OvertimePayDonQuixote].desc": {
+      "pl": "- Maks. wartość: 3\n- Jeśli nakładający ten efekt jest sojusznikiem, na koniec tury:\n· Odzyskuje (wartość x 3) pkt Poczytalności (maks. 6)\n· Odzyskuje HP równe (wartość x 4)% maks. HP (maks. 8%)\n\n- Jeśli nakładający jest wrogiem, na koniec tury licznik Drżenia i Oparzenia na sobie rośnie o wartość efektu (maks. 3)\n\n- Znika na koniec tury",
+      "kr_sha256": "de3743ffcd649618a9063dc89dba7d512e89520c362d0777563794cf4e352ab5",
+      "en_sha256": "59e3d762f4ce45edb6b015164c63a57046860a507c799fe7457a8d733a24e463"
+    },
+    "dataList[id=OvertimePayDonQuixote].name": {
+      "pl": "Dodatek Świąteczny",
+      "kr_sha256": "09dc497a1be1c72c03b86fdf0d6228c72c425aff41318272377ba604cddf02cf",
+      "en_sha256": "299fd052a80fc3254d68a7fa456461def8ea026e9e920972373c10a3b68cacce"
+    },
     "dataList[id=Overwhelm_LowMorale].desc": {
       "pl": "Na początku tury zyskuje Spadek Mocy Ataku 2",
       "kr_sha256": "4b609c9dbb6a3a8a4a6e8f883286fbc1889722a020333b1329e20f759529d4d4",
@@ -7455,6 +7495,16 @@
       "kr_sha256": "a56e0807a522c56cf8dc63f80250ddc413fa7ae7c7ba81bde6feeefc24a55f45",
       "en_sha256": "fa8144021e63836bec1be4d6e71ad7a7ee04a855c832dd3245869f4c8c90c08d"
     },
+    "dataList[id=SpreadingDyeAlly].desc": {
+      "pl": "- Maks. wartość: 5\n- Jeśli przy użyciu podstawowej umiejętności główny cel ma Spętanie lub Farbowaną Nić, ta umiejętność zyskuje:\n· Obrażenia +20%\n· Przy nakładaniu licznika Drżenia: licznik +1\n\n- Na koniec tury wartość maleje o 1 i zyskuje na następną turę Przyspieszenie 1",
+      "kr_sha256": "e962ae91d2ff9f25751ed26160652619a1c7bf2130372205437c0453e1eee140",
+      "en_sha256": "db79f68dea65011612c8469d08ab84da22256bc0fac916c13e662c8810b75b0a"
+    },
+    "dataList[id=SpreadingDyeAlly].name": {
+      "pl": "Medium Nabłyszczające",
+      "kr_sha256": "ac560a3ae36d94bdcfc05ef2c8143b260df149f1daa9ab63fea94347a77c574d",
+      "en_sha256": "b2d7ee5309e4460da6523830e41b52ea2c4fd2834fe89af2d3feb93d9d6acb42"
+    },
     "dataList[id=StackYisangSpecialSkill].desc": {
       "pl": "- Jeśli na początku tury wartość wynosi 9, można użyć potężnej umiejętności\n- W jednej turze można zyskać tyle, ile wynosi (stadium Odblokowania+2)\n- Maks. wartość: 9\n· Poniżej Odblokowania - II można zyskać najwyżej do 8",
       "kr_sha256": "525f38a22ac1459ef62dc6217a3337be4156767858d6357c21d08137341c987c",
@@ -7904,6 +7954,16 @@
       "pl": "Zadaje atakującemu 50% otrzymanych obrażeń",
       "kr_sha256": "651f619b651f417f0329470aba19233585be33ba7c645ee748996916c2b718d1",
       "en_sha256": "5474d2d5ff8c2aa02f8b1f8b8582781eff0c56c66f3a9c81f571a97f147c174c"
+    },
+    "dataList[id=ThreadDyeAlly].desc": {
+      "pl": "- Maks. wartość: 4\n- Obrażenia HP od efektu Drżenie - Zachowanie +(wartość x 3)% (maks. 12%)\n- Na koniec tury zysk Przyspieszenia na następną turę -1\n- Na koniec tury zyskuje na następną turę Spętanie 1, a ten efekt maleje o 1",
+      "kr_sha256": "cfe6ae56ee437a5382ae182f003d5e95bd3690cf6fdff4fbf403d10a9714b55c",
+      "en_sha256": "e55cc38b007648f43acc059c8a6d845c34fdcc81ec79a7aa3c6c72e2afcf7922"
+    },
+    "dataList[id=ThreadDyeAlly].name": {
+      "pl": "Farbowana Nić",
+      "kr_sha256": "3f54dffc0a74378e443f13e354e40f0f6b0be57fc904ebd9b343320cc94841d6",
+      "en_sha256": "bb3cc78a98be2b4e2ce01900d4779123ff0eb08cbd7206f7a0ee3216be1beb8a"
     },
     "dataList[id=TibiaPersonality].desc": {
       "pl": "Zależnie od mocy Materiału z ciała podstawowe umiejętności ataku i Kontry podejmujące starcie zyskują\n- 1 ~ : moc bazowa +1\n- 2 ~ : jeśli wróg ma Krwawienie lub specjalne Krwawienie, obrażenia +10%\n- 3 ~ : nakładana moc i licznik Krwawienia +1\n- 4 ~ : moc bazowa +1\n- 5 ~ : moc bazowa +1",
@@ -8579,6 +8639,11 @@
       "pl": "Zyskuje Spętanie 1, Paraliż 1",
       "kr_sha256": "294432023bf788f27ed2e83b48c1585a20478621a6d5e793818c35f46b5341c4",
       "en_sha256": "5c19ad8769e5ddf01cc43eb77312903b668b00fbda357f28f4ed5b218d5c6e01"
+    },
+    "dataList[id=WideAreaRampage].desc": {
+      "pl": "- Przy rzucie każdą monetą tej umiejętności losowo wybiera jeden z celów ataku\n· Pierwsza moneta zawsze trafia w główny cel\n· Wszystkie efekty przy trafieniu i obrażenia monety dotyczą tylko wybranego wyżej celu",
+      "kr_sha256": "1c50b58b24b6abf351691e9c9af51a4d82dbf1fd4e2dccba7e888acf33a759f1",
+      "en_sha256": "a86c04fca7fdba9d64091dfa00665e3301700912ad01940d5f42cd851501702a"
     },
     "dataList[id=WideAreaRampage].name": {
       "pl": "Rozproszony Ostrzał",

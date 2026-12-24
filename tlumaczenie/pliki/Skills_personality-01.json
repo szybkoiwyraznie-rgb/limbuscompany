@@ -3410,6 +3410,11 @@
       "kr_sha256": "b275b42b8b5fd920d99e6749ed076eb957a8954d37f815ac59c2ea6bb16993ba",
       "en_sha256": "92f32385b3888231078c2de0402c0ecb2af3b531430d48506f923c6a8d619b1e"
     },
+    "dataList[id=1011703].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
+      "pl": "Ta moneta atakuje wszystkie cele ataku",
+      "kr_sha256": "5167c3c2d3d22d0958d8c85fdd801b49c3f8c15bb5bddcdc7fc6b9d5734f7b86",
+      "en_sha256": "a969b48b1ad9115d2b5ca6f57744db21b1cd22463cddd34717db21f993237030"
+    },
     "dataList[id=1011703].levelList[level=3].coinlist[#2].coindescs[#2].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +1)",
       "kr_sha256": "447909511d108a3121b24fb725027dc1f702a795ee04bd2741bba2fd983ecc69",
@@ -3444,6 +3449,11 @@
       "pl": "Zużywa: [BulletJoesu] 6",
       "kr_sha256": "b275b42b8b5fd920d99e6749ed076eb957a8954d37f815ac59c2ea6bb16993ba",
       "en_sha256": "92f32385b3888231078c2de0402c0ecb2af3b531430d48506f923c6a8d619b1e"
+    },
+    "dataList[id=1011703].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
+      "pl": "Ta moneta atakuje wszystkie cele ataku",
+      "kr_sha256": "5167c3c2d3d22d0958d8c85fdd801b49c3f8c15bb5bddcdc7fc6b9d5734f7b86",
+      "en_sha256": "a969b48b1ad9115d2b5ca6f57744db21b1cd22463cddd34717db21f993237030"
     },
     "dataList[id=1011703].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [Vibration] (licznik +<style=\"highlight\">2</style>)",
