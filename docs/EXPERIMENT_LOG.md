@@ -4157,3 +4157,12 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Czytanki EN/KR (D-22):** przywrócone i przebudowane — 25 plików
   (`+1 339` / `−1 793`), co zamyka ustalenie 2 z E-147.
 - Testu w grze nie było.
+
+## E-150 · 2026-12-24 · Audyt PR #7 — start
+
+- **Zakres:** domyślne zadanie startu sesji (`AGENTS.md`, punkt 1) —
+  kontrole na czystym drzewie, odtworzenie patcha v61, Czytanek PL v66
+  i Czytanek EN/KR z repozytorium oraz przegląd zmian E-147…E-149, D-21,
+  D-22 i D-23. Bez plików z Dysku ani bez rozpoczynania pracy, o którą
+  nikt nie prosił.
+- W trakcie.
