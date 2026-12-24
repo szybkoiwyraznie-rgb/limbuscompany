@@ -4158,11 +4158,49 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   (`+1 339` / `−1 793`), co zamyka ustalenie 2 z E-147.
 - Testu w grze nie było.
 
-## E-150 · 2026-12-24 · Audyt PR #7 — start
+## E-150 · 2026-12-24 · Audyt PR #7 (scalony jako `8ac219b`)
 
 - **Zakres:** domyślne zadanie startu sesji (`AGENTS.md`, punkt 1) —
   kontrole na czystym drzewie, odtworzenie patcha v61, Czytanek PL v66
   i Czytanek EN/KR z repozytorium oraz przegląd zmian E-147…E-149, D-21,
-  D-22 i D-23. Bez plików z Dysku ani bez rozpoczynania pracy, o którą
-  nikt nie prosił.
-- W trakcie.
+  D-22 i D-23. Do odtworzenia bez plików z Dysku; metadane Dysku tylko do
+  weryfikacji obecności i sum plików właściciela.
+- **Kontrole:** `check_repository.py` OK (11 547 wpisów), `run_tests.py`
+  **158/158**, `rebuild_store.py --check` bajt w bajt (`LC_PL13`: 1 010
+  adresów, 3 ostrzeżenia — zgodnie z E-149).
+- **Odtworzenie:** patch v61 — `7 448 044` B, SHA-256
+  `d8b295f8dabf930c1cf7bde714f380a17b2380e17b4c76333e48bee454297158`,
+  2 456 plików JSON, `196 573 / 196 573`, 0 znaczników diagnostycznych;
+  Czytanki PL v66 — 112 plików, `3 028 907` B, SHA-256
+  `ce9ab60c1f6340adf8ca4dd4478f87cf26fb69928c823033fef0c9f37e92a4bc`
+  (w E-149 suma była ucięta do `…4bc`), `git status` bez różnic po
+  przebudowie; Czytanki EN/KR przebudowane również bez różnic (D-22).
+- **Wydanie z merge'a PR #7:** przebieg `release.yml` dla `8ac219b` —
+  success; wydanie `pl-build-40-8ac219b0` (Latest) opublikowane.
+  Lokalne `build_release.py --version 40-8ac219b0 --sprawdz-czytanki`
+  odtwarza assety co do rozmiaru (patch `7 448 044` B, Czytanki
+  `3 028 907` B, `PL_COVERAGE.json` 673 B, `SHA256SUMS.txt` 286 B);
+  pokrycie: Tłumacz 196 571, **AI 2** (wyłącznie krótkie etykiety D-21),
+  EN 0; fabuła Tłumacza `88 336 / 88 336`.
+- **D-21 w paczce:** `mainui_event_notice` → „Wydarzenia”,
+  `mainui_system_notice` → „Systemowe” (wyjątek tylko ponad limit 12
+  i przy zgodnym KR; `--no-ai` go pomija).
+- **Reszta bez Tłumacza domknięta przez Tłumacza:** `LC_PL13/reszta-bez-
+  tlumacza.md` ma 24 wypełnione `PL:`; w magazynie wszystkie 27 adresów
+  `id=-1` w `StoryData/` jest po Tłumaczu (0 wpisów AI w fabule) —
+  E-149 nie podawał tego rozbicia dla v61.
+- **Skan paczki:** 0 niedomkniętych „ w dymkach i komentatorach,
+  0 przeciekających etykiet; hangul w polach `content` tylko w 5 polach
+  (2 komentarze reżyserskie, 3 `<ruby=…>`) — jak w E-125/E-147.
+- **Dysk:** pliki v61 i v66 są w folderze kanału; ich rozmiary i sumy
+  SHA-256 z metadanych Dysku są zgodne z odtworzeniem. Brak nowszych
+  plików `LCB_*` po E-149 — nic nowego nie czeka na import.
+- **Poprawki dokumentacji z audytu:** `docs/STATUS.md` wskazywał w
+  „Następnym kroku” patch v55 i Czytanki v62 oraz scalenie PR #7 (już
+  scalony, wydanie opublikowane); podsumowania na końcu `STATUS.md`,
+  `ENVIRONMENT.md` i tabela w `WORKFLOW.md` opisywały usunięte `ci.yml`
+  i build `27436545` — zaktualizowane do D-23 i buildu `27565855`.
+- **Ograniczenia:** testu patcha v61 w grze nadal brak (po stronie
+  właściciela); host pobierania assetów wydania jest niedostępny
+  z piaskownicy (jak w E-147) — porównano rozmiary assetów i lokalne
+  odtworzenie `build_release.py`.
