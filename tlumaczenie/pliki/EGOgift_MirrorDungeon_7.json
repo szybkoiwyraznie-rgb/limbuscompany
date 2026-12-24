@@ -640,20 +640,10 @@
       "kr_sha256": "9424fb4ca87edf9e3d454471faeba29cad95e25c4f67bb90d49e26d483abc123",
       "en_sha256": "49dd47e389f7beeb64ddc8bf47bd2f790c3f17322a50435f749018c3dc53d6a6"
     },
-    "dataList[id=9256].desc": {
-      "pl": "Umiejętności sojuszników: moc monety +(8 / liczba monet) (przy monetach dodatnich), moc końcowa +(8 / liczba monet) (przy monetach ujemnych) (min. +1, z zaokrągleniem <noparse>w dół</noparse>, także umiejętności E.G.O)\n\n[Efekt tylko dla Tożsamości z 1. miejsca]\n- Przy każdym starciu zyskuje: [LookingFutureMirror] 1. Nakłada na cel po 2 efekty: [Vibration], [Combustion] (maks. 10 razy na umiejętność)\n- Po wygranym starciu wywołuje na głównym celu [Switch_Vibration] (nowy rodzaj: [VibrationIgnition]) oraz [VibrationExplosion]. [Vibration] celu: licznik -1\n- Jeśli przy trafieniu umiejętnością cel jest przełamany, zadawane obrażenia +30%\n- Przy trafieniu krytycznym wywołuje: [VibrationExplosion]. [Vibration] celu: licznik -1 (2 razy na umiejętność)",
-      "kr_sha256": "fc9a306303de9a5c4802da20f818d12363a62e4da1ef5ee5755606868ca3a379",
-      "en_sha256": "f5d6cd152528513563835531fa4c235da483bdc50172b94b2a1f37494a879441"
-    },
     "dataList[id=9256].name": {
       "pl": "Niedoskonałe oko przewidywania",
       "kr_sha256": "82ed609a5d7a46d7696b00092392db109f4f349a1830ed19f7f3888771ebd1cc",
       "en_sha256": "c80e21eba4d84d6e31c0184fc48f4993ffa36f57022a2be61d7755f959c1b4d0"
-    },
-    "dataList[id=9257].desc": {
-      "pl": "Umiejętności sojuszników: moc monety +(8 / liczba monet) (przy monetach dodatnich), moc końcowa +(8 / liczba monet) (przy monetach ujemnych) (min. +1, z zaokrągleniem <noparse>w dół</noparse>, także umiejętności E.G.O)\n\nW starciu za każde 30 sumy efektu [Sinking] celu i efektu [Breath] na sobie: siła starcia +1 (maks. 5)\n\n[SuperCoin]: obrażenia +25%\nObrażenia otrzymywane od efektu [SuperCoin] -25%,\n\n[Efekt tylko dla Tożsamości Wskaziciela]\n- Po pierwszym wejściu na pole bitwy zyskuje: [BlessingOfIndexPrescriptAlly] 6\n· Jeśli Tożsamość może zyskać [UnlockBuff_Base], dodatkowo zyskuje: [UnlockBuffAlly_2]\n- Obrażenia zadawane wrogom z efektem [IndexPrescriptTargetToEnemy] +50%",
-      "kr_sha256": "b35e24d509e6c71fd3a1c65fb671866490cfadf208263e333e5055235be2c2f7",
-      "en_sha256": "2ce47b398c8e97280dba5b3086b1cfbd1fd209d48cdcc441ca3ee02845cdff91"
     },
     "dataList[id=9257].name": {
       "pl": "Pozostawiona wyrocznia",
@@ -665,35 +655,10 @@
       "kr_sha256": "a5ec56002ed5c3e78f0edd8b2180d481beb28d6281c107054f1381464679faee",
       "en_sha256": "90860c3ef8c29bec45705387a6c9a71b0ea1b0d2034ec8844f1067d54851dabc"
     },
-    "dataList[id=9257].simpleDesc[abilityID=92572].simpleDesc": {
-      "pl": "Obrażenia zadawane wrogom z efektem Cel Nakazu +50%",
-      "kr_sha256": "c1ed780a02a93fef912bb0d007291a31d088dd3f6c5f13e178a9c0bff139d8a4",
-      "en_sha256": "899942b4b7c2d1ec5e144c0e7219ce5c81dd0ceb2b620b674bebcbf26974a0be"
-    },
-    "dataList[id=9257].simpleDesc[abilityID=9257].simpleDesc": {
-      "pl": "Siła starcia rośnie wraz z sumą Zatonięcia celu i własnego Oddechu",
-      "kr_sha256": "8a07487fb4ef780c322b47ee1ddc4ddc88932ba5bf554e2f04a3ee85de1c05ca",
-      "en_sha256": "72150363d6ff467832ebae5efca13b32713e7440ddddb8811307174fee6d1e67"
-    },
-    "dataList[id=9257].simpleDesc[abilityID=98270].simpleDesc": {
-      "pl": "Znacznie zwiększa moc monety lub moc końcową sojuszników",
-      "kr_sha256": "ac56c5f4bad4035f2b46c4dbe1d7ec029c2df9f2a8a30882f3e26a64ba0eb5fd",
-      "en_sha256": "2227eed7abe22fed2145f58cb26f1bf0beee1f87e08742fb566a5b8a630dfc79"
-    },
-    "dataList[id=9258].desc": {
-      "pl": "Umiejętności sojuszników: moc monety +(8 / liczba monet) (przy monetach dodatnich), moc końcowa +(8 / liczba monet) (przy monetach ujemnych) (min. +1, z zaokrągleniem <noparse>w dół</noparse>, także umiejętności E.G.O)\n\nNa początku etapu za każdego sojusznika ze Środkowego Palca na polu bitwy wszyscy sojusznicy zyskują po 50 pkt Tarczy (bez rezerwowych; ta Tarcza nie znika na koniec tury)\n\n Po ataku bazową umiejętnością typu Zazdrość lub Uderzenie sojusznik ze Środkowego Palca odzyskuje HP równe 10% obrażeń zadanych umiejętnością\n- Jeśli była to Kontra, odzyskuje zamiast tego 20%\n- Nadmiar leczenia staje się Tarczą (ta Tarcza nie znika na koniec tury)\n\nNa początku walki poziom ataku sojuszników ze Środkowego Palca rośnie w tej turze o liczbę wystawionych umiejętności obronnych (maks. 12)\n- Przy co najmniej 6 umiejętnościach obronnych: obrażenia bazowych umiejętności Zazdrości +30%, i dodatkowo +10% za każdą umiejętność obronną ponad 6 (maks. +60%)",
-      "kr_sha256": "6ad2360f21f49582b439ce3c233e25a4c73a9221f7b2b6a8ef6963adb1b62fe6",
-      "en_sha256": "d9bdf719ae410e3123d27dff560d407c20e8f788ca43fdd63b26eec2abec8b75"
-    },
     "dataList[id=9258].name": {
       "pl": "Księga zemsty: aneks",
       "kr_sha256": "7e154825c359255d41f74e3824c1c77e67806213b75b236befe66194892e10d7",
       "en_sha256": "263a97bdddd7acf9388013c9fee167618a7c9ca347c5c4b598c312fad2d1003d"
-    },
-    "dataList[id=9259].desc": {
-      "pl": "Umiejętności sojuszników: moc monety +(8 / liczba monet) (przy monetach dodatnich), moc końcowa +(8 / liczba monet) (przy monetach ujemnych) (min. +1, z zaokrągleniem <noparse>w dół</noparse>, także umiejętności E.G.O)\n\nGdy Tożsamość Serdecznego Palca używa bazowej umiejętności ataku, umiejętność zyskuje efekty zależnie od liczby negatywnych efektów na celu:\n- od 2: siła starcia +2\n- od 4: obrażenia +15%\n- od 6: moc i licznik negatywnych efektów nakładanych monetami +1\n- od 7: moc bazowa +2\n- od 8: obrażenia +35%",
-      "kr_sha256": "c0d83757becba61c7d9ec2212e02c322717349dcb16b25f5e4bacd941d2a9cfb",
-      "en_sha256": "68e774ca67c54eb596b7c58116cbe8b114aaf505f51e73cddff12d8a86bb96c3"
     },
     "dataList[id=9259].name": {
       "pl": "Pierścień Maestra przemieniony w dzieło",

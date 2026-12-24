@@ -206,6 +206,17 @@ def visible_len(raw: str) -> int:
     return len(clean)
 
 
+def label_exceptions(path: Path | None = None) -> dict[str, dict[str, dict]]:
+    """``{plik: {adres: uwaga}}`` dla uwag z polem ``w_paczce`` (D-21)."""
+    source = path or ROOT / "wiedza" / "uwagi_tlumacza.json"
+    out: dict[str, dict[str, dict]] = {}
+    if source.is_file():
+        for item in (load_json(source.read_bytes()) or {}).get("uwagi") or []:
+            if item.get("w_paczce"):
+                out.setdefault(item["plik"], {})[item["adres"]] = item
+    return out
+
+
 def uwagi_lines(path: Path | None = None) -> list[str]:
     """Sekcja „Uwagi do przekładu” z ``wiedza/uwagi_tlumacza.json`` (E-140).
 
@@ -232,6 +243,8 @@ def uwagi_lines(path: Path | None = None) -> list[str]:
         lines.append(
             f"- `{item['plik']} :: {item['adres']}` — **do {item['limit']} znaków** "
             f"(KR „{item['kr']}”, EN „{item['en']}”, obecnie „{item['pl']}”) — {item['powod']}."
+            + (f" Do czasu Twojej poprawki w paczce do gry stoi „{item['w_paczce']}”."
+               if item.get("w_paczce") else "")
         )
     lines.append("")
     return lines

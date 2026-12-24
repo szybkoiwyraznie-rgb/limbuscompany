@@ -1,9 +1,15 @@
 # Status
 
-Stan na **2026-12-23** (E-133…E-147).
+Stan na **2026-12-24** (E-133…E-148).
 
 ## Gdzie jesteśmy
 
+- **E-148 (2026-12-24): aktualizacja gry do buildu `27565855`** — `index/`,
+  magazyn i indeks fabuły odświeżone; **pakiet przyrostowy**
+  `pakiet_przyrostowy_27436545_do_27565855.zip` (727 pustych pól `PL:` + 24
+  elementy reszty), **patch v60** (`195 592 / 196 573`, krótkie etykiety menu,
+  D-21) i Czytanki **v65**. Czytanki EN/KR usunięte (D-22). **Następny krok:**
+  zwrotka Tłumacza do pakietu przyrostowego; test v60 w grze.
 - **E-147 (2026-12-23): audyt PR #6** — paczka v59 i Czytanki PL v64 odtworzone
   z repozytorium, wydanie `pl-build-33-3958edc7` opublikowane. **Do decyzji
   właściciela:** (1) etykiety menu z E-140 znów są długie (przekład Tłumacza

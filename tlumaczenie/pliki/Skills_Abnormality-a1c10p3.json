@@ -285,11 +285,6 @@
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
-    "dataList[id=148603].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "Ta moneta <color=#ff6000><mark=#ff000040><b><u>trafia tylko główny cel</u></b></mark></color>",
-      "kr_sha256": "a009e5bbdb3cec3b6911c97096a80cb425b67f43f07f29a6f870a6d784b60ec9",
-      "en_sha256": "c3220c99df1c7706e20282be48623d06ca8db5aeb350a7ebee970e8730264b60"
-    },
     "dataList[id=148603].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
       "pl": "Obrażenia +(procent utraconego HP tej jednostki)% (maks. 100%)",
       "kr_sha256": "d30db9a4e271869f46319cd3342f0eecd5a945d15e9fbfdca1d7ef1e14a82b42",
@@ -394,11 +389,6 @@
       "pl": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Wywołuje efekt [ConfessionSecondPhase] celu\ni zużywa go w całości</u></b></mark></color>",
       "kr_sha256": "efcd83ad53afe23d406edc452d53c9749f53b0c0987af55d65d2edae055142f8",
       "en_sha256": "d214b5534439061997c8d81fe8b945b8d007156792554fcebe5a2cbcf47abbe7"
-    },
-    "dataList[id=148607].levelList[level=1].coinlist[#4].coindescs[#0].desc": {
-      "pl": "Po <color=#ff6000><mark=#ff000040><b><u>przegranym starciu</u></b></mark></color> ta moneta <color=#ff6000><mark=#ff000040><b><u>trafia tylko główny cel</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] Nakłada: [RestrainingNailSecondPhase] 9</u></b></mark></color>",
-      "kr_sha256": "60ad608270cb086a19ebd010f8b2de8aaa2e0d93be02e07fe57a546ca538f702",
-      "en_sha256": "0c6a375b2355c5580dbb006acdb7a8b082dec77e7f16136cf17ba565eb5acac7"
     },
     "dataList[id=148607].levelList[level=1].coinlist[#4].coindescs[#1].desc": {
       "pl": "[OnSucceedAttack] Na główny cel nakłada: [BlackStigmata] 3",
@@ -545,11 +535,6 @@
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
-    "dataList[id=148703].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "Ta moneta <color=#ff6000><mark=#ff000040><b><u>trafia tylko główny cel</u></b></mark></color>",
-      "kr_sha256": "a009e5bbdb3cec3b6911c97096a80cb425b67f43f07f29a6f870a6d784b60ec9",
-      "en_sha256": "c3220c99df1c7706e20282be48623d06ca8db5aeb350a7ebee970e8730264b60"
-    },
     "dataList[id=148703].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
       "pl": "Obrażenia +(procent utraconego HP tej jednostki)% (maks. 100%)",
       "kr_sha256": "d30db9a4e271869f46319cd3342f0eecd5a945d15e9fbfdca1d7ef1e14a82b42",
@@ -669,11 +654,6 @@
       "pl": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Wywołuje efekt [ConfessionThirdPhase] celu\ni zużywa go w całości</u></b></mark></color>",
       "kr_sha256": "d14a281de3e6ec7110815b37aff65b38da4bccbba52558374a0a6de3051ae69a",
       "en_sha256": "221566aea6fb255d6ee746d9a08c6d9a32381d57ff76ea700ffc2fcc90d081ac"
-    },
-    "dataList[id=148707].levelList[level=1].coinlist[#4].coindescs[#0].desc": {
-      "pl": "Po <color=#ff6000><mark=#ff000040><b><u>przegranym starciu</u></b></mark></color> ta moneta <color=#ff6000><mark=#ff000040><b><u>trafia tylko główny cel</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] Nakłada: [RestrainingNailThirdPhase] 9</u></b></mark></color>",
-      "kr_sha256": "be4e331208ff3a1adedee97cb485ce88edba5e974422987ee5bde72d26f8f7df",
-      "en_sha256": "74aadec9160e92001771c6375afe52d10eb2a2b2105371159d05614ba34bd826"
     },
     "dataList[id=148707].levelList[level=1].coinlist[#4].coindescs[#1].desc": {
       "pl": "[UnBrokenCoinOnSucceedAttack] Wywołuje: [VibrationExplosion] (2 razy). [Vibration] celu: licznik -2",

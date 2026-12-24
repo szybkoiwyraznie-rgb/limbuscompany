@@ -9,8 +9,8 @@ Decyzja o układzie: [DECYZJE.md](DECYZJE.md) D-07.
 
 | Seria | Narzędzie | Zawartość | Stan |
 |---|---|---|---|
-| **Fabuła** | `tools/build_reading.py` | jeden plik na rozdział (Prolog, Canto, Intervallo, opowiadania) w kolejności gry | **prototyp** — [`czytanki/fabula_EN`](../czytanki/fabula_EN/00_spis_EN.md), [`czytanki/fabula_KR`](../czytanki/fabula_KR/00_spis_KR.md) (po 36 rozdziałów), [`czytanki/fabula_PL`](../czytanki/fabula_PL/00_spis_PL.md) (PL + fallback EN) |
-| **Plik ID (Identity)** | `tools/build_profiles.py` | jeden plik na Grzesznika: akta, katalog Identity, profile z liczbami, umiejętnościami, pasywkami i kwestiami | **prototyp** — `czytanki/plik_ID_EN`, `czytanki/plik_ID_KR`, `czytanki/plik_ID_PL` (PL + fallback EN) |
+| **Fabuła** | `tools/build_reading.py` | jeden plik na rozdział (Prolog, Canto, Intervallo, opowiadania) w kolejności gry | **prototyp** — [`czytanki/fabula_PL`](../czytanki/fabula_PL/00_spis_PL.md) (PL + fallback EN) |
+| **Plik ID (Identity)** | `tools/build_profiles.py` | jeden plik na Grzesznika: akta, katalog Identity, profile z liczbami, umiejętnościami, pasywkami i kwestiami | **prototyp** — `czytanki/plik_ID_PL` (PL + fallback EN) |
 | **E.G.O** | `tools/build_ego.py` | jeden plik na Grzesznika: karty E.G.O (typ karty, tag — źródło, Przebudzenie / Erozja / Wariant inscenizacyjny / Wymiana umiejętności, statystyki per Uptie, opisy monet), pasywki z wymaganiami i wersją rozszerzoną, kwestie E.G.O | **prototyp** — `czytanki/plik_EGO_PL` (PL + fallback EN, 12 plików) |
 | **Historie Grzeszników (ID Stories)** | `tools/build_idstories.py` | jeden plik na Grzesznika: wszystkie Historie Tożsamości (`StoryData/P*`, Teatr Opowieści) jako dialog w układzie fabuły | **prototyp** — `czytanki/historie_ID_PL` (PL + fallback EN, 12 plików + spis) |
 | **Plik META** | `tools/build_meta.py` | elementy spoza głównych grup: Dary E.G.O, Notatki Dantego, piosenki, samouczki… (E-020) | `czytanki/plik_META_PL` (6 plików) |
@@ -226,10 +226,11 @@ i zasadach odczytu”. Dane PL budowane są z produkcyjnej paczki
   Niepewność = jawna uwaga w dokumencie, nie zgadywanie.
 - Układ zaakceptowany przez właściciela jest **zamrożony** (lekcja SRW Y);
   bieżący jest propozycją do akceptacji (O-04).
-- Czytanki są częścią projektu i leżą w repozytorium: `czytanki/fabula_EN`,
-  `czytanki/fabula_KR` (fabuła) i `czytanki/plik_ID_EN`, `czytanki/plik_ID_KR`
-  (pliki ID), zbudowane z `index/` ([INDEX_FORMAT.md](INDEX_FORMAT.md)). Po zmianie `index/` lub
-  generatorów budujemy je od nowa i commitujemy razem.
+- Czytanki są częścią projektu **tylko po polsku** (D-22) i leżą w
+  repozytorium (`czytanki/*_PL`), zbudowane z `index/`
+  ([INDEX_FORMAT.md](INDEX_FORMAT.md)). Po zmianie `index/`, magazynu lub
+  generatorów budujemy je od nowa i commitujemy razem. Starsze wzmianki w tym
+  dokumencie o seriach EN/KR są historyczne.
 - **Formatowanie tabel (konwencja mtgcrawler, zaakceptowana przez właściciela):**
   wszystkie tabele Markdown w Czytankach są składane przez
   `tools/md_table_align.py` (genery wywołują `align_markdown_tables` przed
@@ -498,11 +499,7 @@ własną kartę „Nazwa (wariant N)”, tak też w liniach fal:
 
 ```sh
 python tools/story_index.py                       # index/ → wiedza/indeks_fabuly.json
-python tools/build_czytanki.py --jezyki en kr     # → czytanki/{fabula,plik_ID}_{EN,KR}/
 ```
-
-W Gicie są wersje EN/KR tylko fabuły i pliku ID; pozostałe serie istnieją
-wyłącznie po polsku. Wejściem EN/KR jest `index/` ([INDEX_FORMAT.md](INDEX_FORMAT.md)).
 
 Wszystkie serie PL (sześć: fabuła, plik ID, E.G.O, META, Historie
 Grzeszników, deploymenty) buduje **jedno polecenie** (E-088):
@@ -510,7 +507,6 @@ Grzeszników, deploymenty) buduje **jedno polecenie** (E-088):
 ```sh
 python tools/build_czytanki.py                                        # 6 serii PL
 python tools/build_czytanki.py --zip dist/LCB_Czytanki_PL_<data>_vN.zip  # + archiwum do wydania
-python tools/build_czytanki.py --jezyki en kr                         # fabuła i plik ID EN/KR
 ```
 
 Narzędzie buduje paczkę `Lang/Polski` z repozytorium (`build_lang.py

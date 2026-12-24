@@ -135,7 +135,8 @@ Pomiar na buildzie Steam `26652290` (`plik_dla_tlumacza_v2.zip`, E-008):
   AI (`[AI · pole]`) i liście bez przekładu (`[brak · pole]`). Format jak
   w pozostałych plikach (`źródło:`, `limit:`, `EN:`, `PL:`), więc wypełniony plik
   wraca jak zwrotka; pola mówców, tytułów i miejsc są pominięte, bo renderuje je
-  słownik Tłumacza. Pusta lista → README mówi o braku luk.
+  słownik Tłumacza. Pusta lista → README mówi o braku luk. Liście scen, które są
+  już w `sceny.zip`, nie są powtarzane (poza `id=-1`, E-148).
 - Na końcu README każdego pakietu (pełnego i przyrostowego) stoi sekcja
   **„Uwagi do przekładu (poza zmianami w grze)”** z `wiedza/uwagi_tlumacza.json`:
   pozycje, które nie zmieniły się w grze, ale mają sprawdzony limit długości

@@ -4116,3 +4116,26 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `release.yml` sprawdza tylko PL, a wydanie zawiera tylko PL.
 - **Drobne:** E-143 twierdzi, że paczka pomija `id=-1` — nie pomija (E-145
   wypełnił te wiersze i weszły do paczki).
+
+## E-148 · 2026-12-24 · Aktualizacja gry `27436545` → `27565855`: pakiet przyrostowy, patch v60, Czytanki v65
+
+- **Wejście:** `LCB_DANE_20261224_101553_0d9799.zip` (`19 553 164` B, SHA-256
+  `8fd25a87…d132`); walidator `passed`, 0 problemów, 7 442 pliki.
+- **Audyt:** `kr` +5 plików, liście +1 040 / −48 / 43 zmienione; `en` +5,
+  +1 040 / −48 / 33; dotknięte: 1 scena (nowa historia `P10817`) i 52 widoki.
+- **Magazyn:** `rebuild_store --write`, `--check` bajt w bajt; adresy
+  `170 837 → 170 746` (Tłumacz `164 654 → 164 563`, AI `6 183`): 43 nieaktualne
+  i 48 usuniętych. `StaticData` bez zmian (OpenLethe `281f0bf9`), więc nowe
+  Tożsamości nie mają w Czytankach statystyk z tych tabel.
+- **Pakiet przyrostowy (`items`):** `105 398` B, SHA-256 `a4a28fce…e484`;
+  `sceny.zip` 1 scena (100 pustych), `widoki.zip` 18 plików, razem 727 pustych
+  i 1 wypełnione; `reszta-bez-tlumacza.md` 24 elementy. Sprawdzone: wszystkie
+  981 liści bez przekładu w v60 są w pakiecie (881 w widokach wg `źródło:`,
+  100 w scenie `P10817`).
+- **Błąd E-146 naprawiony:** plik z resztą powtarzał 100 liści nowej sceny
+  (124 elementy zamiast 24); sceny z `sceny.zip` są teraz pomijane.
+- **Patch v60:** `7 453 176` B, SHA-256 `2d80cc12…4000`, 2 456 plików JSON,
+  `195 592 / 196 573`; „Wydarzenia” i „Systemowe” (D-21).
+- **Czytanki PL v65:** 112 plików, `3 030 231` B, SHA-256 `8578a63e…893f`;
+  8 plików zmienionych. EN/KR usunięte (D-22).
+- **Testy:** `run_tests.py` 158/158. Testu w grze nie było.

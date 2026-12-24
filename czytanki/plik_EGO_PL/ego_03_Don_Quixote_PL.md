@@ -28,6 +28,7 @@
 | Czerwony Arkusz             | E.G.O: Don Quixote        |
 | W Imię Miłości i Nienawiści | E.G.O: Don Quixote        |
 | Ja pokażę nożyce, a ty?     | E.G.O: Don Quixote        |
+| TV Special: Christmas Shift | Don Quixote’s E.G.O Gear  |
 
 ## Karty
 
@@ -790,3 +791,16 @@ Obrażenia umiejętności typu Zazdrość +10%
 Na początku tury zyskuje: [Wzrost Poziomu Ataku] w liczbie (obrażenia HP otrzymane łącznie w tej walce, wliczając obrażenia Tarczy, / 20) (maks. 3)  
   
 Jeśli na początku walki nastąpił pełny rezonans Zazdrości, nakłada na wszystkich wrogów: [Igła] 1 (w skupionej walce liczy się część)
+
+### TV Special: Christmas Shift
+— · The Tenth Reindeer · —
+
+*Don Quixote’s E.G.O Gear*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Phew...! I'faith, what an unrelentingly busy day it is! Ah, is that yet another gift to box? A wrapping here, a ribbon there...! And lo, 'tis done!
+- **Aktywacja E.G.O:** Phew...! I'faith, what an unrelentingly busy day it is! Ah, is that yet another gift to box?
+- **Aktywacja E.G.O:** A wrapping here, a ribbon there...! And lo, 'tis done!
+- **Erozja E.G.O:** Kegh... Yay... *choke* no... more... overtime...
+- **Erozja E.G.O:** ... Fie! FIE!! I could have perished and taken time off this holiday!!!

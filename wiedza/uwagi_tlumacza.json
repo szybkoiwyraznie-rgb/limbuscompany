@@ -10,6 +10,7 @@
    "en": "Event Notifs",
    "pl": "Ogłoszenia wydarzeń",
    "limit": 12,
+   "w_paczce": "Wydarzenia",
    "powod": "zakładka powiadomień w menu głównym; dłuższe „Ogłoszenia Wydarzeń” nachodziło na sąsiednią zakładkę (zrzut właściciela, E-140); propozycja mieszcząca się w limicie: „Wydarzenia” (E-147)"
   },
   {
@@ -20,6 +21,7 @@
    "en": "System Notifs",
    "pl": "Komunikaty systemowe",
    "limit": 12,
+   "w_paczce": "Systemowe",
    "powod": "ta sama zakładka co `mainui_event_notice`; „Ogłoszenia Systemowe” (20 znaków) wypełniało całą szerokość (E-140); propozycja mieszcząca się w limicie: „Systemowe” (E-147)"
   }
  ]

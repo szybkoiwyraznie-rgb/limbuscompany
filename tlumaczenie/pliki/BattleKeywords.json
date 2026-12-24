@@ -7075,11 +7075,6 @@
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7"
     },
-    "dataList[id=WideAreaRampage].desc": {
-      "pl": "- Przy rzucie każdą monetą tej umiejętności losowo wybiera jeden z celów ataku\n· Pierwsza moneta zawsze trafia w główny cel\n· Wszystkie efekty przy trafieniu i obrażenia danej monety dotyczą tylko celu wybranego w ten sposób",
-      "kr_sha256": "8406185b7296410996d87491786872698b0c5b437db0f7fa399f2a16476fcdff",
-      "en_sha256": "a86c04fca7fdba9d64091dfa00665e3301700912ad01940d5f42cd851501702a"
-    },
     "dataList[id=WideAreaRampage].name": {
       "pl": "Rozproszony Ostrzał",
       "kr_sha256": "7d576c59fd425913e8b5663f4baa48c6621234a43b456cda987324361fef4470",

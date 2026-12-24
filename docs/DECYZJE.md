@@ -366,6 +366,23 @@ prowadzi już `voice_extra` i nie ma `extra_voice_section()`; wiersze
 wspólnej/wrogów trafia pod kartę tylko wtedy, gdy jej id niesie kartę Grzesznika
 (`201011` → karta `20101`). Opis w [CZYTANKI.md](CZYTANKI.md).
 
+### D-21 · 2026-12-24 · Krótkie etykiety powiadomień mimo dłuższego przekładu Tłumacza
+
+Właściciel po audycie E-147: „Tak, skróć je” — `mainui_event_notice` →
+„Wydarzenia”, `mainui_system_notice` → „Systemowe”. To **wyjątek od
+pierwszeństwa Tłumacza tylko dla tych dwóch adresów**. Wykonanie: pole
+`w_paczce` w `wiedza/uwagi_tlumacza.json`, stosowane przez `build_lang.py`
+wyłącznie, gdy przekład przekracza `limit`, a KR się nie zmienił; zwrotki i
+`tlumaczenie/` bez zmian; `--no-ai` wyjątek pomija. Gdy Tłumacz skróci swój
+tekst, wyjątek przestaje działać sam.
+
+### D-22 · 2026-12-24 · Czytanki tylko po polsku
+
+Właściciel: „Czytanki angielskie i koreańskie nie są elementem projektu”.
+Usunięto z repozytorium `czytanki/fabula_{EN,KR}` i `czytanki/plik_ID_{EN,KR}`
+(są w historii Git). Nie budujemy ich i nie audytujemy. Fallback EN wewnątrz
+Czytanek PL zostaje bez zmian.
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa

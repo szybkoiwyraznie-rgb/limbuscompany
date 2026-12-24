@@ -1240,11 +1240,6 @@
       "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
-    "dataList[id=2051011].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "Ta moneta trafia tylko główny cel",
-      "kr_sha256": "09bfb9534a15331e94f95097431d7f70a4278a54295f06f96c632429c5f1fd9f",
-      "en_sha256": "a84e565328a3c4c2000a4931f69b16d33b1b22d221a9a156990115324e99a72b"
-    },
     "dataList[id=2051011].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
       "pl": "Zużywa: [BulletHole] 1",
       "kr_sha256": "7b750c812253453082454125a4d8bbc9da4955f77bb22b95d5c6514b70a19ba8",
@@ -1304,11 +1299,6 @@
       "pl": "[SuperCoin]<style=\"highlight\"></style>",
       "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
       "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78"
-    },
-    "dataList[id=2051011].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "Ta moneta trafia tylko główny cel<style=\"highlight\"></style>",
-      "kr_sha256": "50b6a67cb0e7b10f625d74aad162b6638e67ff2d12e10334f768415305270559",
-      "en_sha256": "3c3f6a1ceda5f376ef2b7dc082ca119408296d87a183cfd2afe7a6b7a5ffdc3d"
     },
     "dataList[id=2051011].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
       "pl": "Zużywa: [BulletHole] 1<style=\"highlight\"></style>",
@@ -1379,11 +1369,6 @@
       "pl": "[SuperCoin]<style=\"highlight\"></style>",
       "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
       "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78"
-    },
-    "dataList[id=2051011].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "Ta moneta trafia tylko główny cel<style=\"highlight\"></style>",
-      "kr_sha256": "50b6a67cb0e7b10f625d74aad162b6638e67ff2d12e10334f768415305270559",
-      "en_sha256": "3c3f6a1ceda5f376ef2b7dc082ca119408296d87a183cfd2afe7a6b7a5ffdc3d"
     },
     "dataList[id=2051011].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
       "pl": "Zużywa: [BulletHole] 1<style=\"highlight\"></style>",

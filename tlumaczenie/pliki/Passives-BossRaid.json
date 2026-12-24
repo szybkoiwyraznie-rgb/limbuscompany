@@ -395,11 +395,6 @@
       "kr_sha256": "ecee0bd70d5cf67b139d604b2c455c69991fe2c68ddb4885ea51ca793b3a9d16",
       "en_sha256": "932c682270fe97e59df00a69ea29de658e839d67fd80b40c12670b4469e2b04a"
     },
-    "dataList[id=502101].desc": {
-      "pl": "Co określoną liczbę tur używa umiejętności <color=#ff6000><mark color=#ff000040><b><u>‘Szykuj się na łowy na węże’</color></mark></b></u> na celu: 1 żyjący sojusznik <color=#ff6000><mark color=#ff000040><b><u>Heishou - Si</color></mark></b></u>\n\nJeśli na koniec tej tury <color=#ff6000><mark color=#ff000040><b><u>wskazany Heishou - Si nie żyje</color></mark></b></u>, Nocny Wędrowiec zyskuje: [DrunkTeacher] 1\n- Na początku tury nakłada: [DrunkTeaching] na tylu Grzeszników bez efektu [DrunkTeaching], ile wynosi [DrunkTeacher]\n\n<color=#ff6000><mark color=#ff000040><b><u>Jeśli nie został zabity, w następnej turze ten Heishou - Si używa ‘Wymiatania węży’</color></mark></b></u>\n- Jeśli na koniec tury ten Heishou - Si jest przełamany, na początku następnej przełamanie znika\n\nPrzy HP 60% lub mniej zmienia fazę\n- Jeśli jest przełamany, znosi przełamanie\n- [DrunkTeaching] zyskany w 1. fazie zostaje po zmianie fazy",
-      "kr_sha256": "b9d5ba2b7f2259977401266ad6c33265bb97fd76125bb52ec8c478d0d9b790c3",
-      "en_sha256": "8e9a5a34bb37a6f2a9b0ce68e17a5854c75d8a5f6fe84a2d5a0e8df3605ba931"
-    },
     "dataList[id=502101].flavor": {
       "pl": "Skoro to nie lekcja, już się rozleniwiłeś?",
       "kr_sha256": "db10dac9f4a816ab0b747f649df7023f086618725b45cdfe416ecbffad3c6349",
@@ -409,11 +404,6 @@
       "pl": "Węża trzeba brać od głowy",
       "kr_sha256": "4fac2f5ebde56fb729e45031fbe40749a8f511b28e5b8cb59a7d105a33d7f6c4",
       "en_sha256": "bccdf6d20c2cdd6e88ff6aec8f76cd33872cd1c6d64efb78bf830040f30251f8"
-    },
-    "dataList[id=502102].desc": {
-      "pl": "Po zakończeniu tury, jeśli co najmniej jeden Grzesznik ma [Laceration] co najmniej 10, działa poniższy efekt\n- Zużywa po 5 pkt mocy [Laceration] Grzeszników z tym efektem i nakłada: [DrunkBlood] 1\n(3 razy na turę na Grzesznika; nie działa, gdy [DrunkBlood] celu ma maks. wartość; najpierw u tych z największą mocą [Laceration])",
-      "kr_sha256": "65547a5472eb1e39fc23241ffcf21750d5eec3c63a910f93028e42a1baf50cf7",
-      "en_sha256": "646db7984896b1749dd2174bfc2f4271c13f4b053cbe68a5bcd24d8ed8eedb55"
     },
     "dataList[id=502102].name": {
       "pl": "Z kropel krwi rzeka",
@@ -440,11 +430,6 @@
       "kr_sha256": "b434bcdbec69b70038646e62c70bf4394fdf0399d97e87d9fa81c9c4c4584a2d",
       "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447"
     },
-    "dataList[id=502201].desc": {
-      "pl": "Na cel wybiera najpierw Grzesznika z najniższym HP (przy remisie szybszego)\n\nW turze po tym, jak Grzesznik staje się <color=#ff6000><mark color=#ff000040><b><u>celem umiejętności ‘Szykuj się na łowy na węże’</color></mark></b></u> Nocnego Wędrowca, używa na nim ‘Wymiatania węży’",
-      "kr_sha256": "8acb534f729fb4258632d77e38e2433fe160a44e9b49620533ec1b0eb9b3d70b",
-      "en_sha256": "0eb12838ed72fa3ee1fae73012ba789922f219896702c982775f1f94cccba9a5"
-    },
     "dataList[id=502201].flavor": {
       "pl": "Wąż czeka na swoją chwilę. Trzeba mu ściąć łeb, nim nadejdzie.",
       "kr_sha256": "e8f4086bf08575c2d977b5f10afa0765d3ab03641368034060bb193dbea2c187",
@@ -464,11 +449,6 @@
       "pl": "Heishou",
       "kr_sha256": "960dc3897754f974d5c81d35197b4dc0c1ae20650c2b724d959175b163ba7561",
       "en_sha256": "7239ccd2accee9a33cad1cfaa687d80bd101dc674694bfa4685fee802e63b527"
-    },
-    "dataList[id=502301].desc": {
-      "pl": "Po zakończeniu tury, jeśli co najmniej jeden Grzesznik ma [Laceration] co najmniej 10, działa poniższy efekt\n- Zużywa po 5 pkt mocy [Laceration] Grzeszników z tym efektem i nakłada: [DrunkBlood] 1 (3 razy na turę na Grzesznika; nie działa, gdy [DrunkBlood] celu ma maks. wartość; najpierw u tych z największą mocą [Laceration])",
-      "kr_sha256": "df56a16878b3359798c95d82b251f543a0d9641a65988cb4a7cb75f43f378496",
-      "en_sha256": "646db7984896b1749dd2174bfc2f4271c13f4b053cbe68a5bcd24d8ed8eedb55"
     },
     "dataList[id=502301].name": {
       "pl": "Z kropel krwi rzeka",
@@ -504,11 +484,6 @@
       "pl": "Smaczny trunek",
       "kr_sha256": "50caa790af259ab12022ec42fde72d4680d5313a1aa4bd78dda6432c94bab72c",
       "en_sha256": "924fa5ba6ae6820ec1cebfb966ae36a0fed19852ceb9a512dea177f44f19b192"
-    },
-    "dataList[id=502305].desc": {
-      "pl": "Przy zmianie fazy i na początku etapu odzyskuje Poczytalność do 30 i <color=#ff6000><mark color=#ff000040><b><u>zakłada umiejętność ‘Pijackie oparcie’</color></mark></b></u>\n\nJeśli [DrunkShieldTurn] wynosi 0, <color=#ff6000><mark color=#ff000040><b><u>zakłada umiejętność ‘Pijackie oparcie’</color></mark></b></u>\n- Po jej użyciu <color=#ff6000><mark color=#ff000040><b><u>Tarcza utrzymuje się do końca następnej tury</color></mark></b></u>; jeśli wtedy zostanie, <color=#ff6000><mark color=#ff000040><b><u>zyskuje: [DrunkIntoxication] 1, a Tarcza znika</color></mark></b></u>\n- Jeśli <color=#ff6000><mark color=#ff000040><b><u>cała Tarcza</color></mark></b></u> z tej umiejętności zostanie zniszczona, <color=#ff6000><mark color=#ff000040><b><u>w następnej turze zyskuje: [Vulnerable] 2 i kończy tę turę</color></mark></b></u>\n\nPo usunięciu Tarczy w następnej turze zyskuje: [DrunkShieldTurn] 3, [DrunkEmpty] 1\n\nNa koniec tury, w której zyskał [DrunkEmpty], usuwa [DrunkEmpty], a <color=#ff6000><mark color=#ff000040><b><u>w następnej turze ma szybkość ustaloną na 1 i najpierw używa ‘Prawda - Ostateczne ścięcie’ na Jia Xichun</color></mark></b></u>\n- Jeśli celem tej umiejętności jest <color=#ff6000><mark color=#ff000040><b><u>Jia Xichun, nie można go zmienić</color></mark></b></u>",
-      "kr_sha256": "e6f3d8919113874aaa08c6f98566f60cf2f9ea503c4aaf3f45c04d4f0e1c47f0",
-      "en_sha256": "c0bad2156426c639684405c15ec41fe9678e0f3de4aad6d6048b7c4cc0a6a675"
     },
     "dataList[id=502305].flavor": {
       "pl": "Jak na imię wymyślone naprędce, ma swój urok.",
