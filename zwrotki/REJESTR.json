@@ -453,6 +453,60 @@
    ],
    "starszy_pakiet": false,
    "opis": "Zwrotka Tłumacza do pakietu przyrostowego 27436545 → 27565855 (E-149; z `PL_delta_27565855.zip`, SHA-256 caf6d192…e0b5): sceny/identity-08.md (historia P10817), 18 plików widoków i reszta-bez-tlumacza.md — 752 przełożone, 198 powtórzeń, 0 pustych, 3 przekroczenia limitu długości."
+  },
+  {
+   "id": "LC_PL14",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL14"
+   ],
+   "starszy_pakiet": true,
+   "opis": "Baza zbiorcza Tłumacza z 2026-12-24 (E-151; `LC_PL_2026-12-24.zip`, 16 701 302 B, SHA-256 5a281a6e…c0c8eb, katalog `PL/`): 66 plików scen i 102 widoki — pełny przekład gry bez `05_muzyka_i_piosenki.md` (wg Tłumacza piosenki celowo nieprzetłumaczone; dotychczasowy przekład piosenek z LC_PL12 zostaje w magazynie). Wobec LC_PL12: ujednolicenie wielkich liter w nazwach umiejętności, pasywek, E.G.O i statusów (70 plików zmienionych, 56 identycznych; 42 pliki scen to te same, które w E-142 pominięto jako identyczne z wcześniejszymi zwrotkami). Poprawki techniczne znaczników TMP jak w E-142 (2 elementy: `02_tozsamosc_02_Faust_a` 384 i `04_wrogowie_dymki_i_umiejetnosci_t` 8 — kolejność zamknięć `</link></u></color>` bez zmiany treści)."
+  },
+  {
+   "id": "LC_PL14.1",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL14.1"
+   ],
+   "starszy_pakiet": true,
+   "opis": "Delta zbiorcza Tłumacza do builda 26917622 (E-151; `delty/26917622/`, 20 plików): ta sama treść co LC_PL12.1 z poprawkami formatowania (wielkie litery w nazwach)."
+  },
+  {
+   "id": "LC_PL14.2",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL14.2"
+   ],
+   "starszy_pakiet": true,
+   "opis": "Delta zbiorcza Tłumacza do builda 27030324 (E-151; `delty/27030324/`, 11 plików): ta sama treść co LC_PL12.2 z poprawkami formatowania."
+  },
+  {
+   "id": "LC_PL14.3",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL14.3"
+   ],
+   "starszy_pakiet": true,
+   "opis": "Delta zbiorcza Tłumacza do builda 27283367 (E-151; `delty/27283367/`, 28 plików): ta sama treść co LC_PL12.3 z poprawkami formatowania."
+  },
+  {
+   "id": "LC_PL14.4",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL14.4"
+   ],
+   "starszy_pakiet": true,
+   "opis": "Delta zbiorcza Tłumacza do builda 27436545 (E-151; `delty/27436545/`, 11 plików): ta sama treść co LC_PL12.4 z poprawkami formatowania."
+  },
+  {
+   "id": "LC_PL14.5",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL14.5"
+   ],
+   "starszy_pakiet": false,
+   "opis": "Delta zbiorcza Tłumacza do builda 27565855 (E-151; `delty/27565855/`, 20 plików incl. reszta-bez-tlumacza.md): ta sama treść co LC_PL13 z poprawkami formatowania. Pakiet do bieżącego buildu — bez starszy_pakiet."
   }
  ]
 }
