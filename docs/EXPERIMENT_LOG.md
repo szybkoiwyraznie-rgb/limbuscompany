@@ -4204,3 +4204,13 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   właściciela); host pobierania assetów wydania jest niedostępny
   z piaskownicy (jak w E-147) — porównano rozmiary assetów i lokalne
   odtworzenie `build_release.py`.
+
+## E-151 · 2026-12-24 · Zwrotka zbiorcza Tłumacza `LC_PL_2026-12-24.zip` — start
+
+- **Wejście:** `LC_PL_2026-12-24.zip` z Dysku (`16 701 302` B, MD5 zgodny
+  z metadanymi Dysku) — paczka zbiorcza z prośby właściciela: zmienione
+  formatowanie przekładów Tłumacza. W środku `PL/` (baza: 66 scen + 102
+  widoki) i pięć delt wg buildów (`26917622`, `27030324`, `27283367`,
+  `27436545`, `27565855`); kolejność importu wg `CZYTAJ_MNIE.md` Tłumacza.
+- Import addytywnie jako `LC_PL14` + `LC_PL14.1`–`.5` na końcu rejestru
+  (D-13); nowy patch i Czytanki po imporcie. W trakcie.
