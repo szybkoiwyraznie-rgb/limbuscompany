@@ -4324,3 +4324,31 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Testy:** `run_tests.py` 158/158, `check_repository.py` OK.
   Testu w grze nie było — do testu jest v63 (nazwy nad uczestnikami
   walki i licznik „8 d 12 godz.” na ekranie głównym).
+
+## E-154 · 2026-12-24 · Zapis tytułowy fraz-nazw umiejętności
+
+- **Uwaga właściciela:** nazwa „To co, robimy skok?” (3. umiejętność
+  Rodion, `Skills.json` id `1090503`) jest zapisana jak zwykłe zdanie,
+  nie jak nazwa techniki — sąsiednie nazwy są tytułowe („Ściskanie
+  Wibracyjne”). Zmienić należy też pozostałe takie przypadki.
+- **Reguła właściciela:** tam, gdzie nazwa jest frazą (etykietą
+  techniki) — wielkie litery według konwencji po `LC_PL14`; pełne
+  zdania i kwestie mówione zostają bez zmian; spójniki i przyimki
+  (`i`, `w`, `z`, `na`, `się`, `dla`, `do`, …) zostają małe.
+- **Audyt:** wszystkie `.name` umiejętności gracza (Tożsamości,
+  E.G.O, asysta, `Skills.json`, Tutorial — 3 086 nazw) przeanalizowane
+  z oryginałami KR/EN: 270 odrębnych tekstów z małą literą wyrazu
+  znaczącego w środku. Po klasyfikacji frazami jest **120 odrębnych
+  nazw (262 adresy)** — np. „Pijacki sen, rozkołysane fale”,
+  „Walka obezwładniająca T Corp.”, „Zatopienie w studiach”,
+  „Pożyczony czas”, „Sekwencja wsparcia i kontroli kuriera”.
+  Zdania/kwestie bez zmian (m.in. „To co, robimy skok?”, „To tylko…
+  strategiczna przerwa!”, „Polu! Daj czadu!”) oraz nazwy obce
+  (włoskie/francuskie/hiszpańskie w poprawnym lokalnym zapisie).
+  Wrogowie i Anomalie poza zakresem — osobny audyt na życzenie.
+- **Realizacja (plan):** wyjątki `w_paczce` rodzaju `wielkosc_liter`
+  w `wiedza/uwagi_tlumacza.json` (rozszerzenie mechanizmu D-21/D-25):
+  magazyn bez zmian (pełny tekst Tłumacza), forma tytułowa w grze
+  i w Czytankach; przy nakładce ze skróceniem D-25 (89 adresów)
+  w grze wygrywa krótka forma, w Czytankach pełna tytułowa.
+  Decyzja właściciela: **D-26**. Bez testu w grze do czasu wydania.

@@ -432,6 +432,26 @@ builder paczki (i tylko gdy koreański oryginał się nie zmienił).
 właściciela). Przy audycie aktualizacji gry rejestr uwag wymaga
 przeglądu limitów (nieaktualny KR wyłącza wyjątek).
 
+### D-26 · 2026-12-24 · Zapis tytułowy fraz-nazw umiejętności (E-154)
+
+Właściciel: nazwa „To co, robimy skok?” jest zapisana jak zdanie, nie jak
+nazwa; tam, gdzie to fraza-etykieta — wielkie litery, pełne zdania i kwestie
+mówione bez zmian, spójniki i przyimki małe.
+
+- Zakres: aktywne umiejętności gracza (Tożsamości, E.G.O, asysta,
+  `Skills.json`, Tutorial) — 120 odrębnych fraz, 262 adresy. Wrogowie
+  i Anomalie poza zakresem (osobny audyt na życzenie właściciela).
+- Realizacja: wyjątki `w_paczce` rodzaju `wielkosc_liter` w
+  `wiedza/uwagi_tlumacza.json` (uzupełnienie mechanizmu D-21/D-25):
+  magazyn trzyma tekst Tłumacza, formę tytułową podstawia builder —
+  w grze i w Czytankach (snapshot Czytanek stosuje wyłącznie wyjątki
+  wielkości liter, flaga `--tylko-wielkie-litery`). Wyjątek działa tylko,
+  gdy bieżący tekst zgadza się z zapisanym `pl`, a KR się nie zmienił;
+  gdy Tłumacz przyjmie formę tytułową w paczce, wyjątek sam się wyłącza.
+- Przy nakładce ze skróceniami D-25 (89 adresów) w grze nadal wygrywa
+  krótka forma ≤26 znaków; Czytanki pokazują pełną nazwę w zapisie
+  tytułowym.
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa
