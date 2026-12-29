@@ -4294,3 +4294,9 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   (a); kandydat: wyjątki `w_paczce` z rejestru `uwagi_tlumacza.json`
   (wzór D-21) albo zwrotka poprawek D-13. Bez testu w grze do czasu
   wydania poprawki.
+- **Decyzja właściciela co do zakresu:** poprawka (a) dotyczy wyłącznie
+  aktywnych umiejętności odpalanych podczas walki (nazwa ciosu nad
+  uczestnikiem walki, ucinana po 26 znakach) — **wszystkich** rodzin
+  `Skills*` (Tożsamości, E.G.O, wrogowie, Anomalie, asysta); pasywki
+  bez zmian. Skrócenia tylko w grze (wyjątki `w_paczce`, wzór D-21);
+  Czytanki PL zostają przy pełnych nazwach Tłumacza.
