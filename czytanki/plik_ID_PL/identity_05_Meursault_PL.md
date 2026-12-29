@@ -697,7 +697,7 @@ Moneta 2: [Przy trafieniu] Nakłada: Krwawienie (licznik +1)
 Moneta 2: [Przy trafieniu] Zużywa licznik 2 Ładunku. Licznik Krwawienia +1  
 Moneta 2: [Przy trafieniu] Zużywa licznik 3 Ładunku. Licznik Krwawienia +1
 
-#### Obrona: Indukcja bioelektryczna
+#### Obrona: Indukcja Bioelektryczna
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -823,7 +823,7 @@ Przy pełnym rezonansie Zazdrości 6 lub wyższym: moc monety +1
 Moneta 1: [Przy trafieniu] Jeśli cel to Cel Zemsty, nakłada na następną turę Osłabienie Monet Dodatnich 1  
 Moneta 3: [Przy trafieniu] Jeśli cel to Cel Zemsty, nakłada na następną turę Podatność na Zazdrość 2
 
-#### Obrona: Oddać z nawiązką
+#### Obrona: Oddać z Nawiązką
 
 | Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -996,7 +996,7 @@ Moneta 1: [Przy trafieniu] Zyskuje: [Oddech] 2
 Obrażenia +0,5% za 1% utraconego HP (maks. 25%)  
 Moneta 1: [Przy trafieniu] Zyskuje: [Oddech] 2
 
-#### Obrona: Zmiażdżyć kości
+#### Obrona: Zmiażdżyć Kości
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1329,7 +1329,7 @@ Moneta 3: [Przy trafieniu] Nakłada punkty w liczbie równej wartości efektu [Z
 [Po ataku] Jeśli [Zgłębiona Wiedza] wynosi co najmniej 4, wraca do 1 (po zabiciu wroga: do 3)  
 Moneta 3: [Przy trafieniu] Nakłada punkty w liczbie równej wartości efektu [Zgłębiona Wiedza], losowo rozdzielone między moc efektu [Zatonięcie] i licznik efektu [Zatonięcie]
 
-#### Obrona: Zatopienie w studiach
+#### Obrona: Zatopienie w Studiach
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1993,7 +1993,7 @@ Moneta 4: [Przy trafieniu] Nakłada: [Parada z La Manchy] 2
 Moneta 4: - Jeśli [Skupienie na Występie] na sobie wynosi co najmniej 2, nakłada dodatkowo na 1 z celów ataku: [Parada z La Manchy] 2 (1 raz na turę)  
 Moneta 4: [Przy trafieniu całą monetą] Jeśli obrażenia tej umiejętności przełamią cel, zniszczą część lub zabiją, za każdy taki cel zyskuje na następną turę: [Zbroja Twardej Krwi] 1 (maks. 3)
 
-#### Obrona: Krzepnięcie krwi
+#### Obrona: Krzepnięcie Krwi
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2160,7 +2160,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2
 Moneta 2: Zużywa: [Nabój z Zarodnikami [Zwykły]] 1  
 Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 2
 
-#### Umiejętność 2 (×2): Modyfikacja E.G.O - śrut
+#### Umiejętność 2 (×2): Modyfikacja E.G.O - Śrut
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2254,7 +2254,7 @@ Zadanie tym efektem obrażeń od Gniewu liczy się jako wywołanie efektu [Oparz
 -[Zarodniki] znika  
 Moneta 4: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1), [Krwawienie] (licznik +2)
 
-#### Obrona: Uzupełnienie zarodników
+#### Obrona: Uzupełnienie Zarodników
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2462,7 +2462,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)
 Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +2)  
 Moneta 3: [Przy trafieniu] Nakłada: [Rozdarta Barwa [Rouge]] 1
 
-#### Obrona: Przygotowania do barwienia
+#### Obrona: Przygotowania do Barwienia
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |

@@ -211,7 +211,7 @@ Moneta 1: [Przy trafieniu] Nakłada: Krwawienie 3
 Moneta 1: [Przy trafieniu] Nakłada: Paraliż 5  
 Moneta 1: [Przy trafieniu] Nakłada: Krwawienie 3
 
-#### Obrona: Kontra - świeży pęd
+#### Obrona: Kontra - Świeży Pęd
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -809,7 +809,7 @@ Moneta 1: [Przy trafieniu] Jeśli licznik Drżenia na sobie wynosi co najmniej 1
 [Przy trafieniu] Jeśli licznik Drżenia na sobie jest poniżej 10, zyskuje: Drżenie 10 i wywołuje na sobie Wybuch Drżenia  
 Zadaje celowi obrażenia od Uderzenia równe obrażeniom od Wybuchu Drżenia
 
-#### Obrona: Cholerne kraby…!
+#### Obrona: Cholerne Kraby…!
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1298,7 +1298,7 @@ Moneta 1: [Przy trafieniu] Nakłada na następną turę na 1 innego sojusznika z
 Moneta 3: [Przy trafieniu] Zużywa: [Drżenie] (maks. licznik 8). [Drżenie] celu: licznik rośnie o zużytą wartość  
 Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-#### Obrona: Forma wielkiego miecza rycerzy Zwei - Garda
+#### Obrona: Forma Wielkiego Miecza Rycerzy Zwei - Garda
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1455,7 +1455,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 3
 - Za każde 8 efektu [Courier Trunk - Sinclair]: [Rozerwanie] +1 (maks. 4)  
 Moneta 3: [Przy trafieniu] Jeśli nie zadziałał efekt zwiększający moc ostatniej monety tej umiejętności, na następną turę: [Przyspieszenie] 2
 
-#### Obrona: Procedura wsparcia kuriera i kontroli sytuacji
+#### Obrona: Procedura Wsparcia Kuriera i Kontroli Sytuacji
 
 | Ulepszenie | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1744,7 +1744,7 @@ Season 6: Zàng Huā Yín · Palce, Soldato II, Kciuk
 | Słowa kluczowe            | Oparzenie, Drżenie                                                         |
 | Data aktualizacji         | 20250619                                                                   |
 
-#### Umiejętność 1 (×3): Zgodnie z etykietą.
+#### Umiejętność 1 (×3): Zgodnie z Etykietą.
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1833,7 +1833,7 @@ Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: liczni
 Moneta 3: [Przy trafieniu] Po zużyciu efektu [Żarzący Nabój Miotający] wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
 Moneta 3: [Przy trafieniu] Jeśli w tej umiejętności [Żarzący Nabój Miotający] zostaje zużyty 3 razy, wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-#### Obrona: Żelazna garda
+#### Obrona: Żelazna Garda
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2037,7 +2037,7 @@ Moneta 4: [Przy trafieniu] Nakłada: [Oparzenie] 2
 Moneta 4: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
 Moneta 4: [Przy trafieniu orłem] Zadaje wszystkim celom dodatkowe obrażenia od Obżarstwa równe 20% końcowych obrażeń tej monety
 
-#### Obrona: Śmiertelny cios osaczonego koguta
+#### Obrona: Śmiertelny Cios Osaczonego Koguta
 
 | Ulepszenie | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -3074,7 +3074,7 @@ Moneta 3: [Ponowne użycie: trafienie] Jeśli cel nie ma efektu [Przekształceni
 Moneta 3: [Ponowne użycie: trafienie] Obrażenia od Przebicia równe ([Klin - Don Quixote] celu x 6)% końcowych obrażeń tej monety (maks. 48%)  
 Moneta 3: [Ponowne użycie: trafienie] Wywołuje: [Wybuch Drżenia] (2 razy). [Drżenie] celu: licznik -2
 
-#### Obrona: Złapanie oddechu
+#### Obrona: Złapanie Oddechu
 
 | Ulepszenie | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------------ | ---------: | ---------: | -----: | -----------: | ---: |

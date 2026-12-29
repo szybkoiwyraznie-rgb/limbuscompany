@@ -666,7 +666,7 @@ Moneta 2: [Przy trafieniu orłem] Nakłada: Krwawienie 1
 Moneta 3: [Przy trafieniu orłem] Nakłada: Krwawienie 1  
 Moneta 4: [Po ataku] Jeśli cel zginie, 1 sojusznik z najniższą Poczytalnością odzyskuje 6 pkt Poczytalności
 
-#### Obrona: Oddać z nawiązką
+#### Obrona: Oddać z Nawiązką
 
 | Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -827,7 +827,7 @@ Moneta 3: [Przy trafieniu] Odzyskuje 15 pkt HP. Przy ponownym użyciu monety lec
 Moneta 3: [Przy trafieniu] Odzyskuje dodatkowe HP równe efektowi [Rozerwanie] celu (2 pkt HP za każdy punkt efektu [Rozerwanie], maks. 40)  
 Moneta 3: Jeśli własne HP jest poniżej 50% maks. HP, ponownie używa monety (1 raz)
 
-#### Obrona: Szczękające zęby
+#### Obrona: Szczękające Zęby
 
 | Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1065,7 +1065,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 2
 Moneta 1: [Przy trafieniu] W następnej turze [Prowokacja] tego slotu +4  
 Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 2
 
-#### Umiejętność 2 (×2): Akcelerowany amputator T Corp.
+#### Umiejętność 2 (×2): Akcelerowany Amputator T Corp.
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1272,7 +1272,7 @@ Obrażenia +20% za każde 100 punktów efektu [Łącznie Zużyta Krwawa Uczta] n
 [Po ataku] Jeśli cel zginął, [Krwawa Uczta] +60. Zyskuje: [Twarda Krew] 10 (1 raz na turę)  
 Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 3
 
-#### Umiejętność 4 (×0): Wariant Twardej Krwi Sancho, forma 6 - Bicz
+#### Umiejętność 4 (×0): Wariant Twardej Krwi Sancho, Forma 6 - Bicz
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1307,7 +1307,7 @@ Moneta 3: [Niezniszczalna Moneta]
 Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 2  
 Moneta 3: [Przy trafieniu] Wywołuje efekt [Krwawienie] celu (1 raz). [Krwawienie] celu: licznik -1
 
-#### Umiejętność 5 (×0): Wariant Twardej Krwi Sancho, forma 8 - Rozpłataj
+#### Umiejętność 5 (×0): Wariant Twardej Krwi Sancho, Forma 8 - Rozpłataj
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1398,7 +1398,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)
 [Na początku walki] Za każde 50 punktów efektu [Wspólnie Zużyta Krwawa Uczta] nakłada na 1 sojusznika z najniższym HP: [Falowanie [Krwiopijca]] 1 (maks. 15, 1 raz na turę)  
 Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)
 
-#### Obrona: Wariant Twardej Krwi Sancho, forma 15 - Preludium finału
+#### Obrona: Wariant Twardej Krwi Sancho, Forma 15 - Preludium Finału
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1893,7 +1893,7 @@ Moneta 2: [Przy trafieniu całą monetą] Nakłada: [Zatonięcie] 2
 Moneta 3: [Niezniszczalna Moneta]  
 Moneta 3: [Przy trafieniu całą monetą] Nakłada: [Zatonięcie] 2
 
-#### Obrona: Szybka inkantacja
+#### Obrona: Szybka Inkantacja
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2404,7 +2404,7 @@ Moneta 4: Za stadium efektu [Odblokowanie], ta moneta: moc +1, obrażenia +40% (
 Moneta 4: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
 Moneta 4: [Przy trafieniu krytycznym] Nakłada: [Zatonięcie] (licznik +2)
 
-#### Obrona: Tkanina utkana z Nakazów nadanych przez Nakaz
+#### Obrona: Tkanina Utkana z Nakazów Nadanych przez Nakaz
 
 | Ulepszenie | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2432,7 +2432,7 @@ Moneta 1: [Przy trafieniu] Zyskuje: [Oddech] 1
 Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
 Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 1
 
-#### Obrona: Przymusowe odblokowanie
+#### Obrona: Przymusowe Odblokowanie
 
 | Ulepszenie | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2774,7 +2774,7 @@ Moneta 3: [Przy trafieniu] Dla każdego celu działają poniższe efekty zależn
 - Obrażenia od Lenistwa równe ([Obiecany Gwóźdź] x 3)% końcowych obrażeń tej monety (maks. 90%)  
 - Usuwa cały efekt [Obiecany Gwóźdź] celu
 
-#### Obrona: Milczące świadectwo
+#### Obrona: Milczące Świadectwo
 
 | Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -3141,7 +3141,7 @@ Moneta 3: [Przy trafieniu] Jeśli cel nie ma efektu [Przekształcenie Amplitudy]
 Moneta 3: [Przy trafieniu] Obrażenia od Przebicia równe ([Klin - Sinclair] celu x 7)% końcowych obrażeń tej monety (maks. 56%)  
 Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia] (2 razy). [Drżenie] celu: licznik -2
 
-#### Obrona: Złapanie oddechu
+#### Obrona: Złapanie Oddechu
 
 | Ulepszenie | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------------ | ---------: | ---------: | -----: | -----------: | ---: |

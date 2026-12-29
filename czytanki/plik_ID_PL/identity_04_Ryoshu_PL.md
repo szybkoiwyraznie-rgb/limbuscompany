@@ -414,7 +414,7 @@ Moneta 1: [Przy trafieniu orłem] Obrażenia ostatniej monety +10%
 Moneta 2: [Przy trafieniu orłem] Obrażenia ostatniej monety +5%  
 Moneta 3: [Przy trafieniu orłem] Obrażenia ostatniej monety +5%
 
-#### Obrona: N.S. na horyzoncie
+#### Obrona: N.S. na Horyzoncie
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -546,7 +546,7 @@ Moneta 2: [Przy trafieniu orłem] Obrażenia ostatniej monety +10%
 Moneta 3: [Przy trafieniu orłem] Obrażenia ostatniej monety +10%  
 Moneta 4: [Po zabiciu wroga] Jeśli przy użyciu umiejętności zużyto 15 licznika Ładunku, nakłada na siebie i 1 losowego innego sojusznika: Pole Siłowe Ładunku 7
 
-#### Obrona: Naładowany unik
+#### Obrona: Naładowany Unik
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -908,7 +908,7 @@ Season 4: Clear All Cathy · Fikserzy, Ród Edgarów
 | Słowa kluczowe            | Oddech                                                                     |
 | Data aktualizacji         | 20240418                                                                   |
 
-#### Umiejętność 1 (×3): Przyjmowanie, forma 1: Łowy
+#### Umiejętność 1 (×3): Przyjmowanie, Forma 1: Łowy
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -929,7 +929,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Z.Kam.] 2
 Moneta 1: [Przy trafieniu] Zyskuje: [Oddech] (licznik +2)  
 Moneta 2: [Przy trafieniu] Nakłada: [Z.Kam.] 2
 
-#### Umiejętność 2 (×2): Przyjmowanie, forma 7: Pojmanie
+#### Umiejętność 2 (×2): Przyjmowanie, Forma 7: Pojmanie
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -950,7 +950,7 @@ Moneta 1: [Przy trafieniu] Zyskuje: [Oddech] 3
 Moneta 1: [Przy trafieniu krytycznym] Nakłada: [Z.Kam.] 1  
 Moneta 2: [Przy trafieniu] Nakłada: [Z.Kam.] 2
 
-#### Umiejętność 3 (×1): Przyjmowanie, forma 2: U.K.
+#### Umiejętność 3 (×1): Przyjmowanie, Forma 2: U.K.
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1057,7 +1057,7 @@ Season 4: Clear All Cathy [Czas Zabijania Czasu] · Syndykaty, Jurodiwi
 | Słowa kluczowe            | Drżenie                                                                    |
 | Data aktualizacji         | 20240613                                                                   |
 
-#### Umiejętność 1 (×3): Brak piątej klepki?
+#### Umiejętność 1 (×3): Brak Piątej Klepki?
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1296,7 +1296,7 @@ Moneta 3: [Przy trafieniu] Ta jednostka i 1 sojusznik z najniższą Poczytalnoś
 - Liczba leczonych +1 za każde 2 najwyższego rezonansu (maks. +2)  
 Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 3, [Spadek Mocy Ataku] 2 (1 raz na turę)
 
-#### Obrona: Pora jeść i spać
+#### Obrona: Pora Jeść i Spać
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1630,7 +1630,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +1)
 Moneta 2: [Przy trafieniu] Nakłada: [Spojrzenie] 2  
 Moneta 2: [Przy trafieniu] Jeśli [Drżenie] celu ma licznik co najmniej 3, wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-#### Umiejętność 3 (×1): Bojaźń, pogarda
+#### Umiejętność 3 (×1): Bojaźń, Pogarda
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2483,7 +2483,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 5
 Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 2  
 Moneta 2: [Przy trafieniu] Wywołuje efekt [Oparzenie] celu. [Oparzenie] celu: licznik -1
 
-#### Obrona: Krok widma
+#### Obrona: Krok Widma
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |

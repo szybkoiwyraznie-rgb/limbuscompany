@@ -57,7 +57,7 @@ from tools.localize import (
     transform_strings,
 )
 from tools.package_views import (NON_TRANSLATABLE_FIELDS, encode_view_text, label_exceptions,
-                                 visible_len)
+                                 title_exceptions, visible_len)
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -322,7 +322,7 @@ def build_lang_pack(
     probe: bool = False,
     require_fonts: bool = True,
     include_ai: bool = True,
-    include_exceptions: bool = True,
+    include_exceptions: bool | str = True,
 ) -> BuildSummary:
     """Build the ``LimbusCompany_Data/Lang/`` archive and validate every JSON file."""
     if not SAFE_LANG_RE.match(lang_name):
@@ -400,10 +400,17 @@ def build_lang_pack(
         return bool(entry) and (include_ai or not is_ai_entry(entry))
 
     # Wyjątki właściciela dla zbyt długich etykiet (D-21; od E-153 także
-    # długie nazwy umiejętności, D-25); to tekst agenta, więc --no-ai je
-    # pomija. --no-exceptions wyłącza je niezależnie (snapshot Czytanek
-    # celowo trzyma pełne nazwy Tłumacza, D-25).
-    exceptions = label_exceptions() if include_ai and include_exceptions else {}
+    # długie nazwy umiejętności, D-25) oraz zapisu tytułowego fraz-nazw
+    # (D-26); to tekst agenta, więc --no-ai je pomija. Tryby:
+    # "all" (domyślnie, gra), "wielkie" (tylko tytuły; snapshot Czytanek —
+    # pełne nazwy Tłumacza w zapisie tytułowym), "none" (--no-exceptions).
+    exc_mode = (
+        "all" if include_exceptions is True
+        else "none" if include_exceptions is False
+        else str(include_exceptions)
+    )
+    exceptions = label_exceptions() if include_ai and exc_mode == "all" else {}
+    title_exc = title_exceptions() if include_ai and exc_mode in ("all", "wielkie") else {}
 
     with Snapshot.open(localize_path) as snapshot:
         src_texts = Texts(snapshot, "kr") if "kr" in snapshot.files else None
@@ -538,6 +545,17 @@ def build_lang_pack(
                     g_hit = view_gl["abdlg_teller"].get(g_key)
                     if _glossary_wins(addr, g_hit):
                         _apply_entry(addr, g_hit)
+
+            # Wyjątki zapisu tytułowego (D-26): tylko gdy bieżący tekst jest
+            # dokładnie zapisanym tekstem Tłumacza, a KR się nie zmienił.
+            # Stosowane przed skróceniami długościowymi, więc przy nakładce
+            # w trybie "all" wygrywa krótka forma D-25, a w Czytankach
+            # ("wielkie") zostaje pełna nazwa w zapisie tytułowym.
+            for addr, item in title_exc.get(logical_file, {}).items():
+                if (addr in updates and updates[addr] == item.get("pl")
+                        and kr_leaves.get(addr) == item.get("kr")):
+                    updates[addr] = item["w_paczce"]
+                    ai_addrs_in_file.add(addr)
 
             # Wyjątki etykiet (D-21): tylko gdy przekład nie mieści się w slocie
             # i koreański oryginał się nie zmienił.
@@ -737,7 +755,19 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="pomiń wyjątki właściciela z wiedza/uwagi_tlumacza.json (D-21/D-25) — pełne teksty Tłumacza; używane przez snapshot Czytanek",
     )
+    parser.add_argument(
+        "--tylko-wielkie-litery",
+        action="store_true",
+        help="zastosuj wyłącznie wyjątki zapisu tytułowego (D-26) — pełne nazwy Tłumacza w zapisie tytułowym; używane przez snapshot Czytanek",
+    )
     args = parser.parse_args(argv)
+    if args.no_exceptions and args.tylko_wielkie_litery:
+        parser.error("--no-exceptions i --tylko-wielkie-litery wykluczają się")
+    exceptions_mode = (
+        "none" if args.no_exceptions
+        else "wielkie" if args.tylko_wielkie_litery
+        else "all"
+    )
 
     summary = build_lang_pack(
         localize_path=args.localize,
@@ -750,7 +780,7 @@ def main(argv: list[str] | None = None) -> int:
         probe=args.probe,
         require_fonts=not args.allow_missing_fonts,
         include_ai=not args.no_ai,
-        include_exceptions=not args.no_exceptions,
+        include_exceptions=exceptions_mode,
     )
     mode_txt = "DIAGNOSTYCZNA (--probe)" if summary.probe else "PRODUKCYJNA"
     print(

@@ -683,7 +683,7 @@ Za każde 6 pkt Wzrostu Poziomu Obrony na sobie: moc monety +1 (maks. 3)
 Jeśli Wzrost Poziomu Obrony na sobie wynosi co najmniej 10: obrażenia +50%  
 Moneta 3: [Przy trafieniu] Nakłada na następną turę na wszystkich sojuszników: Wzrost Poziomu Obrony 3
 
-#### Obrona: Najlepsza obrona
+#### Obrona: Najlepsza Obrona
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -818,7 +818,7 @@ Moneta 2: Zużywa: Amunicja 1
 Moneta 2: Obrażenia krytyczne +100%  
 Moneta 2: [Po zabiciu wroga] Zyskuje na następną turę: Wzmocnienie Monet Dodatnich 1
 
-#### Obrona: Chwila oddechu
+#### Obrona: Chwila Oddechu
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1265,7 +1265,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +2)
 Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 2  
 Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 2
 
-#### Obrona: Wyblakła cierpliwość
+#### Obrona: Wyblakła Cierpliwość
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1619,7 +1619,7 @@ Moneta 1: [Przy trafieniu krytycznym] Zużywa: [Wyrok [Jad]] 3
 Moneta 1: [Przy trafieniu krytycznym] Nakłada: [Rozerwanie] (licznik +2)  
 Moneta 1: [Przy trafieniu] Nakłada: [Wyrok [Jad]]
 
-#### Obrona: Kopnięcie z obrotu
+#### Obrona: Kopnięcie z Obrotu
 
 | Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1828,7 +1828,7 @@ Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: liczni
 Moneta 4: [Przy trafieniu] Jeśli cel ma efekt [Spętanie], wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
 Moneta 4: [Przy trafieniu] W następnej turze efekt [Głęboka Rana] celu zmienia się w: [Śmiertelna Rana]
 
-#### Obrona: W potrzasku
+#### Obrona: W Potrzasku
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2022,7 +2022,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 3
 Moneta 3: Jeśli HP celu (Korpus) wynosi 25% lub mniej albo cel ma efekt [Oczarowanie]: obrażenia +60%  
 Moneta 3: [Przy trafieniu] Jeśli cel ma efekt [Oczarowanie]: obrażenia od Przygnębienia równe 80% końcowych obrażeń tej monety
 
-#### Obrona: Knot z palonych piór
+#### Obrona: Knot z Palonych Piór
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2660,7 +2660,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1
 Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 1  
 Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +1)
 
-#### Obrona: Drżenie powietrza
+#### Obrona: Drżenie Powietrza
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |

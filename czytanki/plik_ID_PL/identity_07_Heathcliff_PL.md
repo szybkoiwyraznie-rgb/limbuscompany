@@ -949,7 +949,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 1
 Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 1  
 Moneta 3: [Przy trafieniu] Jeśli suma mocy i licznika efektu [Drżenie] celu wynosi co najmniej 20, wywołuje: [Przekształcenie Amplitudy] (nowy rodzaj: [Drżenie - Rozpad])
 
-#### Obrona: Utrudnianie zabronione
+#### Obrona: Utrudnianie Zabronione
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1558,7 +1558,7 @@ Moneta 1: Obrażenia krytyczne +130%
 Moneta 1: Obrażenia krytyczne +(odporność celu na Przebicie x 50)%  
 Moneta 1: [Przy trafieniu krytycznym] Jeśli moc efektu [Oddech] na sobie przekracza 30, zużywa do 10 pkt nadwyżki mocy efektu [Oddech]: obrażenia +(zużyta moc efektu [Oddech] x 10)%
 
-#### Obrona: Bojowy oddech
+#### Obrona: Bojowy Oddech
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1574,7 +1574,7 @@ Moneta 1: [Przy trafieniu krytycznym] Jeśli moc efektu [Oddech] na sobie przekr
 [Po udanym uniku] Zyskuje: [Oddech] 3 (maks. 3 razy na turę)  
 [Na koniec tury] Zyskuje na następną turę: [Skupienie [Snajper]] 1 (1 raz na turę)
 
-#### Obrona: Za osłoną
+#### Obrona: Za Osłoną
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2223,7 +2223,7 @@ Moneta 4: [Przy trafieniu] Jeśli [Oparzenie] na sobie wynosi co najmniej 20 lub
 Moneta 4: [Przy trafieniu] Zadaje wszystkim celom ataku obrażenia od Gniewu równe 20% końcowych obrażeń tej monety  
 - Jeśli to ostatnia użyta moneta, odzyskuje HP równe tym obrażeniom
 
-#### Obrona: Więcej żarcia
+#### Obrona: Więcej Żarcia
 
 | Ulepszenie | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2733,7 +2733,7 @@ Moneta 4: [Przy rzucie monetą] Moc tej monety +1 za każdy punkt efektu [Dopeł
 Moneta 4: [Przy trafieniu] Wywołuje: [Przekształcenie Amplitudy] (nowy rodzaj: [Drżenie - Żar])  
 Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia] (3 razy). [Drżenie] celu: licznik -3
 
-#### Obrona: Mierzenie zasięgu ostrza
+#### Obrona: Mierzenie Zasięgu Ostrza
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |

@@ -622,6 +622,56 @@ class LangPipelineTests(unittest.TestCase):
         self.assertEqual(by_id["mainui_main_button1"], "Bardzo długi napis")
         self.assertEqual(summary.ai_leaves, 0)
 
+    def test_title_exception_modes(self) -> None:
+        """D-26: zapis tytułowy tylko przy zgodnym `pl` i KR; tryb Czytanek
+        („wielkie”) stosuje tytuły, ale nie skrócenia długościowe (D-25)."""
+        tlum_dir = self.root / "tlum_title"
+        store = import_zwrotki.TranslationStore(tlum_dir)
+        store.files["MainUIText.json"] = {
+            f"dataList[id=mainui_main_button{n}].content": {
+                "pl": pl,
+                "kr_sha256": import_zwrotki.sha256_text(kr),
+                "en_sha256": import_zwrotki.sha256_text(en),
+            }
+            for n, pl, kr, en in ((1, "Bardzo długi napis", "수감자", "Sinners"),
+                                  (2, "Teatr", "극장", "Theater"))
+        }
+        store.save_atomic(json.loads(self.manifest_path.read_text(encoding="utf-8")))
+        addr1 = "dataList[id=mainui_main_button1].content"
+        addr2 = "dataList[id=mainui_main_button2].content"
+        length_items = {addr1: {"kr": "수감자", "limit": 8, "w_paczce": "Krótko"}}
+        title_items = {
+            addr1: {"kr": "수감자", "pl": "Bardzo długi napis", "w_paczce": "Bardzo Długi Napis"},
+            addr2: {"kr": "극장", "pl": "Inny napis", "w_paczce": "Inny Napis"},
+        }
+        out_zip = self.root / "dist" / "LCB_PL_title.zip"
+
+        def build(mode):
+            with mock.patch.object(build_lang, "label_exceptions",
+                                   return_value={"MainUIText.json": length_items}), \
+                 mock.patch.object(build_lang, "title_exceptions",
+                                   return_value={"MainUIText.json": title_items}):
+                summary = build_lang.build_lang_pack(
+                    localize_path=self.snap, index_manifest_path=self.manifest_path,
+                    tlumaczenie_dir=tlum_dir, out_zip=out_zip, require_fonts=False,
+                    include_ai=True, include_exceptions=mode,
+                )
+            with zipfile.ZipFile(out_zip) as zf:
+                mui = load_json(zf.read("LimbusCompany_Data/Lang/Polski/MainUIText.json"))
+            return summary, {row["id"]: row["content"] for row in mui["dataList"]}
+
+        summary, by_id = build(True)  # gra: skrócenie D-25 wygrywa z tytułem
+        self.assertEqual(by_id["mainui_main_button1"], "Krótko")
+        self.assertEqual(summary.ai_leaves, 1)
+        summary, by_id = build("wielkie")  # Czytanki: pełny tekst tytułowo
+        self.assertEqual(by_id["mainui_main_button1"], "Bardzo Długi Napis")
+        self.assertEqual(summary.ai_leaves, 1)
+        summary, by_id = build(False)  # brak wyjątków: tekst Tłumacza
+        self.assertEqual(by_id["mainui_main_button1"], "Bardzo długi napis")
+        self.assertEqual(summary.ai_leaves, 0)
+        for _, by_id in (build(True), build("wielkie")):
+            self.assertEqual(by_id["mainui_main_button2"], "Teatr")  # pl niezgodne — bez podmiany
+
     def test_human_glossary_overrides_ai_speaker_entries(self) -> None:
         """Przekład Tłumacza ze słownika wygrywa z wcześniejszym wpisem AI (E-144)."""
         tlum_dir = self.root / "tlum_ai_gl"

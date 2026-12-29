@@ -443,7 +443,7 @@ Moneta 2: [Przy trafieniu] Nakłada: Zatonięcie (licznik +1)
 Moneta 3: [Przy trafieniu] Jeśli [Zatonięcie] celu wynosi co najmniej 6, wywołuje: Potop Zatonięcia  
 Moneta 3: [Przy trafieniu] Jeśli Drżenie na sobie ma licznik co najmniej 10: dodatkowe obrażenia równe 40% zadanych obrażeń
 
-#### Obrona: Rozwiewająca się woń
+#### Obrona: Rozwiewająca się Woń
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -698,7 +698,7 @@ Moneta 3: [Przy trafieniu] Za każde 5 zużytego licznika efektu Ładunek przy u
 Moneta 3: [Przy trafieniu] Jeśli przy użyciu umiejętności zużyto licznik efektu Ładunek równy 15, nakłada: Pęknięcie Wymiaru 2  
 Moneta 3: [Po zabiciu wroga] Zyskuje: Pole Siłowe Ładunku 5
 
-#### Obrona: Pusty wymiar
+#### Obrona: Pusty Wymiar
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -957,7 +957,7 @@ Moneta 4: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +2)
 [Przy użyciu] Jeśli własne HP wynosi poniżej 50%: moc monety +1  
 Moneta 4: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
-#### Obrona: Zatopienie w studiach
+#### Obrona: Zatopienie w Studiach
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1099,7 +1099,7 @@ Moneta 3: [Przy trafieniu] Nakłada moc 2 1 losowego efektu spośród: [Oparzeni
 Moneta 4: Obrażenia +25% za każdy negatywny efekt celu (maks. 125%)  
 Moneta 4: [Po ataku] Jeśli cel jest w przełamaniu lub nie żyje, nakłada na 2 wrogów z najmniejszą liczbą negatywnych efektów 1 losowy efekt spośród poniższych o wartości 2: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie]
 
-#### Obrona: Strzepnięcie pędzla
+#### Obrona: Strzepnięcie Pędzla
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1204,7 +1204,7 @@ Walpurgisnacht - IV · Centrala Lobotomy, Ekwipunek E.G.O, L Corp.
 | Słowa kluczowe            | Zatonięcie                                                                 |
 | Data aktualizacji         | 20240905                                                                   |
 
-#### Umiejętność 1 (×3): Święto dla tych, co odeszli
+#### Umiejętność 1 (×3): Święto dla tych, co Odeszli
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1231,7 +1231,7 @@ Moneta 1: [Przy trafieniu] Nakłada efekt [Motyl] o wartości zużytego efektu [
 Moneta 2: Zużywa: [Żywe i Martwe Motyle] 1  
 Moneta 2: [Przy trafieniu] Nakłada efekt [Motyl] o wartości zużytego efektu [Żywe i Martwe Motyle]
 
-#### Umiejętność 2 (×2): Uroczysta żałoba dla tych, co zostali
+#### Umiejętność 2 (×2): Uroczysta Żałoba dla tych, co Zostali
 
 | Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1684,7 +1684,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Oparzenie] 2
 Moneta 4: Obrażenia +2% za każdy punkt efektu [Oparzenie] celu (maks. 60%)  
 Moneta 4: [Przy trafieniu] Zadaje obrażenia typu Gniew równe mocy [Oparzenie] celu (maks. 30). [Oparzenie] celu: licznik -2
 
-#### Obrona: Płomienna kontra
+#### Obrona: Płomienna Kontra
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1902,7 +1902,7 @@ Moneta 2: Obrażenia rosną o część maks. HP, jaką pierwsza moneta zabrała 
 Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 3  
 Moneta 2: - Jeśli pierwsza moneta zabiła sojusznika, zamiast tego nakłada: [Krwawienie] 5 (licznik +2)
 
-#### Obrona: Wsparcie frontu
+#### Obrona: Wsparcie Frontu
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2426,7 +2426,7 @@ Moneta 9: Broń tej monety to zawsze kosa
 Moneta 9: Obrażenia krytyczne +90%  
 Moneta 9: [Przy trafieniu całą monetą] Nakłada: Zatonięcie (licznik +3)
 
-#### Obrona: Z nieprzewidywalnego kaprysu
+#### Obrona: Z Nieprzewidywalnego Kaprysu
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |

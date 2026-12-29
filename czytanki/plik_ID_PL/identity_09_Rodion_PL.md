@@ -816,7 +816,7 @@ Moneta 4: [Przy trafieniu] Nakłada: Zatonięcie (licznik +2)
 Moneta 1: [Przy trafieniu] Nakłada: Zatonięcie (licznik +4)  
 Moneta 4: [Przy trafieniu] Nakłada: Zatonięcie (licznik +2)
 
-#### Obrona: Zatopienie w studiach
+#### Obrona: Zatopienie w Studiach
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1048,7 +1048,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 2
 Moneta 2: [Przy trafieniu] Zyskuje: [Drżenie] (licznik +1)  
 Moneta 2: [Trafienie po wygranym starciu] Zyskuje: [Drżenie] (licznik +1)
 
-#### Umiejętność 2 (×2): Walka obezwładniająca T Corp.
+#### Umiejętność 2 (×2): Walka Obezwładniająca T Corp.
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1096,7 +1096,7 @@ Moneta 4: [Przy trafieniu] Jeśli przy użyciu umiejętności zużyto licznik ef
 Moneta 4: [Przy trafieniu] Jeśli ma efekt [Pożyczony Czas], nakłada: [Odroczenie Czasu] 2  
 Moneta 4: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-#### Obrona: Pożyczony czas
+#### Obrona: Pożyczony Czas
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1240,7 +1240,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +3) (1 raz na turę)
 Moneta 3: [Przy trafieniu] Jeśli [Courier Trunk - Rodion] wynosi co najmniej 15: obrażenia +25%  
 Moneta 3: [Po ataku] Po przełamaniu lub śmierci celu zyskuje na następną turę: [Przyspieszenie] 2 (1 raz na turę)
 
-#### Obrona: Sekwencja wsparcia i kontroli kuriera
+#### Obrona: Sekwencja Wsparcia i Kontroli Kuriera
 
 | Ulepszenie | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1478,7 +1478,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 2
 Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 2  
 Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 2
 
-#### Obrona: Twarda Krew Don Quixote, forma 15 - Parasolka
+#### Obrona: Twarda Krew Don Quixote, Forma 15 - Parasolka
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1665,7 +1665,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)
 Moneta 3: [Przy trafieniu krytycznym] [Wyrok [Jad]] celu: -1  
 Moneta 3: [Przy trafieniu krytycznym] Ponowne użycie tej monety: 1 raz (2 razy na umiejętność)
 
-#### Obrona: Kopnięcie z obrotu
+#### Obrona: Kopnięcie z Obrotu
 
 | Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1888,7 +1888,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +4)
 Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 5 (1 raz na umiejętność)  
 Moneta 3: [Przy trafieniu] Jeśli przy tej monecie zużyto efekt [Hartowanie Łzami]: ponowne użycie monety 1 raz (1 raz na turę)
 
-#### Obrona: Wiara rycerza
+#### Obrona: Wiara Rycerza
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2128,7 +2128,7 @@ Standard · R Corp.
 | Słowa kluczowe            | Ładunek, Zatonięcie                                                        |
 | Data aktualizacji         | 20251218                                                                   |
 
-#### Umiejętność 1 (×3): Energetyczny cios - ‘To za to, że kazaliście nam pracować w święta!’
+#### Umiejętność 1 (×3): Energetyczny Cios - ‘To za to, że kazaliście nam pracować w święta!’
 
 | Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2177,7 +2177,7 @@ Moneta 1: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +6)
 Moneta 2: [Przy trafieniu] Jeśli licznik efektu [Ładunek] jest mniejszy niż 8, zyskuje: [Zatonięcie] 5 i [Ładunek] (licznik +4) (1 raz na turę)  
 Moneta 2: [Przy trafieniu] Jeśli licznik efektu [Ładunek] wynosi co najmniej 8, zużywa 4 pkt i nakłada na następną turę: [Podatność na Uderzenie] 1 (1 raz na turę)
 
-#### Umiejętność 3 (×1): Bicz umysłu - ‘Ahaha… Patrzcie, wszyscy jesteśmy świątecznymi fajerwerkami!’
+#### Umiejętność 3 (×1): Bicz Umysłu - ‘Ahaha… Patrzcie, wszyscy jesteśmy świątecznymi fajerwerkami!’
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2219,7 +2219,7 @@ Moneta 3: [Przy trafieniu] Zadaje obrażenia przełamania równe 10% zadanych ob
 Moneta 4: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
 Moneta 4: [Przy trafieniu] Zadaje obrażenia przełamania równe 5% zadanych obrażeń
 
-#### Obrona: Kondensacja energii - ‘Haha! Wszyscy błyszczą i lśnią!’
+#### Obrona: Kondensacja Energii - ‘Haha! Wszyscy błyszczą i lśnią!’
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2436,7 +2436,7 @@ Moneta 4: Ta moneta atakuje wszystkie cele ataku
 Moneta 4: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)  
 Moneta 4: [Przy trafieniu] Nakłada: [Touche Hardie] 2
 
-#### Obrona: Obróbka tworzywa
+#### Obrona: Obróbka Tworzywa
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |

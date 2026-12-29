@@ -834,7 +834,7 @@ Moneta 3: [Przy trafieniu] Wywołuje: Wybuch Drżenia
 Przy Wybuchu Drżenia zadaje obrażenia od Gniewu równe 30% końcowych obrażeń przełamania. (maks. 20)  
 Licznik Drżenia -3
 
-#### Obrona: Narastająca uraza
+#### Obrona: Narastająca Uraza
 
 | Ulepszenie | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1074,7 +1074,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +2)
 [Przy użyciu] Jeśli [Zatonięcie] celu ma licznik co najmniej 3: moc monety +1  
 Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
-#### Umiejętność 3 (×1): Gościnność, forma 4: Pieczęć serca
+#### Umiejętność 3 (×1): Gościnność, Forma 4: Pieczęć Serca
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1089,7 +1089,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 Moneta 4: [Przy trafieniu] Nakłada na następną turę: [Echo Dworu] 2  
 Moneta 4: [Przy trafieniu] Jeśli cel ma efekt [Echo Dworu], nakłada: [Zatonięcie] (licznik +3)
 
-#### Obrona: Przygotowania do polowania
+#### Obrona: Przygotowania do Polowania
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1393,7 +1393,7 @@ Obrażenia +12,5% za każde 5 efektu [Oparzenie] na sobie (maks. 50%)
 Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 3  
 Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 3
 
-#### Umiejętność 4 (×0): Pełne zestrojenie z G.P.K. [Degradująca Korozja]
+#### Umiejętność 4 (×0): Pełne Zestrojenie z G.P.K. [Degradująca Korozja]
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1570,7 +1570,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +1)
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
 Moneta 2: Jeśli cel ma efekt [Wyrok [Pęd]] lub [Wyrok [Rozłam]]: obrażenia +50%
 
-#### Umiejętność 3 (×1): Bez śladu dla oczu i uszu.
+#### Umiejętność 3 (×1): Bez Śladu dla Oczu i Uszu.
 
 | Ulepszenie | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1645,7 +1645,7 @@ Moneta 3: [Przy trafieniu] Przy szybkości co najmniej 10: ponowne użycie monet
 Moneta 3: [Ponowne użycie: trafienie] Nakłada: [Wyrok [Rozłam]]  
 Moneta 3: [Ponowne użycie: trafienie] Nakłada: [Wyrok [Pęd]]
 
-#### Obrona: Wedle rozkazu.
+#### Obrona: Wedle Rozkazu.
 
 | Ulepszenie | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1666,7 +1666,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 1  
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 
-#### Obrona: Błyskawiczna osłona
+#### Obrona: Błyskawiczna Osłona
 
 | Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1889,7 +1889,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Utkwiona Strzała] 1; po udanym nałożeni
 Moneta 1: [Po zabiciu wroga] Zyskuje na następną turę: [Kres Życia] 1  
 Moneta 1: [Po zabiciu wroga trafieniem krytycznym] Zyskuje: [Oddech] (licznik +4)
 
-#### Obrona: Rozłożenie łukoostrza
+#### Obrona: Rozłożenie Łukoostrza
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2105,7 +2105,7 @@ Moneta 3: Za każdy pkt efektu [Błogosławieństwo Nakazu]: obrażenia +5% (mak
 Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] 1  
 Moneta 3: [Przy trafieniu krytycznym] Nakłada: [Zatonięcie] (licznik +3)
 
-#### Obrona: Tkanina utkana z Nakazów nadanych przez Nakaz
+#### Obrona: Tkanina Utkana z Nakazów Nadanych przez Nakaz
 
 | Ulepszenie | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2356,7 +2356,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +1)
 Moneta 2: [Przy trafieniu] Nakłada na następną turę: [Spadek Poziomu Obrony] 2 (1 raz na turę)  
 Moneta 2: [Przy trafieniu] Zyskuje na następną turę: [Wzrost Poziomu Obrony] 2 (1 raz na turę)
 
-#### Umiejętność 5 (×0): Pora na posiłek, Fascio
+#### Umiejętność 5 (×0): Pora na Posiłek, Fascio
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2433,7 +2433,7 @@ Moneta 3: [Przy trafieniu] Zyskuje na następną turę: [Wzrost Obrażeń od Ci�
 Moneta 4: Za każdy negatywny efekt celu: obrażenia +5% (maks. 30%)  
 Moneta 4: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +1)
 
-#### Obrona: Przygotowania do wystawy
+#### Obrona: Przygotowania do Wystawy
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2828,7 +2828,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 1 (2 razy na turę)
 Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 1 (2 razy na turę)  
 Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 1 (2 razy na turę)
 
-#### Obrona: Rozczłonkowanie w samo południe
+#### Obrona: Rozczłonkowanie w Samo Południe
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |

@@ -1,9 +1,15 @@
 # Status
 
-Stan na **2026-12-24** (E-133…E-153).
+Stan na **2026-12-24** (E-133…E-154).
 
 ## Gdzie jesteśmy
 
+- **E-154 (2026-12-24): zapis tytułowy fraz-nazw umiejętności** —
+  decyzja właściciela D-26: 120 fraz-nazw aktywnych umiejętności
+  gracza (262 adresy) w zapisie tytułowym mechanizmem `wielkosc_liter`
+  (magazyn bez zmian; zdania i kwestie mówione bez zmian, m.in.
+  „To co, robimy skok?”). **Patch v64** (`196 573 / 196 573`);
+  Czytanki PL **v68**. **Następny krok:** test v64 w grze przez właściciela.
 - **E-153 (2026-12-24): długie nazwy umiejętności i licznik wydarzenia** —
   decyzja właściciela D-25: 450 nazw aktywnych umiejętności (> 26 znaków,
   860 adresów) skróconych przez agenta do ≤ 26 znaków mechanizmem

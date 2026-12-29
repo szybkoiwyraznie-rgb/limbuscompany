@@ -4352,3 +4352,22 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   i w Czytankach; przy nakładce ze skróceniem D-25 (89 adresów)
   w grze wygrywa krótka forma, w Czytankach pełna tytułowa.
   Decyzja właściciela: **D-26**. Bez testu w grze do czasu wydania.
+- **Realizacja:** 262 nowe wpisy rodzaju `wielkosc_liter` w
+  `wiedza/uwagi_tlumacza.json` (razem 1 125 uwag); `label_exceptions()`
+  i nowy `title_exceptions()` w `tools/package_views.py`; `build_lang.py`
+  stosuje tytuły przed skróceniami (tryby `all`/`wielkie`/`none`, flaga
+  `--tylko-wielkie-litery` dla snapshotu Czytanek w `build_czytanki.py`);
+  magazyn bez zmian (`rebuild_store.py --check` bajt w bajt). Test
+  `test_title_exception_modes`. Przykład: „To co, robimy skok?” bez zmian;
+  „Zatopienie w Studiach”, „Pożyczony Czas”, „Walka Obezwładniająca
+  T Corp.” (w grze krótka forma D-25) tytułowo.
+- **Wydanie:** patch **v64** `LCB_PL_Polski_27565855_v64.zip` —
+  `7 444 242` B, SHA-256 `62afaf3c…1814`, `196 573 / 196 573`;
+  w paczce zweryfikowano 262/262 adresów tytułowych (przy nakładce
+  krótka forma D-25), 0 nazw umiejętności > 26 znaków. Czytanki PL
+  **v68** `LCB_Czytanki_PL_2026-12-24_v68.zip` — `3 029 954` B,
+  SHA-256 `5e067000…568f` (112 plików; zmienione 12 plików
+  `plik_ID_PL`, 112 nagłówków; pełne nazwy tytułowe, bez skróceń D-25).
+- **Testy:** `run_tests.py` 159/159, `check_repository.py` OK.
+  Testu w grze nie było — do testu jest v64 (nazwy nad uczestnikami
+  walki; „To co, robimy skok?” celowo bez zmian).

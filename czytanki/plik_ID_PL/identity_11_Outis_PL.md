@@ -559,7 +559,7 @@ Moneta 2: [Przy trafieniu] Wywołuje: Wybuch Drżenia. Licznik Drżenia celu -1
 Moneta 3: [Przy trafieniu] Wywołuje: Wybuch Drżenia. Licznik Drżenia celu -1  
 Moneta 4: [Przy trafieniu] Wywołuje: Wybuch Drżenia. Licznik Drżenia celu -1
 
-#### Obrona: Lek na kaca
+#### Obrona: Lek na Kaca
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -831,7 +831,7 @@ Moneta 1: [Przy trafieniu] Nakłada na następną turę efekt [Czarny Płomień]
 [Po ataku] Jeśli [Zaczarowana Kula] wynosi 7, zeruje się (liczy się jako zużycie ostatniej kuli)  
 Moneta 1: [Przy trafieniu] Nakłada na następną turę efekt [Czarny Płomień] o wartości efektu [Zaczarowana Kula]
 
-#### Obrona: Cena kuli
+#### Obrona: Cena Kuli
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -963,7 +963,7 @@ Moneta 4: [Przy trafieniu] Cel z efektem [Echo Dworu]: obrażenia od Przygnębie
 Moneta 4: [Przy trafieniu] Nakłada na następną turę: [Echo Dworu] 3  
 Moneta 4: [Przy trafieniu] Cel z efektem [Echo Dworu]: obrażenia od Przygnębienia równe mocy [Zatonięcie] celu (maks. 30)
 
-#### Obrona: Bezczelny głupiec…!
+#### Obrona: Bezczelny Głupiec…!
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1273,7 +1273,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 Moneta 4: [Przy trafieniu] Jeśli przy użyciu umiejętności zużyto 15 licznika efektu [Ładunek], nakłada: [Rozerwanie] 3  
 Moneta 4: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +(5 - [Ładunek])) (min. 0)
 
-#### Obrona: Rozłożenie plazmy
+#### Obrona: Rozłożenie Plazmy
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1617,7 +1617,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 Moneta 3: [Przy trafieniu] Jeśli własna szybkość wynosi co najmniej 10, ponownie używa monety (1 raz) (1 raz na umiejętność)  
 Moneta 3: [Ponowne użycie: trafienie] Nakłada: [Wyrok [Pęd]]
 
-#### Obrona: Częściowa mutacja Heishou
+#### Obrona: Częściowa Mutacja Heishou
 
 | Ulepszenie | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1711,7 +1711,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)
 Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)  
 Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)
 
-#### Umiejętność 2 (×2): Moduł mikrownękowy T Corp.
+#### Umiejętność 2 (×2): Moduł Mikrownękowy T Corp.
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1780,7 +1780,7 @@ Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: liczni
 Moneta 3: [Przy trafieniu] Jeśli ma efekt [Pożyczony Czas], wywołuje: [Wybuch Drżenia]  
 Moneta 3: [Przy trafieniu] Jeśli ma efekt [Pożyczony Czas], nakłada: [Odroczenie Czasu] 2
 
-#### Obrona: Pożyczony czas - mikrownęka
+#### Obrona: Pożyczony Czas - Mikrownęka
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2207,7 +2207,7 @@ Moneta 2: [Niezniszczalna Moneta]
 Moneta 2: [Przy trafieniu] Nakłada: [Oparzenie] 4, [Oparzenie] (licznik +2)  
 Moneta 2: [Przy trafieniu] Jeśli ma efekt [Środkowy Palec - Tatuaż Zemsty [Wielka Siostra]], nakłada na następną turę: [Spętanie] 1, [Paraliż] 1 (1 raz na turę)
 
-#### Umiejętność 5 (×0): Kosa w bebechy [Lævateinn]
+#### Umiejętność 5 (×0): Kosa w Bebechy [Lævateinn]
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2248,7 +2248,7 @@ Moneta 4: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)
 Moneta 5: [Niezniszczalna Moneta]  
 Moneta 5: [Przy trafieniu] Nakłada na następną turę: [Spętanie] 1, [Paraliż] 1 (1 raz na turę)
 
-#### Umiejętność 6 (×0): Doraźna egzekucja [Lævateinn]
+#### Umiejętność 6 (×0): Doraźna Egzekucja [Lævateinn]
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2299,7 +2299,7 @@ Moneta 5: [Niezniszczalna Moneta]
 Moneta 5: [Przy trafieniu] Zadaje obrażenia od Przebicia równe (suma efektów [Oparzenie] i [Krwawienie] celu)% końcowych obrażeń tej monety (maks. 25%)  
 Moneta 5: [Przy trafieniu] Zadaje obrażenia od Uderzenia równe (suma efektów [Oparzenie] i [Krwawienie] celu)% końcowych obrażeń tej monety (maks. 25%)
 
-#### Umiejętność 7 (×0): Pora rozpakować!
+#### Umiejętność 7 (×0): Pora Rozpakować!
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2363,7 +2363,7 @@ Moneta 1: [Przy trafieniu] Zadaje obrażenia od Uderzenia równe 100% końcowych
 |          3 | Zazdrość | obrona: kontra |          3 |         +3 |      5 |           +5 |    1 |
 |          4 | Zazdrość | obrona: kontra |          4 |         +3 |      5 |           +5 |    1 |
 
-#### Obrona: Złamanie zasad
+#### Obrona: Złamanie Zasad
 
 | Ulepszenie | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2821,7 +2821,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] 2
 Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
 Moneta 3: [Przy trafieniu] Zadaje obrażenia od Przebicia równe 20% końcowych obrażeń tej monety
 
-#### Obrona: Złapanie oddechu
+#### Obrona: Złapanie Oddechu
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |

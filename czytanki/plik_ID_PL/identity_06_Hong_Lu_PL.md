@@ -544,7 +544,7 @@ Moneta 2: [Przy trafieniu] Licznik Rozerwania rośnie o wartość efektu Ampułk
 Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie 4  
 Moneta 2: [Przy trafieniu] Licznik Rozerwania rośnie o wartość efektu Ampułka K Corp. Obrażenia +(Ampułka K Corp. x 5)%
 
-#### Obrona: Wstrzyknięcie ampułki
+#### Obrona: Wstrzyknięcie Ampułki
 
 | Ulepszenie | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -919,7 +919,7 @@ Obrażenia +3% za każdy punkt efektu [Zatonięcie] celu (maks. 30%)
 Moneta 3: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +4)  
 Moneta 3: [Po ataku] Jeśli cel zostaje przełamany lub ginie, odzyskuje 10 pkt Poczytalności
 
-#### Obrona: Prowadzące kroki
+#### Obrona: Prowadzące Kroki
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1189,7 +1189,7 @@ Moneta 1: [Przy trafieniu orłem] Nakłada: [Rozerwanie] 1
 Moneta 2: [Przy trafieniu orłem] Nakłada: [Rozerwanie] 2  
 Moneta 3: [Przy trafieniu] Jeśli [Rozerwanie] celu wynosi min. 15 lub HP celu jest poniżej 30% maks. HP: ponowne użycie tej monety (1 raz na umiejętność)
 
-#### Obrona: Pilne tamowanie krwi
+#### Obrona: Pilne Tamowanie Krwi
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1444,7 +1444,7 @@ Moneta 2: [Przy trafieniu] Zyskuje: [Oddech] 1
 Moneta 1: [Przy trafieniu] Zyskuje: [Oddech] 1  
 Moneta 2: [Przy trafieniu] Zyskuje: [Oddech] 1
 
-#### Obrona: Bojowy oddech
+#### Obrona: Bojowy Oddech
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1457,7 +1457,7 @@ Moneta 2: [Przy trafieniu] Zyskuje: [Oddech] 1
 *Od ulepszenia 4:* Jeśli na początku tury [Amunicja] wynosi 0, zmienia się w ‘Po drugiej stronie cienia’  
 [Po udanym uniku] Zyskuje: [Oddech] 1 (5 razy na turę)
 
-#### Obrona: Po drugiej stronie cienia
+#### Obrona: Po Drugiej Stronie Cienia
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1650,7 +1650,7 @@ Moneta 1: Jeśli [Ładunek] wynosi min. 3: obrażenia +20% za każdy punkt efekt
 Moneta 1: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +([Ładunek] + 3), maks. 8)  
 Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 4, [Zatonięcie] (licznik +4)
 
-#### Obrona: Kondensacja energii
+#### Obrona: Kondensacja Energii
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1857,7 +1857,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 2
 Moneta 2: [Przy trafieniu] Nakłada na następną turę: [Osłabienie Odporności na Cięcie] 1 (1 raz na turę)  
 Moneta 2: [Po zabiciu wroga] 2 sojusznicze Tożsamości Heishou z najniższą Poczytalnością odzyskują 10 pkt Poczytalności; nakłada na nie na nast. turę: [Wzrost Mocy Ataku] 1
 
-#### Umiejętność 5 (×0): Samotny bój: ofiara, by zdobyć Ogród
+#### Umiejętność 5 (×0): Samotny Bój: Ofiara, by Zdobyć Ogród
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1889,7 +1889,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 Moneta 3: [Przy trafieniu] Nakłada na następną turę: [Osłabienie Odporności na Cięcie] 1 (1 raz na turę)  
 Moneta 3: [Po zabiciu wroga] Zyskuje na następną turę: [Wzrost Mocy Ataku] 2
 
-#### Obrona: Ostry szpon Heishou
+#### Obrona: Ostry Szpon Heishou
 
 | Ulepszenie | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | --------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2133,7 +2133,7 @@ Umiejętność ma poniższe efekty
 - Atak nie trafia  
 [Przy użyciu] Nakłada na cel: [Wzrost Poziomu Ataku] 6
 
-#### Umiejętność 5 (×0): Instalacja nr 3: “Prowizoryczna klatka żeber”
+#### Umiejętność 5 (×0): Instalacja nr 3: “Prowizoryczna Klatka Żeber”
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2165,7 +2165,7 @@ Moneta 2: [Przy trafieniu] Zadaje 5 pkt obrażeń Poczytalności
 Moneta 2: [Przy trafieniu] Odzyskuje 5 pkt Poczytalności  
 Moneta 2: [Przy trafieniu] Nakłada: [Teatr Ciał]
 
-#### Umiejętność 6 (×0): Zamknięcie - Instalacja nr 1: “Wasze rozsiane ciało i kości jako widownia”
+#### Umiejętność 6 (×0): Zamknięcie - Instalacja nr 1: “Wasze Rozsiane Ciało i Kości jako Widownia”
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2216,7 +2216,7 @@ Moneta 5: Za każdy negatywny efekt celu: obrażenia +5% (maks. 30%)
 Moneta 5: [Przy trafieniu] Nakłada: [Oparzenie] 5  
 Moneta 5: [Przy trafieniu] Nakłada: [Teatr Ciał]
 
-#### Obrona: Kuratorowanie wystawy
+#### Obrona: Kuratorowanie Wystawy
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2544,7 +2544,7 @@ Moneta 4: [Przy trafieniu] Nakłada: [Rana Szarpana] 1
 Moneta 4: [Przy trafieniu krytycznym] Nakłada: [Rana Szarpana] 1  
 Moneta 4: [Przy trafieniu krytycznym] Nakłada na następną turę: [Podatność na Pychę] 1
 
-#### Obrona: Zarzucenie powrozu
+#### Obrona: Zarzucenie Powrozu
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2727,7 +2727,7 @@ Moneta 3: [Przy trafieniu krytycznym] Nakłada: [Spadek Poziomu Obrony] 2 (2 raz
 Moneta 3: [Przy trafieniu] Jeśli cel ma efekt [Cios w Punkt Witalny - Hong Lu]: moneta ponownie (1 raz na umiejętność)  
 Moneta 3: [Ponowne użycie: trafienie] Obrażenia od Gniewu równe (efekt [Oparzenie] celu x 2)% końcowych obrażeń tej monety (maks. 40%)
 
-#### Obrona: Lekko jak obłok
+#### Obrona: Lekko jak Obłok
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2963,7 +2963,7 @@ Na 2 pkt mocy efektu [Zachowanie]: obrażenia +25% (maks. 75%)
 Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 2  
 Moneta 2: [Przy trafieniu] Nakłada: [Drżenie] 1
 
-#### Obrona: Komunikat ostrzegawczy
+#### Obrona: Komunikat Ostrzegawczy
 
 | Ulepszenie | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |

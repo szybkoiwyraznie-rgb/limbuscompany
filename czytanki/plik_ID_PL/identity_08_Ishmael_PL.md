@@ -823,7 +823,7 @@ Moneta 2: [Przy trafieniu] Zużywa: Drżenie (licznik 5), by nałożyć na nast�
 Moneta 3: [Przy trafieniu] Nakłada: Zatonięcie 3  
 Moneta 3: [Przy trafieniu] Zużywa: Drżenie (licznik 5), by nałożyć na następną turę: Podatność 2
 
-#### Obrona: Zwinny krok
+#### Obrona: Zwinny Krok
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -907,7 +907,7 @@ Moneta 2: [Przy trafieniu] Nakłada: Krwawienie 2
 - Jeśli najwyższy pełny rezonans wynosi co najmniej 4, wraz z efektem nakłada na następną turę: Ochrona 1 (1 raz na turę)  
 Moneta 2: [Przy trafieniu] Nakłada: Krwawienie 2
 
-#### Umiejętność 2 (×2): Ścigać do końca!
+#### Umiejętność 2 (×2): Ścigać do Końca!
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1283,7 +1283,7 @@ Moneta 3: [Przy trafieniu] Zużywa cały licznik [Drżenie] na sobie i nakłada:
 Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1  
 Moneta 3: [Przy trafieniu] Jeśli ma efekt [Postawa Obronna], wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-#### Obrona: Twoja tarcza
+#### Obrona: Twoja Tarcza
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1654,7 +1654,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 [Przed atakiem] Zużywa cały efekt [Gotowość]; waga ataku rośnie o ([Gotowość] x 2) (maks. 5)  
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] 1
 
-#### Obrona: Wprawny unik
+#### Obrona: Wprawny Unik
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1875,7 +1875,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] (licznik +1)
 Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +1)  
 Moneta 1: [Przy trafieniu orłem] Nakłada: [Spadek Poziomu Obrony] 1
 
-#### Obrona: Tasowanie kart hanafuda
+#### Obrona: Tasowanie Kart Hanafuda
 
 | Ulepszenie | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2378,7 +2378,7 @@ Moneta 1: [Niezniszczalna Moneta]
 [Na koniec umiejętności] Jeśli ma efekt [Przyspieszenie], zyskuje: [Warsztat Mook - Ye wz. 2: Dobycie Ostrza / Ciąg: Ogień Dokkaebi] 2 (1 raz na turę)  
 Moneta 1: [Niezniszczalna Moneta]
 
-#### Obrona: Czytanie układu kamieni na planszy
+#### Obrona: Czytanie Układu Kamieni na Planszy
 
 | Ulepszenie | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
