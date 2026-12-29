@@ -4265,3 +4265,32 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - Import addytywny `LC_PL14`–`.5` z E-151 już spełnia D-24; przyszłe
   paczki zbiorcze bez pliku piosenek również ich nie usuwają.
   Opis `LC_PL14` w `zwrotki/REJESTR.json` doprecyzowany do D-24.
+
+## E-153 · 2026-12-24 · Dwie usterki wyświetlania: długie nazwy zdolności i licznik wydarzenia
+
+- **Wejście:** zgłoszenie właściciela po teście w grze (patch v62):
+  (a) nazwy umiejętności dłuższe niż 26 znaków są ucinane lub niewidoczne
+  (przykład: 3. umiejętność Ishmael ze Stowarzyszenia Liu) — właściciel
+  upoważnił agenta do samodzielnego skracania takich nazw;
+  (b) licznik wydarzenia na ekranie głównym pokazuje `8 d12 godz.`
+  (zrzut właściciela) — brak spacji po „d”.
+- **Ustalenia wstępne (a):** 3. umiejętność Liu Ishmael to „Cios Łokciem
+  Wewnętrznej Bramy” (30 znaków; `Skills_personality-08` +
+  `Skills.json`). Pomiar `visible_len` po magazynie: odrębnych nazw
+  > 26 znaków — `Skills_personality` 143 (331 adresów),
+  `Passives.json` (pasywki Tożsamości) 103, `Skills_Ego_Personality` 6,
+  `Passive_Ego` 14, `Egos` 2, `Skills.json` 2; wrogowie/ANR (poza
+  ekranem Tożsamości) kilkaset. Zakres skracania wymaga decyzji
+  właściciela (pytanie zadane przed realizacją).
+- **Ustalenia wstępne (b):** stringi formatujące mają spacje
+  (`mainui_shop_remain_days_minutes` = `{0} d {1} godz.`,
+  `battlepass_remain_time` = `Pozostało: {0} d {1} godz.`), ale baner
+  wydarzenia składa licznik z fragmentów `remain_days` = `{0} d`
+  i `remain_hours` = `{0} godz.` (KR `{0}일` + `{0}시간`, EN `{0}d` +
+  `{0}h`) bez separatora w kodzie — odcisk ze zrzutu: spacja przed „d”
+  i przed „godz.” jest, po „d” nie ma. Planowana poprawka: spacja
+  końcowa fragmentu dni (i ew. godzin przed minutami).
+- Mechanizm realizacji zależny od decyzji właściciela co do zakresu
+  (a); kandydat: wyjątki `w_paczce` z rejestru `uwagi_tlumacza.json`
+  (wzór D-21) albo zwrotka poprawek D-13. Bez testu w grze do czasu
+  wydania poprawki.
