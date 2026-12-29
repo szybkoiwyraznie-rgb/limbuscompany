@@ -608,6 +608,19 @@ class LangPipelineTests(unittest.TestCase):
             self.assertEqual(by_id["mainui_main_button1"], expected)
             self.assertEqual(by_id["mainui_main_button2"], "Teatr")  # mieści się w limicie
             self.assertEqual(summary.ai_leaves, int(include_ai))
+        # --no-exceptions (snapshot Czytanek, D-25): pełny tekst Tłumacza
+        # mimo wpisu AI i aktywnego wyjątku.
+        with mock.patch.object(build_lang, "label_exceptions", return_value={"MainUIText.json": items}):
+            summary = build_lang.build_lang_pack(
+                localize_path=self.snap, index_manifest_path=self.manifest_path,
+                tlumaczenie_dir=tlum_dir, out_zip=out_zip, require_fonts=False,
+                include_ai=True, include_exceptions=False,
+            )
+        with zipfile.ZipFile(out_zip) as zf:
+            mui = load_json(zf.read("LimbusCompany_Data/Lang/Polski/MainUIText.json"))
+        by_id = {row["id"]: row["content"] for row in mui["dataList"]}
+        self.assertEqual(by_id["mainui_main_button1"], "Bardzo długi napis")
+        self.assertEqual(summary.ai_leaves, 0)
 
     def test_human_glossary_overrides_ai_speaker_entries(self) -> None:
         """Przekład Tłumacza ze słownika wygrywa z wcześniejszym wpisem AI (E-144)."""

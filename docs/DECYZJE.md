@@ -410,6 +410,28 @@ tak, jak trafiły tam z `LC_PL12`.
   z `CZYTAJ_MNIE.md` Tłumacza; przyszłe paczki bez pliku piosenek
   również ich nie ruszają.
 
+## D-25 · Długie nazwy aktywnych umiejętności i licznik wydarzenia (2026-12-24, E-153)
+
+Właściciel zgłosił po teście w grze dwie usterki wyświetlania i upoważnił
+agenta do samodzielnych poprawek:
+
+- **Nazwy aktywnych umiejętności walki** dłuższe niż 26 znaków gra ucina
+  nad uczestnikiem walki (np. 3. umiejętność Ishmael ze Stowarzyszenia
+  Liu: „Cios Łokciem Wewnętrznej Bramy”). Zakres: **wszystkie** rodziny
+  `Skills*` (Tożsamości, E.G.O, wrogowie, Anomalie, asysta) — nie pasywki
+  (zgłoszenie właściciela, E-153).
+- **Licznik wydarzenia** pokazywał `8 d12 godz.` — gra składa go
+  z fragmentów `remain_days` + `remain_hours` bez separatora; polski
+  fragment dni dostaje spację końcową (`{0} d `).
+
+Realizacja wyłącznie mechanizmem D-21: wyjątki `w_paczce` w rejestrze
+`wiedza/uwagi_tlumacza.json` (860 adresów umiejętności + fragment dni).
+Magazyn trzyma pełny tekst Tłumacza; krótszą formę podstawia dopiero
+builder paczki (i tylko gdy koreański oryginał się nie zmienił).
+**Czytanki PL zostają przy pełnych nazwach Tłumacza** (decyzja
+właściciela). Przy audycie aktualizacji gry rejestr uwag wymaga
+przeglądu limitów (nieaktualny KR wyłącza wyjątek).
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa

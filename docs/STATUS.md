@@ -1,9 +1,16 @@
 # Status
 
-Stan na **2026-12-24** (E-133…E-152).
+Stan na **2026-12-24** (E-133…E-153).
 
 ## Gdzie jesteśmy
 
+- **E-153 (2026-12-24): długie nazwy umiejętności i licznik wydarzenia** —
+  decyzja właściciela D-25: 450 nazw aktywnych umiejętności (> 26 znaków,
+  860 adresów) skróconych przez agenta do ≤ 26 znaków mechanizmem
+  `w_paczce` (magazyn i Czytanki bez zmian — pełne nazwy Tłumacza) oraz
+  spacja końcowa fragmentu `remain_days` (poprawka „8 d 12 godz.”).
+  **Patch v63** (`196 573 / 196 573`); Czytanki PL nadal **v67**.
+  **Następny krok:** test v63 w grze przez właściciela.
 - **E-152 (2026-12-24): piosenki zamrożone** — decyzja właściciela D-24:
   przekład piosenek z `LC_PL12` (inny tłumacz) zostaje bez zmian, bez
   nowych tłumaczeń; zweryfikowano bajt w bajt (import `LC_PL14` ich
@@ -11,8 +18,8 @@ Stan na **2026-12-24** (E-133…E-152).
 - **E-151 (2026-12-24): zwrotka zbiorcza Tłumacza `LC_PL14`–`LC_PL14.5`**
   (zmienione formatowanie: wielkie litery w nazwach) zaimportowana;
   **patch v62** (`196 573 / 196 573`), Czytanki PL **v67**. Magazyn:
-  4 679 wpisów zmienionych wyłącznie wielkością liter. **Następny krok:**
-  test v62 w grze. Piosenki zostają w przekładzie z `LC_PL12` (D-24, E-152).
+  4 679 wpisów zmienionych wyłącznie wielkością liter. Piosenki zostają
+  w przekładzie z `LC_PL12` (D-24, E-152).
 - **E-150 (2026-12-24): audyt PR #7** (scalony jako `8ac219b`) — kontrole
   czyste (158/158, magazyn bajt w bajt), patch v61 i Czytanki PL v66
   odtworzone z repozytorium bajt w bajt, Czytanki EN/KR bez różnic po

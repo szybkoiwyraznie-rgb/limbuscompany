@@ -322,6 +322,7 @@ def build_lang_pack(
     probe: bool = False,
     require_fonts: bool = True,
     include_ai: bool = True,
+    include_exceptions: bool = True,
 ) -> BuildSummary:
     """Build the ``LimbusCompany_Data/Lang/`` archive and validate every JSON file."""
     if not SAFE_LANG_RE.match(lang_name):
@@ -398,9 +399,11 @@ def build_lang_pack(
     def _allowed(entry: dict | None) -> bool:
         return bool(entry) and (include_ai or not is_ai_entry(entry))
 
-    # Wyjątki właściciela dla zbyt długich etykiet (D-21); to tekst agenta,
-    # więc --no-ai je pomija.
-    exceptions = label_exceptions() if include_ai else {}
+    # Wyjątki właściciela dla zbyt długich etykiet (D-21; od E-153 także
+    # długie nazwy umiejętności, D-25); to tekst agenta, więc --no-ai je
+    # pomija. --no-exceptions wyłącza je niezależnie (snapshot Czytanek
+    # celowo trzyma pełne nazwy Tłumacza, D-25).
+    exceptions = label_exceptions() if include_ai and include_exceptions else {}
 
     with Snapshot.open(localize_path) as snapshot:
         src_texts = Texts(snapshot, "kr") if "kr" in snapshot.files else None
@@ -729,6 +732,11 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="pomiń tymczasowe wpisy AI ('origin': 'ai') — zbuduj paczkę wyłącznie z przekładu tłumacza",
     )
+    parser.add_argument(
+        "--no-exceptions",
+        action="store_true",
+        help="pomiń wyjątki właściciela z wiedza/uwagi_tlumacza.json (D-21/D-25) — pełne teksty Tłumacza; używane przez snapshot Czytanek",
+    )
     args = parser.parse_args(argv)
 
     summary = build_lang_pack(
@@ -742,6 +750,7 @@ def main(argv: list[str] | None = None) -> int:
         probe=args.probe,
         require_fonts=not args.allow_missing_fonts,
         include_ai=not args.no_ai,
+        include_exceptions=not args.no_exceptions,
     )
     mode_txt = "DIAGNOSTYCZNA (--probe)" if summary.probe else "PRODUKCYJNA"
     print(

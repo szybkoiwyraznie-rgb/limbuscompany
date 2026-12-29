@@ -4300,3 +4300,27 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `Skills*` (Tożsamości, E.G.O, wrogowie, Anomalie, asysta); pasywki
   bez zmian. Skrócenia tylko w grze (wyjątki `w_paczce`, wzór D-21);
   Czytanki PL zostają przy pełnych nazwach Tłumacza.
+- **Realizacja:** 450 odrębnych nazw (860 adresów we wszystkich plikach
+  `Skills*`) skróconych przez agenta do ≤ 26 znaków (zachowany sens
+  i styl Tłumacza; np. „Cios Łokciem Wewnętrznej Bramy” → „Cios Łokciem
+  Bramy”) + fragment `remain_days` ze spacją końcową — łącznie 861
+  nowych wpisów w `wiedza/uwagi_tlumacza.json` (mechanizm D-21:
+  `w_paczce`, limit 26; magazyn i Czytanki bez zmian). Decyzja: **D-25**.
+- **Weryfikacja w paczce:** kontrola wszystkich 6 405 nazw umiejętności
+  w ZIP-ie — 0 dłuższych niż 26 znaków; `ShopUI remain_days` =
+  `{0} d ` (z końcową spacją). Hipoteza składania licznika z fragmentów
+  potwierdzona kształtem wyniku (pojedynczy string formatujący miał
+  spacje już wcześniej).
+- **Patch v63:** `LCB_PL_Polski_27565855_v63.zip` — `7 444 224` B,
+  SHA-256 `4337ef53e29666e404ba6cdcf0837112a2937ed10048e0ccba0582fdb7c25a66`,
+  2 456 plików JSON (2 430 zmienionych), `196 573 / 196 573`
+  (Tłumacz 195 710 + AI 863 = 861 nowych wyjątków + 2 etykiety D-21),
+  0 znaczników diagnostycznych. Czytanki PL **bez zmian (v67)**:
+  snapshot Czytanek buduje paczkę z nową flagą `--no-exceptions`
+  (`build_lang.py`/`build_czytanki.py`, test `test_label_exception_…`),
+  więc pełne nazwy Tłumacza zostają w Czytankach; `build_release.py
+  --sprawdz-czytanki` odtwarza v67 bajt w bajt (SHA-256
+  `77f718c9…0470b`) i patch v63 bajt w bajt.
+- **Testy:** `run_tests.py` 158/158, `check_repository.py` OK.
+  Testu w grze nie było — do testu jest v63 (nazwy nad uczestnikami
+  walki i licznik „8 d 12 godz.” na ekranie głównym).

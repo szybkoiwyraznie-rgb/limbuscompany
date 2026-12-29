@@ -64,7 +64,9 @@ def build_pl_snapshot(work: Path) -> Path:
     if work.exists():
         shutil.rmtree(work)
     unpacked = work / "lang"
-    run([sys.executable, "tools/build_lang.py", "--out", str(work / "paczka.zip"), "--unpack-to", str(unpacked)])
+    # --no-exceptions: Czytanki trzymają pełne nazwy Tłumacza (decyzja
+    # właściciela, D-25); skrócone formy z uwag obowiązują tylko w grze.
+    run([sys.executable, "tools/build_lang.py", "--no-exceptions", "--out", str(work / "paczka.zip"), "--unpack-to", str(unpacked)])
     langs = [p for p in unpacked.rglob("Polski") if p.is_dir() and p.parent.name == "Lang"]
     if len(langs) != 1:
         raise SystemExit(f"nie znaleziono jednoznacznie Lang/Polski w {unpacked}")
