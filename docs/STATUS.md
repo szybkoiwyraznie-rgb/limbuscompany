@@ -1,9 +1,16 @@
 # Status
 
-Stan na **2026-12-24** (E-133…E-154).
+Stan na **2026-12-31** (E-133…E-155).
 
 ## Gdzie jesteśmy
 
+- **E-155 (2026-12-31): aktualizacja gry do buildu 27648395** —
+  Zbieracz właściciela (`27565855 → 27648395`): +1 plik, +19 liści,
+  10 nieaktualnych przekładów usuniętych z magazynu (`171 717`
+  adresów), pakiet przyrostowy dla Tłumacza na Dysku. **Patch v65**
+  (`196 563 / 196 592`); Czytanki PL bez zmian (**v68**).
+  **Następny krok:** test v65 w grze przez właściciela; zwrotka
+  Tłumacza do pakietu przyrostowego.
 - **E-154 (2026-12-24): zapis tytułowy fraz-nazw umiejętności** —
   decyzja właściciela D-26: 120 fraz-nazw aktywnych umiejętności
   gracza (262 adresy) w zapisie tytułowym mechanizmem `wielkosc_liter`

@@ -368,7 +368,7 @@
     "dataList[id=2031111].desc": {
       "pl": "Na początku walki 3 sojusznicze Tożsamości z tej samej frakcji, najwcześniejsze w składzie, zyskują:\n- [Breath] (moc 2, licznik +1) i Tarczę równą 10% maks. HP każdej\n- Przy najwyższym rezonansie co najmniej 3: [OvertimePayDonQuixote] 1, [IndigoResultUp] 1\n- Przy pierwszym przełamaniu w tej walce: Tarcza równa 40% maks. HP (nie dotyczy przełamania wymuszonego)",
       "kr_sha256": "78a714056a6dc4c999a8d0af8fc02d4ebb1b0513cfcfc151687bf13e96c714f3",
-      "en_sha256": "ff5691ccb99f5d950f02ae1586eb80b09005dd352d353dea0bd3aab6170048f4"
+      "en_sha256": "617e91af309d62f633085657bcacc4c97e5783776c82f6495e46adea048601ed"
     },
     "dataList[id=2031111].name": {
       "pl": "Nawykowe Przeżuwanie Niezbędne w Nadgodzinach",

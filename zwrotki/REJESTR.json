@@ -451,7 +451,7 @@
    "sciezki": [
     "zwrotki/tlumacz/LC_PL13"
    ],
-   "starszy_pakiet": false,
+   "starszy_pakiet": true,
    "opis": "Zwrotka Tłumacza do pakietu przyrostowego 27436545 → 27565855 (E-149; z `PL_delta_27565855.zip`, SHA-256 caf6d192…e0b5): sceny/identity-08.md (historia P10817), 18 plików widoków i reszta-bez-tlumacza.md — 752 przełożone, 198 powtórzeń, 0 pustych, 3 przekroczenia limitu długości."
   },
   {
@@ -505,8 +505,8 @@
    "sciezki": [
     "zwrotki/tlumacz/LC_PL14.5"
    ],
-   "starszy_pakiet": false,
-   "opis": "Delta zbiorcza Tłumacza do builda 27565855 (E-151; `delty/27565855/`, 20 plików incl. reszta-bez-tlumacza.md): ta sama treść co LC_PL13 z poprawkami formatowania. Pakiet do bieżącego buildu — bez starszy_pakiet."
+   "starszy_pakiet": true,
+   "opis": "Delta zbiorcza Tłumacza do builda 27565855 (E-151; `delty/27565855/`, 20 plików incl. reszta-bez-tlumacza.md): ta sama treść co LC_PL13 z poprawkami formatowania. Od aktualizacji do buildu 27648395 (E-155) ze starszy_pakiet (jak pozostałe paczki)."
   }
  ]
 }

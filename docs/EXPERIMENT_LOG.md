@@ -4384,3 +4384,34 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   27565855), `import_data` → nowy `index/`, przebudowa magazynu,
   pakiet przyrostowy dla Tłumacza na Dysk, patch **v65** i Czytanki
   PL **v69** z pełnymi kontrolami. Bez testu w grze do czasu wydania.
+- **Audyt:** `kr` +1 plik (`AbnormalityGuideBookUI`), liście
+  +19 / −0 / 10 zmienionych; `en` +1 plik, +19 / −0 / 5; dotknięte
+  8 plików widoków (31 adresów liści), 0 scen fabuły. StaticData bez
+  zmian (lustro OpenLethe `281f0bf9`).
+- **Magazyn:** `171 727 → 171 717` adresów (Tłumacz `165 571 → 165 561`,
+  AI `6 156`): usuniętych 10 nieaktualnych (KR zmieniony:
+  `AbnormalityGuides*` ×7, `LimtochessUI` ×3), 2 odświeżone `en_sha`
+  przy zachowanym PL (`Passive_Ego` desc; nazwa `Skills_Abnormality_
+  Mirror8-extreme` „Sąd” — EN: Judgement → Judgment). Przy okazji:
+  `LC_PL13` i `LC_PL14.5` w `zwrotki/REJESTR.json` → `starszy_pakiet:
+  true` (po aktualizacji gry paczki do buildu 27565855 są starsze;
+  importer odrzucał w nich 2 zmienione linie EN). Wszystkie 1 125
+  uwag właściciela (D-21/D-25/D-26) nadal aktywnych (KR bez zmian
+  na tych adresach).
+- **Pakiet przyrostowy:** `pakiet_przyrostowy_27565855_do_27648395.zip`
+  — `74 426` B, SHA-256 `39cb52f7…47a147` (6 plików widoków,
+  23 elementy puste + 2 wypełnione PL; sceny puste; `gap_items: 0`).
+  Wgrany na Dysk właściciela do przekazania Tłumaczowi.
+- **Patch v65:** `LCB_PL_Polski_27648395_v65.zip` — `7 446 187` B,
+  SHA-256 `461c4c3a…b9ab71bb`, 2 457 plików JSON (2 430 zmienionych),
+  `196 563 / 196 592` (Tłumacz 195 527 + AI 1 036; brakuje 19 nowych
+  i 10 nieaktualnych liści — do czasu zwrotki Tłumacza gra pokazuje
+  angielski), 0 znaczników diagnostycznych.
+- **Czytanki PL bez zmian (v68):** przebudowa po imporcie odtwarza
+  v68 bajt w bajt (SHA-256 `5e067000…568f`); te same teksty usunięte
+  z magazynu występują w przewodnikach pod innymi adresami.
+  Czytanki EN/KR również bez różnic.
+- **Testy:** `run_tests.py` 159/159, `check_repository.py` OK,
+  `rebuild_store.py --check` bajt w bajt, `build_release.py
+  --sprawdz-czytanki` odtwarza patch v65 bajt w bajt. Testu w grze
+  nie było — do testu jest **v65**.
