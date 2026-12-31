@@ -4371,3 +4371,16 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Testy:** `run_tests.py` 159/159, `check_repository.py` OK.
   Testu w grze nie było — do testu jest v64 (nazwy nad uczestnikami
   walki; „To co, robimy skok?” celowo bez zmian).
+
+## E-155 · 2026-12-31 · Aktualizacja gry `27565855` → `27648395` ze Zbieracza
+
+- **Wejście:** `LCB_DANE_20261231_211755_54f5fe.zip` z Dysku właściciela
+  (folder „Limbus Company”), `19 555 367` B, SHA-256
+  `366876518f46a5457bbba7dde5a065bce39c748f33fc8017bcf5d13c4c5ed5df`
+  (zgodna z metadanymi Dysku); walidator `passed` — 0 problemów,
+  0 pominiętych, 7 443 pliki Localize (en 2 448, kr 2 491, jp 2 504),
+  build Steam **27648395** (poprzednio 27565855).
+- **Plan:** audyt różnic względem rewizji `e876067` (indeks buildu
+  27565855), `import_data` → nowy `index/`, przebudowa magazynu,
+  pakiet przyrostowy dla Tłumacza na Dysk, patch **v65** i Czytanki
+  PL **v69** z pełnymi kontrolami. Bez testu w grze do czasu wydania.
