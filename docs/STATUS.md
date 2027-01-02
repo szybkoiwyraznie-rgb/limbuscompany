@@ -1,9 +1,15 @@
 # Status
 
-Stan na **2026-12-31** (E-133…E-155).
+Stan na **2026-12-31** (E-133…E-156).
 
 ## Gdzie jesteśmy
 
+- **E-156 (2026-12-31): wąski slot przedmiotu 301** — decyzja
+  właściciela D-27: „Skrzynka Enkefaliny” nachodziła na licznik
+  „Posiadane”; skrócona przez agenta do „Box Enkefaliny” (limit 14,
+  wyjątki D-21 dla 3 adresów) z dopiskiem do uwag dla Tłumacza.
+  **Patch v66** (`196 563 / 196 592`); Czytanki PL nadal **v68**.
+  **Następny krok:** test v66 w grze przez właściciela.
 - **E-155 (2026-12-31): aktualizacja gry do buildu 27648395** —
   Zbieracz właściciela (`27565855 → 27648395`): +1 plik, +19 liści,
   10 nieaktualnych przekładów usuniętych z magazynu (`171 717`

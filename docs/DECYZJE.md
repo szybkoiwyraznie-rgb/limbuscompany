@@ -452,6 +452,18 @@ mówione bez zmian, spójniki i przyimki małe.
   krótka forma ≤26 znaków; Czytanki pokazują pełną nazwę w zapisie
   tytułowym.
 
+### D-27 · 2026-12-31 · Skrócenie nazwy „Skrzynka Enkefaliny” w wąskim slocie (E-156)
+
+Właściciel zgłosił zrzutem nachodzenie napisu „Skrzynka Enkefaliny” na licznik
+„Posiadane” i polecił agentowi skrócić tłumaczenie samodzielnie oraz dopisać
+do informacji przyrostowej dla Tłumacza.
+
+- Zakres: 3 adresy nazwy przedmiotu 301 (`Items.json`, `MainUIText.json`,
+  `ShopUI.json`; KR 엔케팔린 박스, EN „Enkephalin Box” — 14 znaków).
+- Realizacja mechanizmem D-21: wyjątki `w_paczce` (limit 14) z formą
+  „Box Enkefaliny” w `wiedza/uwagi_tlumacza.json`; magazyn trzyma pełny
+  tekst Tłumacza, a uwaga trafia do README pakietów dla Tłumacza.
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa

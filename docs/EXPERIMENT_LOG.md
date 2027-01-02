@@ -4415,3 +4415,27 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `rebuild_store.py --check` bajt w bajt, `build_release.py
   --sprawdz-czytanki` odtwarza patch v65 bajt w bajt. Testu w grze
   nie było — do testu jest **v65**.
+
+## E-156 · 2026-12-31 · Nachodzące napisy slota przedmiotu („Skrzynka Enkefaliny”) — patch v66
+
+- **Zgłoszenie właściciela (zrzut):** napis „Skrzynka Enkefaliny”
+  nachodzi na sąsiedni licznik „Posiadane 15” — polska nazwa ma
+  19 znaków, slot jest na miarę angielskiego oryginału
+  „Enkephalin Box” (14). Polecenie: skrócić samodzielnie i dopisać
+  do informacji przyrostowej dla Tłumacza.
+- **Realizacja:** 3 adresy tej samej nazwy (przedmiot 301):
+  `Items.json dataList[id=301].name`,
+  `MainUIText.json dataList[id=mainui_main_enkephalin_Box].content`,
+  `ShopUI.json dataList[id=enkephalin_box].content` — wyjątki `w_paczce`
+  (mechanizm D-21, limit 14) z formą „Box Enkefaliny” w
+  `wiedza/uwagi_tlumacza.json` (razem 1 128 uwag; sekcja uwag trafia
+  do README każdego pakietu dla Tłumacza, w tym przyrostowego).
+  Magazyn bez zmian; gdy Tłumacz skróci swój tekst do ≤14 znaków,
+  wyjątek sam się wyłącza. Decyzja: **D-27**.
+- **Patch v66:** `LCB_PL_Polski_27648395_v66.zip` — `7 446 186` B,
+  SHA-256 `a113dfe6…35aaf0`, `196 563 / 196 592` (Tłumacz 195 524 +
+  AI 1 039); w ZIP-ie zweryfikowano 3/3 adresów = „Box Enkefaliny”.
+  Czytanki PL bez zmian (**v68**). Testy 159/159, `check_repository`
+  OK, `build_release --sprawdz-czytanki` odtwarza v66 bajt w bajt.
+  Testu w grze nie było — do testu jest **v66** (slot przedmiotu
+  301 / waluty Enkefaliny).

@@ -12638,6 +12638,39 @@
    "rodzaj": "wielkosc_liter",
    "w_paczce": "Gastlonomiczne Doświadcenie!",
    "powod": "fraza-nazwa umiejętności zapisana jak zdanie (małe litery wyrazów znaczących); decyzją właściciela (E-154, D-26) w paczce do gry i w Czytankach stoi zapis tytułowy — docelowo Tłumacz może przyjąć tę formę w swoim tekście"
+  },
+  {
+   "plik": "Items.json",
+   "adres": "dataList[id=301].name",
+   "label": "Nazwa przedmiotu [301] — napis przy ikonie",
+   "kr": "엔케팔린 박스",
+   "en": "Enkephalin Box",
+   "pl": "Skrzynka Enkefaliny",
+   "limit": 14,
+   "w_paczce": "Box Enkefaliny",
+   "powod": "nazwa nachodzi na sąsiedni licznik „Posiadane” w slocie o szerokości angielskiego oryginału (14 znaków) (zrzut właściciela, E-156); w paczce do gry stoi krótsza forma agenta — docelowo nazwa powinna mieścić się w 14 znakach"
+  },
+  {
+   "plik": "MainUIText.json",
+   "adres": "dataList[id=mainui_main_enkephalin_Box].content",
+   "label": "Interfejs [mainui_main_enkephalin_Box] — etykieta waluty",
+   "kr": "엔케팔린 박스",
+   "en": "Enkephalin Box",
+   "pl": "Skrzynka Enkefaliny",
+   "limit": 14,
+   "w_paczce": "Box Enkefaliny",
+   "powod": "nazwa nachodzi na sąsiedni licznik „Posiadane” w slocie o szerokości angielskiego oryginału (14 znaków) (zrzut właściciela, E-156); w paczce do gry stoi krótsza forma agenta — docelowo nazwa powinna mieścić się w 14 znakach"
+  },
+  {
+   "plik": "ShopUI.json",
+   "adres": "dataList[id=enkephalin_box].content",
+   "label": "Sklep [enkephalin_box] — nazwa przedmiotu",
+   "kr": "엔케팔린 박스",
+   "en": "Enkephalin Box",
+   "pl": "Skrzynka Enkefaliny",
+   "limit": 14,
+   "w_paczce": "Box Enkefaliny",
+   "powod": "nazwa nachodzi na sąsiedni licznik „Posiadane” w slocie o szerokości angielskiego oryginału (14 znaków) (zrzut właściciela, E-156); w paczce do gry stoi krótsza forma agenta — docelowo nazwa powinna mieścić się w 14 znakach"
   }
  ]
 }
