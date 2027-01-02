@@ -81,7 +81,7 @@ Moneta 1: [Przy trafieniu] Nakłada na następną turę: [Spadek Mocy Ataku] 4
 Moneta 1: [Przy trafieniu] Zyskuje na następną turę: [Spadek Mocy Ataku] 3  
 Moneta 1: [Przy trafieniu] Zyskuje na następną turę: [Ochrona] 2
 
-#### Pasywka: Odmowa osądu
+#### Pasywka: Odmowa Osądu
 
 Jeśli na początku walki jednostkę obrały za cel co najmniej 3 umiejętności, zyskuje Ochronę 3
 
@@ -125,7 +125,7 @@ Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 3
 Moneta 1: [Przy trafieniu orłem] Nakłada: Paraliż 3  
 Moneta 1: Zadaje obrażenia przełamania równe 30% zadanych obrażeń
 
-#### Pasywka: Ostatnia modyfikacja
+#### Pasywka: Ostatnia Modyfikacja
 
 Po użyciu umiejętności E.G.O \<Cios bez Piątej Klepki> przy HP poniżej 25% co turę zyskuje Wzrost Mocy Ataku, Wzrost Mocy Obrony i Przyspieszenie 3, a po 3 turach umiera.
 
@@ -170,7 +170,7 @@ Atakuje losowy cel
 [Po ataku] Na 2 sojuszników z najniższym obecnym HP (bez tej jednostki) nakłada na następną turę: Podatność 2, Wzrost Obrażeń 3  
 Moneta 1: [Przy trafieniu] Wywołuje: Wybuch Drżenia
 
-#### Pasywka: Objawienie z niebios
+#### Pasywka: Objawienie z Niebios
 
 Po wygranym starciu umiejętnością skrajnie z lewej na panelu sterowania nakłada na następną turę na losowego sojusznika: Wzrost Mocy Ataku lub Wzrost Mocy Obrony 1
 
@@ -240,7 +240,7 @@ Moneta 1: [Przy trafieniu] Nakłada Drżenie o wartości równej Oparzeniu celu
 Moneta 1: [Przy trafieniu] Nakłada na 5 losowych postaci: Oparzenie 3  
 Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Wybuch Drżenia]: licznik Drżenia -2. Jeśli [Wybuch Drżenia] przełamie cel: licznik Oparzenia 5 losowych postaci +4
 
-#### Pasywka: Nieokiełznane wzburzenie
+#### Pasywka: Nieokiełznane Wzburzenie
 
 Jeśli na początku walki jednostkę obrały za cel co najmniej 2 umiejętności: moc bazowa umiejętności +1, a po przyjęciu ciosu nakłada na atakującego: Oparzenie 1 (maks. 5 razy na turę)
 
@@ -310,7 +310,7 @@ zadaje obrażenia od Gniewu równe (12 + 3x(pełny rezonans Gniewu))% końcowych
 Licznik Drżenia -1  
 Moneta 1: [Po ataku] Zyskuje na następną turę: Spętanie 3, Wzrost Mocy Uderzenia 1.
 
-#### Pasywka: Spętany gniew
+#### Pasywka: Spętany Gniew
 
 Umiejętność skrajnie z lewej na panelu: moc bazowa -1, moc monety +2  
 Na początku tury przy szybkości 4 lub mniej zyskuje: Wzrost Mocy Uderzenia 1.
@@ -376,7 +376,7 @@ Atakuje losowy cel
 Moneta 1: [Przy trafieniu] Nakłada: [Paraliż] 1  
 Moneta 1: [Przy trafieniu] Nakłada: [Rozerwanie] 3
 
-#### Pasywka: Przeciążone kable
+#### Pasywka: Przeciążone Kable
 
 Jeśli na początku walki aktywował się rezonans 4 lub wyższy, zyskuje: [Wzrost Poziomu Ataku] 2, [Wzrost Poziomu Obrony] 2.  
 Jeśli był to rezonans Zazdrości, efekt otrzymują też sojusznicy sąsiadujący na panelu sterowania
@@ -483,7 +483,7 @@ Moneta 4: [Niezniszczalna Moneta]
 Moneta 4: [Trafienie po wygranym starciu] Wywołuje efekt [Krwawienie] celu 1 + (najwyższy rezonans / 2) razy (maks. 3 razy, [Krwawienie] celu: licznik -1 za każde wywołanie)  
 Moneta 4: [Po zabiciu wroga] Obrażenia przekraczające pozostałe HP wroga rozkładają się na wszystkich wrogów jako stałe obrażenia (min. 1)
 
-#### Pasywka: Okrutna uczta
+#### Pasywka: Okrutna Uczta
 
 Po zadaniu lub otrzymaniu obrażeń od efektu [Krwawienie] odzyskuje HP równe obrażeniom od efektu [Krwawienie] (maks. 10 na turę)  
 - Gdy aktywuje się umiejętność lub efekt monety nakładający [Krwawienie], a cel ma efekt [Różany Klin], nakłada na cel: [Krwawienie] 1. (2 razy na turę)
@@ -724,7 +724,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Krwawienie] 1
 Moneta 4: [Niezniszczalna Moneta]  
 Moneta 4: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)
 
-#### Pasywka: Krople trunku na sztychu
+#### Pasywka: Krople Trunku na Sztychu
 
 [Efekt stały: tylko Przywódca Rodu Ostrza Meursault]  
   
@@ -937,7 +937,7 @@ Moneta 2: - [Po ataku tą monetą] Zużywa: [Popielaty Nabój] (całość)
 Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] 5  
 Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] (licznik +3)
 
-#### Pasywka: L'Hémorragie interne
+#### Pasywka: L'Hémorragie Interne
 
 [Efekt stały]  
 Jeśli [Popielaty Nabój] na sobie wynosi 5, umiejętności E.G.O ‘Dziura’ (przebudzenie, korozja) nie zużywają zasobów E.G.O  

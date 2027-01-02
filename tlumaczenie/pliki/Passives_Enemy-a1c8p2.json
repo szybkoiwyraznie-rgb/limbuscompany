@@ -6,7 +6,7 @@
       "en_sha256": "eda73cc45c265163553372e44c1299bad53dd6abb2b35f8174989a16ebaa3a45"
     },
     "dataList[id=9020501].name": {
-      "pl": "Cel eksperymentu - Wzrost",
+      "pl": "Cel Eksperymentu - Wzrost",
       "kr_sha256": "051b2c0011053f7e23f29601a7a94dc4d16e1afe571644207523deaa5dab8703",
       "en_sha256": "910244ea9057f3a37cf799615001cca05baa8b951a83ea55a5b9c7be055fbfbd"
     },
@@ -16,7 +16,7 @@
       "en_sha256": "496ce982b2da61517029198939cb4a10ea43f8837902886d1cc0f5edf75504ca"
     },
     "dataList[id=9020601].name": {
-      "pl": "Cel eksperymentu - Kiełkowanie",
+      "pl": "Cel Eksperymentu - Kiełkowanie",
       "kr_sha256": "12874f02587a8fcfb459bd217104a2398cd22b00fb2b43560861442ac91dc742",
       "en_sha256": "a46f77be430129988efea744548aacc0a586287417d9d1686413143960b94ac6"
     },
@@ -26,7 +26,7 @@
       "en_sha256": "b3b011d7ed0af85b47321455feb9931ee66a24bc52454f6eff6db4e2158be852"
     },
     "dataList[id=9020701].name": {
-      "pl": "Cel eksperymentu - Pełny rozkwit",
+      "pl": "Cel Eksperymentu - Pełny Rozkwit",
       "kr_sha256": "fff149af6104645f11df655be52f306c07d91cf4d1243c29c64684360a386d4a",
       "en_sha256": "cca517394a20c1d95933ddb6b6ae1a3c400a4f8f6a0564c42c5dbe3c11a52e0d"
     },
@@ -36,7 +36,7 @@
       "en_sha256": "798bc6d12ba1fec1b4240151a2e4ba5b15d98c63bdec4b507075cd5cd086aa4b"
     },
     "dataList[id=9020801].name": {
-      "pl": "Zaklinacz talizmanów",
+      "pl": "Zaklinacz Talizmanów",
       "kr_sha256": "c60d1fe9cd47fd0f781376d0086af1f23b09d5d25fabb6e36733e62051083eec",
       "en_sha256": "18e9a89553903aa0a41ec2c29acd7e33bf0ecd5b8c84b92b4ffd79ac8a982f71"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "2740f29bc2251db2b157561a54e856523a3ff555eb7cee3d7e080461d6ed097d"
     },
     "dataList[id=9020802].name": {
-      "pl": "Przenoszenie nieszczęścia",
+      "pl": "Przenoszenie Nieszczęścia",
       "kr_sha256": "cbcf67c55442f5a35d5feb57c86735a18354ff6b1b3948cb583dd5357b67dc12",
       "en_sha256": "df128f176934a24d201d7f81e40b874272bc99c8a54ae9e501f9679dd7302dd0"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "83a619aef0bb9a666320258ae3b571971a98892ddddefb16cc89edab9389007c"
     },
     "dataList[id=9020803].name": {
-      "pl": "Nikczemna energia",
+      "pl": "Nikczemna Energia",
       "kr_sha256": "fcf287c1be89fa985ebea1299dcefe5402f0a682668a415cf0996e467e56f009",
       "en_sha256": "7e60445dfb549c1972b2c3eedcc436d6a0732934fd1a0bd129baf77481e45a9f"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "3b4a4ea1e7dc6f3c1f4e55698bd275a95592b4dfec45bd409f90136131c4e607"
     },
     "dataList[id=9020901].name": {
-      "pl": "Wprawny zaklinacz talizmanów",
+      "pl": "Wprawny Zaklinacz Talizmanów",
       "kr_sha256": "e684017ca6c850a1d9f9398a1253ad2e80bdd12f382d60c4b29bf1212e0a8570",
       "en_sha256": "b955f0d50bc9a122d9f2231c3d0feaad7db90f67af6a4d7052d12bd807e56dd3"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "53d6c3f5e60bfbe5c46744092f0ef50793e0624730c6eba267ed6d5bb4c6bdcb"
     },
     "dataList[id=9020902].name": {
-      "pl": "Technika wysysania dusz",
+      "pl": "Technika Wysysania Dusz",
       "kr_sha256": "3ebf93e4d52cdcc6ca2902fe53aab84dec8a94d6b6a5fa54d07636f9850e30a4",
       "en_sha256": "1ece09fa33d4113b1dbba198755d73b309bae89bf2ac0fb7f154b4139c09a113"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "e86102538337a0e25366e198dc497064796fa7dac941f5fbc701d27a39af57bd"
     },
     "dataList[id=9020903].name": {
-      "pl": "Nikczemna energia",
+      "pl": "Nikczemna Energia",
       "kr_sha256": "fcf287c1be89fa985ebea1299dcefe5402f0a682668a415cf0996e467e56f009",
       "en_sha256": "7e60445dfb549c1972b2c3eedcc436d6a0732934fd1a0bd129baf77481e45a9f"
     },
@@ -96,7 +96,7 @@
       "en_sha256": "66d18aeefc38057d70bf50db61d5619690130b3a80e82e1656069451f7dbd017"
     },
     "dataList[id=9021001].name": {
-      "pl": "Rywal do schedy rodu",
+      "pl": "Rywal do Schedy Rodu",
       "kr_sha256": "a4f05e8277e55d5acbe082e4d8eacb9b57fc1a27f534c117c0d91dbf86b6a5dd",
       "en_sha256": "e9a68884bcee301e387d937c4f83f1eeefe211705e7a728bfdd22ae84e9db51d"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "d2a5503886400c464f898d134cfd02c5b46c6737729db2950185d9c4edae533d"
     },
     "dataList[id=9021002].name": {
-      "pl": "Obwody ładujące Rodu Shi",
+      "pl": "Obwody Ładujące Rodu Shi",
       "kr_sha256": "da0419ff3dc1829c0dc9e8a404ced0496030cd57b569c859d2db3b61f1bf4ba1",
       "en_sha256": "04038fc06541f22769f4ebec90a31489a3575a2d7bc9ff205a19aec6816e1d2e"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "bb185ed12a3435bf1eab35a0c1e51e6f656f1e25ee0abdd53cd0744221449437"
     },
     "dataList[id=9021003].name": {
-      "pl": "Aktywacja obwodów ładujących",
+      "pl": "Aktywacja Obwodów Ładujących",
       "kr_sha256": "7146c20e3054b9aaffb1a399c126ef8659a3e7a4edc9118032b3b124fc56fc79",
       "en_sha256": "a549b9725616ad8874c7610d9c95ebbd38e716de7dec7f41a95e374e91cf8490"
     },
@@ -136,7 +136,7 @@
       "en_sha256": "9803b29d65f345a9522d88e91d3ca2ccaccc8ba2dda89df41232f5d216aec605"
     },
     "dataList[id=9021201].name": {
-      "pl": "Poważne przeciążenie",
+      "pl": "Poważne Przeciążenie",
       "kr_sha256": "0225f9cae8c0ca504df8016803b01750382a877936c60c264fe47c7fc967a0a4",
       "en_sha256": "e66191d85aa1177d25ae70087db450a805ebfeee76a1495eb84ebe72ef141126"
     }

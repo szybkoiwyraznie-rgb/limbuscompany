@@ -301,7 +301,7 @@
       "en_sha256": "06d051ebf5d374957593f96e2d74b625f8dc52981f547419d36edbccdaf2c79f"
     },
     "dataList[key=I990417].statText": {
-      "pl": "Moc Pulsowania Pwie w walce w Świecie Cieni +1\n- Minimalna szybkość +3, maksymalna +3\n- ‘Szkarłatny gwóźdź’: monety +1 (trafienie dodatkową monetą wystrzeliwuje <color=#F8C200>pociski z płatków</color>)\n- Przy użyciu ‘Głowa do góry’ waga ataku +1 za każde 2 pkt mocy Pulsowania (maks. 2)\n- Odblokowuje ‘Złap mnie za rękę’ (używana automatycznie, gdy sojusznik zostanie przełamany: <color=#F8C200>usuwa przełamanie</color> i <color=#00ff9c>leczy</color> <color=#00ff9c>HP</color>, 2 razy na turę)",
+      "pl": "Moc Pulsowania Pwie w walce w Świecie Cieni +1\n- Minimalna szybkość +3, maksymalna +3\n- ‘Szkarłatny Gwóźdź’: monety +1 (trafienie dodatkową monetą wystrzeliwuje <color=#F8C200>pociski z płatków</color>)\n- Przy użyciu ‘Głowa do Góry’ waga ataku +1 za każde 2 pkt mocy Pulsowania (maks. 2)\n- Odblokowuje ‘Złap Mnie za Rękę’ (używana automatycznie, gdy sojusznik zostanie przełamany: <color=#F8C200>usuwa przełamanie</color> i <color=#00ff9c>leczy</color> <color=#00ff9c>HP</color>, 2 razy na turę)",
       "kr_sha256": "da4fb442d025c1ed7db463a14d934fd04b39864ba4da11b81ad155cc77033337",
       "en_sha256": "bff8ff4568472b4dbfc1c5537d1fb369fb6aeb755cfac2e1ac543fe1cf507ddd"
     },
@@ -601,7 +601,7 @@
       "en_sha256": "2e432e16850fe04b8d7aa531751cffeb1b9909a240506f6f0bf79a2d593eec00"
     },
     "dataList[key=I990812].statText": {
-      "pl": "Odblokowuje <color=#F8C200>pociski z czarnej wody</color> Pwie w Świecie Symboli\n- Wystrzeliwane w najbliższego wroga w promieniu 5 pól (czas odnowienia 2,5 s)\n- Trafiony wróg otrzymuje łącznie 2 pkt <color=#fe4b48>obrażeń</color> w ciągu 3 sekund\n\nMoc Pulsowania Pwie w walce w Świecie Cieni +1\n- Jeśli po użyciu ‘Głowa do góry’ Pwie jest w stanie Szału, a liczba Pulsowania wynosi co najmniej 10, zużywa 10 i nakłada na cel 1 <color=#F8C200>Wzrost Mocy Bazowej</color>\n- Przy użyciu ‘Niech nie boli’ z mocą Pulsowania 3 lub większą: waga ataku +2, a trafienie przywraca tyle pkt Poczytalności, ile wynosi moc umiejętności\n- Odblokowuje ‘Chrzest szkarłatnych gwoździ’ (atakuje 3 wrogów)",
+      "pl": "Odblokowuje <color=#F8C200>pociski z czarnej wody</color> Pwie w Świecie Symboli\n- Wystrzeliwane w najbliższego wroga w promieniu 5 pól (czas odnowienia 2,5 s)\n- Trafiony wróg otrzymuje łącznie 2 pkt <color=#fe4b48>obrażeń</color> w ciągu 3 sekund\n\nMoc Pulsowania Pwie w walce w Świecie Cieni +1\n- Jeśli po użyciu ‘Głowa do Góry’ Pwie jest w stanie Szału, a liczba Pulsowania wynosi co najmniej 10, zużywa 10 i nakłada na cel 1 <color=#F8C200>Wzrost Mocy Bazowej</color>\n- Przy użyciu ‘Niech nie Boli’ z mocą Pulsowania 3 lub większą: waga ataku +2, a trafienie przywraca tyle pkt Poczytalności, ile wynosi moc umiejętności\n- Odblokowuje ‘Chrzest Szkarłatnych Gwoździ’ (atakuje 3 wrogów)",
       "kr_sha256": "7036c7c6e40993d208523b5a11b90d05ad4b92535d86a109334ac0883b42da07",
       "en_sha256": "9bf27d5cddfafb652d02137d591133de03c409781598937bbbd56d5f9245ab32"
     },
@@ -616,7 +616,7 @@
       "en_sha256": "3c1157ef66b3232dc7e02e36044538c1ba59c5d11305a4beac2abd9902edb90e"
     },
     "dataList[key=I990813].statText": {
-      "pl": "Wzmacnia <color=#F8C200>pociski z czarnej wody</color> Pwie w Świecie Symboli\n- W promieniu 1 pola od miejsca trafienia tworzy <color=#F8C200>pola z czarną wodą</color> (utrzymują się 5 s)\n- Wrogowie na tych polach co 2 sekundy otrzymują 2 pkt <color=#fe4b48>obrażeń</color>, a ich szybkość ruchu spada o 20%\n\nWzmacnia umiejętność Pwie ‘Chrzest szkarłatnych gwoździ’ w walce w Świecie Cieni\n- Przy użyciu moc bazowa +1 za każde 4 pkt <color=#F8C200>Krwawienia</color> celu (maks. 2)",
+      "pl": "Wzmacnia <color=#F8C200>pociski z czarnej wody</color> Pwie w Świecie Symboli\n- W promieniu 1 pola od miejsca trafienia tworzy <color=#F8C200>pola z czarną wodą</color> (utrzymują się 5 s)\n- Wrogowie na tych polach co 2 sekundy otrzymują 2 pkt <color=#fe4b48>obrażeń</color>, a ich szybkość ruchu spada o 20%\n\nWzmacnia umiejętność Pwie ‘Chrzest Szkarłatnych Gwoździ’ w walce w Świecie Cieni\n- Przy użyciu moc bazowa +1 za każde 4 pkt <color=#F8C200>Krwawienia</color> celu (maks. 2)",
       "kr_sha256": "18e027a4d6058f676aaee54949a7c137bb25fb83e86baa7bc4edd8b83757de67",
       "en_sha256": "bc773f768b1319a61f5d5644c73a44a3200626dded729b02a47123817b1ad168"
     },
@@ -691,7 +691,7 @@
       "en_sha256": "feeedebfee67630b51c271a6e8e7f0279c0650d18c19acac8903bb277f0bdb9f"
     },
     "dataList[key=I990916].statText": {
-      "pl": "Odblokowuje <color=#F8C200>pociski z igieł</color> Pwie w Świecie Symboli\n- Wystrzeliwuje w najdalszego wroga w promieniu 10 pól pocisk zadający 3 pkt <color=#fe4b48>obrażeń</color> (czas odnowienia 3 s, ogłuszenie 0,5 s)\n- Po trafieniu z szansą (100/liczba aktywacji tego efektu)% przenosi się na pobliskiego wroga.\n\nMoc Pulsowania Pwie w walce w Świecie Cieni +1\n- Przy użyciu ‘Idź sobie’ waga ataku +1 za każde 2 pkt mocy Pulsowania (maks. 2)",
+      "pl": "Odblokowuje <color=#F8C200>pociski z igieł</color> Pwie w Świecie Symboli\n- Wystrzeliwuje w najdalszego wroga w promieniu 10 pól pocisk zadający 3 pkt <color=#fe4b48>obrażeń</color> (czas odnowienia 3 s, ogłuszenie 0,5 s)\n- Po trafieniu z szansą (100/liczba aktywacji tego efektu)% przenosi się na pobliskiego wroga.\n\nMoc Pulsowania Pwie w walce w Świecie Cieni +1\n- Przy użyciu ‘Idź Sobie’ waga ataku +1 za każde 2 pkt mocy Pulsowania (maks. 2)",
       "kr_sha256": "fd860e9463d8070e8f61dd1e802a29bdbbf84fdb8b4aa8379c000129c6b0f6a5",
       "en_sha256": "63dea4e18655c308ab1e91d64bbb557b20a1904755f447ac649a01b3287e3a9c"
     },
@@ -721,7 +721,7 @@
       "en_sha256": "9dc73a5b48f0001b376968382a357040afb8153afc88b808d72a0f273ee57eb6"
     },
     "dataList[key=I990918].statText": {
-      "pl": "Wzmacnia <color=#F8C200>pociski z igieł</color> Pwie w Świecie Symboli\n- Przebijają wrogów na swojej drodze, zadając im 2 pkt <color=#fe4b48>obrażeń</color>\n\nWzmacnia umiejętność Pwie ‘Głowa do góry’ w walce w Świecie Cieni\n- Trafienie nakłada 1 <color=#F8C200>Wzrost Mocy Bazowej</color> zamiast <color=#F8C200>Wzrostu Siły Starcia</color>\n- Trafienie nakłada <color=#F8C200>Wzrost Poziomu Ataku</color> także na następną turę",
+      "pl": "Wzmacnia <color=#F8C200>pociski z igieł</color> Pwie w Świecie Symboli\n- Przebijają wrogów na swojej drodze, zadając im 2 pkt <color=#fe4b48>obrażeń</color>\n\nWzmacnia umiejętność Pwie ‘Głowa do Góry’ w walce w Świecie Cieni\n- Trafienie nakłada 1 <color=#F8C200>Wzrost Mocy Bazowej</color> zamiast <color=#F8C200>Wzrostu Siły Starcia</color>\n- Trafienie nakłada <color=#F8C200>Wzrost Poziomu Ataku</color> także na następną turę",
       "kr_sha256": "6b5982a9ea8b46d50faea9b1cfb4434bb03cc40276175b8583433a81586073bc",
       "en_sha256": "4d978f2d8d1d991a3d1c68de14f854cc205206285b6a4dd3e457aaf3d914b38a"
     },
@@ -831,7 +831,7 @@
       "en_sha256": "af7d5652d5fd2c75f289c37e6ad152b6c2bba54d981c2b442b25412b129bb32f"
     },
     "dataList[key=I991012].statText": {
-      "pl": "Pwie zostawia na swojej drodze w Świecie Symboli <color=#F8C200>Le Vomissement</color>\n- Wrogowie w promieniu 1 pola od Pwie lub na <color=#F8C200>Le Vomissement</color> otrzymują 4 pkt <color=#fe4b48>obrażeń</color> co 2 sekundy\n- Wrogom, którym zadano <color=#fe4b48>obrażenia</color>, nakłada <color=#F8C200>Złote Objawienie</color>\n- Śmierć wroga ze <color=#F8C200>Złotym Objawieniem</color> zadaje 4 pkt <color=#fe4b48>obrażeń</color> w promieniu 1 pola (ogłuszenie 0,1 s)\n\nW walce w Świecie Cieni moc Pulsowania Pwie +1\n- Poziom obrony +10\n- Na koniec tury, jeśli Pwie jest przełamana, wychodzi z przełamania i <color=#00ff9c>leczy</color> 50% maks. <color=#00ff9c>HP</color> (1 raz na walkę)\n- Trafienie umiejętnością ‘Szkarłatny gwóźdź’ (2. moneta), ‘Idź sobie’ lub ‘Chrzest szkarłatnych gwoździ’ nakłada 1 <color=#F8C200>Złote Objawienie</color>\n- Przy użyciu umiejętności ‘Chrzest szkarłatnych gwoździ’ z mocą Pulsowania 5 lub większą: waga ataku +2, moc monety +(moc Pulsowania - 3)\n- Trafienie umiejętnością ‘Niech nie boli’ dodatkowo <color=#00ff9c>leczy</color> (moc Pulsowania x 2)% maks. <color=#00ff9c>HP</color> celu i przywraca (moc Pulsowania x 3) pkt Poczytalności\n- Trafienie umiejętnością ‘Złap mnie za rękę’ daje celowi w następnej turze Tarczę równą 50% jego maks. <color=#00ff9c>HP</color>",
+      "pl": "Pwie zostawia na swojej drodze w Świecie Symboli <color=#F8C200>Le Vomissement</color>\n- Wrogowie w promieniu 1 pola od Pwie lub na <color=#F8C200>Le Vomissement</color> otrzymują 4 pkt <color=#fe4b48>obrażeń</color> co 2 sekundy\n- Wrogom, którym zadano <color=#fe4b48>obrażenia</color>, nakłada <color=#F8C200>Złote Objawienie</color>\n- Śmierć wroga ze <color=#F8C200>Złotym Objawieniem</color> zadaje 4 pkt <color=#fe4b48>obrażeń</color> w promieniu 1 pola (ogłuszenie 0,1 s)\n\nW walce w Świecie Cieni moc Pulsowania Pwie +1\n- Poziom obrony +10\n- Na koniec tury, jeśli Pwie jest przełamana, wychodzi z przełamania i <color=#00ff9c>leczy</color> 50% maks. <color=#00ff9c>HP</color> (1 raz na walkę)\n- Trafienie umiejętnością ‘Szkarłatny Gwóźdź’ (2. moneta), ‘Idź Sobie’ lub ‘Chrzest Szkarłatnych Gwoździ’ nakłada 1 <color=#F8C200>Złote Objawienie</color>\n- Przy użyciu umiejętności ‘Chrzest Szkarłatnych Gwoździ’ z mocą Pulsowania 5 lub większą: waga ataku +2, moc monety +(moc Pulsowania - 3)\n- Trafienie umiejętnością ‘Niech nie Boli’ dodatkowo <color=#00ff9c>leczy</color> (moc Pulsowania x 2)% maks. <color=#00ff9c>HP</color> celu i przywraca (moc Pulsowania x 3) pkt Poczytalności\n- Trafienie umiejętnością ‘Złap Mnie za Rękę’ daje celowi w następnej turze Tarczę równą 50% jego maks. <color=#00ff9c>HP</color>",
       "kr_sha256": "548481c72bcae76657ca210649b969ebcbaf645b93ed0e0a776fcc25e212afd5",
       "en_sha256": "9d9519f7cb28d036958df763e2b8f5446268370a073fd23d914e4e9739bee97b"
     },

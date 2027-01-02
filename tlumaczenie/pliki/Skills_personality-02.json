@@ -66,7 +66,7 @@
       "en_sha256": "c877695a4900e92bda2df8896371515fce0c542b21a7582f8e4415796d9e69d6"
     },
     "dataList[id=1020502].levelList[level=1].name": {
-      "pl": "Ochrona klienta",
+      "pl": "Ochrona Klienta",
       "kr_sha256": "56a35b6e16edc1c1fcad983bdc237c2e27f652e4c4d4a4eb49bbecfdcd31ae7b",
       "en_sha256": "43c4df33a7da52db9d07b2d4ba6e6d2050af3524df0b48928fcabf66f07fb573"
     },
@@ -91,7 +91,7 @@
       "en_sha256": "d884657a6e199a2c6e85428e82d4125ec4d4edc366bcf82650ca741d16df3dd4"
     },
     "dataList[id=1020502].levelList[level=2].name": {
-      "pl": "Ochrona klienta",
+      "pl": "Ochrona Klienta",
       "kr_sha256": "56a35b6e16edc1c1fcad983bdc237c2e27f652e4c4d4a4eb49bbecfdcd31ae7b",
       "en_sha256": "43c4df33a7da52db9d07b2d4ba6e6d2050af3524df0b48928fcabf66f07fb573"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "3b4758e77935c5c7b1b48a9fc8314ae454012aae4c6af659847d53c160b87831"
     },
     "dataList[id=1020502].levelList[level=4].name": {
-      "pl": "Ochrona klienta",
+      "pl": "Ochrona Klienta",
       "kr_sha256": "56a35b6e16edc1c1fcad983bdc237c2e27f652e4c4d4a4eb49bbecfdcd31ae7b",
       "en_sha256": "43c4df33a7da52db9d07b2d4ba6e6d2050af3524df0b48928fcabf66f07fb573"
     },
@@ -131,7 +131,7 @@
       "en_sha256": "0af14451de71ec0edbb74229d8b268ac73a647d5e0444f63eecd884ddee3a4f9"
     },
     "dataList[id=1020503].levelList[level=3].name": {
-      "pl": "Prawo i porządek",
+      "pl": "Prawo i Porządek",
       "kr_sha256": "f0bff1bf6f8a5af4843f5b732adaab73b6d251cd202d2b5a24a233c27a5f3d79",
       "en_sha256": "092dd5e78aa464c6851b0fe587cc36285989cfd9c07c71bb73072e8bf4e9fc34"
     },
@@ -151,7 +151,7 @@
       "en_sha256": "cd2e5f3cdd0e4c404351299c192fa0495e220b29cabfef8c62488b339d1ff21d"
     },
     "dataList[id=1020503].levelList[level=4].name": {
-      "pl": "Prawo i porządek",
+      "pl": "Prawo i Porządek",
       "kr_sha256": "f0bff1bf6f8a5af4843f5b732adaab73b6d251cd202d2b5a24a233c27a5f3d79",
       "en_sha256": "092dd5e78aa464c6851b0fe587cc36285989cfd9c07c71bb73072e8bf4e9fc34"
     },
@@ -186,7 +186,7 @@
       "en_sha256": "eb1b697d65a84541a67463742edd7351e199f84223771c1ce02e94885c5bf039"
     },
     "dataList[id=1020701].levelList[level=1].name": {
-      "pl": "Zaciskający się kaftan",
+      "pl": "Zaciskający się Kaftan",
       "kr_sha256": "8a355864de70611585fc9b779509245c18bbbe197c99015d2305f71c65bdefde",
       "en_sha256": "bd32461f9de1b38c0da4802f7f0596bbe692ce3bb428f3f074ecfff149678045"
     },
@@ -206,7 +206,7 @@
       "en_sha256": "eb1b697d65a84541a67463742edd7351e199f84223771c1ce02e94885c5bf039"
     },
     "dataList[id=1020701].levelList[level=2].name": {
-      "pl": "Zaciskający się kaftan",
+      "pl": "Zaciskający się Kaftan",
       "kr_sha256": "8a355864de70611585fc9b779509245c18bbbe197c99015d2305f71c65bdefde",
       "en_sha256": "bd32461f9de1b38c0da4802f7f0596bbe692ce3bb428f3f074ecfff149678045"
     },
@@ -226,7 +226,7 @@
       "en_sha256": "3ae8f9d8e3b5f6faa040c756fb52ec18a2db441fb17b43568acf9430b0a420e9"
     },
     "dataList[id=1020701].levelList[level=4].name": {
-      "pl": "Zaciskający się kaftan",
+      "pl": "Zaciskający się Kaftan",
       "kr_sha256": "8a355864de70611585fc9b779509245c18bbbe197c99015d2305f71c65bdefde",
       "en_sha256": "bd32461f9de1b38c0da4802f7f0596bbe692ce3bb428f3f074ecfff149678045"
     },
@@ -246,7 +246,7 @@
       "en_sha256": "7515689b1775ac498d1a66342b4e6c36ab4d39b46ed90866b3641e07387b7064"
     },
     "dataList[id=1020702].levelList[level=1].name": {
-      "pl": "Metaliczny brzęk",
+      "pl": "Metaliczny Brzęk",
       "kr_sha256": "e64339a21f63bad720d2648eceda018617592de404246dc4baaf7bf34f642421",
       "en_sha256": "0cdc9dbd7bcb1d42ab05088f646f347fc76824cbe1adae6b5e539e788a0e252c"
     },
@@ -276,7 +276,7 @@
       "en_sha256": "cf0913b8c4afb437af75cb6c70104a9cf00d3d8f890026048a48c5fd7a03fb70"
     },
     "dataList[id=1020702].levelList[level=2].name": {
-      "pl": "Metaliczny brzęk",
+      "pl": "Metaliczny Brzęk",
       "kr_sha256": "e64339a21f63bad720d2648eceda018617592de404246dc4baaf7bf34f642421",
       "en_sha256": "0cdc9dbd7bcb1d42ab05088f646f347fc76824cbe1adae6b5e539e788a0e252c"
     },
@@ -306,7 +306,7 @@
       "en_sha256": "cf0913b8c4afb437af75cb6c70104a9cf00d3d8f890026048a48c5fd7a03fb70"
     },
     "dataList[id=1020702].levelList[level=4].name": {
-      "pl": "Metaliczny brzęk",
+      "pl": "Metaliczny Brzęk",
       "kr_sha256": "e64339a21f63bad720d2648eceda018617592de404246dc4baaf7bf34f642421",
       "en_sha256": "0cdc9dbd7bcb1d42ab05088f646f347fc76824cbe1adae6b5e539e788a0e252c"
     },
@@ -331,7 +331,7 @@
       "en_sha256": "a4f5d153dd251bedcb686483cf31e361d37cfff3c712ac001515c62b492dd3dd"
     },
     "dataList[id=1020703].levelList[level=3].name": {
-      "pl": "Uwolniona przemoc",
+      "pl": "Uwolniona Przemoc",
       "kr_sha256": "c8f12e9776d98c41280f6af0823f8d9899568180179fb24e4b8bb0be0cd1b5bd",
       "en_sha256": "c0b7d4cc07a45047c48c983a5abb9e8823525b685aa2b48c57affdbf24a92a4a"
     },
@@ -356,7 +356,7 @@
       "en_sha256": "5897513b20482a7b47863bc571501b994b82c1cc0c196e4c30648ae28c4a3f84"
     },
     "dataList[id=1020703].levelList[level=4].name": {
-      "pl": "Uwolniona przemoc",
+      "pl": "Uwolniona Przemoc",
       "kr_sha256": "c8f12e9776d98c41280f6af0823f8d9899568180179fb24e4b8bb0be0cd1b5bd",
       "en_sha256": "c0b7d4cc07a45047c48c983a5abb9e8823525b685aa2b48c57affdbf24a92a4a"
     },
@@ -391,7 +391,7 @@
       "en_sha256": "1cf73c8e22e654454c8af614fc4f30bee5d45aca58cb2247ed4a10ac3e2c23d1"
     },
     "dataList[id=1020801].levelList[level=1].name": {
-      "pl": "Taniec ostrza w blasku księżyca",
+      "pl": "Taniec Ostrza w Blasku Księżyca",
       "kr_sha256": "c259f2a8985a6ee3e8aa2c500db6ee8fa8e59af16ce2e3d8bea8faa49a760f38",
       "en_sha256": "fd7541edfc34919cf7dca89707e063762c11889412dfe6f312931046ea7d07b2"
     },
@@ -411,7 +411,7 @@
       "en_sha256": "1cf73c8e22e654454c8af614fc4f30bee5d45aca58cb2247ed4a10ac3e2c23d1"
     },
     "dataList[id=1020801].levelList[level=2].name": {
-      "pl": "Taniec ostrza w blasku księżyca",
+      "pl": "Taniec Ostrza w Blasku Księżyca",
       "kr_sha256": "c259f2a8985a6ee3e8aa2c500db6ee8fa8e59af16ce2e3d8bea8faa49a760f38",
       "en_sha256": "fd7541edfc34919cf7dca89707e063762c11889412dfe6f312931046ea7d07b2"
     },
@@ -431,7 +431,7 @@
       "en_sha256": "e2e0d489f7cb0c0510f5bc8a403faa3d67d15036e17ac1662d3c5a8ca34d6daf"
     },
     "dataList[id=1020801].levelList[level=4].name": {
-      "pl": "Taniec ostrza w blasku księżyca",
+      "pl": "Taniec Ostrza w Blasku Księżyca",
       "kr_sha256": "c259f2a8985a6ee3e8aa2c500db6ee8fa8e59af16ce2e3d8bea8faa49a760f38",
       "en_sha256": "fd7541edfc34919cf7dca89707e063762c11889412dfe6f312931046ea7d07b2"
     },
@@ -531,7 +531,7 @@
       "en_sha256": "3d3a495a811520b80763e297e61ca5de9cb5ad3607d9dee40e9ecf4cc9c27cc4"
     },
     "dataList[id=1020803].levelList[level=3].name": {
-      "pl": "Rozsypane kwiaty czerwonej śliwy",
+      "pl": "Rozsypane Kwiaty Czerwonej Śliwy",
       "kr_sha256": "04e44326e776cbb3dbabe06be2d893192796d44f0bf2a486339d68d2b743a7ce",
       "en_sha256": "e96d77bd0cf7f1400516c7419260e7fcab45322633daec1a327cbba30891285f"
     },
@@ -561,7 +561,7 @@
       "en_sha256": "02541376e07357e4fa6a6afcc990e3a55274d2c9aac3b0170c530188f3e752b3"
     },
     "dataList[id=1020803].levelList[level=4].name": {
-      "pl": "Rozsypane kwiaty czerwonej śliwy",
+      "pl": "Rozsypane Kwiaty Czerwonej Śliwy",
       "kr_sha256": "04e44326e776cbb3dbabe06be2d893192796d44f0bf2a486339d68d2b743a7ce",
       "en_sha256": "e96d77bd0cf7f1400516c7419260e7fcab45322633daec1a327cbba30891285f"
     },
@@ -626,7 +626,7 @@
       "en_sha256": "ac1aacd7f935821eabe45f5eb0029838c68a54a64016799bd909d9f47b1fa5d9"
     },
     "dataList[id=1020902].levelList[level=1].name": {
-      "pl": "Powitanie intruza",
+      "pl": "Powitanie Intruza",
       "kr_sha256": "5afee78edf74a5f2e844a0ec0cacf8bfb357178ff062f3934df446f2cbf29902",
       "en_sha256": "8e74d687d6c874a8711779271e895ce41f87facaab0acc33550a311738860699"
     },
@@ -641,7 +641,7 @@
       "en_sha256": "e9106f4b31435fc9f9ddc6bdc5008aaf698828f494baa982fa9d7bc1a35a105a"
     },
     "dataList[id=1020902].levelList[level=2].name": {
-      "pl": "Powitanie intruza",
+      "pl": "Powitanie Intruza",
       "kr_sha256": "5afee78edf74a5f2e844a0ec0cacf8bfb357178ff062f3934df446f2cbf29902",
       "en_sha256": "8e74d687d6c874a8711779271e895ce41f87facaab0acc33550a311738860699"
     },
@@ -656,7 +656,7 @@
       "en_sha256": "48c8602825ccd741d32f50a7d31e9e151985dd384d981d31c0ed7f62d766b962"
     },
     "dataList[id=1020902].levelList[level=4].name": {
-      "pl": "Powitanie intruza",
+      "pl": "Powitanie Intruza",
       "kr_sha256": "5afee78edf74a5f2e844a0ec0cacf8bfb357178ff062f3934df446f2cbf29902",
       "en_sha256": "8e74d687d6c874a8711779271e895ce41f87facaab0acc33550a311738860699"
     },
@@ -781,7 +781,7 @@
       "en_sha256": "6e9836b80e7fec01770d6b71c31c49b32b0ac61b174f2448483dd2d108625bd2"
     },
     "dataList[id=1021002].levelList[level=1].name": {
-      "pl": "Przepływ zwrotny ładunku",
+      "pl": "Przepływ Zwrotny Ładunku",
       "kr_sha256": "bc05f44373e14634b8d0ad5d7483e5771b36ce86ce332a1db6fd17169353fd3a",
       "en_sha256": "9419ea74f993dfc81a506d3cb9be3fff78e76c050e68185732ad5985ac159993"
     },
@@ -796,7 +796,7 @@
       "en_sha256": "37023fe9976c2686705528b98e6261dc41ff5b747fc24b4ec891ff9ce2f89e5e"
     },
     "dataList[id=1021002].levelList[level=2].name": {
-      "pl": "Przepływ zwrotny ładunku",
+      "pl": "Przepływ Zwrotny Ładunku",
       "kr_sha256": "bc05f44373e14634b8d0ad5d7483e5771b36ce86ce332a1db6fd17169353fd3a",
       "en_sha256": "9419ea74f993dfc81a506d3cb9be3fff78e76c050e68185732ad5985ac159993"
     },
@@ -811,7 +811,7 @@
       "en_sha256": "86c77dc10e15f8d6d63c4677f185e6ace2233080d0072141051684701692ff42"
     },
     "dataList[id=1021002].levelList[level=4].name": {
-      "pl": "Przepływ zwrotny ładunku",
+      "pl": "Przepływ Zwrotny Ładunku",
       "kr_sha256": "bc05f44373e14634b8d0ad5d7483e5771b36ce86ce332a1db6fd17169353fd3a",
       "en_sha256": "9419ea74f993dfc81a506d3cb9be3fff78e76c050e68185732ad5985ac159993"
     },
@@ -1101,7 +1101,7 @@
       "en_sha256": "cb4a137a2d8063fead8d7ce23ab0e851ddbf35d767216ab2c0b40d05ef90aaf4"
     },
     "dataList[id=1021103].levelList[level=3].name": {
-      "pl": "Wiedziona ku płomieniom",
+      "pl": "Wiedziona ku Płomieniom",
       "kr_sha256": "0a362a7e9330bc9d6ede33e0417f630ee51fcb8ccaeb05e0250bf555b708b97b",
       "en_sha256": "cb80163df527ce2ad88123a1ce09f82dc0edd399e72433f530573cc9b1846ef3"
     },
@@ -1121,7 +1121,7 @@
       "en_sha256": "10d8245d4f64ae20c0d6eb5c92dbea2e39dd71877b882f4a7eada4336b7f24ff"
     },
     "dataList[id=1021103].levelList[level=4].name": {
-      "pl": "Wiedziona ku płomieniom",
+      "pl": "Wiedziona ku Płomieniom",
       "kr_sha256": "0a362a7e9330bc9d6ede33e0417f630ee51fcb8ccaeb05e0250bf555b708b97b",
       "en_sha256": "cb80163df527ce2ad88123a1ce09f82dc0edd399e72433f530573cc9b1846ef3"
     },
@@ -1241,7 +1241,7 @@
       "en_sha256": "64d00d00682e9fd88ea3c458efc6fa5b17fcce22c49296967967e7df3a9fb67d"
     },
     "dataList[id=1021201].levelList[level=1].name": {
-      "pl": "Błyskawiczny krok",
+      "pl": "Błyskawiczny Krok",
       "kr_sha256": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
       "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589"
     },
@@ -1266,7 +1266,7 @@
       "en_sha256": "ad22fc5279b2ecddf55f1d54883c32d71817d6e935b35c2036c56d44b04f47d3"
     },
     "dataList[id=1021201].levelList[level=2].name": {
-      "pl": "Błyskawiczny krok",
+      "pl": "Błyskawiczny Krok",
       "kr_sha256": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
       "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589"
     },
@@ -1291,7 +1291,7 @@
       "en_sha256": "11b7e282fa70f1a253f2ba704a98e3cfe369195a1ce7236a3526ee28eebb4d53"
     },
     "dataList[id=1021201].levelList[level=4].name": {
-      "pl": "Błyskawiczny krok",
+      "pl": "Błyskawiczny Krok",
       "kr_sha256": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
       "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589"
     },
@@ -1391,7 +1391,7 @@
       "en_sha256": "02ad3f1ed4a2f298724b76d08511cbcb04c70332eea4b0fd92f21d6e1d9470db"
     },
     "dataList[id=1021203].levelList[level=3].desc": {
-      "pl": "Jeśli własna szybkość jest większa niż szybkość celu: obrażenia +(różnica szybkości x moc efektu [Burst] celu)% (maks. 50%)\nJeśli własna szybkość jest o co najmniej 2 większa niż szybkość celu: moc monety +1\n[StartBattle] Zyskuje: [SupportProtect] 1 (1 raz na turę)\n[BeforeUse] Jeśli [EnhanceZilu] wynosi co najmniej 10, aktywuje się jako ‘Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur’\n[WhenUse] Zyskuje: [LegStrength] 3\n[WinDuel] Nakłada: [Burst] (licznik +2)",
+      "pl": "Jeśli własna szybkość jest większa niż szybkość celu: obrażenia +(różnica szybkości x moc efektu [Burst] celu)% (maks. 50%)\nJeśli własna szybkość jest o co najmniej 2 większa niż szybkość celu: moc monety +1\n[StartBattle] Zyskuje: [SupportProtect] 1 (1 raz na turę)\n[BeforeUse] Jeśli [EnhanceZilu] wynosi co najmniej 10, aktywuje się jako ‘Sekretna Technika Gałęzi Mao Heishou: Objawienie Morza Chmur’\n[WhenUse] Zyskuje: [LegStrength] 3\n[WinDuel] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "bbf36351c8fb83bb40c594e0ecb3634c6c11af1ad7e47fdf3c7ecb4bc46cdd1f",
       "en_sha256": "ad363153aa941e9aff23d9de5ed7353f63dde65904d556bf71696138f58b8a17"
     },
@@ -1436,7 +1436,7 @@
       "en_sha256": "3662545468a17554cdabfdd7515291779af081ad97bcbfda7dfcb53a64ca59f9"
     },
     "dataList[id=1021203].levelList[level=4].desc": {
-      "pl": "Jeśli własna szybkość jest większa niż szybkość celu: obrażenia +(różnica szybkości x moc efektu [Burst] celu)% (maks. 50%)\n<style=\"highlight\">Im większa przewaga szybkości nad celem, tym większa moc monety (+1 za każde 2 pkt różnicy; maks. 2)</style>\n[StartBattle] Zyskuje: [SupportProtect] 1 (1 raz na turę)\n[BeforeUse] Jeśli [EnhanceZilu] wynosi co najmniej 10, aktywuje się jako ‘Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur’\n<style=\"highlight\">[WhenUse] Jeśli [Burst] celu wynosi co najmniej 15: moc monety +1</style>\n[WhenUse] Zyskuje: [LegStrength] 3\n[WinDuel] Nakłada: [Burst] (licznik +2)",
+      "pl": "Jeśli własna szybkość jest większa niż szybkość celu: obrażenia +(różnica szybkości x moc efektu [Burst] celu)% (maks. 50%)\n<style=\"highlight\">Im większa przewaga szybkości nad celem, tym większa moc monety (+1 za każde 2 pkt różnicy; maks. 2)</style>\n[StartBattle] Zyskuje: [SupportProtect] 1 (1 raz na turę)\n[BeforeUse] Jeśli [EnhanceZilu] wynosi co najmniej 10, aktywuje się jako ‘Sekretna Technika Gałęzi Mao Heishou: Objawienie Morza Chmur’\n<style=\"highlight\">[WhenUse] Jeśli [Burst] celu wynosi co najmniej 15: moc monety +1</style>\n[WhenUse] Zyskuje: [LegStrength] 3\n[WinDuel] Nakłada: [Burst] (licznik +2)",
       "kr_sha256": "ad169e81cdf4e3167c4c8769c42a48992fe516941c9cc4c69e925ed86f58fc13",
       "en_sha256": "ca83909a5d1aa954552a9e4bcd5dff3b40a1616105b6151f538296a479e42d41"
     },
@@ -1531,7 +1531,7 @@
       "en_sha256": "7ac9414de3548df86f0aa5c9e574ac37c8981c616ebb6278fa32690a3eaca69f"
     },
     "dataList[id=1021205].levelList[level=3].name": {
-      "pl": "Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur",
+      "pl": "Sekretna Technika Gałęzi Mao Heishou: Objawienie Morza Chmur",
       "kr_sha256": "c936f81894f04907163a648fbdd136e1a6e14bb3db1046a37d95834d177ef2d5",
       "en_sha256": "2da0c5ce9c8039a7ed7d78cffaf315158ca3a3390bdaeaef67e9dccdc0026550"
     },
@@ -1586,7 +1586,7 @@
       "en_sha256": "747122204fc39a7c1d911eebe951a0ea8738fcd41f58f6551d58388fd9ba2271"
     },
     "dataList[id=1021205].levelList[level=4].name": {
-      "pl": "Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur",
+      "pl": "Sekretna Technika Gałęzi Mao Heishou: Objawienie Morza Chmur",
       "kr_sha256": "c936f81894f04907163a648fbdd136e1a6e14bb3db1046a37d95834d177ef2d5",
       "en_sha256": "2da0c5ce9c8039a7ed7d78cffaf315158ca3a3390bdaeaef67e9dccdc0026550"
     },
@@ -1596,7 +1596,7 @@
       "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5"
     },
     "dataList[id=1021206].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\nUmiejętność tylko dla efektu [SupportProtect]\n[BeforeUse] Jeśli [EnhanceZilu] wynosi co najmniej 10, aktywuje się jako ‘Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur’\n[WhenUse] Za każde łącznie utracone w tej walce 10% HP poziom obrony tej umiejętności +1 (maks. 6; liczone od maks. HP w chwili aktywacji)\n[WhenUse] Do końca tej umiejętności obrażenia nie wprowadzają w stan przełamania\n[WhenUse] Zyskuje: [Protection] 2 (1 raz na turę)",
+      "pl": "[CanDuelGuard]\nUmiejętność tylko dla efektu [SupportProtect]\n[BeforeUse] Jeśli [EnhanceZilu] wynosi co najmniej 10, aktywuje się jako ‘Sekretna Technika Gałęzi Mao Heishou: Objawienie Morza Chmur’\n[WhenUse] Za każde łącznie utracone w tej walce 10% HP poziom obrony tej umiejętności +1 (maks. 6; liczone od maks. HP w chwili aktywacji)\n[WhenUse] Do końca tej umiejętności obrażenia nie wprowadzają w stan przełamania\n[WhenUse] Zyskuje: [Protection] 2 (1 raz na turę)",
       "kr_sha256": "09d0692829af80881c06e7eae87c420d22cbc7b717306b22979ff078dae51770",
       "en_sha256": "bb374b59f571fe5b62da2cc7861ae79fd2bf6139da79ca15a0b3c234ada05f31"
     },
@@ -1611,7 +1611,7 @@
       "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78"
     },
     "dataList[id=1021206].levelList[level=4].desc": {
-      "pl": "[CanDuelGuard]\nUmiejętność tylko dla efektu [SupportProtect]\n[BeforeUse] Jeśli [EnhanceZilu] wynosi co najmniej 10, aktywuje się jako ‘Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur’\n[WhenUse] Za każde łącznie utracone w tej walce 10% HP poziom obrony tej umiejętności +1 (maks. 6; liczone od maks. HP w chwili aktywacji)\n[WhenUse] Do końca tej umiejętności obrażenia nie wprowadzają w stan przełamania\n[WhenUse] Zyskuje: [Protection] 2 (1 raz na turę)<style=\"highlight\"></style>",
+      "pl": "[CanDuelGuard]\nUmiejętność tylko dla efektu [SupportProtect]\n[BeforeUse] Jeśli [EnhanceZilu] wynosi co najmniej 10, aktywuje się jako ‘Sekretna Technika Gałęzi Mao Heishou: Objawienie Morza Chmur’\n[WhenUse] Za każde łącznie utracone w tej walce 10% HP poziom obrony tej umiejętności +1 (maks. 6; liczone od maks. HP w chwili aktywacji)\n[WhenUse] Do końca tej umiejętności obrażenia nie wprowadzają w stan przełamania\n[WhenUse] Zyskuje: [Protection] 2 (1 raz na turę)<style=\"highlight\"></style>",
       "kr_sha256": "4c1c7bdb94504e084aa8348d3e5680403af1b00fe5f53b48b84e244dc61e896f",
       "en_sha256": "e6632e77575d5eac9fd49412541a2d14df476ab6a2000beb5e5a533d3f055b05"
     },
@@ -1701,7 +1701,7 @@
       "en_sha256": "e7affb9c96f644298701357e4f28dce2d118fc4a594fe0f4ac0084e042338f0d"
     },
     "dataList[id=1021302].levelList[level=1].name": {
-      "pl": "Zajęcie pozycji",
+      "pl": "Zajęcie Pozycji",
       "kr_sha256": "c46bf6d3a66202270ac6c51edb05d18157bb3aa6c67b61ae9b4ed2873c238329",
       "en_sha256": "34bc4db48e5e4c6169b5be6663a4dd2b3a25505801eed74ead20dee592fc39e0"
     },
@@ -1726,7 +1726,7 @@
       "en_sha256": "1d1ed965c0161d709b2e74ec9792463f4e7c9f670d4c6b004069b5fab14bcf0c"
     },
     "dataList[id=1021302].levelList[level=2].name": {
-      "pl": "Zajęcie pozycji",
+      "pl": "Zajęcie Pozycji",
       "kr_sha256": "c46bf6d3a66202270ac6c51edb05d18157bb3aa6c67b61ae9b4ed2873c238329",
       "en_sha256": "34bc4db48e5e4c6169b5be6663a4dd2b3a25505801eed74ead20dee592fc39e0"
     },
@@ -1751,7 +1751,7 @@
       "en_sha256": "00682ee6d1f9f3c959243ef0bc458239e6ce7ba49ca296697e1a7edabe68790e"
     },
     "dataList[id=1021302].levelList[level=4].name": {
-      "pl": "Zajęcie pozycji",
+      "pl": "Zajęcie Pozycji",
       "kr_sha256": "c46bf6d3a66202270ac6c51edb05d18157bb3aa6c67b61ae9b4ed2873c238329",
       "en_sha256": "34bc4db48e5e4c6169b5be6663a4dd2b3a25505801eed74ead20dee592fc39e0"
     },
@@ -1791,7 +1791,7 @@
       "en_sha256": "c58ad0b8771dc66637a3b71ad5c2d0f5d7758beaedf17340f178e90548f29d40"
     },
     "dataList[id=1021303].levelList[level=3].name": {
-      "pl": "Lśniący łuk",
+      "pl": "Lśniący Łuk",
       "kr_sha256": "354dbc31088eb13fefd4c96cd0a2471a3354a340daf578d2573ba8ed213db04a",
       "en_sha256": "87261f03c88fe50341f2912224a3cd92892f051a10a62afa309e68d79825b5ac"
     },
@@ -1831,7 +1831,7 @@
       "en_sha256": "e4e52b127d5caf93e3e9b2f1bb2623eab692389607717442969d13f895f792b8"
     },
     "dataList[id=1021303].levelList[level=4].name": {
-      "pl": "Lśniący łuk",
+      "pl": "Lśniący Łuk",
       "kr_sha256": "354dbc31088eb13fefd4c96cd0a2471a3354a340daf578d2573ba8ed213db04a",
       "en_sha256": "87261f03c88fe50341f2912224a3cd92892f051a10a62afa309e68d79825b5ac"
     },
@@ -1841,7 +1841,7 @@
       "en_sha256": "f905454735cc485dea77481cc6d15f7a88c33227f92c6577222af946eb82dabf"
     },
     "dataList[id=1021304].levelList[level=3].desc": {
-      "pl": "<style=\"highlight\">Jeśli nie ma na sobie efektu [ArrowShiFau], aktywuje się jako ‘Unik’\n\n[StartBattle] Jeśli planowane jest użycie umiejętności ‘Lśnienie łuku’, zmienia się w ‘Unik’\n[StartBattle] Jeśli ma na sobie efekt [SnipingArrowMode], zyskuje na tę turę Tarczę równą (36 / wartość efektu [AimForTheGoal]) (1 raz na turę)\n\n[EndBattle] Jeśli ma na sobie efekt [SnipingArrowMode] i w tej turze nie użyto umiejętności ataku, zyskuje na następną turę: [AimForTheGoal] 1 (1 raz na turę)\n[EndBattle] Jeśli nie ma na sobie efektu [SnipingArrowMode], a [ArrowShiFau] wynosi co najmniej 1, zyskuje na następną turę: [SnipingArrowMode], [AimForTheGoal] 1 (1 raz na turę)</style>",
+      "pl": "<style=\"highlight\">Jeśli nie ma na sobie efektu [ArrowShiFau], aktywuje się jako ‘Unik’\n\n[StartBattle] Jeśli planowane jest użycie umiejętności ‘Lśnienie Łuku’, zmienia się w ‘Unik’\n[StartBattle] Jeśli ma na sobie efekt [SnipingArrowMode], zyskuje na tę turę Tarczę równą (36 / wartość efektu [AimForTheGoal]) (1 raz na turę)\n\n[EndBattle] Jeśli ma na sobie efekt [SnipingArrowMode] i w tej turze nie użyto umiejętności ataku, zyskuje na następną turę: [AimForTheGoal] 1 (1 raz na turę)\n[EndBattle] Jeśli nie ma na sobie efektu [SnipingArrowMode], a [ArrowShiFau] wynosi co najmniej 1, zyskuje na następną turę: [SnipingArrowMode], [AimForTheGoal] 1 (1 raz na turę)</style>",
       "kr_sha256": "0312d1d57d8569a83ab783f5cf8ed6d35a7f520b51b3b4f0582d4dc811fb3aaf",
       "en_sha256": "597723cb548e9f20f0b44ce9b8e7a9ea5ab513337bf8dafcac26f80a15397e04"
     },
@@ -1851,7 +1851,7 @@
       "en_sha256": "f905454735cc485dea77481cc6d15f7a88c33227f92c6577222af946eb82dabf"
     },
     "dataList[id=1021304].levelList[level=4].desc": {
-      "pl": "Jeśli nie ma na sobie efektu [ArrowShiFau], aktywuje się jako ‘Unik’\n\n[StartBattle] Jeśli planowane jest użycie umiejętności ‘Lśnienie łuku’, zmienia się w ‘Unik’\n[StartBattle] Jeśli ma na sobie efekt [SnipingArrowMode], zyskuje na tę turę Tarczę równą (<style=\"highlight\">60</style> / wartość efektu [AimForTheGoal]) (1 raz na turę)\n\n[EndBattle] Jeśli ma na sobie efekt [SnipingArrowMode] i w tej turze nie użyto umiejętności ataku, zyskuje na następną turę: [AimForTheGoal] 1 (1 raz na turę)\n[EndBattle] Jeśli nie ma na sobie efektu [SnipingArrowMode], a [ArrowShiFau] wynosi co najmniej 1, zyskuje na następną turę: [SnipingArrowMode], [AimForTheGoal] 1 (1 raz na turę)",
+      "pl": "Jeśli nie ma na sobie efektu [ArrowShiFau], aktywuje się jako ‘Unik’\n\n[StartBattle] Jeśli planowane jest użycie umiejętności ‘Lśnienie Łuku’, zmienia się w ‘Unik’\n[StartBattle] Jeśli ma na sobie efekt [SnipingArrowMode], zyskuje na tę turę Tarczę równą (<style=\"highlight\">60</style> / wartość efektu [AimForTheGoal]) (1 raz na turę)\n\n[EndBattle] Jeśli ma na sobie efekt [SnipingArrowMode] i w tej turze nie użyto umiejętności ataku, zyskuje na następną turę: [AimForTheGoal] 1 (1 raz na turę)\n[EndBattle] Jeśli nie ma na sobie efektu [SnipingArrowMode], a [ArrowShiFau] wynosi co najmniej 1, zyskuje na następną turę: [SnipingArrowMode], [AimForTheGoal] 1 (1 raz na turę)",
       "kr_sha256": "6b387154cee46d99f2bd06b5a37a7abdf8bbfb0f2e06021b45985c81ad223d9c",
       "en_sha256": "3faef3ab38c2e2173132fd424dad50ae59afefe432d9f459473db29d06ba30ac"
     },
@@ -1876,7 +1876,7 @@
       "en_sha256": "c9c3593091c2249050b378f4b7049697697948894e478ad919e6f8caf74a2667"
     },
     "dataList[id=1021305].levelList[level=3].name": {
-      "pl": "Lśnienie łuku",
+      "pl": "Lśnienie Łuku",
       "kr_sha256": "959d9a8b9a269d3feddd61217a54ce53bdd6540ad3d67a2c8af9f9019cea7c73",
       "en_sha256": "14b35fd4cc1d8bfeb3b18f24220c08f78cc0db94af88ebe915173546db13f934"
     },
@@ -1901,7 +1901,7 @@
       "en_sha256": "27099dac29afb7742d2c2e6133a8d2b250976e152726b7915ec466d7a9f95ec4"
     },
     "dataList[id=1021305].levelList[level=4].name": {
-      "pl": "Lśnienie łuku",
+      "pl": "Lśnienie Łuku",
       "kr_sha256": "959d9a8b9a269d3feddd61217a54ce53bdd6540ad3d67a2c8af9f9019cea7c73",
       "en_sha256": "14b35fd4cc1d8bfeb3b18f24220c08f78cc0db94af88ebe915173546db13f934"
     },
@@ -2006,7 +2006,7 @@
       "en_sha256": "9668d1326de6dfa6cf77790630000392299ca90e16f51a1ed3bd6c3879b6afab"
     },
     "dataList[id=1021402].levelList[level=1].name": {
-      "pl": "Wykonuję Nakaz i znów wykonuję",
+      "pl": "Wykonuję Nakaz i Znów Wykonuję",
       "kr_sha256": "4832acbb284ccba2989bf28d723735809547dd66c7759a16eb0b3b94192c1f3a",
       "en_sha256": "d2e21d76f59f2dca741437e88d911d8fa895f87323388d3d7c9238c9d5d8429c"
     },
@@ -2031,7 +2031,7 @@
       "en_sha256": "94ae85624d1bba74879d3e08a40597c7d127bb24e171bd878bc2ba929f76164e"
     },
     "dataList[id=1021402].levelList[level=2].name": {
-      "pl": "Wykonuję Nakaz i znów wykonuję",
+      "pl": "Wykonuję Nakaz i Znów Wykonuję",
       "kr_sha256": "4832acbb284ccba2989bf28d723735809547dd66c7759a16eb0b3b94192c1f3a",
       "en_sha256": "d2e21d76f59f2dca741437e88d911d8fa895f87323388d3d7c9238c9d5d8429c"
     },
@@ -2061,7 +2061,7 @@
       "en_sha256": "6cb6ca234de6be5fb0d27c7b00b5eab6c85bb2debb0900c9db36a8de60432dde"
     },
     "dataList[id=1021402].levelList[level=4].name": {
-      "pl": "Wykonuję Nakaz i znów wykonuję",
+      "pl": "Wykonuję Nakaz i Znów Wykonuję",
       "kr_sha256": "4832acbb284ccba2989bf28d723735809547dd66c7759a16eb0b3b94192c1f3a",
       "en_sha256": "d2e21d76f59f2dca741437e88d911d8fa895f87323388d3d7c9238c9d5d8429c"
     },
@@ -2191,7 +2191,7 @@
       "en_sha256": "44513c5c54704728585036a9def26135b2fc6bb46d87eef7403464785ba0a1a0"
     },
     "dataList[id=1021501].levelList[level=1].name": {
-      "pl": "Ubój - żebra",
+      "pl": "Ubój - Żebra",
       "kr_sha256": "dc125249b52ca45a291aa9ff8d0729f1846c3de0fb5ed7b40c1a4c13b0295b79",
       "en_sha256": "0ee1e439583dfd4b76734cbd0c8260dd47d1eceb6f2f3a198cf401ad11d88150"
     },
@@ -2216,7 +2216,7 @@
       "en_sha256": "09432b1af9cb8942f24a6745baa3c215c72f6f6f5be44768325f643205c8775c"
     },
     "dataList[id=1021501].levelList[level=2].name": {
-      "pl": "Ubój - żebra",
+      "pl": "Ubój - Żebra",
       "kr_sha256": "dc125249b52ca45a291aa9ff8d0729f1846c3de0fb5ed7b40c1a4c13b0295b79",
       "en_sha256": "0ee1e439583dfd4b76734cbd0c8260dd47d1eceb6f2f3a198cf401ad11d88150"
     },
@@ -2241,7 +2241,7 @@
       "en_sha256": "107f2026b745d82421537fefa7be63cd3ac16e5da5ccedf25ba26adc43391c33"
     },
     "dataList[id=1021501].levelList[level=4].name": {
-      "pl": "Ubój - żebra",
+      "pl": "Ubój - Żebra",
       "kr_sha256": "dc125249b52ca45a291aa9ff8d0729f1846c3de0fb5ed7b40c1a4c13b0295b79",
       "en_sha256": "0ee1e439583dfd4b76734cbd0c8260dd47d1eceb6f2f3a198cf401ad11d88150"
     },
@@ -2266,7 +2266,7 @@
       "en_sha256": "434d063b1e89edbe8b9e5931b56cabf57d2c73709fc6b4ef500fa69cd9fb163b"
     },
     "dataList[id=1021502].levelList[level=1].name": {
-      "pl": "Fascia głoduje",
+      "pl": "Fascia Głoduje",
       "kr_sha256": "aaf86799e186a1f67ea2ea7de1d72d4c5613b3fc1a7e9d476612c9ade54345c3",
       "en_sha256": "8cabf4f61ebff7122523b6d44afe5b4a2047a9aeaa2b3dd0b07824afa2840248"
     },
@@ -2291,7 +2291,7 @@
       "en_sha256": "662b555468c70287d24f0622dc79e8f6b64fc08b7b3220ac0edc6d1a7e93dcfa"
     },
     "dataList[id=1021502].levelList[level=2].name": {
-      "pl": "Fascia głoduje",
+      "pl": "Fascia Głoduje",
       "kr_sha256": "aaf86799e186a1f67ea2ea7de1d72d4c5613b3fc1a7e9d476612c9ade54345c3",
       "en_sha256": "8cabf4f61ebff7122523b6d44afe5b4a2047a9aeaa2b3dd0b07824afa2840248"
     },
@@ -2316,7 +2316,7 @@
       "en_sha256": "ef2b7b8ca58e9148851f3753bc32aded208a0e0dc00666c861d99e8e9e9222ee"
     },
     "dataList[id=1021502].levelList[level=4].name": {
-      "pl": "Fascia głoduje",
+      "pl": "Fascia Głoduje",
       "kr_sha256": "aaf86799e186a1f67ea2ea7de1d72d4c5613b3fc1a7e9d476612c9ade54345c3",
       "en_sha256": "8cabf4f61ebff7122523b6d44afe5b4a2047a9aeaa2b3dd0b07824afa2840248"
     },
@@ -2351,7 +2351,7 @@
       "en_sha256": "02f622693d2abd1f0f8e9e26760279b1a591433019f99324a3980baecc0c6b34"
     },
     "dataList[id=1021503].levelList[level=3].name": {
-      "pl": "Stłamszone ciało",
+      "pl": "Stłamszone Ciało",
       "kr_sha256": "7befefcf889487edb36de4ccb3a945ab81c818636ad9818503eecd4bae23316f",
       "en_sha256": "60b3b4ebab1405b77a002e4173a6ac540e557325864c5b1e93e51e956ac6ccfe"
     },
@@ -2386,7 +2386,7 @@
       "en_sha256": "6b0fc8d2ea5874f502fc22f9d65c5af9b3e94ddac920c621764bfe05994f9f53"
     },
     "dataList[id=1021503].levelList[level=4].name": {
-      "pl": "Stłamszone ciało",
+      "pl": "Stłamszone Ciało",
       "kr_sha256": "7befefcf889487edb36de4ccb3a945ab81c818636ad9818503eecd4bae23316f",
       "en_sha256": "60b3b4ebab1405b77a002e4173a6ac540e557325864c5b1e93e51e956ac6ccfe"
     },
@@ -2436,7 +2436,7 @@
       "en_sha256": "f5a4cba0c11109a08b52e6a24366936c91b90a709c24d4dd9bf510e7594988b3"
     },
     "dataList[id=1021505].levelList[level=1].name": {
-      "pl": "Ubój - żebra",
+      "pl": "Ubój - Żebra",
       "kr_sha256": "dc125249b52ca45a291aa9ff8d0729f1846c3de0fb5ed7b40c1a4c13b0295b79",
       "en_sha256": "0ee1e439583dfd4b76734cbd0c8260dd47d1eceb6f2f3a198cf401ad11d88150"
     },
@@ -2461,7 +2461,7 @@
       "en_sha256": "6ded572c65606d149bfe65db9356ee55cf77672350741aa9778f107b8ff954ec"
     },
     "dataList[id=1021505].levelList[level=2].name": {
-      "pl": "Ubój - żebra",
+      "pl": "Ubój - Żebra",
       "kr_sha256": "dc125249b52ca45a291aa9ff8d0729f1846c3de0fb5ed7b40c1a4c13b0295b79",
       "en_sha256": "0ee1e439583dfd4b76734cbd0c8260dd47d1eceb6f2f3a198cf401ad11d88150"
     },
@@ -2486,7 +2486,7 @@
       "en_sha256": "a71b95deb5aa3c37eede129dea789abced06e3e98cbf0cff78a788d211c8c2c2"
     },
     "dataList[id=1021505].levelList[level=4].name": {
-      "pl": "Ubój - żebra",
+      "pl": "Ubój - Żebra",
       "kr_sha256": "dc125249b52ca45a291aa9ff8d0729f1846c3de0fb5ed7b40c1a4c13b0295b79",
       "en_sha256": "0ee1e439583dfd4b76734cbd0c8260dd47d1eceb6f2f3a198cf401ad11d88150"
     },
@@ -2621,7 +2621,7 @@
       "en_sha256": "93342bd5b05956fc7407efbbb463285bdede8e6d08e01c06d81a1c4f69c16cd3"
     },
     "dataList[id=1021507].levelList[level=3].name": {
-      "pl": "Wyzwolenie stłamszonego ciała",
+      "pl": "Wyzwolenie Stłamszonego Ciała",
       "kr_sha256": "901bfbc2f188904d2f634d7f4fb7ab2843e3755470438916a13dafeae2f9065e",
       "en_sha256": "bb7e127d3689cae7c5c89701baff46a9f42221aad8d7265d02953cdb3c35190c"
     },
@@ -2666,7 +2666,7 @@
       "en_sha256": "5c81f1480d29b18d4fb9c93e828ebdec8441e1275865122faf78cabc1b8f78b9"
     },
     "dataList[id=1021507].levelList[level=4].name": {
-      "pl": "Wyzwolenie stłamszonego ciała",
+      "pl": "Wyzwolenie Stłamszonego Ciała",
       "kr_sha256": "901bfbc2f188904d2f634d7f4fb7ab2843e3755470438916a13dafeae2f9065e",
       "en_sha256": "bb7e127d3689cae7c5c89701baff46a9f42221aad8d7265d02953cdb3c35190c"
     },
@@ -2741,7 +2741,7 @@
       "en_sha256": "0500607b7542e610176aa832dbb117f3ea939bc88c9445f3f69b4da7425f98d7"
     },
     "dataList[id=1021601].levelList[level=1].name": {
-      "pl": "Błysk świtu",
+      "pl": "Błysk Świtu",
       "kr_sha256": "f6b0036e03ce14229f1bfb263a87df763f248ee72ac6dcd35665408777ebb6ed",
       "en_sha256": "e78794746e8ac712f3ae13960feaeb29f85f2c3373dd2bcf09caf124a800294e"
     },
@@ -2761,7 +2761,7 @@
       "en_sha256": "0e4be0bec8b7d2822c8359c4d4efaf1e5e0f97171cc597ab370818603a91802b"
     },
     "dataList[id=1021601].levelList[level=2].name": {
-      "pl": "Błysk świtu",
+      "pl": "Błysk Świtu",
       "kr_sha256": "f6b0036e03ce14229f1bfb263a87df763f248ee72ac6dcd35665408777ebb6ed",
       "en_sha256": "e78794746e8ac712f3ae13960feaeb29f85f2c3373dd2bcf09caf124a800294e"
     },
@@ -2781,7 +2781,7 @@
       "en_sha256": "321658d22721b04af5312c8ce09fc5faff93e58cf235b95b3ccb161ba80d33e8"
     },
     "dataList[id=1021601].levelList[level=4].name": {
-      "pl": "Błysk świtu",
+      "pl": "Błysk Świtu",
       "kr_sha256": "f6b0036e03ce14229f1bfb263a87df763f248ee72ac6dcd35665408777ebb6ed",
       "en_sha256": "e78794746e8ac712f3ae13960feaeb29f85f2c3373dd2bcf09caf124a800294e"
     },
@@ -2806,7 +2806,7 @@
       "en_sha256": "70816994184e61ee213bb13e5c5d60b4287a8e6eb61052a016b59e70395e8875"
     },
     "dataList[id=1021602].levelList[level=1].name": {
-      "pl": "Cięcie motyla",
+      "pl": "Cięcie Motyla",
       "kr_sha256": "97ed14e080cc968fcfc9ef9b62d09ffd5e13e5db1680b8ba066de28056480be4",
       "en_sha256": "c082842acc5d4ce7d69787eba55cf2cee4649ea17a85c72e19ce0723108757b8"
     },
@@ -2836,7 +2836,7 @@
       "en_sha256": "fe2f679068f5a039b09e656cfe3c962bc1fb1dc888cc9d84fdc27c4efe2da986"
     },
     "dataList[id=1021602].levelList[level=2].name": {
-      "pl": "Cięcie motyla",
+      "pl": "Cięcie Motyla",
       "kr_sha256": "97ed14e080cc968fcfc9ef9b62d09ffd5e13e5db1680b8ba066de28056480be4",
       "en_sha256": "c082842acc5d4ce7d69787eba55cf2cee4649ea17a85c72e19ce0723108757b8"
     },
@@ -2866,7 +2866,7 @@
       "en_sha256": "75cdc29447b9d0a159edd46cf934c14dd4ab1ba1ba7dbb4fb39e25cb799f79fe"
     },
     "dataList[id=1021602].levelList[level=4].name": {
-      "pl": "Cięcie motyla",
+      "pl": "Cięcie Motyla",
       "kr_sha256": "97ed14e080cc968fcfc9ef9b62d09ffd5e13e5db1680b8ba066de28056480be4",
       "en_sha256": "c082842acc5d4ce7d69787eba55cf2cee4649ea17a85c72e19ce0723108757b8"
     },
@@ -2891,7 +2891,7 @@
       "en_sha256": "d9dda30979e49ed3bddca4a95e2a2192d7357f7e2d5e5dc8838168c360bf7b43"
     },
     "dataList[id=1021603].levelList[level=3].desc": {
-      "pl": "[BeforeUse] Jeśli [StigmaWorkshopCelloCaseOne] wynosi 30, aktywuje się jako ‘Wyrzut - samo południe’ (1 raz na turę)\n[WhenUse] Jeśli suma efektów [Combustion] i [Vibration] celu wynosi co najmniej 6: moc monety +1\n[WhenUse] Zyskuje: [StigmaWorkshopCelloCaseOne] 5\n[WhenUse] Za każde 10 pkt efektu [StigmaWorkshopCelloCaseOne]:\n- Siła starcia +1 (maks. 2)\n- [Combustion] celu: licznik +1 (maks. 2)\n- [Vibration] celu: licznik +1 (maks. 2)\n- 1 ponowne użycie ostatniej monety (maks. 2 razy na umiejętność)",
+      "pl": "[BeforeUse] Jeśli [StigmaWorkshopCelloCaseOne] wynosi 30, aktywuje się jako ‘Wyrzut - Samo Południe’ (1 raz na turę)\n[WhenUse] Jeśli suma efektów [Combustion] i [Vibration] celu wynosi co najmniej 6: moc monety +1\n[WhenUse] Zyskuje: [StigmaWorkshopCelloCaseOne] 5\n[WhenUse] Za każde 10 pkt efektu [StigmaWorkshopCelloCaseOne]:\n- Siła starcia +1 (maks. 2)\n- [Combustion] celu: licznik +1 (maks. 2)\n- [Vibration] celu: licznik +1 (maks. 2)\n- 1 ponowne użycie ostatniej monety (maks. 2 razy na umiejętność)",
       "kr_sha256": "8b73c7a2096286cd559be352fe2de3690e15464d2434bcd4914c09abc8f59174",
       "en_sha256": "622eaa355d6cab7ebf8b854f95b5cdacd3ac453671cf0b84fc210542531c2962"
     },
@@ -2921,7 +2921,7 @@
       "en_sha256": "f06b88e62caa10618400c5dba30a7966802f7ead4418a9115717aaaa8b2950dd"
     },
     "dataList[id=1021603].levelList[level=4].desc": {
-      "pl": "[BeforeUse] Jeśli [StigmaWorkshopCelloCaseOne] wynosi 30, aktywuje się jako ‘Wyrzut - samo południe’ (1 raz na turę)\n[WhenUse] Za każde <style=\"highlight\">6 pkt sumy efektów [Combustion] i [Vibration] celu: moc monety +1 (maks. 2)</style>\n[WhenUse] Zyskuje: [StigmaWorkshopCelloCaseOne] <style=\"highlight\">8</style>\n[WhenUse] Za każde 10 pkt efektu [StigmaWorkshopCelloCaseOne]:\n- Siła starcia +1 (maks. <style=\"highlight\">3</style>)\n- [Combustion] celu: licznik +1 (maks. <style=\"highlight\">3</style>)\n- [Vibration] celu: licznik +1 (maks. <style=\"highlight\">3</style>)\n- 1 ponowne użycie ostatniej monety (maks. 2 razy na umiejętność)",
+      "pl": "[BeforeUse] Jeśli [StigmaWorkshopCelloCaseOne] wynosi 30, aktywuje się jako ‘Wyrzut - Samo Południe’ (1 raz na turę)\n[WhenUse] Za każde <style=\"highlight\">6 pkt sumy efektów [Combustion] i [Vibration] celu: moc monety +1 (maks. 2)</style>\n[WhenUse] Zyskuje: [StigmaWorkshopCelloCaseOne] <style=\"highlight\">8</style>\n[WhenUse] Za każde 10 pkt efektu [StigmaWorkshopCelloCaseOne]:\n- Siła starcia +1 (maks. <style=\"highlight\">3</style>)\n- [Combustion] celu: licznik +1 (maks. <style=\"highlight\">3</style>)\n- [Vibration] celu: licznik +1 (maks. <style=\"highlight\">3</style>)\n- 1 ponowne użycie ostatniej monety (maks. 2 razy na umiejętność)",
       "kr_sha256": "a84e02c3431b24c526643a4a80e08a226206b6d57caace9d407ea371cef2f1e0",
       "en_sha256": "f2662a4469ad972d3dfb577aecd26b3782124cf689eaaa5baa8f5d3940c546d4"
     },
@@ -3001,7 +3001,7 @@
       "en_sha256": "1c0507bc38bac3004bfbe7c73c56ee89f3ae8c9d433e30bc07ea42f6f85108ad"
     },
     "dataList[id=1021605].levelList[level=2].name": {
-      "pl": "Wspólne natarcie",
+      "pl": "Wspólne Natarcie",
       "kr_sha256": "b37ff377b518e4a064c0258f06b1eeacd9d54f147983986aa327737bf1bd98cc",
       "en_sha256": "2b1e6911aa8b366e4c4b51208782f9d14d0188cb9d034b045757706ed3d4166c"
     },
@@ -3021,7 +3021,7 @@
       "en_sha256": "bfb99ca2d9fb1e72791c5006c0adc963a5cececef09b1177d2781ff3008a3e4d"
     },
     "dataList[id=1021605].levelList[level=3].name": {
-      "pl": "Wspólne natarcie",
+      "pl": "Wspólne Natarcie",
       "kr_sha256": "b37ff377b518e4a064c0258f06b1eeacd9d54f147983986aa327737bf1bd98cc",
       "en_sha256": "2b1e6911aa8b366e4c4b51208782f9d14d0188cb9d034b045757706ed3d4166c"
     },
@@ -3041,7 +3041,7 @@
       "en_sha256": "488b89a13086d548f5f353ab7c510120c6178761ca8465f7d97e7b2f845e8ab3"
     },
     "dataList[id=1021605].levelList[level=4].name": {
-      "pl": "Wspólne natarcie",
+      "pl": "Wspólne Natarcie",
       "kr_sha256": "b37ff377b518e4a064c0258f06b1eeacd9d54f147983986aa327737bf1bd98cc",
       "en_sha256": "2b1e6911aa8b366e4c4b51208782f9d14d0188cb9d034b045757706ed3d4166c"
     },
@@ -3076,7 +3076,7 @@
       "en_sha256": "203396905f4ecf81de38f0539fd1788ae7efce827f93a569f4b8df7acfaf210f"
     },
     "dataList[id=1021606].levelList[level=3].name": {
-      "pl": "Wyrzut - samo południe",
+      "pl": "Wyrzut - Samo Południe",
       "kr_sha256": "031b3aefce0519a2dc9efc3e66802194584c2524d20adc6a0d80d5826eb12e78",
       "en_sha256": "fe13f81978721172de4f46059229a29fdb41ed8148aa090583951d38a8fe8a19"
     },
@@ -3116,7 +3116,7 @@
       "en_sha256": "8d60397fd45165fbb446772d7a1490482957d8b67e8471a94b2ce2c2bcf9f132"
     },
     "dataList[id=1021606].levelList[level=4].name": {
-      "pl": "Wyrzut - samo południe",
+      "pl": "Wyrzut - Samo Południe",
       "kr_sha256": "031b3aefce0519a2dc9efc3e66802194584c2524d20adc6a0d80d5826eb12e78",
       "en_sha256": "fe13f81978721172de4f46059229a29fdb41ed8148aa090583951d38a8fe8a19"
     },

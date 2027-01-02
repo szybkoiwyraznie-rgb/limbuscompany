@@ -66,7 +66,7 @@
       "en_sha256": "0a05d5380c7530b151e2a2b9ac84e621cfedc83573dee63788da69fe689d7be2"
     },
     "dataList[id=DawnOfficeStigmaYOne].desc": {
-      "pl": "- Maks. wartość: 30\n- Przy trafieniu umiejętnością bazową zyskuje 3\n· Jeśli to Umiejętność 1 użyta przez pasywkę ‘Biuro Jutrzenka - Starsza koleżanka’, zyskuje o 1 więcej\n· Jeśli cel ma Oparzenie, zyskuje o 1 więcej\n- Jeśli na koniec tury wartość przekracza 20, w następnej turze zyskuje Oparzenie równe połowie nadwyżki (z zaokrągleniem w dół)\n· Przy wartości 30 zamiast tego zyskuje Oparzenie 5, a licznik Oparzenia rośnie o 2",
+      "pl": "- Maks. wartość: 30\n- Przy trafieniu umiejętnością bazową zyskuje 3\n· Jeśli to Umiejętność 1 użyta przez pasywkę ‘Biuro Jutrzenka - Starsza Koleżanka’, zyskuje o 1 więcej\n· Jeśli cel ma Oparzenie, zyskuje o 1 więcej\n- Jeśli na koniec tury wartość przekracza 20, w następnej turze zyskuje Oparzenie równe połowie nadwyżki (z zaokrągleniem w dół)\n· Przy wartości 30 zamiast tego zyskuje Oparzenie 5, a licznik Oparzenia rośnie o 2",
       "kr_sha256": "1fc5cadb2c0b1acbb216496fec20b260d017a4abd9b15b114ad13791fa24d8fa",
       "en_sha256": "809202eec970797c2b7eb60d7d40298875ae079bca0c0fcb095187216aa7b293"
     },
@@ -81,7 +81,7 @@
       "en_sha256": "13c939a9e7dc29d82540a3a81fe4b600bcd1444f45de599fa3b102577e93a1fc"
     },
     "dataList[id=DawnOfficeStigmaYThree].desc": {
-      "pl": "- Maks. wartość: 30\n- Przy trafieniu umiejętnością bazową zyskuje 3\n· Jeśli to Umiejętność 1 użyta przez pasywkę ‘Biuro Jutrzenka - Starsza koleżanka’, zyskuje o 1 więcej\n· Jeśli cel ma Oparzenie, zyskuje o 1 więcej\n- Jeśli na koniec tury wartość przekracza 20, w następnej turze zyskuje Oparzenie równe połowie nadwyżki (z zaokrągleniem w dół)\n· Przy wartości 30 zamiast tego zyskuje Oparzenie 5, a licznik Oparzenia rośnie o 2",
+      "pl": "- Maks. wartość: 30\n- Przy trafieniu umiejętnością bazową zyskuje 3\n· Jeśli to Umiejętność 1 użyta przez pasywkę ‘Biuro Jutrzenka - Starsza Koleżanka’, zyskuje o 1 więcej\n· Jeśli cel ma Oparzenie, zyskuje o 1 więcej\n- Jeśli na koniec tury wartość przekracza 20, w następnej turze zyskuje Oparzenie równe połowie nadwyżki (z zaokrągleniem w dół)\n· Przy wartości 30 zamiast tego zyskuje Oparzenie 5, a licznik Oparzenia rośnie o 2",
       "kr_sha256": "1fc5cadb2c0b1acbb216496fec20b260d017a4abd9b15b114ad13791fa24d8fa",
       "en_sha256": "809202eec970797c2b7eb60d7d40298875ae079bca0c0fcb095187216aa7b293"
     },
@@ -96,7 +96,7 @@
       "en_sha256": "13c939a9e7dc29d82540a3a81fe4b600bcd1444f45de599fa3b102577e93a1fc"
     },
     "dataList[id=DawnOfficeStigmaYTwo].desc": {
-      "pl": "- Maks. wartość: 30\n- Przy trafieniu umiejętnością bazową zyskuje 3\n· Jeśli to Umiejętność 1 użyta przez pasywkę ‘Biuro Jutrzenka - Starsza koleżanka’, zyskuje o 1 więcej\n· Jeśli cel ma Oparzenie, zyskuje o 1 więcej\n- Jeśli na koniec tury wartość przekracza 20, w następnej turze zyskuje Oparzenie równe połowie nadwyżki (z zaokrągleniem w dół)\n· Przy wartości 30 zamiast tego zyskuje Oparzenie 5, a licznik Oparzenia rośnie o 2",
+      "pl": "- Maks. wartość: 30\n- Przy trafieniu umiejętnością bazową zyskuje 3\n· Jeśli to Umiejętność 1 użyta przez pasywkę ‘Biuro Jutrzenka - Starsza Koleżanka’, zyskuje o 1 więcej\n· Jeśli cel ma Oparzenie, zyskuje o 1 więcej\n- Jeśli na koniec tury wartość przekracza 20, w następnej turze zyskuje Oparzenie równe połowie nadwyżki (z zaokrągleniem w dół)\n· Przy wartości 30 zamiast tego zyskuje Oparzenie 5, a licznik Oparzenia rośnie o 2",
       "kr_sha256": "1fc5cadb2c0b1acbb216496fec20b260d017a4abd9b15b114ad13791fa24d8fa",
       "en_sha256": "809202eec970797c2b7eb60d7d40298875ae079bca0c0fcb095187216aa7b293"
     },

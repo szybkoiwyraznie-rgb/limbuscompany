@@ -11,7 +11,7 @@
       "en_sha256": "54560d6829524c1028e211e1d47561e750d1286df0c6e044d125fd7b88480927"
     },
     "dataList[id=148305].name": {
-      "pl": "Piekące promienie słońca",
+      "pl": "Piekące Promienie Słońca",
       "kr_sha256": "e90248619a5d6976088653e935d3c67c29421faddbeafe58ba6710a95059e3b4",
       "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a"
     },
@@ -26,7 +26,7 @@
       "en_sha256": "c6b697d0008bd9fd5e35fb49cf494391a425e2ca2c8a533485735e80c73636ef"
     },
     "dataList[id=148801].name": {
-      "pl": "Pozyskiwanie surowej skóry: grzech pierworodny",
+      "pl": "Pozyskiwanie Surowej Skóry: Grzech Pierworodny",
       "kr_sha256": "90ec32f837c4597766bf698bab4af502a1c921299959be9ee11684f25775ab47",
       "en_sha256": "7ca3353c0bdd5499ba762b51d6d2c23d3f3c3dab42ec9fcd78d12cf44736d2de"
     },
@@ -41,7 +41,7 @@
       "en_sha256": "83351fbc2565d083268cc3408ee1523be1609b40168eac6e2d441d910a1ef4bb"
     },
     "dataList[id=148802].name": {
-      "pl": "Przygotowanie do ponownego garbowania",
+      "pl": "Przygotowanie do Ponownego Garbowania",
       "kr_sha256": "10dfee110cfe9670dae941040fdcd48a1d9f2140c07ede8816dc0128da7b46bf",
       "en_sha256": "3c029447fdf563642298c8d24a91031b38b2ea1d41fad604aad56213fca27470"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "380c3f1fd7da97b2c9f90c1d52c5a881f45676d193568a400fe63595b3219b8f"
     },
     "dataList[id=148803].name": {
-      "pl": "Garbarnia Grzechu Pierworodnego: pełna moc",
+      "pl": "Garbarnia Grzechu Pierworodnego: Pełna Moc",
       "kr_sha256": "79e2bfc6d591e20fb74ba56cd3682ff53423e263a4c82fe3197a5f5e29445f07",
       "en_sha256": "a946e94d6307bf4a7835317afc50f3986ea5e9097c7a41bc2514c38f74a732c4"
     },
@@ -71,7 +71,7 @@
       "en_sha256": "5185e2dce02422bfefd75fffac97c087ed2bf7e8f3c816f059aad9809ecf9e26"
     },
     "dataList[id=148804].name": {
-      "pl": "Zasady garbarni",
+      "pl": "Zasady Garbarni",
       "kr_sha256": "9e1bf915c514fa9dbc4bcb765ba332b999dc72a6f20e56b129d5d4b98b0ceb9f",
       "en_sha256": "10383dd0ed81f67c056ef68d2ce8f3211162d7ef7c4af4369a87a90754bbba68"
     },
@@ -81,7 +81,7 @@
       "en_sha256": "db5497f950d138e8af53a8ae156b67352aa47206ee1c6c52ccebb432ad66f10c"
     },
     "dataList[id=148805].name": {
-      "pl": "Walka trwa dalej",
+      "pl": "Walka Trwa Dalej",
       "kr_sha256": "96a971aed2ec52a975a74a09b03ec3cc2fa277fb9c061e6814c931f7b9f9f410",
       "en_sha256": "7aade3c684dd2ebdeff1ba4cd0f913427a4ca253c4e3047d3e8a3bbde738c817"
     },
@@ -96,7 +96,7 @@
       "en_sha256": "60a533d5fbfc4b153c209ae9ad10e912b41668b4beb9f73201d0eb106a82aaa7"
     },
     "dataList[id=149501].desc": {
-      "pl": "Na początku tury nakłada na Grzesznika, który <color=#ff6000><mark=#ff000040><b><u>zadał tej jednostce najwięcej obrażeń</u></b></mark></color> w poprzedniej turze:\n<color=#ff6000><mark=#ff000040><b><u>[TailoringTarget] 1</u></b></mark></color> i używa na nim ‘Kopiowania wykroju’\n- Jeśli Grzesznik z efektem [TailoringTarget] ma <color=#ff6000><mark=#ff000040><b><u>[ScissorsMark] w wartości 9</u></b></mark></color>,\n‘Kopiowanie wykroju’ przechodzi w <color=#ff6000><mark=#ff000040><b><u>‘Surfile à la Chaîne’</u></b></mark></color>\n\nPo każdym ciosie przyjętym od Grzesznika:\n- Nakłada na tego Grzesznika: [ScissorsMark] 1 (maks. 5 na turę na każdego Grzesznika)\n- Zyskuje: [ChargeKhaki] (licznik +1) (maks. 5 na turę na każdego Grzesznika)\n\n<color=#ff6000><mark=#ff000040><b><u>Po każdym ciosie umiejętnością ataku od Grzesznika z efektem [TailoringTarget]\nzyskuje: [ResultEnhancement] 3 (maks. 9 na turę)</u></b></mark></color>",
+      "pl": "Na początku tury nakłada na Grzesznika, który <color=#ff6000><mark=#ff000040><b><u>zadał tej jednostce najwięcej obrażeń</u></b></mark></color> w poprzedniej turze:\n<color=#ff6000><mark=#ff000040><b><u>[TailoringTarget] 1</u></b></mark></color> i używa na nim ‘Kopiowania wykroju’\n- Jeśli Grzesznik z efektem [TailoringTarget] ma <color=#ff6000><mark=#ff000040><b><u>[ScissorsMark] w wartości 9</u></b></mark></color>,\n‘Kopiowanie Wykroju’ przechodzi w <color=#ff6000><mark=#ff000040><b><u>‘Surfile à la Chaîne’</u></b></mark></color>\n\nPo każdym ciosie przyjętym od Grzesznika:\n- Nakłada na tego Grzesznika: [ScissorsMark] 1 (maks. 5 na turę na każdego Grzesznika)\n- Zyskuje: [ChargeKhaki] (licznik +1) (maks. 5 na turę na każdego Grzesznika)\n\n<color=#ff6000><mark=#ff000040><b><u>Po każdym ciosie umiejętnością ataku od Grzesznika z efektem [TailoringTarget]\nzyskuje: [ResultEnhancement] 3 (maks. 9 na turę)</u></b></mark></color>",
       "kr_sha256": "07c59b79e7ff7812b6e70f5bb4781fceb73926296925e59d74b70cbbc8e79353",
       "en_sha256": "e8299c683160368c80c4a346a8fcecf39afd8f72a2b693efccde50d65a558c0b"
     },
@@ -166,7 +166,7 @@
       "en_sha256": "54560d6829524c1028e211e1d47561e750d1286df0c6e044d125fd7b88480927"
     },
     "dataList[id=149604].name": {
-      "pl": "Piekące promienie słońca",
+      "pl": "Piekące Promienie Słońca",
       "kr_sha256": "e90248619a5d6976088653e935d3c67c29421faddbeafe58ba6710a95059e3b4",
       "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a"
     },
@@ -176,7 +176,7 @@
       "en_sha256": "83a118902be9912908d49c8b179c495be4a98b02569c2556529a2a05cedaeb9f"
     },
     "dataList[id=149608].name": {
-      "pl": "Skargi widać nawet z zatkanymi uszami",
+      "pl": "Skargi Widać Nawet z Zatkanymi Uszami",
       "kr_sha256": "4df7bcef2395aaa6e4d1ab740bffea337e668569c2fde003d24c0e077ccb16a0",
       "en_sha256": "046f4cc26d8109b4638a24b43e8e474c611092f1ac3313443578300dcfbdd5b1"
     },
@@ -191,12 +191,12 @@
       "en_sha256": "edcd0bcfe1bcd4e38432d16e88c35a3c0abedf5f4895aa06228847aa0079e465"
     },
     "dataList[id=150101].name": {
-      "pl": "Lalka ulepiona z gliny",
+      "pl": "Lalka Ulepiona z Gliny",
       "kr_sha256": "18a066fcbe35630bcd2eca52e9aba056253f1b4b080a534c304d9d3e1bed82c4",
       "en_sha256": "4732cda512d708fa44c23be23b34e54b32e66b0bd9b2a25c8d13d253847d22c4"
     },
     "dataList[id=150102].desc": {
-      "pl": "Na początku walki zyskuje: [AlriunePetal] 1\n\nGdy wpadnie w przełamanie:\n- Zyskuje na następną turę: [Vulnerable] 2\n- Grzesznicy i jednostki wsparcia odzyskują 20 pkt Poczytalności\n- Na początku tury, w której otrząśnie się z przełamania, [AlriunePetal] wraca do 1\n\nJeśli na początku tury żaden wróg nie ma efektu [FlowerLaurelWreath], <color=#ff6000><mark color=#ff000040><b><u>zakłada umiejętność ‘Wonny wieniec laurowy’</color></mark></b></u>\n- Jeśli założona jest ‘W nadziei powrotu do prochu…’, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>Obrażenia od umiejętności otrzymywane od wrogów bez efektu [FlowerLaurelWreath] -50%</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>Obrażenia od umiejętności otrzymywane od wrogów z efektem [FlowerLaurelWreath] +150%</color></mark></b></u>",
+      "pl": "Na początku walki zyskuje: [AlriunePetal] 1\n\nGdy wpadnie w przełamanie:\n- Zyskuje na następną turę: [Vulnerable] 2\n- Grzesznicy i jednostki wsparcia odzyskują 20 pkt Poczytalności\n- Na początku tury, w której otrząśnie się z przełamania, [AlriunePetal] wraca do 1\n\nJeśli na początku tury żaden wróg nie ma efektu [FlowerLaurelWreath], <color=#ff6000><mark color=#ff000040><b><u>zakłada umiejętność ‘Wonny Wieniec Laurowy’</color></mark></b></u>\n- Jeśli założona jest ‘W nadziei powrotu do prochu…’, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>Obrażenia od umiejętności otrzymywane od wrogów bez efektu [FlowerLaurelWreath] -50%</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>Obrażenia od umiejętności otrzymywane od wrogów z efektem [FlowerLaurelWreath] +150%</color></mark></b></u>",
       "kr_sha256": "87fc266ffddbaa063d18965e71b6a7e0061941499eeb6d7c2103f0c7fcb11637",
       "en_sha256": "2ea5afe6546e641ca11682c5739c732bf3dc9633cbeb4e158d96625807628c3d"
     },
@@ -206,7 +206,7 @@
       "en_sha256": "3096f4b2531e7ec3c49ca2471acaa2bee5000031d7518e086cb6fd45454baf71"
     },
     "dataList[id=150102].name": {
-      "pl": "Niewiędnący kwiat",
+      "pl": "Niewiędnący Kwiat",
       "kr_sha256": "b52c07986d32af24dd4b5afe9991983420a74b1190021a06fd848a91663491e5",
       "en_sha256": "5b3a762139ab33046fdc62911828e53c33247102d657e6f12d299ae5dd051d3e"
     },
@@ -221,7 +221,7 @@
       "en_sha256": "43d2c8d7b924b6efb29b6147dc6c0994827ab1bbf2303aaac8af6fbf4dbc6241"
     },
     "dataList[id=150103].name": {
-      "pl": "Nadejście wiosny",
+      "pl": "Nadejście Wiosny",
       "kr_sha256": "36fb6899705c862f96e6661026a5ae73c77b9626bbb875d0129522589e3ec147",
       "en_sha256": "7231e9e8b25aaa360620e66596b329b690147d82539b5211065e63499d64fba2"
     },
@@ -236,7 +236,7 @@
       "en_sha256": "e6cc98b591b6c07fd98cebfde76323e6df8993c18f8a9ab7e91b9be5a481c94a"
     },
     "dataList[id=150201].name": {
-      "pl": "Z ziemi",
+      "pl": "Z Ziemi",
       "kr_sha256": "14684e0ce5b7753001a776f9a1ddaec0f21ef82831b09b76e2543c5da958419d",
       "en_sha256": "5fbaa6a5532f8224b4ca5dafc8ed66118e89140f1d653c6f49c421a1a705e681"
     },
@@ -251,7 +251,7 @@
       "en_sha256": "a3f9dd67538efdc6d2e2d9371b404cf3cf4f6d84acddd28ee2bd667f2fa95fa1"
     },
     "dataList[id=150301].name": {
-      "pl": "Nieustający lament",
+      "pl": "Nieustający Lament",
       "kr_sha256": "84f7943e24dc0093a65dceeaca22ab38328adfac92fb5701ec205f4f7aa51689",
       "en_sha256": "818e56b617dc85638199697a9c78d6a41279d1073ecb5b140fe4a57a2ef049de"
     },
@@ -266,7 +266,7 @@
       "en_sha256": "bbaf32722b19c711eb85df9981a9a3083607d652cab8fb425e15045c881685f2"
     },
     "dataList[id=150302].name": {
-      "pl": "Splątana czarna nić",
+      "pl": "Splątana Czarna Nić",
       "kr_sha256": "d73176f8e2a9a86980f112e9515f9e10ad9bfe1fea2fa4558319831d7cb5a5ce",
       "en_sha256": "3d3cb33f3271994a6c9e26dc7a1c9625f83f14e1b12c0e3132f87861cafffaad"
     },
@@ -281,7 +281,7 @@
       "en_sha256": "1a5868bafa86e1130f68a36f6cde196aba1bc3d1db14ada5cf4da2539654295b"
     },
     "dataList[id=150303].name": {
-      "pl": "W wody pradawnego morza",
+      "pl": "W Wody Pradawnego Morza",
       "kr_sha256": "637f4a4c95487de3a8981a2965e436fd7d497d0401b8f028eec2f29465606e0d",
       "en_sha256": "60c43a4d67a777978a40dc774b0b034914588b9e84674add8c9f50930aa18aca"
     },
@@ -296,7 +296,7 @@
       "en_sha256": "c5bb8ca7d3846371bcc34ab8d5ff1bfb52590b88d8bafd6793c33f0a6ed198fd"
     },
     "dataList[id=150304].name": {
-      "pl": "Nieobeschnięta wilgoć",
+      "pl": "Nieobeschnięta Wilgoć",
       "kr_sha256": "5ac923bbf00e7f736f339bbab2efd8e4c41fb172ddaaa573c812f8174bc11847",
       "en_sha256": "aadf2b04e175bd149885bcfb30cad72550c31851b14b0e1895769f25f3a96f10"
     },
@@ -311,7 +311,7 @@
       "en_sha256": "8cac25a43808e04b0d2ab840cb6e2b80cf61a2cda5d3dc589705dd707b5151e8"
     },
     "dataList[id=150401].name": {
-      "pl": "Le Noir: tkanina",
+      "pl": "Le Noir: Tkanina",
       "kr_sha256": "d123c5395d881d4693ae1bb17715e3d533641be5b3e240abea5ceed6f3e89d9c",
       "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584"
     },
@@ -341,7 +341,7 @@
       "en_sha256": "c17d2493a4bcb9467a9680373cd45fb94b2d1eb5a96f96a0f09d9c3eb3eac961"
     },
     "dataList[id=150403].name": {
-      "pl": "Zachowanie jakości",
+      "pl": "Zachowanie Jakości",
       "kr_sha256": "77dd1daff694e9f8c413a001e4cd00f05994baf3c02591571e67c7798a33c5e2",
       "en_sha256": "0fc16cb702404c1d622d439bfe9abaa0dcca34c01f74a16229e226131056a118"
     },
@@ -356,7 +356,7 @@
       "en_sha256": "28b20cd38ca3e87a1cfe52a74cc9ea6786872f4fb8e232f4d315bfebdf15e8d2"
     },
     "dataList[id=150404].name": {
-      "pl": "Różnica gęstości tkaniny",
+      "pl": "Różnica Gęstości Tkaniny",
       "kr_sha256": "b03842296a65d9251ac7079727ffab70570a83dfeb1c0a381c192a347960ed68",
       "en_sha256": "34fece8ce79af60e57815aeb2a59455c123a39f29ce5f8efbda8c455e07c2cdb"
     },
@@ -371,7 +371,7 @@
       "en_sha256": "8cac25a43808e04b0d2ab840cb6e2b80cf61a2cda5d3dc589705dd707b5151e8"
     },
     "dataList[id=150501].name": {
-      "pl": "Le Noir: tkanina",
+      "pl": "Le Noir: Tkanina",
       "kr_sha256": "d123c5395d881d4693ae1bb17715e3d533641be5b3e240abea5ceed6f3e89d9c",
       "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584"
     },
@@ -401,7 +401,7 @@
       "en_sha256": "75fb6cfa8fffcb6cb5f9221fb1f957a2f31d235931f14e40cb1afa55e7657b4e"
     },
     "dataList[id=150503].name": {
-      "pl": "Zachowanie przez inspekcję",
+      "pl": "Zachowanie Przez Inspekcję",
       "kr_sha256": "bd1fca173eb5c4ba9855d9b4ae866af1bbfa18d6c2f7aa188ccd12b0c4e1e91c",
       "en_sha256": "5cdc98e37a16cc564dcf5ec31a478daed2ec02bde5d645692d1f6cd1e369c404"
     },
@@ -416,7 +416,7 @@
       "en_sha256": "a621828dc98eb03fef01df5cea50fcd508e5b0d0018c930b12403862e1375cc1"
     },
     "dataList[id=150504].name": {
-      "pl": "Różnica gęstości tkaniny",
+      "pl": "Różnica Gęstości Tkaniny",
       "kr_sha256": "b03842296a65d9251ac7079727ffab70570a83dfeb1c0a381c192a347960ed68",
       "en_sha256": "34fece8ce79af60e57815aeb2a59455c123a39f29ce5f8efbda8c455e07c2cdb"
     },
@@ -456,7 +456,7 @@
       "en_sha256": "ebaa8de15ef3397287303a4be802adc23c35e465dfecb384b94eeccf0e2282b2"
     },
     "dataList[id=150603].name": {
-      "pl": "Zachowanie szyku",
+      "pl": "Zachowanie Szyku",
       "kr_sha256": "0ec33ab5c274a24737e700f8d3e6f3e76beb04d7e9048ea29483bec9d1866fca",
       "en_sha256": "454add2cc5bd9ba75d7c512a5263795710137db53867259c52197cde525ca854"
     },
@@ -466,7 +466,7 @@
       "en_sha256": "3e7a38f87b834d6310fcfd7da959ae8c93a81fb7bd0fb42098b61d30ac507620"
     },
     "dataList[id=150604].name": {
-      "pl": "Walka trwa dalej",
+      "pl": "Walka Trwa Dalej",
       "kr_sha256": "96a971aed2ec52a975a74a09b03ec3cc2fa277fb9c061e6814c931f7b9f9f410",
       "en_sha256": "7aade3c684dd2ebdeff1ba4cd0f913427a4ca253c4e3047d3e8a3bbde738c817"
     },
@@ -476,7 +476,7 @@
       "en_sha256": "452023ed3076ec30875ce30023ecab4255424393fee3789c73eab12ec0871fb0"
     },
     "dataList[id=151001].name": {
-      "pl": "Początek szycia",
+      "pl": "Początek Szycia",
       "kr_sha256": "f4032e363dc6a2812d3d263e353a1d3741358c9946f2ea03e0fba1a623cc0c3f",
       "en_sha256": "99f852810dceadaf0f1334471b292ccc7e518300aaefa2166be4dd8ff95dc0d6"
     },
@@ -506,7 +506,7 @@
       "en_sha256": "5b74120285a08a7c2d9d8dc1a1e02aa845d659966394a34390f4095ab9a94ff6"
     },
     "dataList[id=151003].name": {
-      "pl": "Skargi widać nawet z zatkanymi uszami",
+      "pl": "Skargi Widać Nawet z Zatkanymi Uszami",
       "kr_sha256": "4df7bcef2395aaa6e4d1ab740bffea337e668569c2fde003d24c0e077ccb16a0",
       "en_sha256": "046f4cc26d8109b4638a24b43e8e474c611092f1ac3313443578300dcfbdd5b1"
     },
@@ -521,7 +521,7 @@
       "en_sha256": "54560d6829524c1028e211e1d47561e750d1286df0c6e044d125fd7b88480927"
     },
     "dataList[id=151101].name": {
-      "pl": "Piekące promienie słońca",
+      "pl": "Piekące Promienie Słońca",
       "kr_sha256": "e90248619a5d6976088653e935d3c67c29421faddbeafe58ba6710a95059e3b4",
       "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a"
     },
@@ -536,7 +536,7 @@
       "en_sha256": "54560d6829524c1028e211e1d47561e750d1286df0c6e044d125fd7b88480927"
     },
     "dataList[id=151201].name": {
-      "pl": "Piekące promienie słońca",
+      "pl": "Piekące Promienie Słońca",
       "kr_sha256": "e90248619a5d6976088653e935d3c67c29421faddbeafe58ba6710a95059e3b4",
       "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a"
     },
@@ -596,7 +596,7 @@
       "en_sha256": "19aaaa1e34be24c55e1b4fdb6cf1d4d02361ecc9a42b70c3b3f82cc8ae3d5261"
     },
     "dataList[id=151904].name": {
-      "pl": "Regulacja licznika ściegów",
+      "pl": "Regulacja Licznika Ściegów",
       "kr_sha256": "0d1fd72bd83d682cf2f216a214c464d6a00ee31db49a069ef4c2e7ed27da9778",
       "en_sha256": "8ad7ffd4d367062a05e8d8410569a5b3ddd0a34e9b3dcd9e4bae13888dea8232"
     },
@@ -611,7 +611,7 @@
       "en_sha256": "54560d6829524c1028e211e1d47561e750d1286df0c6e044d125fd7b88480927"
     },
     "dataList[id=1590001].name": {
-      "pl": "Piekące promienie słońca",
+      "pl": "Piekące Promienie Słońca",
       "kr_sha256": "e90248619a5d6976088653e935d3c67c29421faddbeafe58ba6710a95059e3b4",
       "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a"
     }

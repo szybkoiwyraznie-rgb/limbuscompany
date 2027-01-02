@@ -21,7 +21,7 @@
 | Worek na Zwłoki         | Bazowe E.G.O: Heathcliff |
 | Słup Telegraficzny      | E.G.O: Heathcliff        |
 | AEDD                    | E.G.O: Heathcliff        |
-| Pustka jest formą       | E.G.O: Heathcliff        |
+| Pustka Jest Formą       | E.G.O: Heathcliff        |
 | Holiday                 | E.G.O: Heathcliff        |
 | Więzy                   | E.G.O: Heathcliff        |
 | Złowieszcza Kula        | E.G.O: Heathcliff        |
@@ -175,12 +175,12 @@ Moneta 1: [Przy trafieniu] Zużywa cały licznik Ładunku i zadaje dodatkowe obr
 Moneta 1: [Po ataku] Zużywa cały licznik Ładunku  
 Moneta 1: [Po ataku reszką] Traci HP równe 10% maks. HP i zyskuje: Ładunek (licznik +10)
 
-#### Pasywka: Nerwowe wyładowanie
+#### Pasywka: Nerwowe Wyładowanie
 
 Po przyjęciu ciosu zużywa 1 licznika Ładunku i odzyskuje HP równe 2,5% maks. HP  
 Jeśli po przyjęciu ciosu HP jest poniżej 40%, najpierw licznik Ładunku rośnie o 1, a potem działa leczenie (w ten sposób licznik może wzrosnąć maks. o 10 na turę)
 
-### Pustka jest formą
+### Pustka Jest Formą
 HE · Moja Postać Się Opróżnia · Standard
 
 *E.G.O: Heathcliff*
@@ -190,7 +190,7 @@ HE · Moja Postać Się Opróżnia · Standard
 - **Aktywacja E.G.O:** Raz, dwa. Z każdym drżeniem ziemi wspominaj swoją karmę.
 - **Erozja E.G.O:** Koło przemian obraca się raz. Przepadniesz w mgnieniu oka. Taki jest świat. A świat… to właśnie ja.
 
-#### Przebudzenie: Pustka jest formą
+#### Przebudzenie: Pustka Jest Formą
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -208,7 +208,7 @@ Moneta 1: [Po ataku] 4 innych sojuszników z najniższą Poczytalnością odzysk
 Moneta 1: [Przy trafieniu] Nakłada na następną turę: Spadek Mocy Ataku 2  
 Moneta 1: [Po ataku] 4 innych sojuszników z najniższą Poczytalnością odzyskuje po 25 pkt Poczytalności
 
-#### Erozja: Pustka jest formą
+#### Erozja: Pustka Jest Formą
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -238,7 +238,7 @@ Moneta 1: [Przy trafieniu] Zyskuje na następną turę: Wzrost Obrażeń 1.
 Moneta 1: [Przy trafieniu reszką] Odzyskuje 4 pkt Poczytalności  
 Moneta 1: [Przy trafieniu reszką] Nakłada: Podatność 1
 
-#### Pasywka: Medytacja zen
+#### Pasywka: Medytacja Zen
 
 Po wyjściu ze stanu przełamania maks. HP rośnie o 15% bazowych maks. HP Tożsamości.  
 Następnie odzyskuje HP równe 15% obecnych maks. HP. Jeśli obecne HP jest poniżej 30% obecnych maks. HP, odzyskuje zamiast tego 25%.  
@@ -292,7 +292,7 @@ Jeśli Poczytalność głównego celu wynosi co najmniej 15: waga ataku +1
 [Przed atakiem] Zadaje celowi 10 pkt obrażeń Poczytalności  
 Moneta 1: [Przy trafieniu] Na następną turę nakłada moc losowego efektu (Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie); powtarza to (2 + najwyższy pełny rezonans Obżarstwa) razy (maks. 7)
 
-#### Pasywka: Nieskończona nienawiść
+#### Pasywka: Nieskończona Nienawiść
 
 Jeśli ma na sobie negatywny status lub efekt, a główny cel ataku lub atakujący ma pozytywny efekt: moc Oparzenia, Krwawienia, Drżenia, Rozerwania i Zatonięcia nakładana umiejętnościami i monetami na siebie i wrogów +1, a zyskiwany umiejętnościami i monetami licznik Oddechu i Ładunku +1
 
@@ -370,7 +370,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 4
 Moneta 1: [Przy trafieniu] Nakłada: [Drżenie] 4  
 Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]
 
-#### Pasywka: Łańcuchy więzów
+#### Pasywka: Łańcuchy Więzów
 
 - Na początku walki: jeśli najwyższy rezonans z udziałem umiejętności tej jednostki wynosi co najmniej 4, nakłada na tę jednostkę i wszystkich sojuszników w tym rezonansie: [Wzrost Poziomu Ataku] 3, [Wzrost Poziomu Obrony] 3  
 - Jeśli to pełny rezonans, nakłada dodatkowo po 2
@@ -461,7 +461,7 @@ Atakuje losowy cel
 [Po ataku] Zużywa cały efekt [Rozdarte Wspomnienia]  
 Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 3, [Zatonięcie] 3
 
-#### Pasywka: Zgnieciony wisiorek
+#### Pasywka: Zgnieciony Wisiorek
 
 Jeśli na początku walki najwyższy rezonans wynosi co najmniej 3, zyskuje: [Oddech] 3.
 
@@ -550,7 +550,7 @@ Moneta 2: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: liczni
 - Przy Wybuchu Drżenia nakłada w tej turze: [Podatność na Lenistwo] 2  
 - Jeśli najwyższy rezonans to rezonans Lenistwa co najmniej 3, nakłada też na następną turę: [Podatność na Lenistwo] 2
 
-#### Pasywka: Pęknięty dzwon
+#### Pasywka: Pęknięty Dzwon
 
 Wrogom, u których [Wybuch Drżenia] nastąpił wskutek efektu umiejętności, monety lub pasywki, nakłada w tej turze: [Podatność] 1 (1 raz na turę na wroga).  
 - Nie kumuluje się z E.G.O Giftami nakładającymi przy Wybuchu Drżenia efekt [Podatność]. (Jeśli ten Dar jest ulepszony, najpierw odejmuje się wartość tego efektu)
@@ -653,7 +653,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Mikroczip Meldunkowy] 2
 Moneta 3: [Przy trafieniu] Zyskuje: [Ładunek] (licznik +1-3)  
 Moneta 3: [Po zabiciu wroga] Zyskuje: [Ładunek] (licznik +2)
 
-#### Pasywka: Okablowanie obwodu
+#### Pasywka: Okablowanie Obwodu
 
 Po trafieniu wroga umiejętnością nakładającą moc efektu [Oparzenie] lub specjalne Oparzenie albo umiejętnością typu Zazdrość: nakłada na cel dodatkowo moc efektu [Oparzenie] równą połowie liczby monet tej umiejętności  
 (z zaokrągleniem w górę, 3 razy na turę)

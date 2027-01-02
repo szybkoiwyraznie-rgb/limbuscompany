@@ -16,7 +16,7 @@
       "en_sha256": "afe1d8818cab1f7c31a1a5be9f99455dd62a266b30056bb01e5df625c9828597"
     },
     "dataList[id=40003801].levelList[level=1].name": {
-      "pl": "Sztuka cięcia",
+      "pl": "Sztuka Cięcia",
       "kr_sha256": "fe1320f488e03cbae4563166eb9f39c2c8b569bfc7ad6330d99e0f3f859f5282",
       "en_sha256": "af468cd9085073abf673ef2486edef860b27889b8630982ba186c3039bec386e"
     },
@@ -101,7 +101,7 @@
       "en_sha256": "b39932bb390c90174f147f65146855eefc2a7d01e3ff4f4d09d2f46aed83f1cf"
     },
     "dataList[id=40003803].levelList[level=1].name": {
-      "pl": "Lśniący falisty płomień",
+      "pl": "Lśniący Falisty Płomień",
       "kr_sha256": "e9520795b82309b332168ed082177ce72218ad2c1624cfd0eb78b6feac5a7f43",
       "en_sha256": "1f73e580b68708e77654edaa54033d817dab6e3a4185872aff849eef9f896f5c"
     },
@@ -136,7 +136,7 @@
       "en_sha256": "947a9ac262c2528edea3e0c2116e60ec4a03e261fc3548b70201a8f493978a7a"
     },
     "dataList[id=40003804].levelList[level=1].name": {
-      "pl": "Wyrównanie szans - Lśniący falisty płomień",
+      "pl": "Wyrównanie Szans - Lśniący Falisty Płomień",
       "kr_sha256": "cf897a2bb23936f3b7717e2a98ab33a36225220c53b1db38f90daa5fa5d1377a",
       "en_sha256": "407fc2197aaf97d2ce5f7a02ddbd2256ac7dfdd3912998c0af4d587a13d866b5"
     },
@@ -161,7 +161,7 @@
       "en_sha256": "9aef5d68173ec12a42820f18cac0aa104591209c1d4213d364ccaa7f57ac6860"
     },
     "dataList[id=40003805].levelList[level=1].name": {
-      "pl": "Zmiażdżyć kości",
+      "pl": "Zmiażdżyć Kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
       "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     },
@@ -176,7 +176,7 @@
       "en_sha256": "f9b749341e939042ac9cd70318b406ef6502444a0b258f9a37d6924a4d23f024"
     },
     "dataList[id=40003806].levelList[level=1].name": {
-      "pl": "Oświetlę drogę przed nami",
+      "pl": "Oświetlę Drogę przed Nami",
       "kr_sha256": "e0709da051f7f56cd6f6ea66eeb51edcc48e135ee4d277ee75b894aa37058be1",
       "en_sha256": "95b103e693c0695ba8edc3509b6a5d1959fbdf8890fe362cb06ff0a01c589d0c"
     },
@@ -191,7 +191,7 @@
       "en_sha256": "0db1603f1bf09da5e860137b52a653addd4a8fef9a2dd2efa378f3fd9f980e91"
     },
     "dataList[id=40003807].levelList[level=1].name": {
-      "pl": "Czytanie układu kamieni na planszy",
+      "pl": "Czytanie Układu Kamieni na Planszy",
       "kr_sha256": "0c02ac7bb3b754424795ad9ee8d100a73ca5ae1093120de553e2111269984fc2",
       "en_sha256": "dd0a8630912039a39126cf3e32e0e94c17d20deea0098c907731472ef1c3a62e"
     },
@@ -296,7 +296,7 @@
       "en_sha256": "97f2cc5abfab72d66e340e2288ec566966cb30cb0aabf7d1336246c5d025a0f7"
     },
     "dataList[id=40004001].levelList[level=1].name": {
-      "pl": "Dobycie miecza",
+      "pl": "Dobycie Miecza",
       "kr_sha256": "4df915a1488bb4ab09941c0fd95a8974a67b304879bf81487c4bb7304b9d13b4",
       "en_sha256": "207d026e1ef460be4af9b61111bc8534d4e2e92e9469a7ccfcb6bf552b9bd59d"
     },
@@ -376,12 +376,12 @@
       "en_sha256": "84091dbd080aca669c3a3d4b2682662741977638d529c771f59e86aa65eecc5c"
     },
     "dataList[id=40004004].levelList[level=1].desc": {
-      "pl": "Wyznacza najpierw slot umiejętności o najwyższej maks. mocy\n[WhenUse] Do końca tej umiejętności\n- za każdy punkt efektu [Breath] na sobie obrażenia otrzymywane od ataków -2% (min. -80%)\n- za każdy punkt efektu [Breath] na sobie siła starcia -1 (min. -30)\n- nie ulega przełamaniu od obrażeń\n[WinDuel] Zyskuje: [Breath] 5\n[DefeatDuel] Po przyjęciu ciosu używa ‘Zmiażdżyć kości’\n[EndBattle] Do następnej tury nie można użyć ‘Poświęcić ciało’",
+      "pl": "Wyznacza najpierw slot umiejętności o najwyższej maks. mocy\n[WhenUse] Do końca tej umiejętności\n- za każdy punkt efektu [Breath] na sobie obrażenia otrzymywane od ataków -2% (min. -80%)\n- za każdy punkt efektu [Breath] na sobie siła starcia -1 (min. -30)\n- nie ulega przełamaniu od obrażeń\n[WinDuel] Zyskuje: [Breath] 5\n[DefeatDuel] Po przyjęciu ciosu używa ‘Zmiażdżyć Kości’\n[EndBattle] Do następnej tury nie można użyć ‘Poświęcić Ciało’",
       "kr_sha256": "50c5ec246aec71e4ce87cbca763fb208bc4e6bb5121b22d57495ba84ac16ceea",
       "en_sha256": "e628cbec8e7feaa2223ff1c2d0dd1a43a02ce763ba5e3bdbdc4f926ba283cc3c"
     },
     "dataList[id=40004004].levelList[level=1].name": {
-      "pl": "Poświęcić ciało",
+      "pl": "Poświęcić Ciało",
       "kr_sha256": "d944fcaef320d3d7fe1dff98413f36a7bc465c43fdebcb234ed1718cbbdb2034",
       "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0"
     },
@@ -416,7 +416,7 @@
       "en_sha256": "6c1163b5657600db6caf51776f12da150b31a438a581acb8ae92edb9cda9e65f"
     },
     "dataList[id=40004005].levelList[level=1].name": {
-      "pl": "Zmiażdżyć kości",
+      "pl": "Zmiażdżyć Kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
       "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     }

@@ -63,7 +63,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły wróg
 
-##### Umiejętność: Rozszarpanie zębami
+##### Umiejętność: Rozszarpanie Zębami
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -101,7 +101,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Zwykły wróg
 
-##### Umiejętność: Nacięcie życia
+##### Umiejętność: Nacięcie Życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -113,7 +113,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zbiór pożywienia
+##### Umiejętność: Zbiór Pożywienia
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -130,7 +130,7 @@ Po obrażeniach w stanie [Oczekiwanie na Rozkaz] przechodzi w stan [Wejście do 
 - Zyskuje: [Wzrost Poziomu Ataku] 1 za każde 10% utraconego HP (maks. 8)
 
 Na koniec tury w stanie [Wejście do Walki] otrzymuje stałe obrażenia HP równe 10% maks. HP
-- **Odruch przetrwania** — Przy starciu lub trafieniu atakiem jednostronnym nakłada na cel: [Uszkodzenie Nerwów] 2
+- **Odruch Przetrwania** — Przy starciu lub trafieniu atakiem jednostronnym nakłada na cel: [Uszkodzenie Nerwów] 2
 - Stojąc na efekcie [Piętno Otchłani], nakłada dodatkowo: [Uszkodzenie Nerwów] 1
 - **Raj Znamienia Głębin** — Stojąc na efekcie [Piętno Otchłani]: moc końcowa i moc monety po +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] podwaja się
 
@@ -168,7 +168,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rozszarpanie zębami
+##### Umiejętność: Rozszarpanie Zębami
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -252,13 +252,13 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rozdzierające ugryzienie
+##### Umiejętność: Rozdzierające Ugryzienie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Nieustanne pożeranie
+##### Umiejętność: Nieustanne Pożeranie
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -294,7 +294,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Przebicie życia
+##### Umiejętność: Przebicie Życia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -344,19 +344,19 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Cięcie rozrywające (×2)
+##### Umiejętność: Cięcie Rozrywające (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie z zamachu
+##### Umiejętność: Cięcie z Zamachu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +3 |      3 |    1 |
 
-##### Umiejętność: Szybkie dźgnięcia
+##### Umiejętność: Szybkie Dźgnięcia
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -400,19 +400,19 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Wstrzyknięcie komórek
+##### Umiejętność: Wstrzyknięcie Komórek
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cięcie rozrywające (×2)
+##### Umiejętność: Cięcie Rozrywające (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Cięcie z zamachu
+##### Umiejętność: Cięcie z Zamachu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -456,25 +456,25 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Zjednoczona wola
+##### Umiejętność: Zjednoczona Wola
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szerząca się błogość
+##### Umiejętność: Szerząca się Błogość
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Obrzęd wyzwolenia
+##### Umiejętność: Obrzęd Wyzwolenia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przystosowanie do środowiska
+##### Umiejętność: Przystosowanie do Środowiska
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -485,9 +485,9 @@ ZAYIN
 - **Seaborn** — Na początku etapu zyskuje: [Asymilacja z Sea Terrorami] 5
 Zamiast [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] ze wzmocnienia [Asymilacja z Sea Terrorami] zyskuje: [Wzrost Poziomu Ataku], [Wzrost Poziomu Obrony]
 - **Kult Głębin** — Na początku tury odzyskuje 3 pkt Poczytalności za każdego żywego sojusznika
-- **Błona komórkowa** — Jeśli po przyjęciu ciosu ma jeszcze Tarczę, nakłada na cel: [Zatonięcie] 2
+- **Błona Komórkowa** — Jeśli po przyjęciu ciosu ma jeszcze Tarczę, nakłada na cel: [Zatonięcie] 2
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 8 · Trójstronne porozumienie
 
@@ -525,7 +525,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Nacięcie życia
+##### Umiejętność: Nacięcie Życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -537,7 +537,7 @@ ZAYIN
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zbiór pożywienia
+##### Umiejętność: Zbiór Pożywienia
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -761,19 +761,19 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 *Opis:* Część
 
-##### Umiejętność: Lanca przebijająca fale
+##### Umiejętność: Lanca Przebijająca Fale
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Lanca krusząca fale
+##### Umiejętność: Lanca Krusząca Fale
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Polowanie na fale
+##### Umiejętność: Polowanie na Fale
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -791,7 +791,7 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          7 |         +3 |      3 |    7 |
 
-##### Umiejętność: Nieugięty rycerz
+##### Umiejętność: Nieugięty Rycerz
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -799,20 +799,20 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 **Pasywki:**
 
-- **Ryk wzburzonych fal** — Po przyjęciu ciosu nakłada na cel: [Mróz] 1 (1 raz na umiejętność)
+- **Ryk Wzburzonych Fal** — Po przyjęciu ciosu nakłada na cel: [Mróz] 1 (1 raz na umiejętność)
 - **Zmaganie** — Na początku walki zyskuje: [Ochrona] 8
 - Przy niskim morale na początku walki zyskiwany [Ochrona] o połowę mniejszy
 - W przełamaniu lub panice na początku walki nie zyskuje efektu [Ochrona]
-- **Wybraniec losu** — Gdy obrażenia sprowadziłyby HP do 0, nie otrzymuje ich, w pełni odzyskuje HP i Poczytalność, a wzorzec się zmienia (1 raz na walkę)
-- **Spojrzenie z góry na wszelkie życie** — Gdy aktywuje się pasywka ‘Wybraniec losu’:
+- **Wybraniec Losu** — Gdy obrażenia sprowadziłyby HP do 0, nie otrzymuje ich, w pełni odzyskuje HP i Poczytalność, a wzorzec się zmienia (1 raz na walkę)
+- **Spojrzenie z Góry na Wszelkie Życie** — Gdy aktywuje się pasywka ‘Wybraniec Losu’:
 - Na koniec tury zyskuje na następną turę: [Spętanie] 1
 - Po przyjęciu ciosu nakłada na cel: [Mróz] 1 (1 raz na umiejętność)
-- **Wróg fal** — Obrażenia zadawane wrogom z efektem [Zamrożenie] +175%
-- **Gniew na fale** — Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1 za każdego wroga z efektem [Mróz]
-- **Rosynant w galopie** — Jeśli na początku tury co najmniej 6 wrogów ma efekt [Mróz], zyskuje: [Wzrost Siły Starcia] 2
-- **Urojenie rycerza** — Na początku etapu zyskuje: [Klęski i Próby]
+- **Wróg Fal** — Obrażenia zadawane wrogom z efektem [Zamrożenie] +175%
+- **Gniew na Fale** — Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1 za każdego wroga z efektem [Mróz]
+- **Rosynant w Galopie** — Jeśli na początku tury co najmniej 6 wrogów ma efekt [Mróz], zyskuje: [Wzrost Siły Starcia] 2
+- **Urojenie Rycerza** — Na początku etapu zyskuje: [Klęski i Próby]
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 12 · Rhodes Island
 
@@ -855,31 +855,31 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Zjednoczona wola
+##### Umiejętność: Zjednoczona Wola
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szerząca się błogość
+##### Umiejętność: Szerząca się Błogość
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Obrzęd wyzwolenia
+##### Umiejętność: Obrzęd Wyzwolenia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przystosowanie do środowiska
+##### Umiejętność: Przystosowanie do Środowiska
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: blok |          9 |         +5 |      1 |    1 |
 
-##### Umiejętność: Dla współbraci na lądzie
+##### Umiejętność: Dla Współbraci na Lądzie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -890,13 +890,13 @@ ZAYIN
 - **Seaborn** — Na początku etapu zyskuje: [Asymilacja z Sea Terrorami] 5
 Zamiast [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] ze wzmocnienia [Asymilacja z Sea Terrorami] zyskuje: [Wzrost Poziomu Ataku], [Wzrost Poziomu Obrony]
 - **Kult Głębin** — Na początku tury odzyskuje 3 pkt Poczytalności za każdego żywego sojusznika
-- **Błona komórkowa** — Jeśli po przyjęciu ciosu ma jeszcze Tarczę, nakłada na cel: [Zatonięcie] 2
-- **Wezwanie współbraci** — Jeśli na koniec tury żyje najwyżej 2 sojuszników, zużywa 10 pkt Poczytalności i przywołuje na pole walki 2 jednostki “Szaleniec z Wybrzeża”
+- **Błona Komórkowa** — Jeśli po przyjęciu ciosu ma jeszcze Tarczę, nakłada na cel: [Zatonięcie] 2
+- **Wezwanie Współbraci** — Jeśli na koniec tury żyje najwyżej 2 sojuszników, zużywa 10 pkt Poczytalności i przywołuje na pole walki 2 jednostki “Szaleniec z Wybrzeża”
 
 Jeśli na koniec tury na etapie jest [Piętno Otchłani], nakłada na następną turę na wszystkie Sea Terrory: [Wzrost Mocy Ataku] 2
 - Za każde stadium efektu [Piętno Otchłani] dodatkowo: [Wzrost Poziomu Ataku] 1
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Loch Pielgrzymki dobrej woli
 
@@ -1540,25 +1540,25 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 *Opis:* Część
 
-##### Umiejętność: Boczna ścieżka niecierpliwego ego
+##### Umiejętność: Boczna Ścieżka Niecierpliwego Ego
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |         12 |        +12 |      1 |    7 |
 
-##### Umiejętność: Echa wytchnienia
+##### Umiejętność: Echa Wytchnienia
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          6 |         +6 |      1 |    3 |
 
-##### Umiejętność: Echa wznoszenia
+##### Umiejętność: Echa Wznoszenia
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ekosystem w obiegu
+##### Umiejętność: Ekosystem w Obiegu
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1570,19 +1570,19 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          3 |         +4 |      3 |   13 |
 
-##### Umiejętność: Łuk przypływu
+##### Umiejętność: Łuk Przypływu
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Gwałtowne prądy
+##### Umiejętność: Gwałtowne Prądy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Kołyszące się fale
+##### Umiejętność: Kołyszące się Fale
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1597,7 +1597,7 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 **Pasywki:**
 
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ## Część: Część `91-21`
 
@@ -1635,7 +1635,7 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 *Opis:* Zwykły wróg
 
-##### Umiejętność: Nacięcie życia
+##### Umiejętność: Nacięcie Życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1647,7 +1647,7 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zbiór pożywienia
+##### Umiejętność: Zbiór Pożywienia
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -1664,7 +1664,7 @@ Po obrażeniach w stanie [Oczekiwanie na Rozkaz] przechodzi w stan [Wejście do 
 - Zyskuje: [Wzrost Poziomu Ataku] 1 za każde 10% utraconego HP (maks. 8)
 
 Na koniec tury w stanie [Wejście do Walki] otrzymuje stałe obrażenia HP równe 10% maks. HP
-- **Odruch przetrwania** — Przy starciu lub trafieniu atakiem jednostronnym nakłada na cel: [Uszkodzenie Nerwów] 2
+- **Odruch Przetrwania** — Przy starciu lub trafieniu atakiem jednostronnym nakłada na cel: [Uszkodzenie Nerwów] 2
 - Stojąc na efekcie [Piętno Otchłani], nakłada dodatkowo: [Uszkodzenie Nerwów] 1
 - **Raj Znamienia Głębin** — Stojąc na efekcie [Piętno Otchłani]: moc końcowa i moc monety po +2, a nakładane przy trafieniu [Uszkodzenie Nerwów] podwaja się
 
@@ -1714,25 +1714,25 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Zjednoczona wola
+##### Umiejętność: Zjednoczona Wola
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szerząca się błogość
+##### Umiejętność: Szerząca się Błogość
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Obrzęd wyzwolenia
+##### Umiejętność: Obrzęd Wyzwolenia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przystosowanie do środowiska
+##### Umiejętność: Przystosowanie do Środowiska
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1743,9 +1743,9 @@ ZAYIN
 - **Seaborn** — Na początku etapu zyskuje: [Asymilacja z Sea Terrorami] 5
 Zamiast [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] ze wzmocnienia [Asymilacja z Sea Terrorami] zyskuje: [Wzrost Poziomu Ataku], [Wzrost Poziomu Obrony]
 - **Kult Głębin** — Na początku tury odzyskuje 3 pkt Poczytalności za każdego żywego sojusznika
-- **Błona komórkowa** — Jeśli po przyjęciu ciosu ma jeszcze Tarczę, nakłada na cel: [Zatonięcie] 2
+- **Błona Komórkowa** — Jeśli po przyjęciu ciosu ma jeszcze Tarczę, nakłada na cel: [Zatonięcie] 2
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 8 · Trójstronne porozumienie
 
@@ -1783,7 +1783,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Nacięcie życia
+##### Umiejętność: Nacięcie Życia
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1795,7 +1795,7 @@ ZAYIN
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          8 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zbiór pożywienia
+##### Umiejętność: Zbiór Pożywienia
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
@@ -2019,19 +2019,19 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 *Opis:* Część
 
-##### Umiejętność: Lanca przebijająca fale
+##### Umiejętność: Lanca Przebijająca Fale
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Lanca krusząca fale
+##### Umiejętność: Lanca Krusząca Fale
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Polowanie na fale
+##### Umiejętność: Polowanie na Fale
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2049,7 +2049,7 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          7 |         +3 |      3 |    7 |
 
-##### Umiejętność: Nieugięty rycerz
+##### Umiejętność: Nieugięty Rycerz
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2057,20 +2057,20 @@ Ileż razy by fale nie uderzały, nic go nie spęta.*
 
 **Pasywki:**
 
-- **Ryk wzburzonych fal** — Po przyjęciu ciosu nakłada na cel: [Mróz] 1 (1 raz na umiejętność)
+- **Ryk Wzburzonych Fal** — Po przyjęciu ciosu nakłada na cel: [Mróz] 1 (1 raz na umiejętność)
 - **Zmaganie** — Na początku walki zyskuje: [Ochrona] 8
 - Przy niskim morale na początku walki zyskiwany [Ochrona] o połowę mniejszy
 - W przełamaniu lub panice na początku walki nie zyskuje efektu [Ochrona]
-- **Wybraniec losu** — Gdy obrażenia sprowadziłyby HP do 0, nie otrzymuje ich, w pełni odzyskuje HP i Poczytalność, a wzorzec się zmienia (1 raz na walkę)
-- **Spojrzenie z góry na wszelkie życie** — Gdy aktywuje się pasywka ‘Wybraniec losu’:
+- **Wybraniec Losu** — Gdy obrażenia sprowadziłyby HP do 0, nie otrzymuje ich, w pełni odzyskuje HP i Poczytalność, a wzorzec się zmienia (1 raz na walkę)
+- **Spojrzenie z Góry na Wszelkie Życie** — Gdy aktywuje się pasywka ‘Wybraniec Losu’:
 - Na koniec tury zyskuje na następną turę: [Spętanie] 1
 - Po przyjęciu ciosu nakłada na cel: [Mróz] 1 (1 raz na umiejętność)
-- **Wróg fal** — Obrażenia zadawane wrogom z efektem [Zamrożenie] +175%
-- **Gniew na fale** — Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1 za każdego wroga z efektem [Mróz]
-- **Rosynant w galopie** — Jeśli na początku tury co najmniej 6 wrogów ma efekt [Mróz], zyskuje: [Wzrost Siły Starcia] 2
-- **Urojenie rycerza** — Na początku etapu zyskuje: [Klęski i Próby]
+- **Wróg Fal** — Obrażenia zadawane wrogom z efektem [Zamrożenie] +175%
+- **Gniew na Fale** — Na początku tury zyskuje: [Wzrost Poziomu Ataku] 1 za każdego wroga z efektem [Mróz]
+- **Rosynant w Galopie** — Jeśli na początku tury co najmniej 6 wrogów ma efekt [Mróz], zyskuje: [Wzrost Siły Starcia] 2
+- **Urojenie Rycerza** — Na początku etapu zyskuje: [Klęski i Próby]
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 12 · Rhodes Island
 
@@ -2113,31 +2113,31 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Zjednoczona wola
+##### Umiejętność: Zjednoczona Wola
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szerząca się błogość
+##### Umiejętność: Szerząca się Błogość
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Obrzęd wyzwolenia
+##### Umiejętność: Obrzęd Wyzwolenia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przystosowanie do środowiska
+##### Umiejętność: Przystosowanie do Środowiska
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: blok |          9 |         +5 |      1 |    1 |
 
-##### Umiejętność: Dla współbraci na lądzie
+##### Umiejętność: Dla Współbraci na Lądzie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2148,13 +2148,13 @@ ZAYIN
 - **Seaborn** — Na początku etapu zyskuje: [Asymilacja z Sea Terrorami] 5
 Zamiast [Spadek Poziomu Ataku] i [Spadek Poziomu Obrony] ze wzmocnienia [Asymilacja z Sea Terrorami] zyskuje: [Wzrost Poziomu Ataku], [Wzrost Poziomu Obrony]
 - **Kult Głębin** — Na początku tury odzyskuje 3 pkt Poczytalności za każdego żywego sojusznika
-- **Błona komórkowa** — Jeśli po przyjęciu ciosu ma jeszcze Tarczę, nakłada na cel: [Zatonięcie] 2
-- **Wezwanie współbraci** — Jeśli na koniec tury żyje najwyżej 2 sojuszników, zużywa 10 pkt Poczytalności i przywołuje na pole walki 2 jednostki “Szaleniec z Wybrzeża”
+- **Błona Komórkowa** — Jeśli po przyjęciu ciosu ma jeszcze Tarczę, nakłada na cel: [Zatonięcie] 2
+- **Wezwanie Współbraci** — Jeśli na koniec tury żyje najwyżej 2 sojuszników, zużywa 10 pkt Poczytalności i przywołuje na pole walki 2 jednostki “Szaleniec z Wybrzeża”
 
 Jeśli na koniec tury na etapie jest [Piętno Otchłani], nakłada na następną turę na wszystkie Sea Terrory: [Wzrost Mocy Ataku] 2
 - Za każde stadium efektu [Piętno Otchłani] dodatkowo: [Wzrost Poziomu Ataku] 1
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Loch Pielgrzymki dobrej woli (trudny)
 
@@ -2834,25 +2834,25 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 
 *Opis:* Część
 
-##### Umiejętność: Boczna ścieżka niecierpliwego ego
+##### Umiejętność: Boczna Ścieżka Niecierpliwego Ego
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |         12 |        +12 |      1 |    7 |
 
-##### Umiejętność: Echa wytchnienia
+##### Umiejętność: Echa Wytchnienia
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          6 |         +6 |      1 |    3 |
 
-##### Umiejętność: Echa wznoszenia
+##### Umiejętność: Echa Wznoszenia
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ekosystem w obiegu
+##### Umiejętność: Ekosystem w Obiegu
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2864,19 +2864,19 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          3 |         +4 |      3 |   13 |
 
-##### Umiejętność: Łuk przypływu
+##### Umiejętność: Łuk Przypływu
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Gwałtowne prądy
+##### Umiejętność: Gwałtowne Prądy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Kołyszące się fale
+##### Umiejętność: Kołyszące się Fale
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2891,4 +2891,4 @@ Nie bardzo rozumiem, jak to działa, ale na pewno pomoże Grzesznikom.
 **Pasywki:**
 
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.

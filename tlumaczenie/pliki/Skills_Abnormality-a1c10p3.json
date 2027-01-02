@@ -161,7 +161,7 @@
       "en_sha256": "f86e2776f536238d22daaf92fc7d7e04b50144d2ef6764eeb9b22bf3073ba521"
     },
     "dataList[id=148504].levelList[level=1].name": {
-      "pl": "Poczucie grzechu cię zdusi",
+      "pl": "Poczucie Grzechu Cię Zdusi",
       "kr_sha256": "9821468a30d193e0456c5771da7bb85a057e151a8e6c23f05301bdee71b79234",
       "en_sha256": "b0fa8fe31b464f063a0b92a2506bb0bc3a852a2cb1788914b793fe34901ddfc8"
     },
@@ -231,7 +231,7 @@
       "en_sha256": "e8355695200129ce6a6cb67d0cd81424211a4bd1fee257d1e89403eee0417fb1"
     },
     "dataList[id=148601].levelList[level=1].name": {
-      "pl": "Gwóźdź pokuty",
+      "pl": "Gwóźdź Pokuty",
       "kr_sha256": "9a4b3c62cfa3035373000c2d8e1e968cb40d756edd370cbdfb20eef7d4cf5132",
       "en_sha256": "a0305f9b6b120aa67f4d6db51f9c54dbf217ba71a8009a6d59f8203f3955fae5"
     },
@@ -266,7 +266,7 @@
       "en_sha256": "e909377b265f1a64f9e75be586a3227ef655246dde5066c10863d0e1b19fc6d1"
     },
     "dataList[id=148602].levelList[level=1].name": {
-      "pl": "Gwóźdź kary",
+      "pl": "Gwóźdź Kary",
       "kr_sha256": "49e0c8553929f26dc3de3798438590f9063307f736abbc2241be4c28aa597617",
       "en_sha256": "a8043c7a97db7ccc74566b3dbb6ed52f426b27f29d182724445f89989891c3e4"
     },
@@ -386,7 +386,7 @@
       "en_sha256": "5085989c2a9703cd12c2a20e493c59fe2692934090d3aca6da998627e129548f"
     },
     "dataList[id=148606].levelList[level=1].name": {
-      "pl": "Przyjmij karę",
+      "pl": "Przyjmij Karę",
       "kr_sha256": "8877828ebd14f357b836353b8f40ba811cfe6cdd0cf4b91aba04f093251ef2f8",
       "en_sha256": "ced9cbbdc5a3bf7ad1ddd9f173137a3b5edf49965bdd820a221b3d385b12b447"
     },
@@ -431,7 +431,7 @@
       "en_sha256": "2f7b755e5eea6c8326ba0984c53c32378bc05ab933667d4b9a5fc59b7628d206"
     },
     "dataList[id=148608].levelList[level=1].name": {
-      "pl": "Wykonanie wyroku",
+      "pl": "Wykonanie Wyroku",
       "kr_sha256": "81647107a59c7af3d4dad69183bb98b4287fff1a24d5e8695b6c1d416fdbf3d4",
       "en_sha256": "b6245254380ee34e4cbdb2a18e43158846bffd002c7d6b5828b897047de7f985"
     },
@@ -706,7 +706,7 @@
       "en_sha256": "8cabd03e781ae62c9a2249a47e32f9909185d766cb8f4a5bb599f475986d9112"
     },
     "dataList[id=148708].levelList[level=1].name": {
-      "pl": "Przymusowe usunięcie",
+      "pl": "Przymusowe Usunięcie",
       "kr_sha256": "be79c394a5ec7c622725a9353a2128cdb9eec255b8a6973334ac83a5d6d62f8c",
       "en_sha256": "30178494c1af0589bcb9b8945c0a5bb67f2c5696593326a210fe53700e33fe71"
     },
@@ -771,7 +771,7 @@
       "en_sha256": "7239d32366500995ee5a04cb0e111f3008ec459563a0cde84040d04b311e91db"
     },
     "dataList[id=151701].levelList[level=1].name": {
-      "pl": "Je m'expulse",
+      "pl": "Je M'expulse",
       "kr_sha256": "3c4b8bbe207e1f3a6cbf15567080535a30e5fd71bec605e7696bba17aa2e4593",
       "en_sha256": "7de1c044f289098f312629fbb01c6074d9247a2406bca0a9c1da02652e1de5c3"
     },
@@ -796,7 +796,7 @@
       "en_sha256": "386bfd16eae7a7c8e3c15286740b38c0d0af8e376e84a786c861e298fff407bc"
     },
     "dataList[id=151702].levelList[level=1].name": {
-      "pl": "Je me crache",
+      "pl": "Je Me Crache",
       "kr_sha256": "0c0f9047893f9344781c34663b02dee965ef696ab4b1ec0c2182f05a2dc278df",
       "en_sha256": "b1f904d7df5fd43d1d4d00ce8452ef696e21e7a33ab81b262e9c892df413d7cc"
     },
@@ -831,7 +831,7 @@
       "en_sha256": "92754b4f8ba28ea55f0327b640e539b2964333e2403a20a40a901d8e6cd94c9a"
     },
     "dataList[id=151703].levelList[level=1].name": {
-      "pl": "Je m'abjecte",
+      "pl": "Je M'abjecte",
       "kr_sha256": "93c9c26f1b3ceea99d666b38889650c381610994a541b34e44db138afdf19681",
       "en_sha256": "ab7001ce75e512f1c78f99b9068a38e1d4ed95669dd9aa9a19aca2b7f1545814"
     },
@@ -1101,7 +1101,7 @@
       "en_sha256": "c137940c48351a85129830a1a1da8a05de9bf6150261f8fdf131c13e2dfd3867"
     },
     "dataList[id=151710].levelList[level=1].name": {
-      "pl": "Le Trait unaire",
+      "pl": "Le Trait Unaire",
       "kr_sha256": "7b83f2060834dff0ab3e9c1d96d8c605e44dca5ee9307a04d99b30beeb23da31",
       "en_sha256": "f366962e04098af6ffc9f654bd85d916044c392821da791b61679320df70a519"
     },
@@ -1431,7 +1431,7 @@
       "en_sha256": "8a732c255b74883fb6f5648bc7bc37eed9072750a5df62f4a75d4460560706eb"
     },
     "dataList[id=152106].levelList[level=1].name": {
-      "pl": "Modlitwa ku głosowi",
+      "pl": "Modlitwa ku Głosowi",
       "kr_sha256": "51ec2c53619e940a444b4baf56cb5c1eb36f1011242feb74f55966ddac45b57c",
       "en_sha256": "897ae9e07bb039bd269c392bee2e492bbdbc84118fa6bfaf6a2576680a286cfa"
     },
@@ -1451,7 +1451,7 @@
       "en_sha256": "c00044ee6674bf4cebf3119f23e95dd46276c64c2b2ee8f650d012f3c296adb6"
     },
     "dataList[id=152201].levelList[level=1].name": {
-      "pl": "Przygotowanie gwoździ krawieckich",
+      "pl": "Przygotowanie Gwoździ Krawieckich",
       "kr_sha256": "c7aff6589845339e7b75bfbca4331ce246f4e2872e05a2f70e7793fd496dd125",
       "en_sha256": "e4ed2e2a1b27766bf645b412282670992434bc79bd9c7da7ebd76d52bede2c91"
     },
@@ -1481,7 +1481,7 @@
       "en_sha256": "433bbcaaf09e728e859b97b9d6710234ead5f4e24e0951455ef5d42325198684"
     },
     "dataList[id=152202].levelList[level=1].name": {
-      "pl": "Wykroje i projekty",
+      "pl": "Wykroje i Projekty",
       "kr_sha256": "2b6a610abfc6d96c602084463e031e25759f98fd50c7f0e1e915c07648e65fa7",
       "en_sha256": "bead41a837f8cda0026c2d34838ce6ab35a28854d6382160caeb7ec83900e9c0"
     },
@@ -1531,7 +1531,7 @@
       "en_sha256": "d2b8908f1e14f8384d7c5eb0938d6b78ffe06967110287ad426cac76539a2e4e"
     },
     "dataList[id=152203].levelList[level=1].name": {
-      "pl": "Stały punkt widzenia",
+      "pl": "Stały Punkt Widzenia",
       "kr_sha256": "3bf48121eb49f246c743e12a2455d7c7b055d022417595153c4beb05558ba341",
       "en_sha256": "a9196643e2cf94b50a5cce514ddd2a3599039398e6d133bf139bf03acdfd0493"
     },
@@ -1541,7 +1541,7 @@
       "en_sha256": "80f98b7c7696717f44b76874861ffedb26cbd1c3a21c65392ca711e598280ba5"
     },
     "dataList[id=152204].levelList[level=1].name": {
-      "pl": "Zgodnie z perspektywą",
+      "pl": "Zgodnie z Perspektywą",
       "kr_sha256": "8ce07f041ac74ca38f7d663d0d720d53a35857c9dfba5780cdceb8f4fb88f302",
       "en_sha256": "7bc0ffa3e37863a80a4c2db5a9669464bb25f656c271051b36953b2abf8d6ff1"
     },
@@ -1571,32 +1571,32 @@
       "en_sha256": "4ba95b42b81c1db5a079385378f730bae078e0ffd485ec6a66c1f9aea922a6e3"
     },
     "dataList[id=152301].levelList[level=1].desc": {
-      "pl": "[BeforeUse] Jeśli umiejętność Meursaulta wyznaczona do starcia to nie <color=#ff6000><mark color=#ff000040><b><u>Umiejętność 1</color></mark></b></u>, ta umiejętność zmienia się w ‘Trzeba trzymać się wykroju.’\n[WinDuel] Kończy tę umiejętność i używa na celu ‘Pamiętam nasze rozmowy w kawiarni’",
+      "pl": "[BeforeUse] Jeśli umiejętność Meursaulta wyznaczona do starcia to nie <color=#ff6000><mark color=#ff000040><b><u>Umiejętność 1</color></mark></b></u>, ta umiejętność zmienia się w ‘Trzeba trzymać się wykroju.’\n[WinDuel] Kończy tę umiejętność i używa na celu ‘Pamiętam Nasze Rozmowy w Kawiarni’",
       "kr_sha256": "661a3fae68b500908c7dbe0dcb8385d040da21d4837be17ca888eebd4d375802",
       "en_sha256": "0062c62d71e443136f57afbfea39c240f9907d60962f248c8109f30cbf522d27"
     },
     "dataList[id=152301].levelList[level=1].name": {
-      "pl": "Pierwszy krok",
+      "pl": "Pierwszy Krok",
       "kr_sha256": "ebe54968fd9d651bb6cd5d9d6b25ede73ff20d20b3a2d5f882932816313687d1",
       "en_sha256": "4c3966912fb812bf010d852a5bc559b5a6ee7af84b09d737f486f5ed5399d4c7"
     },
     "dataList[id=152302].levelList[level=1].desc": {
-      "pl": "[BeforeUse] Jeśli umiejętność Meursaulta wyznaczona do starcia to nie <color=#ff6000><mark color=#ff000040><b><u>Umiejętność 2</color></mark></b></u>, ta umiejętność zmienia się w ‘Trzeba trzymać się wykroju.’\n[WinDuel] Kończy tę umiejętność i używa na celu ‘Pamiętam nasze rozmowy w kawiarni’",
+      "pl": "[BeforeUse] Jeśli umiejętność Meursaulta wyznaczona do starcia to nie <color=#ff6000><mark color=#ff000040><b><u>Umiejętność 2</color></mark></b></u>, ta umiejętność zmienia się w ‘Trzeba trzymać się wykroju.’\n[WinDuel] Kończy tę umiejętność i używa na celu ‘Pamiętam Nasze Rozmowy w Kawiarni’",
       "kr_sha256": "05edf77d77d2908e842ef4fbb219f4c981d104eec6ac6feebb14be570118ae4b",
       "en_sha256": "746dd3cc8fb71460d6dce2438054a776435e014408a29dc93938a9344a4fa27e"
     },
     "dataList[id=152302].levelList[level=1].name": {
-      "pl": "Drugie stąpnięcie",
+      "pl": "Drugie Stąpnięcie",
       "kr_sha256": "67572fa4810c784a1e494e55caea77e7f713f3ee80e37f0052cdd34582f974b0",
       "en_sha256": "f655e2edd88b3d8c0cbf8badb2aa0fd3acefda8f4759ee2de4ddeed5919ec2c9"
     },
     "dataList[id=152303].levelList[level=1].desc": {
-      "pl": "[BeforeUse] Jeśli umiejętność Meursaulta wyznaczona do starcia to nie <color=#ff6000><mark color=#ff000040><b><u>Umiejętność 3 ani umiejętność E.G.O</color></mark></b></u>, ta umiejętność zmienia się w ‘Trzeba trzymać się wykroju.’\n[WinDuel] Kończy tę umiejętność i używa na celu ‘Pamiętam nasze rozmowy w kawiarni’",
+      "pl": "[BeforeUse] Jeśli umiejętność Meursaulta wyznaczona do starcia to nie <color=#ff6000><mark color=#ff000040><b><u>Umiejętność 3 ani umiejętność E.G.O</color></mark></b></u>, ta umiejętność zmienia się w ‘Trzeba trzymać się wykroju.’\n[WinDuel] Kończy tę umiejętność i używa na celu ‘Pamiętam Nasze Rozmowy w Kawiarni’",
       "kr_sha256": "6d3dcb789ec6a440ead0c6eb0917ed1c50341273d23dbc7a50e4c76fdac0c7c0",
       "en_sha256": "6edb4966e527d962daa4a1eeffe184be7f02ab83809a43fc516393eb67268955"
     },
     "dataList[id=152303].levelList[level=1].name": {
-      "pl": "Trzeci etap",
+      "pl": "Trzeci Etap",
       "kr_sha256": "0e6dac4d71180730dbe3b2d2914fdb7fb982aa0f51981d45aca794e36bd59d41",
       "en_sha256": "6991b762f3e19b4e71ffd0c7c265e4937981a302a21ac3b4a0331043b8024c61"
     },
@@ -1626,7 +1626,7 @@
       "en_sha256": "eaa3b9b3cb41d12c5689894c590fd28e5d77a83944a061d1b61abaf387d6bb56"
     },
     "dataList[id=152305].levelList[level=1].name": {
-      "pl": "Pamiętam nasze rozmowy w kawiarni",
+      "pl": "Pamiętam Nasze Rozmowy w Kawiarni",
       "kr_sha256": "f8fa6eda9be930220f89e2ac7262ce8b95c1eb5f027a8381d4f246a00aebe64e",
       "en_sha256": "eeefaa6dc28f682c3f1e538775386c3a7a7591be6f669b9296e954d45a0a3cc7"
     },
@@ -1806,7 +1806,7 @@
       "en_sha256": "9e5b12a37934e914ffc4b0e36e128b8642fc56a5c5319e7437ca5adb967f7f64"
     },
     "dataList[id=152501].levelList[level=1].name": {
-      "pl": "Plan domu towarowego",
+      "pl": "Plan Domu Towarowego",
       "kr_sha256": "1e9078d972f09b9587c77cef1e5d2ac52f008d4c10c388314165a139b53a810e",
       "en_sha256": "6055b56e253f67484a2a27393237ec4b41346d397fdbd6e6d4c9d917084fc90d"
     },

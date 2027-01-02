@@ -29,7 +29,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Kontrola poborowa
+##### Umiejętność: Kontrola Poborowa
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -49,10 +49,10 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Złota godzina I** — Jeśli na koniec tury HP wynosi 16%-20%, natychmiast odzyskuje 60% maks. HP. Znika przełamanie. (maks. 1 raz)
-- **Odrzut czasu I** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 2
-- **Gotowość do pożyczki czasu** — Jeśli na początku tury nie ma [Pożyczony Czas T Corp.], licznik Drżenia na sobie rośnie o 5
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Złota Godzina I** — Jeśli na koniec tury HP wynosi 16%-20%, natychmiast odzyskuje 60% maks. HP. Znika przełamanie. (maks. 1 raz)
+- **Odrzut Czasu I** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 2
+- **Gotowość do Pożyczki Czasu** — Jeśli na początku tury nie ma [Pożyczony Czas T Corp.], licznik Drżenia na sobie rośnie o 5
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Poborca 3. klasy T Corp. - Likwidacja
 
@@ -75,7 +75,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Przygotowanie do poboru
+##### Umiejętność: Przygotowanie do Poboru
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -101,10 +101,10 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Złota godzina II** — Jeśli na koniec tury HP wynosi 10%-20%, natychmiast odzyskuje 80% maks. HP. Znika przełamanie. (maks. 1 raz)
-- **Odrzut czasu II** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 3
-- **Pożyczony czas** — Na początku etapu zyskuje: [Pożyczony Czas T Corp.] (licznik +4)
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Złota Godzina II** — Jeśli na koniec tury HP wynosi 10%-20%, natychmiast odzyskuje 80% maks. HP. Znika przełamanie. (maks. 1 raz)
+- **Odrzut Czasu II** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 3
+- **Pożyczony Czas** — Na początku etapu zyskuje: [Pożyczony Czas T Corp.] (licznik +4)
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 6 · Liga białych szalików
 
@@ -137,7 +137,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          5 |         +4 |      1 |    1 |
 
-##### Umiejętność: Moja tajna broń
+##### Umiejętność: Moja Tajna Broń
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -157,7 +157,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Bystry jurodiwy
 
@@ -206,7 +206,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 7 · Cofający zegar
 
@@ -272,7 +272,7 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          5 |         +4 |      1 |    1 |
 
-##### Umiejętność: Moja tajna broń
+##### Umiejętność: Moja Tajna Broń
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -292,7 +292,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Bystry jurodiwy (wariant 2)
 
@@ -355,7 +355,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Przywódca Jurodiwych z Dystryktu 20
 
@@ -410,7 +410,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Tej broni już nie użyjesz
+##### Umiejętność: Tej Broni Już nie Użyjesz
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -428,7 +428,7 @@ ZAYIN
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Zbiórka dla większego dobra
+##### Umiejętność: Zbiórka dla Większego Dobra
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -436,7 +436,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 12 · Rozpruwacz Czasu
 
@@ -509,7 +509,7 @@ Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im był
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Kara dla zabójców czasu
+##### Umiejętność: Kara dla Zabójców Czasu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -527,7 +527,7 @@ Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im był
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Czas na zbawienie
+##### Umiejętność: Czas na Zbawienie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -545,7 +545,7 @@ Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im był
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Brakuje czasu
+##### Umiejętność: Brakuje Czasu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -553,10 +553,10 @@ Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im był
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Ocalony czas** — Na początku walki ma: [Odebrany Czas] 1000
-- **Przyspieszona regeneracja** — Jeśli na koniec tury część jest zniszczona, zużywa 100 czasu tej części i w następnej turze ją przywraca.
+- **Ocalony Czas** — Na początku walki ma: [Odebrany Czas] 1000
+- **Przyspieszona Regeneracja** — Jeśli na koniec tury część jest zniszczona, zużywa 100 czasu tej części i w następnej turze ją przywraca.
 
 #### Rozwinięci Rozpruwacze Czasu
 
@@ -732,7 +732,7 @@ Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im był
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Kara dla zabójców czasu
+##### Umiejętność: Kara dla Zabójców Czasu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -750,7 +750,7 @@ Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im był
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Czas na zbawienie
+##### Umiejętność: Czas na Zbawienie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -762,7 +762,7 @@ Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im był
 | ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | obrona: unik |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Czas zabijania czasu
+##### Umiejętność: Czas Zabijania Czasu
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -776,12 +776,12 @@ Skoro od pewnego momentu tylko się ze sobą kłócili, pewnie trudno by im był
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Przyspieszona regeneracja** — Jeśli na koniec tury część jest zniszczona, zużywa 100 czasu tej części i w następnej turze ją przywraca.
-- **Czas wszystkich** — Przy HP 75% przechodzi w 2. fazę. Przy zmianie fazy odzyskuje Poczytalność do 30, a [Odebrany Czas] dzieli się między wszystkie części jako [Czas do Podziału].
-- **Sprawiedliwy wydatek** — Co turę zyskuje: [Wspólne Wydatkowanie Czasu].
-- **Dla wspólnoty czasu** — Na początku tury wszystkie części zyskują: [Ochrona] 5.
+- **Przyspieszona Regeneracja** — Jeśli na koniec tury część jest zniszczona, zużywa 100 czasu tej części i w następnej turze ją przywraca.
+- **Czas Wszystkich** — Przy HP 75% przechodzi w 2. fazę. Przy zmianie fazy odzyskuje Poczytalność do 30, a [Odebrany Czas] dzieli się między wszystkie części jako [Czas do Podziału].
+- **Sprawiedliwy Wydatek** — Co turę zyskuje: [Wspólne Wydatkowanie Czasu].
+- **Dla Wspólnoty Czasu** — Na początku tury wszystkie części zyskują: [Ochrona] 5.
 - **Najpierw jego czas!** — Gdy HP spada poniżej 60%, [Wspólne Wydatkowanie Czasu] zmienia się w [Wewnętrzny Rozłam].
 
 ### Etap 14 · Wieża zegarowa strachu
@@ -1105,7 +1105,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Kontrola poborowa
+##### Umiejętność: Kontrola Poborowa
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1125,10 +1125,10 @@ ZAYIN
 
 **Pasywki:**
 
-- **Złota godzina I** — Jeśli na koniec tury HP wynosi 16%-20%, natychmiast odzyskuje 60% maks. HP. Znika przełamanie. (maks. 1 raz)
-- **Odrzut czasu I** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 2
-- **Gotowość do pożyczki czasu** — Jeśli na początku tury nie ma [Pożyczony Czas T Corp.], licznik Drżenia na sobie rośnie o 5
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Złota Godzina I** — Jeśli na koniec tury HP wynosi 16%-20%, natychmiast odzyskuje 60% maks. HP. Znika przełamanie. (maks. 1 raz)
+- **Odrzut Czasu I** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 2
+- **Gotowość do Pożyczki Czasu** — Jeśli na początku tury nie ma [Pożyczony Czas T Corp.], licznik Drżenia na sobie rośnie o 5
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Poborca 3. klasy T Corp. - Likwidacja (wariant 2)
 
@@ -1165,7 +1165,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Przygotowanie do poboru
+##### Umiejętność: Przygotowanie do Poboru
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1191,10 +1191,10 @@ ZAYIN
 
 **Pasywki:**
 
-- **Złota godzina II** — Jeśli na koniec tury HP wynosi 10%-20%, natychmiast odzyskuje 80% maks. HP. Znika przełamanie. (maks. 1 raz)
-- **Odrzut czasu II** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 3
-- **Pożyczony czas** — Na początku etapu zyskuje: [Pożyczony Czas T Corp.] (licznik +4)
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Złota Godzina II** — Jeśli na koniec tury HP wynosi 10%-20%, natychmiast odzyskuje 80% maks. HP. Znika przełamanie. (maks. 1 raz)
+- **Odrzut Czasu II** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 3
+- **Pożyczony Czas** — Na początku etapu zyskuje: [Pożyczony Czas T Corp.] (licznik +4)
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 **Spotkanie 8 · Walka z Anomalią** (sektor 6; ścieżka 2 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
@@ -1289,7 +1289,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Przygotowanie do poboru
+##### Umiejętność: Przygotowanie do Poboru
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1315,10 +1315,10 @@ ZAYIN
 
 **Pasywki:**
 
-- **Złota godzina II** — Jeśli na koniec tury HP wynosi 10%-20%, natychmiast odzyskuje 80% maks. HP. Znika przełamanie. (maks. 1 raz)
-- **Odrzut czasu II** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 3
-- **Pożyczony czas** — Na początku etapu zyskuje: [Pożyczony Czas T Corp.] (licznik +4)
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Złota Godzina II** — Jeśli na koniec tury HP wynosi 10%-20%, natychmiast odzyskuje 80% maks. HP. Znika przełamanie. (maks. 1 raz)
+- **Odrzut Czasu II** — Po aktywacji Złotej godziny na początku tury zyskuje: [Podatność] 3
+- **Pożyczony Czas** — Na początku etapu zyskuje: [Pożyczony Czas T Corp.] (licznik +4)
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 **Wydarzenie · Ulica T Corp.** (sektor 7; ścieżka 3 z 3) — *Wyobrażenia Rozpruwacza Czasu*
 
@@ -1451,7 +1451,7 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Tej broni już nie użyjesz
+##### Umiejętność: Tej Broni Już nie Użyjesz
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1469,7 +1469,7 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Zbiórka dla większego dobra
+##### Umiejętność: Zbiórka dla Większego Dobra
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1477,8 +1477,8 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
 **Pasywki:**
 
-- **Wspólne osiągnięcie** — Gdy własny atak lub [Wybuch Drżenia] przełamie cel, wszyscy sojusznicy odzyskują 10 pkt Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wspólne Osiągnięcie** — Gdy własny atak lub [Wybuch Drżenia] przełamie cel, wszyscy sojusznicy odzyskują 10 pkt Poczytalności
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 **Spotkanie 11 · Trudna walka** (sektor 8; ścieżka 2 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
@@ -1618,7 +1618,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Tej broni już nie użyjesz
+##### Umiejętność: Tej Broni Już nie Użyjesz
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1636,7 +1636,7 @@ ZAYIN
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Zbiórka dla większego dobra
+##### Umiejętność: Zbiórka dla Większego Dobra
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1644,7 +1644,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 14
 
@@ -1692,7 +1692,7 @@ ZAYIN
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Kara dla zabójców czasu
+##### Umiejętność: Kara dla Zabójców Czasu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1710,7 +1710,7 @@ ZAYIN
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Czas na zbawienie
+##### Umiejętność: Czas na Zbawienie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1728,7 +1728,7 @@ ZAYIN
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Brakuje czasu
+##### Umiejętność: Brakuje Czasu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1736,11 +1736,11 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Ocalony czas** — Na początku walki ma: [Odebrany Czas] 1000
-- **Przyspieszona regeneracja** — Jeśli na koniec tury część jest zniszczona, zużywa 100 czasu tej części i w następnej turze ją przywraca.
-- **Pełna godzina** — Na koniec tury, jeśli [Odebrany Czas] na sobie dzieli się przez 60, zyskuje na nast. turę: [Wzrost Obrażeń od Cięcia] 2, [Wzrost Obrażeń od Przebicia] 2
+- **Ocalony Czas** — Na początku walki ma: [Odebrany Czas] 1000
+- **Przyspieszona Regeneracja** — Jeśli na koniec tury część jest zniszczona, zużywa 100 czasu tej części i w następnej turze ją przywraca.
+- **Pełna Godzina** — Na koniec tury, jeśli [Odebrany Czas] na sobie dzieli się przez 60, zyskuje na nast. turę: [Wzrost Obrażeń od Cięcia] 2, [Wzrost Obrażeń od Przebicia] 2
 
 ### Intervallo IV - loch Czasu zabijania czasu (trudny)
 
@@ -2515,7 +2515,7 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Tej broni już nie użyjesz
+##### Umiejętność: Tej Broni Już nie Użyjesz
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2533,7 +2533,7 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Zbiórka dla większego dobra
+##### Umiejętność: Zbiórka dla Większego Dobra
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2541,10 +2541,10 @@ Zostawiliśmy piszącego starca i pospieszyliśmy dalej.
 
 **Pasywki:**
 
-- **Wspólne osiągnięcie** — Gdy własny atak lub [Wybuch Drżenia] przełamie cel, wszyscy sojusznicy odzyskują 10 pkt Poczytalności
-- **Dla wszystkich** — Przy zyskaniu efektu [Drżenie - Rozdział] zawsze liczy 1 sojusznika, nawet gdy żaden nie żyje
+- **Wspólne Osiągnięcie** — Gdy własny atak lub [Wybuch Drżenia] przełamie cel, wszyscy sojusznicy odzyskują 10 pkt Poczytalności
+- **Dla Wszystkich** — Przy zyskaniu efektu [Drżenie - Rozdział] zawsze liczy 1 sojusznika, nawet gdy żaden nie żyje
 Jeśli efekt [Drżenie - Rozdział] pojawia się, gdy żaden sojusznik nie żyje, zyskuje na następną turę: [Podatność] 1
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 **Spotkanie 11 · Trudna walka** (sektor 10; ścieżka 2 z 2) — *Wyobrażenia Rozpruwacza Czasu*
 
@@ -2649,7 +2649,7 @@ TETH
 
 **Pasywki:**
 
-- **Hiperprzyspieszenie czasu** — Na koniec tury, jeśli żyje, nakłada na nast. turę na losową część Rozpruwacza Czasu: [Ochrona] 1
+- **Hiperprzyspieszenie Czasu** — Na koniec tury, jeśli żyje, nakłada na nast. turę na losową część Rozpruwacza Czasu: [Ochrona] 1
 
 #### Rozpruwacz Czasu (wariant 4)
 
@@ -2745,7 +2745,7 @@ ZAYIN
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Kara dla zabójców czasu
+##### Umiejętność: Kara dla Zabójców Czasu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2763,7 +2763,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          4 |         +6 |      2 |    1 |
 
-##### Umiejętność: Czas na zbawienie
+##### Umiejętność: Czas na Zbawienie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2775,7 +2775,7 @@ ZAYIN
 | ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | obrona: unik |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Czas zabijania czasu
+##### Umiejętność: Czas Zabijania Czasu
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2789,11 +2789,11 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Przyspieszona regeneracja** — Jeśli na koniec tury część jest zniszczona, zużywa 100 czasu tej części i w następnej turze ją przywraca.
-- **Czas wszystkich** — Przy HP 75% przechodzi w 2. fazę. Przy zmianie fazy odzyskuje Poczytalność do 30, a [Odebrany Czas] dzieli się między wszystkie części jako [Czas do Podziału].
-- **Sprawiedliwy wydatek** — Co turę zyskuje: [Wspólne Wydatkowanie Czasu].
-- **Dla wspólnoty czasu** — Na początku tury wszystkie części zyskują: [Ochrona] 5.
+- **Przyspieszona Regeneracja** — Jeśli na koniec tury część jest zniszczona, zużywa 100 czasu tej części i w następnej turze ją przywraca.
+- **Czas Wszystkich** — Przy HP 75% przechodzi w 2. fazę. Przy zmianie fazy odzyskuje Poczytalność do 30, a [Odebrany Czas] dzieli się między wszystkie części jako [Czas do Podziału].
+- **Sprawiedliwy Wydatek** — Co turę zyskuje: [Wspólne Wydatkowanie Czasu].
+- **Dla Wspólnoty Czasu** — Na początku tury wszystkie części zyskują: [Ochrona] 5.
 - **Najpierw jego czas!** — Gdy HP spada poniżej 60%, [Wspólne Wydatkowanie Czasu] zmienia się w [Wewnętrzny Rozłam].
-- **Pełna godzina** — Na koniec tury, jeśli [Odebrany Czas] lub suma [Czas do Podziału] na sobie dzieli się przez 60, zyskuje na nast. turę: [Wzrost Obrażeń od Cięcia] 2, [Wzrost Obrażeń od Przebicia] 2
+- **Pełna Godzina** — Na koniec tury, jeśli [Odebrany Czas] lub suma [Czas do Podziału] na sobie dzieli się przez 60, zyskuje na nast. turę: [Wzrost Obrażeń od Cięcia] 2, [Wzrost Obrażeń od Przebicia] 2

@@ -33,13 +33,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Uderzenie całym ciałem
+##### Umiejętność: Uderzenie Całym Ciałem
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Uderzenie z góry
+##### Umiejętność: Uderzenie z Góry
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -57,7 +57,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 Gdy powyższy efekt zadziała, zyskuje na następną turę: [Wzrost Mocy] 1 (maks. 2)
 - **Uff, moja butelka cała** — Przy końcu tury bez efektu [Krwawienie] na sobie odzyskuje 5 pkt Poczytalności
-- **Muszę napełnić butelkę** — Gdy własne HP nie jest pełne, a cel trafiony własną umiejętnością ma efekt [Krwawienie], odzyskuje 2% maks. HP (2 razy na turę, z zaokrągleniem w dół)
+- **Muszę Napełnić Butelkę** — Gdy własne HP nie jest pełne, a cel trafiony własną umiejętnością ma efekt [Krwawienie], odzyskuje 2% maks. HP (2 razy na turę, z zaokrągleniem w dół)
 
 #### Głodny Kaki
 
@@ -86,7 +86,7 @@ Gdy powyższy efekt zadziała, zyskuje na następną turę: [Wzrost Mocy] 1 (mak
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Pchnięcie ciałem
+##### Umiejętność: Pchnięcie Ciałem
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -110,7 +110,7 @@ Gdy powyższy efekt zadziała, zyskuje na następną turę: [Wzrost Mocy] 1 (mak
 
 Gdy powyższy efekt zadziała, zyskuje na następną turę: [Wzrost Mocy] 1 (maks. 2)
 - **Uff, moja butelka cała** — Przy końcu tury bez efektu [Krwawienie] na sobie odzyskuje 5 pkt Poczytalności
-- **Muszę napełnić butelkę** — Gdy własne HP nie jest pełne, a cel trafiony własną umiejętnością ma efekt [Krwawienie], odzyskuje 2% maks. HP (2 razy na turę, z zaokrągleniem w dół)
+- **Muszę Napełnić Butelkę** — Gdy własne HP nie jest pełne, a cel trafiony własną umiejętnością ma efekt [Krwawienie], odzyskuje 2% maks. HP (2 razy na turę, z zaokrągleniem w dół)
 
 ### Etap 10-3 · Plan
 
@@ -195,9 +195,9 @@ ZAYIN
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Na początku etapu zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Na początku etapu zyskuje: [Le Noir: wełna czesankowa] 5
 Na początku tury zyskuje Tarczę równą ([Le Noir: wełna czesankowa])% maks. HP
-- **Prowadzenie klientów** — Obrażenia zadawane celowi i otrzymywane od niego +10% za każdy punkt efektu [Lekceważenie Komunikatu] celu
+- **Prowadzenie Klientów** — Obrażenia zadawane celowi i otrzymywane od niego +10% za każdy punkt efektu [Lekceważenie Komunikatu] celu
 Obrażenia zadawane celowi, którego [Lekceważenie Komunikatu] wynosi 3, +200%
 
 ### Etap 10-4 · Dom Towarowy Sisyphe
@@ -253,8 +253,8 @@ Zyskuje: [Podatność] 1
 
 - **Digging** — Na początku starcia za każdy efekt, który ma cel, zyskuje na następną turę: [Oddech] (moc 2) (maks. 10)
 - Jeśli cel ma co najmniej 3 efekty, zyskuje na następną turę: [Oddech] (licznik +3)
-- **Wyczekiwanie trendu sezonu** — Jeśli [Oddech] na sobie ma moc co najmniej 6: moc monety +1
-- **Rozpaczliwa obrona resztek** — Na początku tury za każde 10% utraconego HP odzyskuje 3 pkt Poczytalności (maks. 15)
+- **Wyczekiwanie Trendu Sezonu** — Jeśli [Oddech] na sobie ma moc co najmniej 6: moc monety +1
+- **Rozpaczliwa Obrona Resztek** — Na początku tury za każde 10% utraconego HP odzyskuje 3 pkt Poczytalności (maks. 15)
 - **Słyszę… głos innego boga…** — Przy pierwszym pojawieniu się w walce zyskuje: [Słońce] 2
 - Jeśli na początku tury HP po raz pierwszy w tej walce wynosi 50% lub mniej,
 [Słońce] zmienia się w: [Kłujące Słońce]
@@ -303,7 +303,7 @@ ZAYIN
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Beknięcie na pusty żołądek
+##### Umiejętność: Beknięcie na Pusty Żołądek
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -318,7 +318,7 @@ ZAYIN
 **Pasywki:**
 
 - **Smakowity składnik.** — Przy co najmniej 5 efektach na sobie: poziom ataku +3, poziom obrony +3
-- **Zmiękczanie enzymatyczne** — Po przyjęciu ciosu zyskuje na następną turę: Spadek Poziomu Obrony 1, Wzrost Poziomu Ataku 1 (maks. 3 na turę)
+- **Zmiękczanie Enzymatyczne** — Po przyjęciu ciosu zyskuje na następną turę: Spadek Poziomu Obrony 1, Wzrost Poziomu Ataku 1 (maks. 3 na turę)
 
 ### Etap 10-6
 
@@ -492,7 +492,7 @@ ZAYIN
 - **Gotuję pysznie, słyszysz?** — **Z efektem [Posiekane Składniki] na końcu kolejności tury używa umiejętności ‘Ach! Mam przerwę na posiłek, słyszysz?’**
 (nie działa, gdy wszystkie inne cele nie żyją lub gdy ma stan przełamania)
 Jeśli do końca tury nie użyje ‘Ach! Mam przerwę na posiłek, słyszysz?’, zyskuje: [Mam apetyt, słyszysz?] 1
-- **Kulinarne ambicje** — Co 4 tury używa potężnej umiejętności typu Obżarstwo
+- **Kulinarne Ambicje** — Co 4 tury używa potężnej umiejętności typu Obżarstwo
 (zablokowana przełamaniem, działa turę później)
 - Jeśli na koniec tury [Pyszne jedzonko dodaje sił, słyszysz?] wynosi co najmniej 5, w następnej turze używa potężnej umiejętności typu Obżarstwo
 
@@ -548,7 +548,7 @@ ZAYIN
 **Pasywki:**
 
 - **Smakowity składnik.** — Przy co najmniej 5 efektach na sobie: poziom ataku +3, poziom obrony +3
-- **Zmiękczanie enzymatyczne** — Po przyjęciu ciosu zyskuje na następną turę: Spadek Poziomu Obrony 1, Wzrost Poziomu Ataku 1 (maks. 3 na turę)
+- **Zmiękczanie Enzymatyczne** — Po przyjęciu ciosu zyskuje na następną turę: Spadek Poziomu Obrony 1, Wzrost Poziomu Ataku 1 (maks. 3 na turę)
 - **Głodny…** — Jeśli do końca tury Zastępca szefa kuchni nie użyje umiejętności ‘Ach! Mam przerwę na posiłek, słyszysz?’, zyskuje: [Mam apetyt, słyszysz?] 1
 
 ### Etap 10-9
@@ -594,13 +594,13 @@ ZAYIN
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
 
 Na początku tury zyskuje Tarczę równą 10 + (wartość [Le Noir: wełna czesankowa])% maks. HP
 - **Zachowanie** — Za każde łącznie zużyte w walce:
 - 5 pkt licznika efektu [Zachowanie] zyskuje: [Le Noir: wełna czesankowa] 1
 - 10 pkt tego licznika zyskuje: [Zachowanie] 1
-- **Zmiana ku bezruchowi** — Jeśli na początku tury [Zachowanie] na sobie ma licznik co najmniej 10, używa potężnej umiejętności
+- **Zmiana ku Bezruchowi** — Jeśli na początku tury [Zachowanie] na sobie ma licznik co najmniej 10, używa potężnej umiejętności
 
 Przy użyciu z licznikiem 15+,
 zużywa: [Zachowanie] (licznik 3): obrażenia +20%
@@ -649,7 +649,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Komunikat ostrzegawczy
+##### Umiejętność: Komunikat Ostrzegawczy
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -667,13 +667,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ciężka szarża
+##### Umiejętność: Ciężka Szarża
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Dudnienie na całe piętro
+##### Umiejętność: Dudnienie na Całe Piętro
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -685,7 +685,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          6 |         +6 |      1 |    7 |
 
-##### Umiejętność: Dudnienie na całe piętro
+##### Umiejętność: Dudnienie na Całe Piętro
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -701,14 +701,14 @@ ZAYIN
 
 - **Patchwork** — Na początku etapu zyskuje: [Wielowarstwowy Patchwork] 30
 Przy HP 50% lub mniej umiejętności z niektórych schematów zostają zastąpione potężnymi
-- **Kontrola czujności** — Na początku tury działa:
-**- Jeśli co najmniej 1 Grzesznik ma [Czujność] równą 10, dochodzi slot ataku z ‘Komunikat ostrzegawczy’**
+- **Kontrola Czujności** — Na początku tury działa:
+**- Jeśli co najmniej 1 Grzesznik ma [Czujność] równą 10, dochodzi slot ataku z ‘Komunikat Ostrzegawczy’**
 - Nakłada na wszystkich Grzeszników bez efektu [Wdzięczność za Wysłuchanie]: [Czujność] 1
 - Za każdą Tożsamość z efektem [Straszliwa Nieskończona Powtórka] zyskuje: [Powtórka w Pętli] 1
 
 **Po trafieniu umiejętnością Grzesznika** po ataku nakłada na niego **efekt [Czujność]** równy liczbie jej trafień
 - **Wdzięczność** — Na początku tury **jeśli co najmniej 1 Grzesznik ma [Wdzięczność za Wysłuchanie] równą 3, dochodzi slot ataku z ‘Dziękuję… że słuchaliście…’**
-- **Odstrzał spanikowanych** — Obrażenia zadawane celom w panice +200%
+- **Odstrzał Spanikowanych** — Obrażenia zadawane celom w panice +200%
 
 ### Etap 10-11
 
@@ -847,7 +847,7 @@ W starciu z celem, który ma efekt [Chrzest [Szkarłat]] co najmniej 3, siła st
 Gdy **w starciu działa [Krwawienie] celu**, licznik efektu [Pulsowanie] na sobie +1
 Po zabiciu celu licznik efektu [Pulsowanie] na sobie rośnie o (moc [Krwawienie] + licznik [Krwawienie]) celu
 Na początku tury: 3 pkt Poczytalności za 1 licznika [Pulsowanie]
-- **Różane pulsowanie mięśni** — Jeśli na początku tury nie ma efektu [Szał], a **[Pulsowanie] na sobie ma licznik co najmniej 15, zużywa cały licznik efektu [Pulsowanie] i zyskuje: [Szał]**
+- **Różane Pulsowanie Mięśni** — Jeśli na początku tury nie ma efektu [Szał], a **[Pulsowanie] na sobie ma licznik co najmniej 15, zużywa cały licznik efektu [Pulsowanie] i zyskuje: [Szał]**
 
 Przy efekcie [Szał] działa:
 - Przy użyciu umiejętności zyskuje: [Krwawienie] (licznik +3)
@@ -864,9 +864,9 @@ Gdy na koniec tury [Szał] wygasa, **jeśli suma posiadanych efektów [Worek Cie
 ※‘Wyrwane Ciało Szkarłatnego Boga’ z efektem [Instynkt Życia] nie ginie
 ※Na polu walki mogą być maks. 3 ‘Wyrwane Ciała Szkarłatnego Boga’
 - **Przewaga** — Obrażenia zadawane wolniejszym celom +50%
-- **Szał gwałtownych narodzin** — Dopóki część Pępowina nie jest zniszczona, jeśli na koniec tury HP głównego ciała jest poniżej 50%, zyskuje: [Szał]
+- **Szał Gwałtownych Narodzin** — Dopóki część Pępowina nie jest zniszczona, jeśli na koniec tury HP głównego ciała jest poniżej 50%, zyskuje: [Szał]
 Odtąd wartość efektu [Szał] nie spada, dopóki Pępowina nie zostanie zniszczona
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Wyrwane Ciało Szkarłatnego Boga
@@ -898,7 +898,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Słabe skinienie
+##### Umiejętność: Słabe Skinienie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -906,7 +906,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Bezmyślne pulsowanie** — - Przy powstaniu zyskuje [Instynkt Życia] o wartości efektu [Chrzest [Szkarłat]] zabitego celu
+- **Bezmyślne Pulsowanie** — - Przy powstaniu zyskuje [Instynkt Życia] o wartości efektu [Chrzest [Szkarłat]] zabitego celu
 
 Gdy [Instynkt Życia] zniknie, ginie
 
@@ -951,7 +951,7 @@ Gdy [Instynkt Życia] zniknie, ginie
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Agresywny marketing
+##### Umiejętność: Agresywny Marketing
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -959,10 +959,10 @@ Gdy [Instynkt Życia] zniknie, ginie
 
 **Pasywki:**
 
-- **Przemiana materii** — Przy pierwszym wejściu do walki zyskuje: [Pulsowanie] (licznik 10)
+- **Przemiana Materii** — Przy pierwszym wejściu do walki zyskuje: [Pulsowanie] (licznik 10)
 
 Za każde łącznie 10 pkt licznika efektu [Pulsowanie] zużytych w walce zyskuje: [Pulsowanie] 1
-- **Le Rouge: marynarka** — Na koniec tury zyskuje lub traci do 10 pkt licznika efektu [Pulsowanie]
+- **Le Rouge: Marynarka** — Na koniec tury zyskuje lub traci do 10 pkt licznika efektu [Pulsowanie]
 
 Przy przyjęciu ciosu, jeśli atakujący użył umiejętności dającej [Ładunek], przenosi z niego 1 pkt licznika efektu [Ładunek] na siebie (1 raz na umiejętność atakującego)
 Po każdym takim efekcie zyskuje: [Wzrost Poziomu Ataku] 1
@@ -1039,7 +1039,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Na początku etapu zyskuje: [Le Noir: wełna czesankowa] 3
+- **Le Noir: Tkanina** — Na początku etapu zyskuje: [Le Noir: wełna czesankowa] 3
 
 Na początku tury zyskuje Tarczę równą ([Le Noir: wełna czesankowa])% maks. HP (chyba że ma stan przełamania)
 
@@ -1135,7 +1135,7 @@ ZAYIN
 **Efekt Niskiego Morale:** Na początku tury zyskuje: [Spadek Mocy Ataku] 1
 **Efekt Paniki:** Na początku tury zyskuje: [Spadek Mocy Ataku] 1, [Spadek Obrażeń] 1
 
-##### Umiejętność: Ścieg przed igłą - Osnowa (×2)
+##### Umiejętność: Ścieg przed Igłą - Osnowa (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1147,13 +1147,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ścieg za igłą - Osnowa
+##### Umiejętność: Ścieg za Igłą - Osnowa
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ścieg kryty - Osnowa
+##### Umiejętność: Ścieg Kryty - Osnowa
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1186,7 +1186,7 @@ ZAYIN
 **Efekt Niskiego Morale:** Na początku tury zyskuje: [Spadek Mocy Ataku] 1
 **Efekt Paniki:** Na początku tury zyskuje: [Spadek Mocy Ataku] 1, [Spadek Obrażeń] 1
 
-##### Umiejętność: Ścieg przed igłą - Wątek (×2)
+##### Umiejętność: Ścieg przed Igłą - Wątek (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1198,13 +1198,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ścieg za igłą - Wątek
+##### Umiejętność: Ścieg za Igłą - Wątek
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ścieg kryty - Wątek
+##### Umiejętność: Ścieg Kryty - Wątek
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1318,7 +1318,7 @@ ZAYIN
 **Pasywki:**
 
 - **Handmade** — Moc końcowa umiejętności +1 za każdego Igiełka na polu walki
-- **Skargi widać nawet z zatkanymi uszami** — W każdej turze będącej wielokrotnością 3 słychać płacz Kokonu
+- **Skargi Widać Nawet z Zatkanymi Uszami** — W każdej turze będącej wielokrotnością 3 słychać płacz Kokonu
 Od wejścia w fazę 2 płacz Kokonu trwa co turę
 
 W turach z płaczem Kokonu odporność na unieruchomienie
@@ -1358,7 +1358,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Ścieg przed igłą - Osnowa (×2)
+##### Umiejętność: Ścieg przed Igłą - Osnowa (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1370,13 +1370,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ścieg za igłą - Osnowa
+##### Umiejętność: Ścieg za Igłą - Osnowa
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ścieg kryty - Osnowa
+##### Umiejętność: Ścieg Kryty - Osnowa
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1420,7 +1420,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Ścieg przed igłą - Wątek (×2)
+##### Umiejętność: Ścieg przed Igłą - Wątek (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1432,13 +1432,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ścieg za igłą - Wątek
+##### Umiejętność: Ścieg za Igłą - Wątek
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ścieg kryty - Wątek
+##### Umiejętność: Ścieg Kryty - Wątek
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1530,8 +1530,8 @@ Zyskuje: [Podatność] 1
 
 - **Digging** — Na początku starcia za każdy efekt, który ma cel, zyskuje na następną turę: [Oddech] (moc 2) (maks. 10)
 - Jeśli cel ma co najmniej 3 efekty, zyskuje na następną turę: [Oddech] (licznik +3)
-- **Wyczekiwanie trendu sezonu** — Jeśli [Oddech] na sobie ma moc co najmniej 6: moc monety +1
-- **Rozpaczliwa obrona resztek** — Na początku tury za każde 10% utraconego HP odzyskuje 3 pkt Poczytalności (maks. 15)
+- **Wyczekiwanie Trendu Sezonu** — Jeśli [Oddech] na sobie ma moc co najmniej 6: moc monety +1
+- **Rozpaczliwa Obrona Resztek** — Na początku tury za każde 10% utraconego HP odzyskuje 3 pkt Poczytalności (maks. 15)
 - **Słyszę… głos innego boga…** — Przy pierwszym pojawieniu się w walce zyskuje: [Słońce] 2
 - Jeśli na początku tury HP po raz pierwszy w tej walce wynosi 50% lub mniej,
 [Słońce] zmienia się w: [Kłujące Słońce]
@@ -1579,13 +1579,13 @@ Zyskuje: [Podatność] 1
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
 
 Na początku tury zyskuje Tarczę równą 10 + (wartość [Le Noir: wełna czesankowa])% maks. HP
 - **Zachowanie** — Za każde łącznie zużyte w walce:
 - 5 pkt licznika efektu [Zachowanie] zyskuje: [Le Noir: wełna czesankowa] 1
 - 10 pkt tego licznika zyskuje: [Zachowanie] 1
-- **Zmiana ku bezruchowi** — Jeśli na początku tury [Zachowanie] na sobie ma licznik co najmniej 10, używa potężnej umiejętności
+- **Zmiana ku Bezruchowi** — Jeśli na początku tury [Zachowanie] na sobie ma licznik co najmniej 10, używa potężnej umiejętności
 
 Przy użyciu z licznikiem 15+,
 zużywa: [Zachowanie] (licznik 3): obrażenia +20%
@@ -1633,7 +1633,7 @@ zużywa: [Zachowanie] (licznik 3): obrażenia +20%
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Agresywny marketing
+##### Umiejętność: Agresywny Marketing
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1641,15 +1641,15 @@ zużywa: [Zachowanie] (licznik 3): obrażenia +20%
 
 **Pasywki:**
 
-- **Przemiana materii** — Przy pierwszym wejściu do walki zyskuje: [Pulsowanie] (licznik 10)
+- **Przemiana Materii** — Przy pierwszym wejściu do walki zyskuje: [Pulsowanie] (licznik 10)
 
 Za każde łącznie 10 pkt licznika efektu [Pulsowanie] zużytych w walce zyskuje: [Pulsowanie] 1
-- **Le Rouge: marynarka** — Na koniec tury zyskuje lub traci do 10 pkt licznika efektu [Pulsowanie]
+- **Le Rouge: Marynarka** — Na koniec tury zyskuje lub traci do 10 pkt licznika efektu [Pulsowanie]
 
 Przy przyjęciu ciosu, jeśli atakujący użył umiejętności dającej [Ładunek], przenosi z niego 1 pkt licznika efektu [Ładunek] na siebie (1 raz na umiejętność atakującego)
 Po każdym takim efekcie zyskuje: [Wzrost Poziomu Ataku] 1
 Na początku tury zużywa do 5 pkt licznika efektu [Pulsowanie] ponad 15 i odzyskuje (zużyta wartość)% maks. HP
-- **Denim z włókien mięśniowych** — Obrażenia własnych umiejętności +1% za każdy punkt mocy efektu [Pulsowanie] na sobie (maks. 10%)
+- **Denim z Włókien Mięśniowych** — Obrażenia własnych umiejętności +1% za każdy punkt mocy efektu [Pulsowanie] na sobie (maks. 10%)
 
 Jeśli przy użyciu umiejętności HP jest poniżej 50%, licznik efektu [Pulsowanie] zyskiwany z niej +2
 Obrażenia umiejętności +1% za każdy 1% utraconego HP
@@ -2131,7 +2131,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Agresywny marketing
+##### Umiejętność: Agresywny Marketing
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2170,7 +2170,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Ścieg przed igłą - Osnowa (×2)
+##### Umiejętność: Ścieg przed Igłą - Osnowa (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2182,13 +2182,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ścieg za igłą - Osnowa
+##### Umiejętność: Ścieg za Igłą - Osnowa
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ścieg kryty - Osnowa
+##### Umiejętność: Ścieg Kryty - Osnowa
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2236,7 +2236,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Agresywny marketing
+##### Umiejętność: Agresywny Marketing
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2244,10 +2244,10 @@ ZAYIN
 
 **Pasywki:**
 
-- **Przemiana materii** — Przy pierwszym wejściu do walki zyskuje: [Pulsowanie] (licznik 10)
+- **Przemiana Materii** — Przy pierwszym wejściu do walki zyskuje: [Pulsowanie] (licznik 10)
 
 Za każde łącznie 10 pkt licznika efektu [Pulsowanie] zużytych w walce zyskuje: [Pulsowanie] 1
-- **Le Rouge: marynarka** — Na koniec tury zyskuje lub traci do 10 pkt licznika efektu [Pulsowanie]
+- **Le Rouge: Marynarka** — Na koniec tury zyskuje lub traci do 10 pkt licznika efektu [Pulsowanie]
 
 Przy przyjęciu ciosu, jeśli atakujący użył umiejętności dającej [Ładunek], przenosi z niego 1 pkt licznika efektu [Ładunek] na siebie (1 raz na umiejętność atakującego)
 Po każdym takim efekcie zyskuje: [Wzrost Poziomu Ataku] 1
@@ -2300,13 +2300,13 @@ Po przegranym starciu zyskuje: [Pulsowanie] (licznik +2)
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
 
 Na początku tury zyskuje Tarczę równą 10 + (wartość [Le Noir: wełna czesankowa])% maks. HP
 - **Zachowanie** — Za każde łącznie zużyte w walce:
 - 5 pkt licznika efektu [Zachowanie] zyskuje: [Le Noir: wełna czesankowa] 1
 - 10 pkt tego licznika zyskuje: [Zachowanie] 1
-- **Zmiana ku bezruchowi** — Jeśli na początku tury [Zachowanie] na sobie ma licznik co najmniej 10, używa potężnej umiejętności
+- **Zmiana ku Bezruchowi** — Jeśli na początku tury [Zachowanie] na sobie ma licznik co najmniej 10, używa potężnej umiejętności
 
 Przy użyciu z licznikiem 15+,
 zużywa: [Zachowanie] (licznik 3): obrażenia +20%
@@ -2365,8 +2365,8 @@ Zyskuje: [Podatność] 1
 
 - **Digging** — Na początku starcia za każdy efekt, który ma cel, zyskuje na następną turę: [Oddech] (moc 2) (maks. 10)
 - Jeśli cel ma co najmniej 3 efekty, zyskuje na następną turę: [Oddech] (licznik +3)
-- **Wyczekiwanie trendu sezonu** — Jeśli [Oddech] na sobie ma moc co najmniej 6: moc monety +1
-- **Rozpaczliwa obrona resztek** — Na początku tury za każde 10% utraconego HP odzyskuje 3 pkt Poczytalności (maks. 15)
+- **Wyczekiwanie Trendu Sezonu** — Jeśli [Oddech] na sobie ma moc co najmniej 6: moc monety +1
+- **Rozpaczliwa Obrona Resztek** — Na początku tury za każde 10% utraconego HP odzyskuje 3 pkt Poczytalności (maks. 15)
 - **Słyszę… głos innego boga…** — Przy pierwszym pojawieniu się w walce zyskuje: [Słońce] 2
 - Jeśli na początku tury HP po raz pierwszy w tej walce wynosi 50% lub mniej,
 [Słońce] zmienia się w: [Kłujące Słońce]
@@ -2420,8 +2420,8 @@ Zyskuje: [Podatność] 1
 
 - **Digging** — Na początku starcia za każdy efekt, który ma cel, zyskuje na następną turę: [Oddech] (moc 2) (maks. 10)
 - Jeśli cel ma co najmniej 3 efekty, zyskuje na następną turę: [Oddech] (licznik +3)
-- **Wyczekiwanie trendu sezonu** — Jeśli [Oddech] na sobie ma moc co najmniej 6: moc monety +1
-- **Rozpaczliwa obrona resztek** — Na początku tury za każde 10% utraconego HP odzyskuje 3 pkt Poczytalności (maks. 15)
+- **Wyczekiwanie Trendu Sezonu** — Jeśli [Oddech] na sobie ma moc co najmniej 6: moc monety +1
+- **Rozpaczliwa Obrona Resztek** — Na początku tury za każde 10% utraconego HP odzyskuje 3 pkt Poczytalności (maks. 15)
 - **Słyszę… głos innego boga…** — Przy pierwszym pojawieniu się w walce zyskuje: [Słońce] 2
 - Jeśli na początku tury HP po raz pierwszy w tej walce wynosi 50% lub mniej,
 [Słońce] zmienia się w: [Kłujące Słońce]
@@ -2481,13 +2481,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      3 |    1 |
 
-##### Umiejętność: Wzmocnienie tkaniny
+##### Umiejętność: Wzmocnienie Tkaniny
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Dla zachowania
+##### Umiejętność: Dla Zachowania
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2495,13 +2495,13 @@ ZAYIN
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się na etapie zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się na etapie zyskuje: [Le Noir: wełna czesankowa] 5
 
 Na początku tury zyskuje Tarczę równą (wartość [Le Noir: wełna czesankowa])% maks. HP
 
 W stanie przełamania traci cały efekt [Le Noir: wełna czesankowa],
 a gdy przełamanie minie na początku tury, zyskuje: [Le Noir: wełna czesankowa] 5
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 #### Maison du Noir
 
@@ -2540,7 +2540,7 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Same wady
+##### Umiejętność: Same Wady
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2560,13 +2560,13 @@ ZAYIN
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się na etapie zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się na etapie zyskuje: [Le Noir: wełna czesankowa] 5
 
 Na początku tury zyskuje Tarczę równą (wartość [Le Noir: wełna czesankowa])% maks. HP
 
 W stanie przełamania traci cały efekt [Le Noir: wełna czesankowa],
 a gdy przełamanie minie na początku tury, zyskuje: [Le Noir: wełna czesankowa] 5
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-27
 
@@ -2618,19 +2618,19 @@ Po każdym przyjęciu ciosu [Drżenie] na sobie: moc +1, licznik +1 (1 raz na um
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Przypiąć i skroić według wykroju
+##### Umiejętność: Przypiąć i Skroić Według Wykroju
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          3 |         +3 |      4 |    1 |
 
-##### Umiejętność: Coupez dans le Biais
+##### Umiejętność: Coupez Dans le Biais
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +3 |      4 |    4 |
 
-##### Umiejętność: Kopiowanie wykroju
+##### Umiejętność: Kopiowanie Wykroju
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -2644,7 +2644,7 @@ Po każdym przyjęciu ciosu [Drżenie] na sobie: moc +1, licznik +1 (1 raz na um
 
 **Pasywki:**
 
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-28
 
@@ -2708,13 +2708,13 @@ Mimo to… [Obserwacja ocenzurowana]
 | Progi przełamania | 40%                                                                                                                                                                                  |
 | Odporności        | Uderzenie ×1,2; Gniew ×1,2; Żądza ×1,2; Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×0,5 (Odporność); Zazdrość ×0,5 (Odporność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-##### Umiejętność: Narodziny wiosny
+##### Umiejętność: Narodziny Wiosny
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zmierzch jesieni
+##### Umiejętność: Zmierzch Jesieni
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2732,7 +2732,7 @@ Mimo to… [Obserwacja ocenzurowana]
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +4 |      3 |    3 |
 
-##### Umiejętność: Wonny wieniec laurowy
+##### Umiejętność: Wonny Wieniec Laurowy
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2758,22 +2758,22 @@ Mimo to… [Obserwacja ocenzurowana]
 
 **Pasywki:**
 
-- **Lalka ulepiona z gliny** — Na początku etapu odzyskuje całe HP
+- **Lalka Ulepiona z Gliny** — Na początku etapu odzyskuje całe HP
 
 Korpus i części nie otrzymują obrażeń od efektów [Oparzenie], [Krwawienie]
-- **Niewiędnący kwiat** — Na początku walki zyskuje: [Płatki] 1
+- **Niewiędnący Kwiat** — Na początku walki zyskuje: [Płatki] 1
 
 Gdy wpadnie w przełamanie:
 - Zyskuje na następną turę: [Podatność] 2
 - Grzesznicy i jednostki wsparcia odzyskują 20 pkt Poczytalności
 - Na początku tury, w której otrząśnie się z przełamania, [Płatki] wraca do 1
 
-Jeśli na początku tury żaden wróg nie ma efektu [Wieniec Laurowy Pokuty], **zakłada umiejętność ‘Wonny wieniec laurowy’**
+Jeśli na początku tury żaden wróg nie ma efektu [Wieniec Laurowy Pokuty], **zakłada umiejętność ‘Wonny Wieniec Laurowy’**
 - Jeśli założona jest ‘W nadziei powrotu do prochu…’, zakłada ją w następnej turze
 
 **Obrażenia od umiejętności otrzymywane od wrogów bez efektu [Wieniec Laurowy Pokuty] -50%**
 **Obrażenia od umiejętności otrzymywane od wrogów z efektem [Wieniec Laurowy Pokuty] +150%**
-- **Nadejście wiosny** — Jeśli wróg został przełamany, zadaje celowi 20 pkt obrażeń Poczytalności
+- **Nadejście Wiosny** — Jeśli wróg został przełamany, zadaje celowi 20 pkt obrażeń Poczytalności
 
 Jeśli na początku tury **jest cel w stanie Paniki lub Korozji, używa na nim ‘…wróci do grobu ze wszystkim, co pragnie żyć’** (2 razy na turę, w kolejności od najwolniejszych celów, z pominięciem jednostek wsparcia)
 
@@ -2808,19 +2808,19 @@ ZAYIN
 | Progi przełamania | 0%                                                                                                                                                                                   |
 | Odporności        | Uderzenie ×1,2; Gniew ×1,2; Żądza ×1,2; Obżarstwo ×0,75 (Wytrzymałość); Przygnębienie ×0,5 (Odporność); Zazdrość ×0,5 (Odporność); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-##### Umiejętność: Kopiec kwiatów
+##### Umiejętność: Kopiec Kwiatów
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Pęknięcie w sercu
+##### Umiejętność: Pęknięcie w Sercu
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Oplatająca rozpacz
+##### Umiejętność: Oplatająca Rozpacz
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2828,7 +2828,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Z ziemi** — Nie otrzymuje obrażeń od efektów [Oparzenie], [Krwawienie]
+- **Z Ziemi** — Nie otrzymuje obrażeń od efektów [Oparzenie], [Krwawienie]
 
 **Obrażenia przełamania otrzymywane od efektu [Drżenie] +100%**
 
@@ -3027,7 +3027,7 @@ Na początku tury nakłada na wszystkich pozostałych sojuszników: [Spadek Mocy
 
 *Opis:* Część
 
-##### Umiejętność: Zdzieranie skóry
+##### Umiejętność: Zdzieranie Skóry
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3057,7 +3057,7 @@ Na początku tury nakłada na wszystkich pozostałych sojuszników: [Spadek Mocy
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +3 |      1 |    7 |
 
-##### Umiejętność: Tumbling w tłuszczu mózgowym: grzech pierworodny
+##### Umiejętność: Tumbling w Tłuszczu Mózgowym: Grzech Pierworodny
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3071,20 +3071,20 @@ Na początku tury nakłada na wszystkich pozostałych sojuszników: [Spadek Mocy
 
 **Pasywki:**
 
-- **Pozyskiwanie surowej skóry: grzech pierworodny** — Jeśli na początku tury na polu walki są najwyżej 2 jednostki Wygarbowanych Więźniów, powstaje dodatkowy slot
+- **Pozyskiwanie Surowej Skóry: Grzech Pierworodny** — Jeśli na początku tury na polu walki są najwyżej 2 jednostki Wygarbowanych Więźniów, powstaje dodatkowy slot
 Na koniec tury za każdą **jednostkę Wygarbowanego Więźnia na polu walki** zyskuje na następną turę: [Wzrost Obrażeń] 1
-- **Przygotowanie do ponownego garbowania** — Jeśli na polu walki jest poza tą jednostką sojusznik, którego obecne HP jest poniżej 80% maks. HP, powstaje dodatkowy slot
-- **Garbarnia Grzechu Pierworodnego: pełna moc** — Gdy HP Korpusu spadnie poniżej 50% maks. HP, kończy turę, zmienia wzorzec, a wszyscy sojusznicy, w tym ta jednostka, zyskują do końca tej walki: [Upadek Zasad]
-- **Zasady garbarni** — Od 2. tury na początku każdej tury nakłada na 3 losowych wrogów po 1 losowym efekcie z poniższych
+- **Przygotowanie do Ponownego Garbowania** — Jeśli na polu walki jest poza tą jednostką sojusznik, którego obecne HP jest poniżej 80% maks. HP, powstaje dodatkowy slot
+- **Garbarnia Grzechu Pierworodnego: Pełna Moc** — Gdy HP Korpusu spadnie poniżej 50% maks. HP, kończy turę, zmienia wzorzec, a wszyscy sojusznicy, w tym ta jednostka, zyskują do końca tej walki: [Upadek Zasad]
+- **Zasady Garbarni** — Od 2. tury na początku każdej tury nakłada na 3 losowych wrogów po 1 losowym efekcie z poniższych
 - [Zasada: Zakaz niszczenia surowej skóry]
 - [Zasada: Zakaz ponaglania garbowania]
 - [Zasada: Zakaz agresywnej postawy]
 - [Zasada: Zakaz postawy obronnej]
 
 Za złamanie zasady nakłada: [Złamanie Zasad Garbarni] 1
-- **Walka trwa dalej** — Zaczyna etap z 90% HP i 45 pkt Poczytalności
+- **Walka Trwa Dalej** — Zaczyna etap z 90% HP i 45 pkt Poczytalności
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury panikuje, Poczytalność wynosi 30.
+- **Wyjście z Paniki** — Jeśli na koniec tury panikuje, Poczytalność wynosi 30.
 
 #### Wygarbowany Więzień
 
@@ -3114,19 +3114,19 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Natrysk tłuszczu mózgowego (×2)
+##### Umiejętność: Natrysk Tłuszczu Mózgowego (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wcieranie tłuszczu mózgowego (×2)
+##### Umiejętność: Wcieranie Tłuszczu Mózgowego (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Pokutny embossing
+##### Umiejętność: Pokutny Embossing
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3191,7 +3191,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +4 |      2 |    3 |
 
-##### Umiejętność: Milczące świadectwo
+##### Umiejętność: Milczące Świadectwo
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3235,7 +3235,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Walka trwa dalej** — Zaczyna etap z 80% HP i 45 pkt Poczytalności
+- **Walka Trwa Dalej** — Zaczyna etap z 80% HP i 45 pkt Poczytalności
 
 #### Sprzedawca Le Noir
 
@@ -3296,7 +3296,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
 
 Na początku tury zyskuje Tarczę równą 10 + (wartość [Le Noir: wełna czesankowa])% maks. HP
 
@@ -3339,7 +3339,7 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Same wady
+##### Umiejętność: Same Wady
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3359,13 +3359,13 @@ ZAYIN
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się na etapie zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się na etapie zyskuje: [Le Noir: wełna czesankowa] 5
 
 Na początku tury zyskuje Tarczę równą (wartość [Le Noir: wełna czesankowa])% maks. HP
 
 W stanie przełamania traci cały efekt [Le Noir: wełna czesankowa],
 a gdy przełamanie minie na początku tury, zyskuje: [Le Noir: wełna czesankowa] 5
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-32
 
@@ -3469,11 +3469,11 @@ ZAYIN
 **Pasywki:**
 
 - **Handmade** — Moc końcowa umiejętności +1 za każdego Igiełka na polu walki
-- **Skargi widać nawet z zatkanymi uszami** — Płacz Kokonu trwa co turę
+- **Skargi Widać Nawet z Zatkanymi Uszami** — Płacz Kokonu trwa co turę
 Odporność na unieruchomienie
 - **Szycie** — Wobec celów z odpornością na Przebicie lub Zazdrość co najmniej 1,5 nakładana wartość [Igłogwóźdź] +1
 - **Drobne, ostre gwoździe** — Gdy umiejętność nakłada moc [Krwawienie] na wroga z efektem [Igłogwóźdź], nakładana moc rośnie o (wartość [Igłogwóźdź] celu) (maks. 3)
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 Na początku etapu zyskuje: [Palące Promienie Słońca [Król Szycia]]
 
@@ -3564,14 +3564,14 @@ ZAYIN
 
 **Pasywki:**
 
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem palących promieni słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem palących promieni słońca
 Na początku etapu zyskuje: [Palące Promienie Słońca [Zastępca szefa kuchni]]
 - **Zastępca szefa kuchni** — **Po zabiciu celu umiejętnością ataku zyskuje: [Posiekane Składniki] 1**
 - Za każde 3 efekty, celu przy użyciu umiejętności, dodatkowo [Posiekane Składniki] 1 (maks. 2)
 - **Gotuję pysznie, słyszysz?** — **Z efektem [Posiekane Składniki] na końcu kolejności tury używa umiejętności ‘Ach! Mam przerwę na posiłek, słyszysz?’**
 (nie działa, gdy wszystkie inne cele nie żyją lub gdy ma stan przełamania)
 Jeśli do końca tury nie użyje ‘Ach! Mam przerwę na posiłek, słyszysz?’, zyskuje: [Mam apetyt, słyszysz?] 1
-- **Kulinarne ambicje** — Co 4 tury używa potężnej umiejętności typu Obżarstwo
+- **Kulinarne Ambicje** — Co 4 tury używa potężnej umiejętności typu Obżarstwo
 (zablokowana przełamaniem, działa turę później)
 - Jeśli na koniec tury [Pyszne jedzonko dodaje sił, słyszysz?] wynosi co najmniej 5, w następnej turze używa potężnej umiejętności typu Obżarstwo
 
@@ -3627,9 +3627,9 @@ ZAYIN
 **Pasywki:**
 
 - **Smakowity składnik.** — Przy co najmniej 5 efektach na sobie: poziom ataku +3, poziom obrony +3
-- **Zmiękczanie enzymatyczne** — Po przyjęciu ciosu zyskuje na następną turę: Spadek Poziomu Obrony 1, Wzrost Poziomu Ataku 1 (maks. 3 na turę)
+- **Zmiękczanie Enzymatyczne** — Po przyjęciu ciosu zyskuje na następną turę: Spadek Poziomu Obrony 1, Wzrost Poziomu Ataku 1 (maks. 3 na turę)
 - **Głodny…** — Jeśli do końca tury Zastępca szefa kuchni nie użyje umiejętności ‘Ach! Mam przerwę na posiłek, słyszysz?’, zyskuje: [Mam apetyt, słyszysz?] 1
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-34
 
@@ -3670,7 +3670,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Komunikat ostrzegawczy
+##### Umiejętność: Komunikat Ostrzegawczy
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3688,13 +3688,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ciężka szarża
+##### Umiejętność: Ciężka Szarża
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Dudnienie na całe piętro
+##### Umiejętność: Dudnienie na Całe Piętro
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3706,7 +3706,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          6 |         +6 |      1 |    7 |
 
-##### Umiejętność: Dudnienie na całe piętro
+##### Umiejętność: Dudnienie na Całe Piętro
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3720,18 +3720,18 @@ ZAYIN
 
 **Pasywki:**
 
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem palących promieni słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem palących promieni słońca
 Na początku etapu odzyskuje całe HP i zyskuje: [Palące Promienie Słońca [Menedżer 3. piętra]]
 - **Patchwork** — Na początku etapu zyskuje: [Wielowarstwowy Patchwork] 30
 Przy HP 50% lub mniej umiejętności z niektórych schematów zostają zastąpione potężnymi
-- **Kontrola czujności** — Na początku tury działa:
-**- Jeśli co najmniej 1 Grzesznik ma [Czujność] równą 10, dochodzi slot ataku z ‘Komunikat ostrzegawczy’**
+- **Kontrola Czujności** — Na początku tury działa:
+**- Jeśli co najmniej 1 Grzesznik ma [Czujność] równą 10, dochodzi slot ataku z ‘Komunikat Ostrzegawczy’**
 - Nakłada na wszystkich Grzeszników bez efektu [Wdzięczność za Wysłuchanie]: [Czujność] 1
 - Za każdą Tożsamość z efektem [Straszliwa Nieskończona Powtórka] zyskuje: [Powtórka w Pętli] 1
 
 **Po trafieniu umiejętnością Grzesznika** po ataku nakłada na niego **efekt [Czujność]** równy liczbie jej trafień
 - **Wdzięczność** — Na początku tury **jeśli co najmniej 1 Grzesznik ma [Wdzięczność za Wysłuchanie] równą 3, dochodzi slot ataku z ‘Dziękuję… że słuchaliście…’**
-- **Odstrzał spanikowanych** — Obrażenia zadawane celom w panice +200%
+- **Odstrzał Spanikowanych** — Obrażenia zadawane celom w panice +200%
 
 ### Etap 10-38
 
@@ -3821,13 +3821,13 @@ Przy ciosie: [Splątanie] 1 (6 razy/umiej.)
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |         17 |         −4 |      1 |    3 |
 
-##### Umiejętność: Splątane i skłębione
+##### Umiejętność: Splątane i Skłębione
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |         14 |         −1 |      3 |    1 |
 
-##### Umiejętność: Szamotanina pradawnego bytu
+##### Umiejętność: Szamotanina Pradawnego Bytu
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3839,7 +3839,7 @@ Przy ciosie: [Splątanie] 1 (6 razy/umiej.)
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |         16 |         −2 |      2 |    3 |
 
-##### Umiejętność: Paszcza otchłani
+##### Umiejętność: Paszcza Otchłani
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3853,20 +3853,20 @@ Przy ciosie: [Splątanie] 1 (6 razy/umiej.)
 
 **Pasywki:**
 
-- **Nieustający lament** — Zaczyna etap w stanie Paniki
+- **Nieustający Lament** — Zaczyna etap w stanie Paniki
 
 W stanie Paniki działają poniższe efekty
 - **Celem wszystkich ataków jest Pwie**
 - Gdy głównym celem użytej umiejętności jest Pwie: wzrost siły starcia i mocy bazowej
 - Na początku walki wszystkie monety umiejętności zmieniają się w: [Niezniszczalna Moneta]
-- **Splątana czarna nić** — Umiejętności oraz efekty spadku morale i Paniki nakładają na wrogów: [Splątanie]
+- **Splątana Czarna Nić** — Umiejętności oraz efekty spadku morale i Paniki nakładają na wrogów: [Splątanie]
 ※[Splątanie] **można zmniejszyć umiejętnością obronną lub określonymi umiejętnościami**
 
 Po przyjęciu ciosu działają efekty:
 - Zyskuje: [Prujące się Czarne Nitki] 1
 - Jeśli umiejętność, która zadała cios, jest **typu Cięcie**, zyskuje dodatkowo: [Prujące się Czarne Nitki] 1
 - Po ciosie umiejętnością z **wagą ataku co najmniej 5** zyskuje na następną turę: [Zbita Czarna Nić] (1 raz na turę)
-- **W wody pradawnego morza** — Gdy część wejdzie w **stan przełamania**, **usuwa po 1 progu przełamania z pozostałych części i kończy turę**
+- **W Wody Pradawnego Morza** — Gdy część wejdzie w **stan przełamania**, **usuwa po 1 progu przełamania z pozostałych części i kończy turę**
 Potem w następnej turze wszystkie części zyskują: [Kałuża Czarnej Wody]
 
 Jeśli **[Kałuża Czarnej Wody] zniknie od przyjętych ciosów**:
@@ -3876,7 +3876,7 @@ Jeśli **[Kałuża Czarnej Wody] zniknie od przyjętych ciosów**:
 Jeśli na koniec tury [Kałuża Czarnej Wody] zniknie:
 - Zyskuje: [Prujące się Czarne Nitki] (7 - pozostała moc)
 - Zyskuje na następną turę: [Instynkt Dawnego Drapieżcy] 1
-- **Nieobeschnięta wilgoć** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -50%
+- **Nieobeschnięta Wilgoć** — Obrażenia HP, Poczytalności i przełamania otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -50%
 
 Typ paniki się nie zmienia; jeśli na koniec tury trwa stan Paniki, Poczytalność spada do 0
 
@@ -3929,13 +3929,13 @@ ZAYIN
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ścieg łańcuszkowy
+##### Umiejętność: Ścieg Łańcuszkowy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          5 |         +2 |      2 |    1 |
 
-##### Umiejętność: Ścieg stębnowy
+##### Umiejętność: Ścieg Stębnowy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4016,7 +4016,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem palących promieni słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem palących promieni słońca
 
 Na początku etapu zyskuje: [Zachowanie] (moc 2, licznik 15)
 
@@ -4051,13 +4051,13 @@ Zaczyna etap z 30 pkt Poczytalności i zyskuje 1000 pkt nieulotnej Tarczy
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Uderzenie całym ciałem
+##### Umiejętność: Uderzenie Całym Ciałem
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          3 |         +5 |      2 |    1 |
 
-##### Umiejętność: Uderzenie z góry
+##### Umiejętność: Uderzenie z Góry
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4075,8 +4075,8 @@ Zaczyna etap z 30 pkt Poczytalności i zyskuje 1000 pkt nieulotnej Tarczy
 
 Gdy powyższy efekt zadziała, zyskuje na następną turę: [Wzrost Mocy] 1 (maks. 2)
 - **Uff, moja butelka cała** — Przy końcu tury bez efektu [Krwawienie] na sobie odzyskuje 5 pkt Poczytalności
-- **Muszę napełnić butelkę** — Gdy własne HP nie jest pełne, a cel trafiony własną umiejętnością ma efekt [Krwawienie], odzyskuje 2% maks. HP (2 razy na turę, z zaokrągleniem w dół)
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Muszę Napełnić Butelkę** — Gdy własne HP nie jest pełne, a cel trafiony własną umiejętnością ma efekt [Krwawienie], odzyskuje 2% maks. HP (2 razy na turę, z zaokrągleniem w dół)
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 #### Głodny Kaki (wariant 2)
 
@@ -4105,7 +4105,7 @@ Gdy powyższy efekt zadziała, zyskuje na następną turę: [Wzrost Mocy] 1 (mak
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Pchnięcie ciałem
+##### Umiejętność: Pchnięcie Ciałem
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4129,8 +4129,8 @@ Gdy powyższy efekt zadziała, zyskuje na następną turę: [Wzrost Mocy] 1 (mak
 
 Gdy powyższy efekt zadziała, zyskuje na następną turę: [Wzrost Mocy] 1 (maks. 2)
 - **Uff, moja butelka cała** — Przy końcu tury bez efektu [Krwawienie] na sobie odzyskuje 5 pkt Poczytalności
-- **Muszę napełnić butelkę** — Gdy własne HP nie jest pełne, a cel trafiony własną umiejętnością ma efekt [Krwawienie], odzyskuje 2% maks. HP (2 razy na turę, z zaokrągleniem w dół)
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Muszę Napełnić Butelkę** — Gdy własne HP nie jest pełne, a cel trafiony własną umiejętnością ma efekt [Krwawienie], odzyskuje 2% maks. HP (2 razy na turę, z zaokrągleniem w dół)
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-46
 
@@ -4215,11 +4215,11 @@ ZAYIN
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Na początku etapu zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Na początku etapu zyskuje: [Le Noir: wełna czesankowa] 5
 Na początku tury zyskuje Tarczę równą ([Le Noir: wełna czesankowa])% maks. HP
-- **Prowadzenie klientów** — Obrażenia zadawane celowi i otrzymywane od niego +10% za każdy punkt efektu [Lekceważenie Komunikatu] celu
+- **Prowadzenie Klientów** — Obrażenia zadawane celowi i otrzymywane od niego +10% za każdy punkt efektu [Lekceważenie Komunikatu] celu
 Obrażenia zadawane celowi, którego [Lekceważenie Komunikatu] wynosi 3, +200%
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 #### Sprzedawca Le Noir (wariant 2)
 
@@ -4274,10 +4274,10 @@ ZAYIN
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
 
 Na początku tury zyskuje Tarczę równą 10 + (wartość [Le Noir: wełna czesankowa])% maks. HP
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-47
 
@@ -4336,7 +4336,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Agresywny marketing
+##### Umiejętność: Agresywny Marketing
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4344,7 +4344,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-48
 
@@ -4387,7 +4387,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Agresywny marketing
+##### Umiejętność: Agresywny Marketing
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4395,10 +4395,10 @@ ZAYIN
 
 **Pasywki:**
 
-- **Przemiana materii** — Przy pierwszym wejściu do walki zyskuje: [Pulsowanie] (licznik 10)
+- **Przemiana Materii** — Przy pierwszym wejściu do walki zyskuje: [Pulsowanie] (licznik 10)
 
 Za każde łącznie 10 pkt licznika efektu [Pulsowanie] zużytych w walce zyskuje: [Pulsowanie] 1
-- **Le Rouge: marynarka** — Na koniec tury zyskuje lub traci do 10 pkt licznika efektu [Pulsowanie]
+- **Le Rouge: Marynarka** — Na koniec tury zyskuje lub traci do 10 pkt licznika efektu [Pulsowanie]
 
 Przy przyjęciu ciosu, jeśli atakujący użył umiejętności dającej [Ładunek], przenosi z niego 1 pkt licznika efektu [Ładunek] na siebie (1 raz na umiejętność atakującego)
 Po każdym takim efekcie zyskuje: [Wzrost Poziomu Ataku] 1
@@ -4411,7 +4411,7 @@ Obrażenia umiejętności +1% za każdy 1% utraconego HP
 [Słońce] zmienia się w: [Kłujące Słońce]
 
 Po przegranym starciu zyskuje: [Pulsowanie] (licznik +2)
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-49
 
@@ -4482,10 +4482,10 @@ ZAYIN
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Na początku etapu zyskuje: [Le Noir: wełna czesankowa] 3
+- **Le Noir: Tkanina** — Na początku etapu zyskuje: [Le Noir: wełna czesankowa] 3
 
 Na początku tury zyskuje Tarczę równą ([Le Noir: wełna czesankowa])% maks. HP (chyba że ma stan przełamania)
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem palących promieni słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem palących promieni słońca
 
 Na początku etapu zyskuje: [Zachowanie] (moc 2, licznik 15)
 
@@ -4535,7 +4535,7 @@ ZAYIN
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Beknięcie na pusty żołądek
+##### Umiejętność: Beknięcie na Pusty Żołądek
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4550,8 +4550,8 @@ ZAYIN
 **Pasywki:**
 
 - **Smakowity składnik.** — Przy co najmniej 5 efektach na sobie: poziom ataku +3, poziom obrony +3
-- **Zmiękczanie enzymatyczne** — Po przyjęciu ciosu zyskuje na następną turę: Spadek Poziomu Obrony 1, Wzrost Poziomu Ataku 1 (maks. 3 na turę)
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Zmiękczanie Enzymatyczne** — Po przyjęciu ciosu zyskuje na następną turę: Spadek Poziomu Obrony 1, Wzrost Poziomu Ataku 1 (maks. 3 na turę)
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-53
 
@@ -4622,12 +4622,12 @@ Zyskuje: [Podatność] 1
 
 - **Digging** — Na początku starcia za każdy efekt, który ma cel, zyskuje na następną turę: [Oddech] (moc 2) (maks. 10)
 - Jeśli cel ma co najmniej 3 efekty, zyskuje na następną turę: [Oddech] (licznik +3)
-- **Wyczekiwanie trendu sezonu** — Jeśli [Oddech] na sobie ma moc co najmniej 6: moc monety +1
-- **Rozpaczliwa obrona resztek** — Na początku tury za każde 10% utraconego HP odzyskuje 3 pkt Poczytalności (maks. 15)
+- **Wyczekiwanie Trendu Sezonu** — Jeśli [Oddech] na sobie ma moc co najmniej 6: moc monety +1
+- **Rozpaczliwa Obrona Resztek** — Na początku tury za każde 10% utraconego HP odzyskuje 3 pkt Poczytalności (maks. 15)
 - **Słyszę… głos innego boga…** — Przy pierwszym pojawieniu się w walce zyskuje: [Słońce] 2
 - Jeśli na początku tury HP po raz pierwszy w tej walce wynosi 50% lub mniej,
 [Słońce] zmienia się w: [Kłujące Słońce]
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-54
 
@@ -4684,17 +4684,17 @@ Zyskuje: [Podatność] 1
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
 
 Na początku tury zyskuje Tarczę równą 10 + (wartość [Le Noir: wełna czesankowa])% maks. HP
 - **Zachowanie** — Za każde łącznie zużyte w walce:
 - 5 pkt licznika efektu [Zachowanie] zyskuje: [Le Noir: wełna czesankowa] 1
 - 10 pkt tego licznika zyskuje: [Zachowanie] 1
-- **Zmiana ku bezruchowi** — Jeśli na początku tury [Zachowanie] na sobie ma licznik co najmniej 10, używa potężnej umiejętności
+- **Zmiana ku Bezruchowi** — Jeśli na początku tury [Zachowanie] na sobie ma licznik co najmniej 10, używa potężnej umiejętności
 
 Przy użyciu z licznikiem 15+,
 zużywa: [Zachowanie] (licznik 3): obrażenia +20%
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-57
 
@@ -4739,7 +4739,7 @@ zużywa: [Zachowanie] (licznik 3): obrażenia +20%
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Agresywny marketing
+##### Umiejętność: Agresywny Marketing
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4747,19 +4747,19 @@ zużywa: [Zachowanie] (licznik 3): obrażenia +20%
 
 **Pasywki:**
 
-- **Przemiana materii** — Przy pierwszym wejściu do walki zyskuje: [Pulsowanie] (licznik 10)
+- **Przemiana Materii** — Przy pierwszym wejściu do walki zyskuje: [Pulsowanie] (licznik 10)
 
 Za każde łącznie 10 pkt licznika efektu [Pulsowanie] zużytych w walce zyskuje: [Pulsowanie] 1
-- **Le Rouge: marynarka** — Na koniec tury zyskuje lub traci do 10 pkt licznika efektu [Pulsowanie]
+- **Le Rouge: Marynarka** — Na koniec tury zyskuje lub traci do 10 pkt licznika efektu [Pulsowanie]
 
 Przy przyjęciu ciosu, jeśli atakujący użył umiejętności dającej [Ładunek], przenosi z niego 1 pkt licznika efektu [Ładunek] na siebie (1 raz na umiejętność atakującego)
 Po każdym takim efekcie zyskuje: [Wzrost Poziomu Ataku] 1
 Na początku tury zużywa do 5 pkt licznika efektu [Pulsowanie] ponad 15 i odzyskuje (zużyta wartość)% maks. HP
-- **Denim z włókien mięśniowych** — Obrażenia własnych umiejętności +1% za każdy punkt mocy efektu [Pulsowanie] na sobie (maks. 10%)
+- **Denim z Włókien Mięśniowych** — Obrażenia własnych umiejętności +1% za każdy punkt mocy efektu [Pulsowanie] na sobie (maks. 10%)
 
 Jeśli przy użyciu umiejętności HP jest poniżej 50%, licznik efektu [Pulsowanie] zyskiwany z niej +2
 Obrażenia umiejętności +1% za każdy 1% utraconego HP
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-58
 
@@ -4784,7 +4784,7 @@ Obrażenia umiejętności +1% za każdy 1% utraconego HP
 **Efekt Niskiego Morale:** Na początku tury zyskuje: [Spadek Mocy Ataku] 1
 **Efekt Paniki:** Na początku tury zyskuje: [Spadek Mocy Ataku] 1, [Spadek Obrażeń] 1
 
-##### Umiejętność: Ścieg przed igłą - Osnowa (×2)
+##### Umiejętność: Ścieg przed Igłą - Osnowa (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4796,13 +4796,13 @@ Obrażenia umiejętności +1% za każdy 1% utraconego HP
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ścieg za igłą - Osnowa
+##### Umiejętność: Ścieg za Igłą - Osnowa
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ścieg kryty - Osnowa
+##### Umiejętność: Ścieg Kryty - Osnowa
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -4815,7 +4815,7 @@ Obrażenia umiejętności +1% za każdy 1% utraconego HP
 - **Słyszę… głos innego boga…** — Przy pierwszym pojawieniu się w walce zyskuje: [Słońce] 2
 - Jeśli na początku tury HP po raz pierwszy w tej walce wynosi 50% lub mniej,
 [Słońce] zmienia się w: [Kłujące Słońce]
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 #### Igiełek Wątku (wariant 3)
 
@@ -4836,7 +4836,7 @@ Obrażenia umiejętności +1% za każdy 1% utraconego HP
 **Efekt Niskiego Morale:** Na początku tury zyskuje: [Spadek Mocy Ataku] 1
 **Efekt Paniki:** Na początku tury zyskuje: [Spadek Mocy Ataku] 1, [Spadek Obrażeń] 1
 
-##### Umiejętność: Ścieg przed igłą - Wątek (×2)
+##### Umiejętność: Ścieg przed Igłą - Wątek (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4848,13 +4848,13 @@ Obrażenia umiejętności +1% za każdy 1% utraconego HP
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ścieg za igłą - Wątek
+##### Umiejętność: Ścieg za Igłą - Wątek
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Ścieg kryty - Wątek
+##### Umiejętność: Ścieg Kryty - Wątek
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -4867,7 +4867,7 @@ Obrażenia umiejętności +1% za każdy 1% utraconego HP
 - **Słyszę… głos innego boga…** — Przy pierwszym pojawieniu się w walce zyskuje: [Słońce] 2
 - Jeśli na początku tury HP po raz pierwszy w tej walce wynosi 50% lub mniej,
 [Słońce] zmienia się w: [Kłujące Słońce]
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-59
 
@@ -4910,7 +4910,7 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Same wady
+##### Umiejętność: Same Wady
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -4930,13 +4930,13 @@ ZAYIN
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się na etapie zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się na etapie zyskuje: [Le Noir: wełna czesankowa] 5
 
 Na początku tury zyskuje Tarczę równą (wartość [Le Noir: wełna czesankowa])% maks. HP
 
 W stanie przełamania traci cały efekt [Le Noir: wełna czesankowa],
 a gdy przełamanie minie na początku tury, zyskuje: [Le Noir: wełna czesankowa] 5
-- **Piekące promienie słońca** — Stan z podniesionym poziomem pod wpływem słońca
+- **Piekące Promienie Słońca** — Stan z podniesionym poziomem pod wpływem słońca
 
 ### Etap 10-92
 
@@ -4995,7 +4995,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Le Noir: tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
+- **Le Noir: Tkanina** — Przy pierwszym pojawieniu się w walce zyskuje: [Le Noir: wełna czesankowa] 5
 
 Na początku tury zyskuje Tarczę równą 10 + (wartość [Le Noir: wełna czesankowa])% maks. HP
 
@@ -5330,7 +5330,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Agresywny marketing
+##### Umiejętność: Agresywny Marketing
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -5392,7 +5392,7 @@ Obrażenia umiejętności zużywających efekt [Zachowanie] -25%
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +2 |      3 |    2 |
 
-##### Umiejętność: Poczucie grzechu cię zdusi
+##### Umiejętność: Poczucie Grzechu Cię Zdusi
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -5470,25 +5470,25 @@ ZAYIN
 | Progi przełamania | 70%                                                                                                                                                                      |
 | Odporności        | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Żądza ×1,2; Lenistwo ×1,2; Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-##### Umiejętność: Przygotowanie gwoździ krawieckich
+##### Umiejętność: Przygotowanie Gwoździ Krawieckich
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wykroje i projekty
+##### Umiejętność: Wykroje i Projekty
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Stały punkt widzenia
+##### Umiejętność: Stały Punkt Widzenia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          3 |         +3 |      4 |    3 |
 
-##### Umiejętność: Zgodnie z perspektywą
+##### Umiejętność: Zgodnie z Perspektywą
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5528,7 +5528,7 @@ ZAYIN
 | Progi przełamania | 50%                                                                                         |
 | Odporności        | Żądza ×1,2; Lenistwo ×1,2; Zazdrość ×1,2; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-##### Umiejętność: Plan domu towarowego
+##### Umiejętność: Plan Domu Towarowego
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5674,19 +5674,19 @@ ZAYIN
 | Szybkość   | 2–4                                                                                                                                                                                   |
 | Odporności | Cięcie ×0,8; Przebicie ×0,8; Uderzenie ×0,8; Gniew ×0,75 (Wytrzymałość); Żądza ×1,2; Obżarstwo ×1,2; Zazdrość ×0,75 (Wytrzymałość); Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-##### Umiejętność: Je m'expulse
+##### Umiejętność: Je M'expulse
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          6 |         +4 |      2 |    3 |
 
-##### Umiejętność: Je me crache
+##### Umiejętność: Je Me Crache
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          8 |         +9 |      1 |    1 |
 
-##### Umiejętność: Je m'abjecte
+##### Umiejętność: Je M'abjecte
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -5740,7 +5740,7 @@ ZAYIN
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |         15 |         +3 |      4 |    7 |
 
-##### Umiejętność: Le Trait unaire
+##### Umiejętność: Le Trait Unaire
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -5768,11 +5768,11 @@ Moc efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] 
 Obrażenia HP i Poczytalności otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -50%
 Stała panika
 Jeśli na koniec tury trwa panika, Poczytalność wynosi 0
-- **Pouvoirs de la vie** — Gdy sojusznik zostanie przełamany od obrażeń,
+- **Pouvoirs de la Vie** — Gdy sojusznik zostanie przełamany od obrażeń,
 **usuwa jego przełamanie i każe mu wykonać Atak Wspierający**, używając ‘Le Manque-à-être’ (1 raz na turę)
 
 Po śmierci sojusznika na początku następnej tury przywołuje Wyrwane Ciało Szkarłatnego Boga z efektem [Głos Szkarłatnego Boga] 3
-- **Czas dać odpowiedź** — Po spełnieniu 1 z warunków zmienia się schemat:
+- **Czas Dać Odpowiedź** — Po spełnieniu 1 z warunków zmienia się schemat:
 - **Ma [Pamięć Pwie] 3**
 - Obecne HP spada poniżej 25% maks. HP
 - **Ręka, której nie mogli ani odepchnąć, ani pochwycić** — Na początku tury za każdy Starszy personel Le Rouge na polu walki zyskuje: [Ochrona] 2
@@ -5823,7 +5823,7 @@ ZAYIN
 
 - **Ciało zmuszone, by znów żyć** — Gdy [Głos Szkarłatnego Boga] zanika, wraca do pierwotnej postaci (Starszy personel Le Rouge) i odzyskuje 5 pkt Poczytalności za każde 10 pkt HP, które zostało w postaci Wyrwanego Ciała Szkarłatnego Boga. Zyskuje: [Pulsowanie] (licznik +2)
 - Jeśli zyskany licznik efektu [Pulsowanie] wynosi co najmniej 10, zużywa cały licznik i za każde 5 zużytego zyskuje na następną turę: [Szał [Le Désir]] 1
-- **Ochłapy przywarte do ziemi** — Grzesznicy nie mogą obrać tej jednostki za cel
+- **Ochłapy Przywarte do Ziemi** — Grzesznicy nie mogą obrać tej jednostki za cel
 
 #### Starszy personel Le Rouge
 
@@ -5886,7 +5886,7 @@ ZAYIN
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Modlitwa ku głosowi
+##### Umiejętność: Modlitwa ku Głosowi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5894,8 +5894,8 @@ ZAYIN
 
 **Pasywki:**
 
-- **Ślady życia** — Po śmierci daje po stronie wroga 2 zasoby E.G.O losowego typu spośród tych o najmniejszej ilości
-- **Łaska spływająca na ciało** — **Jeśli ma efekt [Szał [Le Désir]]**, działa co następuje:
+- **Ślady Życia** — Po śmierci daje po stronie wroga 2 zasoby E.G.O losowego typu spośród tych o najmniejszej ilości
+- **Łaska Spływająca na Ciało** — **Jeśli ma efekt [Szał [Le Désir]]**, działa co następuje:
 - Obrażenia otrzymywane od umiejętności -50%
 - Na początku tury Poczytalność rośnie do maksimum, zyskuje: [Pulsowanie] 1. [Pulsowanie] na sobie: licznik +5
 
@@ -5948,13 +5948,13 @@ Obrażenia umiejętności zużywających efekt [Zachowanie] -25%
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Gwóźdź pokuty
+##### Umiejętność: Gwóźdź Pokuty
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Gwóźdź kary
+##### Umiejętność: Gwóźdź Kary
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -5978,7 +5978,7 @@ Obrażenia umiejętności zużywających efekt [Zachowanie] -25%
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Przyjmij karę
+##### Umiejętność: Przyjmij Karę
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -5990,7 +5990,7 @@ Obrażenia umiejętności zużywających efekt [Zachowanie] -25%
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +2 |      5 |    7 |
 
-##### Umiejętność: Wykonanie wyroku
+##### Umiejętność: Wykonanie Wyroku
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -6071,7 +6071,7 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         +2 |      5 |    7 |
 
-##### Umiejętność: Przymusowe usunięcie
+##### Umiejętność: Przymusowe Usunięcie
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -6207,19 +6207,19 @@ ZAYIN
 | Szybkość   | 2–4                                                                                                                                                                      |
 | Odporności | Cięcie ×0,9; Przebicie ×0,9; Uderzenie ×0,9; Żądza ×1,2; Lenistwo ×1,2; Przygnębienie ×0,8; Pycha ×1,2; Zazdrość ×0,8; Szaleństwo ×2 (Podatność); Rozpacz ×2 (Podatność) |
 
-##### Umiejętność: Pierwszy krok
+##### Umiejętność: Pierwszy Krok
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +9 |      1 |    1 |
 
-##### Umiejętność: Drugie stąpnięcie
+##### Umiejętność: Drugie Stąpnięcie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +6 |      2 |    1 |
 
-##### Umiejętność: Trzeci etap
+##### Umiejętność: Trzeci Etap
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -6231,7 +6231,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          8 |         +5 |      2 |    1 |
 
-##### Umiejętność: Pamiętam nasze rozmowy w kawiarni
+##### Umiejętność: Pamiętam Nasze Rozmowy w Kawiarni
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |

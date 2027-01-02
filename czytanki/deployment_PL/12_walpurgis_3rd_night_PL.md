@@ -113,7 +113,7 @@ Na tym kończę raport.
 
 *Opis:* Część
 
-##### Umiejętność: Rozkaz królowej
+##### Umiejętność: Rozkaz Królowej
 
 | Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -131,13 +131,13 @@ Na tym kończę raport.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          6 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wygłodniały trzepot skrzydeł
+##### Umiejętność: Wygłodniały Trzepot Skrzydeł
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Dziki głód
+##### Umiejętność: Dziki Głód
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -151,12 +151,12 @@ Na tym kończę raport.
 
 **Pasywki:**
 
-- **Chwilowa sytość** — Jeśli na koniec tury sojusznik z efektem [Przygotowane Mięso] ma 1 pkt HP, zabija go, a w następnej turze wszystkie części zyskują: [Podatność] 5, [Spadek Mocy Ataku], [Spadek Mocy Obrony] 5.
-- **Dziki głód** — Jeśli na początku tury HP to 25% lub mniej, a żyją sojusznicy, zabija ich wszystkich.
+- **Chwilowa Sytość** — Jeśli na koniec tury sojusznik z efektem [Przygotowane Mięso] ma 1 pkt HP, zabija go, a w następnej turze wszystkie części zyskują: [Podatność] 5, [Spadek Mocy Ataku], [Spadek Mocy Obrony] 5.
+- **Dziki Głód** — Jeśli na początku tury HP to 25% lub mniej, a żyją sojusznicy, zabija ich wszystkich.
 Odzyskuje (zabici x 5)% maks. HP Korpusu.
 Bez sojuszników na koniec tury zyskuje na następną turę: [Wzrost Mocy Ataku] 20.
-- **Rozdarte ramię** — Po zniszczeniu ramienia na początku każdej tury Tułów zyskuje Krwawienie 5.
-- **Zaproszenie na posiłek** — Na koniec tury wszyscy Grzesznicy odzyskują 10 pkt Poczytalności, a zasoby E.G.O wszystkich typów +1
+- **Rozdarte Ramię** — Po zniszczeniu ramienia na początku każdej tury Tułów zyskuje Krwawienie 5.
+- **Zaproszenie na Posiłek** — Na koniec tury wszyscy Grzesznicy odzyskują 10 pkt Poczytalności, a zasoby E.G.O wszystkich typów +1
 
 #### Wróżkowa Masa
 
@@ -200,7 +200,7 @@ ZAYIN
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Drobny trzepot skrzydeł
+##### Umiejętność: Drobny Trzepot Skrzydeł
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -215,7 +215,7 @@ ZAYIN
 **Pasywki:**
 
 - **Opieka** — Na początku tury odzyskuje 15% maks. HP
-- **Świeżość przede wszystkim** — HP nie spada poniżej 1
+- **Świeżość Przede Wszystkim** — HP nie spada poniżej 1
 
 ### Etap 5-56
 
@@ -274,7 +274,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rozkaz królowej
+##### Umiejętność: Rozkaz Królowej
 
 | Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -292,13 +292,13 @@ ZAYIN
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          6 |        +10 |      1 |    1 |
 
-##### Umiejętność: Wygłodniały trzepot skrzydeł
+##### Umiejętność: Wygłodniały Trzepot Skrzydeł
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Dziki głód
+##### Umiejętność: Dziki Głód
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -310,7 +310,7 @@ ZAYIN
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Pora zapłacić za opiekę
+##### Umiejętność: Pora Zapłacić za Opiekę
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -318,14 +318,14 @@ ZAYIN
 
 **Pasywki:**
 
-- **Rozdarte ramię** — Po zniszczeniu ramienia na początku każdej tury Tułów zyskuje Krwawienie 5.
-- **Pusty brzuch** — Jeśli na koniec tury sojusznik z efektem [Przygotowane Mięso] jest przełamany, zabija go.
+- **Rozdarte Ramię** — Po zniszczeniu ramienia na początku każdej tury Tułów zyskuje Krwawienie 5.
+- **Pusty Brzuch** — Jeśli na koniec tury sojusznik z efektem [Przygotowane Mięso] jest przełamany, zabija go.
 - **Nienasycony Głód** — Po zabiciu sojusznika odzyskuje 20 pkt HP Korpusu i zyskuje na następną turę: [Podatność] 1.
 - **Głód** — Jeśli na koniec tury nie zabije sojusznika z Przygotowanym Mięsem: [Głód] +1. Przy HP poniżej 75%: +2, poniżej 50%: +3.
 Jeśli na początku tury sojusznik z efektem [Przygotowane Mięso] został zabity: [Głód] -1.
-- **Chwilowa sytość** — Jeśli na koniec tury [Głód] to 0, zyskuje na następną turę: [Spadek Poziomu Ataku], [Spadek Poziomu Obrony] (zabici w tej turze sojusznicy x 3).
-- **Dziki głód** — Jeśli na koniec tury [Głód] wynosi 4, w następnej turze przechodzi na silny układ umiejętności.
-- **Zaproszenie na posiłek** — Na koniec tury wszyscy Grzesznicy odzyskują 10 pkt Poczytalności, a zasoby E.G.O wszystkich typów +1
+- **Chwilowa Sytość** — Jeśli na koniec tury [Głód] to 0, zyskuje na następną turę: [Spadek Poziomu Ataku], [Spadek Poziomu Obrony] (zabici w tej turze sojusznicy x 3).
+- **Dziki Głód** — Jeśli na koniec tury [Głód] wynosi 4, w następnej turze przechodzi na silny układ umiejętności.
+- **Zaproszenie na Posiłek** — Na koniec tury wszyscy Grzesznicy odzyskują 10 pkt Poczytalności, a zasoby E.G.O wszystkich typów +1
 
 #### Wróżkowa Masa (wariant 2)
 
@@ -369,7 +369,7 @@ ZAYIN
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |        +10 |      1 |    1 |
 
-##### Umiejętność: Drobny trzepot skrzydeł
+##### Umiejętność: Drobny Trzepot Skrzydeł
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |

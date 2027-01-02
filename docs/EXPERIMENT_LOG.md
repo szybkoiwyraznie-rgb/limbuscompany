@@ -4157,3 +4157,285 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Czytanki EN/KR (D-22):** przywrócone i przebudowane — 25 plików
   (`+1 339` / `−1 793`), co zamyka ustalenie 2 z E-147.
 - Testu w grze nie było.
+
+## E-150 · 2026-12-24 · Audyt PR #7 (scalony jako `8ac219b`)
+
+- **Zakres:** domyślne zadanie startu sesji (`AGENTS.md`, punkt 1) —
+  kontrole na czystym drzewie, odtworzenie patcha v61, Czytanek PL v66
+  i Czytanek EN/KR z repozytorium oraz przegląd zmian E-147…E-149, D-21,
+  D-22 i D-23. Do odtworzenia bez plików z Dysku; metadane Dysku tylko do
+  weryfikacji obecności i sum plików właściciela.
+- **Kontrole:** `check_repository.py` OK (11 547 wpisów), `run_tests.py`
+  **158/158**, `rebuild_store.py --check` bajt w bajt (`LC_PL13`: 1 010
+  adresów, 3 ostrzeżenia — zgodnie z E-149).
+- **Odtworzenie:** patch v61 — `7 448 044` B, SHA-256
+  `d8b295f8dabf930c1cf7bde714f380a17b2380e17b4c76333e48bee454297158`,
+  2 456 plików JSON, `196 573 / 196 573`, 0 znaczników diagnostycznych;
+  Czytanki PL v66 — 112 plików, `3 028 907` B, SHA-256
+  `ce9ab60c1f6340adf8ca4dd4478f87cf26fb69928c823033fef0c9f37e92a4bc`
+  (w E-149 suma była ucięta do `…4bc`), `git status` bez różnic po
+  przebudowie; Czytanki EN/KR przebudowane również bez różnic (D-22).
+- **Wydanie z merge'a PR #7:** przebieg `release.yml` dla `8ac219b` —
+  success; wydanie `pl-build-40-8ac219b0` (Latest) opublikowane.
+  Lokalne `build_release.py --version 40-8ac219b0 --sprawdz-czytanki`
+  odtwarza assety co do rozmiaru (patch `7 448 044` B, Czytanki
+  `3 028 907` B, `PL_COVERAGE.json` 673 B, `SHA256SUMS.txt` 286 B);
+  pokrycie: Tłumacz 196 571, **AI 2** (wyłącznie krótkie etykiety D-21),
+  EN 0; fabuła Tłumacza `88 336 / 88 336`.
+- **D-21 w paczce:** `mainui_event_notice` → „Wydarzenia”,
+  `mainui_system_notice` → „Systemowe” (wyjątek tylko ponad limit 12
+  i przy zgodnym KR; `--no-ai` go pomija).
+- **Reszta bez Tłumacza domknięta przez Tłumacza:** `LC_PL13/reszta-bez-
+  tlumacza.md` ma 24 wypełnione `PL:`; w magazynie wszystkie 27 adresów
+  `id=-1` w `StoryData/` jest po Tłumaczu (0 wpisów AI w fabule) —
+  E-149 nie podawał tego rozbicia dla v61.
+- **Skan paczki:** 0 niedomkniętych „ w dymkach i komentatorach,
+  0 przeciekających etykiet; hangul w polach `content` tylko w 5 polach
+  (2 komentarze reżyserskie, 3 `<ruby=…>`) — jak w E-125/E-147.
+- **Dysk:** pliki v61 i v66 są w folderze kanału; ich rozmiary i sumy
+  SHA-256 z metadanych Dysku są zgodne z odtworzeniem. Brak nowszych
+  plików `LCB_*` po E-149 — nic nowego nie czeka na import.
+- **Poprawki dokumentacji z audytu:** `docs/STATUS.md` wskazywał w
+  „Następnym kroku” patch v55 i Czytanki v62 oraz scalenie PR #7 (już
+  scalony, wydanie opublikowane); podsumowania na końcu `STATUS.md`,
+  `ENVIRONMENT.md` i tabela w `WORKFLOW.md` opisywały usunięte `ci.yml`
+  i build `27436545` — zaktualizowane do D-23 i buildu `27565855`.
+- **Ograniczenia:** testu patcha v61 w grze nadal brak (po stronie
+  właściciela); host pobierania assetów wydania jest niedostępny
+  z piaskownicy (jak w E-147) — porównano rozmiary assetów i lokalne
+  odtworzenie `build_release.py`.
+
+## E-151 · 2026-12-24 · Zwrotka zbiorcza Tłumacza `LC_PL_2026-12-24.zip` — patch v62, Czytanki v67
+
+- **Wejście:** `LC_PL_2026-12-24.zip` z Dysku (`16 701 302` B, SHA-256
+  `5a281a6ee5dd79f8a0a798dfbc2729da8eb609ef7106d73f48f9b6c603c0c8eb`;
+  MD5 zgodny z metadanymi Dysku) — paczka zbiorcza przesłana na prośbę
+  właściciela po zmianie formatowania przekładów przez Tłumacza.
+  Zawartość: `PL/` (baza: 66 scen + 102 widoki) i pięć delt wg buildów
+  (`26917622`: 20 plików, `27030324`: 11, `27283367`: 28,
+  `27436545`: 11, `27565855`: 20); kolejność importu wg `CZYTAJ_MNIE.md`
+  Tłumacza. Baza wobec `LC_PL12`: 70 plików zmienionych, 56 identycznych,
+  a 42 pliki scen bez odpowiednika w `LC_PL12` to dokładnie te, które
+  E-142 pominął jako identyczne z wcześniejszymi zwrotkami.
+- **Charakter zmian:** wg Tłumacza ujednolicenie wielkich liter w
+  nazwach Umiejętności, pasywek, E.G.O i statusów; potwierdzone na
+  magazynie po imporcie — zmienia się 4 679 wpisów i **każdy wyłącznie
+  wielkością liter** (porównanie `casefold` równe), 0 dodanych/0 usuniętych
+  adresów, `slowniki.json` i MANIFEST bez zmian.
+- **Import (D-13, addytywnie):** `LC_PL14` (baza, 156 817 adresów,
+  414 ostrzeżeń) + `LC_PL14.1`–`.4` (`starszy_pakiet`, jak odpowiedniki
+  z `LC_PL12.x`) + `LC_PL14.5` (delta `27565855` bez `starszy_pakiet`:
+  752 przełożone + 198 powtórzeń = 1 010 adresów, 3 ostrzeżenia o limicie
+  — te same co w `LC_PL13`). Rejestr: 52 → 58 pozycji. Poprawki
+  techniczne znaczników TMP jak w E-142 (2 elementy: `02_tozsamosc_02_
+  Faust_a` 384 i `04_wrogowie_dymki_i_umiejetnosci_t` 8 — zamknięcia
+  `</link></u></color>` zamiast `</color></link></u>`, treść bez zmian);
+  bez nich importer odrzuca bazę (7 błędów LIFO).
+- **Magazyn:** `rebuild_store.py --write` + `--check` bajt w bajt;
+  225 plików zmienionych (4 679 wierszy wpisów).
+- **Rozbieżność do decyzji właściciela:** baza `PL/` nie zawiera
+  `05_muzyka_i_piosenki.md` (Tłumacz: „teksty piosenek celowo
+  nieprzetłumaczone”). Import addytywny zostawia dotychczasowy przekład
+  piosenek z `LC_PL12` (883 wypełnione `PL:`) w magazynie i paczce —
+  usunięcie wymagałoby osobnej decyzji właściciela.
+- **Patch v62:** `LCB_PL_Polski_27565855_v62.zip` — `7 449 264` B,
+  SHA-256 `bddd869c45fb14300ba4108ad4353f8d463368d92e9742487181339785b0f599`,
+  2 456 plików JSON (2 430 zmienionych), **`196 573 / 196 573`**,
+  0 znaczników diagnostycznych; etykiety D-21 nadal „Wydarzenia” /
+  „Systemowe”.
+- **Czytanki PL v67:** 112 plików, `3 029 865` B, SHA-256
+  `77f718c931492fa9b52c7305fbebd23a55f158928c01f5f2b2e49422a4ca470b`;
+  wobec v66 zmienionych 57 plików (same linie z nazwami w nowym zapisie).
+- **Testy:** `run_tests.py` 158/158, `check_repository.py` OK. Testu
+  w grze nie było — patch v61 nie został przetestowany przed
+  zastąpieniem go przez v62; do testu jest v62.
+
+## E-152 · 2026-12-24 · Piosenki: decyzja właściciela (D-24) i weryfikacja
+
+- **Decyzja właściciela:** piosenki przetłumaczył inny tłumacz i zostają
+  dokładnie w wersji z poprzedniej paczki (`LC_PL12`); nie będzie nowych
+  tłumaczeń piosenek. Zapisane jako **D-24** — rozstrzyga rozbieżność
+  z E-151 (brak `05_muzyka_i_piosenki.md` w bazie `LC_PL14`).
+- **Weryfikacja (bez zmian w magazynie i paczce):** `git diff` katalogu
+  `tlumaczenie/pliki/BgmLyrics/` oraz plików `LobbyBGM*` między stanem
+  sprzed `LC_PL14` (`db6819a`) a obecnym (`048d354`) jest pusty —
+  17 plików, 662 wpisy, wszystkie ludzkie (`origin` brak), 0 AI.
+  Patch v62 zawiera przekład piosenek z `LC_PL12` bez zmian
+  (kontrola: `BgmLyrics_10948` id=0 „Araya wcale nie czeka.”).
+- Import addytywny `LC_PL14`–`.5` z E-151 już spełnia D-24; przyszłe
+  paczki zbiorcze bez pliku piosenek również ich nie usuwają.
+  Opis `LC_PL14` w `zwrotki/REJESTR.json` doprecyzowany do D-24.
+
+## E-153 · 2026-12-24 · Dwie usterki wyświetlania: długie nazwy zdolności i licznik wydarzenia
+
+- **Wejście:** zgłoszenie właściciela po teście w grze (patch v62):
+  (a) nazwy umiejętności dłuższe niż 26 znaków są ucinane lub niewidoczne
+  (przykład: 3. umiejętność Ishmael ze Stowarzyszenia Liu) — właściciel
+  upoważnił agenta do samodzielnego skracania takich nazw;
+  (b) licznik wydarzenia na ekranie głównym pokazuje `8 d12 godz.`
+  (zrzut właściciela) — brak spacji po „d”.
+- **Ustalenia wstępne (a):** 3. umiejętność Liu Ishmael to „Cios Łokciem
+  Wewnętrznej Bramy” (30 znaków; `Skills_personality-08` +
+  `Skills.json`). Pomiar `visible_len` po magazynie: odrębnych nazw
+  > 26 znaków — `Skills_personality` 143 (331 adresów),
+  `Passives.json` (pasywki Tożsamości) 103, `Skills_Ego_Personality` 6,
+  `Passive_Ego` 14, `Egos` 2, `Skills.json` 2; wrogowie/ANR (poza
+  ekranem Tożsamości) kilkaset. Zakres skracania wymaga decyzji
+  właściciela (pytanie zadane przed realizacją).
+- **Ustalenia wstępne (b):** stringi formatujące mają spacje
+  (`mainui_shop_remain_days_minutes` = `{0} d {1} godz.`,
+  `battlepass_remain_time` = `Pozostało: {0} d {1} godz.`), ale baner
+  wydarzenia składa licznik z fragmentów `remain_days` = `{0} d`
+  i `remain_hours` = `{0} godz.` (KR `{0}일` + `{0}시간`, EN `{0}d` +
+  `{0}h`) bez separatora w kodzie — odcisk ze zrzutu: spacja przed „d”
+  i przed „godz.” jest, po „d” nie ma. Planowana poprawka: spacja
+  końcowa fragmentu dni (i ew. godzin przed minutami).
+- Mechanizm realizacji zależny od decyzji właściciela co do zakresu
+  (a); kandydat: wyjątki `w_paczce` z rejestru `uwagi_tlumacza.json`
+  (wzór D-21) albo zwrotka poprawek D-13. Bez testu w grze do czasu
+  wydania poprawki.
+- **Decyzja właściciela co do zakresu:** poprawka (a) dotyczy wyłącznie
+  aktywnych umiejętności odpalanych podczas walki (nazwa ciosu nad
+  uczestnikiem walki, ucinana po 26 znakach) — **wszystkich** rodzin
+  `Skills*` (Tożsamości, E.G.O, wrogowie, Anomalie, asysta); pasywki
+  bez zmian. Skrócenia tylko w grze (wyjątki `w_paczce`, wzór D-21);
+  Czytanki PL zostają przy pełnych nazwach Tłumacza.
+- **Realizacja:** 450 odrębnych nazw (860 adresów we wszystkich plikach
+  `Skills*`) skróconych przez agenta do ≤ 26 znaków (zachowany sens
+  i styl Tłumacza; np. „Cios Łokciem Wewnętrznej Bramy” → „Cios Łokciem
+  Bramy”) + fragment `remain_days` ze spacją końcową — łącznie 861
+  nowych wpisów w `wiedza/uwagi_tlumacza.json` (mechanizm D-21:
+  `w_paczce`, limit 26; magazyn i Czytanki bez zmian). Decyzja: **D-25**.
+- **Weryfikacja w paczce:** kontrola wszystkich 6 405 nazw umiejętności
+  w ZIP-ie — 0 dłuższych niż 26 znaków; `ShopUI remain_days` =
+  `{0} d ` (z końcową spacją). Hipoteza składania licznika z fragmentów
+  potwierdzona kształtem wyniku (pojedynczy string formatujący miał
+  spacje już wcześniej).
+- **Patch v63:** `LCB_PL_Polski_27565855_v63.zip` — `7 444 224` B,
+  SHA-256 `4337ef53e29666e404ba6cdcf0837112a2937ed10048e0ccba0582fdb7c25a66`,
+  2 456 plików JSON (2 430 zmienionych), `196 573 / 196 573`
+  (Tłumacz 195 710 + AI 863 = 861 nowych wyjątków + 2 etykiety D-21),
+  0 znaczników diagnostycznych. Czytanki PL **bez zmian (v67)**:
+  snapshot Czytanek buduje paczkę z nową flagą `--no-exceptions`
+  (`build_lang.py`/`build_czytanki.py`, test `test_label_exception_…`),
+  więc pełne nazwy Tłumacza zostają w Czytankach; `build_release.py
+  --sprawdz-czytanki` odtwarza v67 bajt w bajt (SHA-256
+  `77f718c9…0470b`) i patch v63 bajt w bajt.
+- **Testy:** `run_tests.py` 158/158, `check_repository.py` OK.
+  Testu w grze nie było — do testu jest v63 (nazwy nad uczestnikami
+  walki i licznik „8 d 12 godz.” na ekranie głównym).
+
+## E-154 · 2026-12-24 · Zapis tytułowy fraz-nazw umiejętności
+
+- **Uwaga właściciela:** nazwa „To co, robimy skok?” (3. umiejętność
+  Rodion, `Skills.json` id `1090503`) jest zapisana jak zwykłe zdanie,
+  nie jak nazwa techniki — sąsiednie nazwy są tytułowe („Ściskanie
+  Wibracyjne”). Zmienić należy też pozostałe takie przypadki.
+- **Reguła właściciela:** tam, gdzie nazwa jest frazą (etykietą
+  techniki) — wielkie litery według konwencji po `LC_PL14`; pełne
+  zdania i kwestie mówione zostają bez zmian; spójniki i przyimki
+  (`i`, `w`, `z`, `na`, `się`, `dla`, `do`, …) zostają małe.
+- **Audyt:** wszystkie `.name` umiejętności gracza (Tożsamości,
+  E.G.O, asysta, `Skills.json`, Tutorial — 3 086 nazw) przeanalizowane
+  z oryginałami KR/EN: 270 odrębnych tekstów z małą literą wyrazu
+  znaczącego w środku. Po klasyfikacji frazami jest **120 odrębnych
+  nazw (262 adresy)** — np. „Pijacki sen, rozkołysane fale”,
+  „Walka obezwładniająca T Corp.”, „Zatopienie w studiach”,
+  „Pożyczony czas”, „Sekwencja wsparcia i kontroli kuriera”.
+  Zdania/kwestie bez zmian (m.in. „To co, robimy skok?”, „To tylko…
+  strategiczna przerwa!”, „Polu! Daj czadu!”) oraz nazwy obce
+  (włoskie/francuskie/hiszpańskie w poprawnym lokalnym zapisie).
+  Wrogowie i Anomalie poza zakresem — osobny audyt na życzenie.
+- **Realizacja (plan):** wyjątki `w_paczce` rodzaju `wielkosc_liter`
+  w `wiedza/uwagi_tlumacza.json` (rozszerzenie mechanizmu D-21/D-25):
+  magazyn bez zmian (pełny tekst Tłumacza), forma tytułowa w grze
+  i w Czytankach; przy nakładce ze skróceniem D-25 (89 adresów)
+  w grze wygrywa krótka forma, w Czytankach pełna tytułowa.
+  Decyzja właściciela: **D-26**. Bez testu w grze do czasu wydania.
+- **Realizacja:** 262 nowe wpisy rodzaju `wielkosc_liter` w
+  `wiedza/uwagi_tlumacza.json` (razem 1 125 uwag); `label_exceptions()`
+  i nowy `title_exceptions()` w `tools/package_views.py`; `build_lang.py`
+  stosuje tytuły przed skróceniami (tryby `all`/`wielkie`/`none`, flaga
+  `--tylko-wielkie-litery` dla snapshotu Czytanek w `build_czytanki.py`);
+  magazyn bez zmian (`rebuild_store.py --check` bajt w bajt). Test
+  `test_title_exception_modes`. Przykład: „To co, robimy skok?” bez zmian;
+  „Zatopienie w Studiach”, „Pożyczony Czas”, „Walka Obezwładniająca
+  T Corp.” (w grze krótka forma D-25) tytułowo.
+- **Wydanie:** patch **v64** `LCB_PL_Polski_27565855_v64.zip` —
+  `7 444 242` B, SHA-256 `62afaf3c…1814`, `196 573 / 196 573`;
+  w paczce zweryfikowano 262/262 adresów tytułowych (przy nakładce
+  krótka forma D-25), 0 nazw umiejętności > 26 znaków. Czytanki PL
+  **v68** `LCB_Czytanki_PL_2026-12-24_v68.zip` — `3 029 954` B,
+  SHA-256 `5e067000…568f` (112 plików; zmienione 12 plików
+  `plik_ID_PL`, 112 nagłówków; pełne nazwy tytułowe, bez skróceń D-25).
+- **Testy:** `run_tests.py` 159/159, `check_repository.py` OK.
+  Testu w grze nie było — do testu jest v64 (nazwy nad uczestnikami
+  walki; „To co, robimy skok?” celowo bez zmian).
+
+## E-155 · 2026-12-31 · Aktualizacja gry `27565855` → `27648395` ze Zbieracza
+
+- **Wejście:** `LCB_DANE_20261231_211755_54f5fe.zip` z Dysku właściciela
+  (folder „Limbus Company”), `19 555 367` B, SHA-256
+  `366876518f46a5457bbba7dde5a065bce39c748f33fc8017bcf5d13c4c5ed5df`
+  (zgodna z metadanymi Dysku); walidator `passed` — 0 problemów,
+  0 pominiętych, 7 443 pliki Localize (en 2 448, kr 2 491, jp 2 504),
+  build Steam **27648395** (poprzednio 27565855).
+- **Plan:** audyt różnic względem rewizji `e876067` (indeks buildu
+  27565855), `import_data` → nowy `index/`, przebudowa magazynu,
+  pakiet przyrostowy dla Tłumacza na Dysk, patch **v65** i Czytanki
+  PL **v69** z pełnymi kontrolami. Bez testu w grze do czasu wydania.
+- **Audyt:** `kr` +1 plik (`AbnormalityGuideBookUI`), liście
+  +19 / −0 / 10 zmienionych; `en` +1 plik, +19 / −0 / 5; dotknięte
+  8 plików widoków (31 adresów liści), 0 scen fabuły. StaticData bez
+  zmian (lustro OpenLethe `281f0bf9`).
+- **Magazyn:** `171 727 → 171 717` adresów (Tłumacz `165 571 → 165 561`,
+  AI `6 156`): usuniętych 10 nieaktualnych (KR zmieniony:
+  `AbnormalityGuides*` ×7, `LimtochessUI` ×3), 2 odświeżone `en_sha`
+  przy zachowanym PL (`Passive_Ego` desc; nazwa `Skills_Abnormality_
+  Mirror8-extreme` „Sąd” — EN: Judgement → Judgment). Przy okazji:
+  `LC_PL13` i `LC_PL14.5` w `zwrotki/REJESTR.json` → `starszy_pakiet:
+  true` (po aktualizacji gry paczki do buildu 27565855 są starsze;
+  importer odrzucał w nich 2 zmienione linie EN). Wszystkie 1 125
+  uwag właściciela (D-21/D-25/D-26) nadal aktywnych (KR bez zmian
+  na tych adresach).
+- **Pakiet przyrostowy:** `pakiet_przyrostowy_27565855_do_27648395.zip`
+  — `74 426` B, SHA-256 `39cb52f7…47a147` (6 plików widoków,
+  23 elementy puste + 2 wypełnione PL; sceny puste; `gap_items: 0`).
+  Wgrany na Dysk właściciela do przekazania Tłumaczowi.
+- **Patch v65:** `LCB_PL_Polski_27648395_v65.zip` — `7 446 187` B,
+  SHA-256 `461c4c3a…b9ab71bb`, 2 457 plików JSON (2 430 zmienionych),
+  `196 563 / 196 592` (Tłumacz 195 527 + AI 1 036; brakuje 19 nowych
+  i 10 nieaktualnych liści — do czasu zwrotki Tłumacza gra pokazuje
+  angielski), 0 znaczników diagnostycznych.
+- **Czytanki PL bez zmian (v68):** przebudowa po imporcie odtwarza
+  v68 bajt w bajt (SHA-256 `5e067000…568f`); te same teksty usunięte
+  z magazynu występują w przewodnikach pod innymi adresami.
+  Czytanki EN/KR również bez różnic.
+- **Testy:** `run_tests.py` 159/159, `check_repository.py` OK,
+  `rebuild_store.py --check` bajt w bajt, `build_release.py
+  --sprawdz-czytanki` odtwarza patch v65 bajt w bajt. Testu w grze
+  nie było — do testu jest **v65**.
+
+## E-156 · 2026-12-31 · Nachodzące napisy slota przedmiotu („Skrzynka Enkefaliny”) — patch v66
+
+- **Zgłoszenie właściciela (zrzut):** napis „Skrzynka Enkefaliny”
+  nachodzi na sąsiedni licznik „Posiadane 15” — polska nazwa ma
+  19 znaków, slot jest na miarę angielskiego oryginału
+  „Enkephalin Box” (14). Polecenie: skrócić samodzielnie i dopisać
+  do informacji przyrostowej dla Tłumacza.
+- **Realizacja:** 3 adresy tej samej nazwy (przedmiot 301):
+  `Items.json dataList[id=301].name`,
+  `MainUIText.json dataList[id=mainui_main_enkephalin_Box].content`,
+  `ShopUI.json dataList[id=enkephalin_box].content` — wyjątki `w_paczce`
+  (mechanizm D-21, limit 14) z formą „Box Enkefaliny” w
+  `wiedza/uwagi_tlumacza.json` (razem 1 128 uwag; sekcja uwag trafia
+  do README każdego pakietu dla Tłumacza, w tym przyrostowego).
+  Magazyn bez zmian; gdy Tłumacz skróci swój tekst do ≤14 znaków,
+  wyjątek sam się wyłącza. Decyzja: **D-27**.
+- **Patch v66:** `LCB_PL_Polski_27648395_v66.zip` — `7 446 186` B,
+  SHA-256 `a113dfe6…35aaf0`, `196 563 / 196 592` (Tłumacz 195 524 +
+  AI 1 039); w ZIP-ie zweryfikowano 3/3 adresów = „Box Enkefaliny”.
+  Czytanki PL bez zmian (**v68**). Testy 159/159, `check_repository`
+  OK, `build_release --sprawdz-czytanki` odtwarza v66 bajt w bajt.
+  Testu w grze nie było — do testu jest **v66** (slot przedmiotu
+  301 / waluty Enkefaliny).

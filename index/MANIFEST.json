@@ -1,17 +1,17 @@
 {
  "format": "lcb-index-v1",
  "localize": {
-  "zrodlo": "zbieracz LCB_DANE_20261224_101553_0d9799.zip (build Steam 27565855, SHA-256 8fd25a87bbd85e31e4f0e742dc4588c2a9e8fd50f89c1f2a59428689ce3fd132)",
+  "zrodlo": "zbieracz LCB_DANE_20261231_211755_54f5fe.zip (build Steam 27648395, SHA-256 366876518f46a5457bbba7dde5a065bce39c748f33fc8017bcf5d13c4c5ed5df)",
   "jezyki": {
    "kr": {
-    "pliki": 2490,
-    "bajty": 25389746,
-    "sha256": "d7648514c4c0c2151517ab2e58a31a0526b528e525f09ad364322c51f14a937e"
+    "pliki": 2491,
+    "bajty": 25392119,
+    "sha256": "9a36495f09171d7a78137b9f1e47140173f35955b4d0febdbf765f23bf2f7d82"
    },
    "en": {
-    "pliki": 2447,
-    "bajty": 26299686,
-    "sha256": "c29db25e9b4148faf451ba94357ebd7431965b7ab3dfe2e66a22e70ef86dda50"
+    "pliki": 2448,
+    "bajty": 26301887,
+    "sha256": "26a87d2df909059e1ca7db2980875852e51e50e90ffb7ac7439229ddaf00adb2"
    }
   }
  },

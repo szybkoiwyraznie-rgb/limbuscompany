@@ -66,7 +66,7 @@
       "en_sha256": "3f9897bd337132658abc4eebdf06f4b46d2b3bc484e50d5244d5ffd7242b6a69"
     },
     "dataList[id=9012301].name": {
-      "pl": "Szczur w pułapce",
+      "pl": "Szczur w Pułapce",
       "kr_sha256": "19534b42a1a004c9494320fd6b4fcb19d69d1e0f06fe77bf4997e6f588193e52",
       "en_sha256": "73b99854f4d7eabcb712ba8c274fc485e4157d4dc680e9d2918651c5200a8220"
     },
@@ -81,7 +81,7 @@
       "en_sha256": "33c626cf189e24faaa03ea4a33c90f1b80e128ce0d26ee92cb178f48181df624"
     },
     "dataList[id=9012501].name": {
-      "pl": "Polowanie na szczury",
+      "pl": "Polowanie na Szczury",
       "kr_sha256": "5ce2687368cb177f64df1602e5cd79931636c2b29284cd38bec2c571b8595459",
       "en_sha256": "b138b07569ccf7296c92da957246434fa3ebfc7fb572ec824552d3aca36c5692"
     },
@@ -181,7 +181,7 @@
       "en_sha256": "9945b3ea15ea285421ab81feb5d610e0ace1710fceb7a0cbf75d4fba97686dc4"
     },
     "dataList[id=9999999].name": {
-      "pl": "Wyjście z paniki",
+      "pl": "Wyjście z Paniki",
       "kr_sha256": "e3eea3f6529e6ea9565259f8e85095edeb4be438bbfe369a0fada18fd86a7598",
       "en_sha256": "a1848737a6c2cddb3006496555ff7af839eee9d501150244fb99855fcccf2d14"
     }

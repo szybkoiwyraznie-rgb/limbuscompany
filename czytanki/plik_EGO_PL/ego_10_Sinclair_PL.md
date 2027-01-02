@@ -113,7 +113,7 @@ Obrażenia +50%, gdy HP celu jest poniżej 25%
 Moneta 1: [Gdy wróg przeżyje] Zyskuje na następną turę: Krwawienie 10  
 Moneta 1: [Gdy wróg przeżyje] Zyskuje na następną turę: Wzrost Mocy Ataku 3
 
-#### Pasywka: Żywa ofiara
+#### Pasywka: Żywa Ofiara
 
 Po zabiciu wroga umiejętnością ataku lub Kontrą zyskuje 5 zasobów E.G.O typu tej umiejętności
 
@@ -205,11 +205,11 @@ Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] 2
 Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +2)  
 Moneta 1: [Przy trafieniu całą monetą] Jeśli umiejętność zużyła zasoby E.G.O: obrażenia typu Żądza równe 50% obrażeń końcowych tej monety
 
-#### Pasywka: Wytrysk gulaszu
+#### Pasywka: Wytrysk Gulaszu
 
 Po trafieniu reszką, gdy cel to wróg, nakłada: Oparzenie 1
 
-#### Pasywka: Wytrysk gulaszu (wersja rozszerzona)
+#### Pasywka: Wytrysk Gulaszu (wersja rozszerzona)
 
 *Skrót: Po trafieniu reszką nakłada [Oparzenie], zmienia Poczytalność lub zwiększa obrażenia*
 
@@ -277,7 +277,7 @@ Moneta 1: [Przy trafieniu] Nakłada: Rozerwanie (licznik +3)
 Moneta 1: [Przy trafieniu] Nakłada: Spadek Poziomu Obrony 5  
 Moneta 1: [Przy trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 
-#### Pasywka: Wróżkowa przynęta
+#### Pasywka: Wróżkowa Przynęta
 
 Po zabiciu na początku walki celu, którego główny cel to ta jednostka, odzyskuje HP równe (3 + pełny rezonans Obżarstwa)% maks. HP
 
@@ -336,7 +336,7 @@ Moneta 1: [Przy trafieniu] Jeśli cel nie ma efektu [Oparzenie]: nakłada Oparze
 Moneta 1: [Przy trafieniu] Nakłada: Oparzenie 4  
 Moneta 1: [Przy trafieniu reszką] Jeśli [Oparzenie] celu to co najmniej 10, nakłada na następną turę: Podatność na Żądzę 2
 
-#### Pasywka: Proroctwo zguby
+#### Pasywka: Proroctwo Zguby
 
 Trafienie orłem umiejętnością typu Żądza zadaje 4 pkt obrażeń Poczytalności tej jednostce i celowi.  
 (Cele bez Poczytalności nie otrzymują tych obrażeń)  
@@ -407,7 +407,7 @@ Moneta 1: - Jeśli ta jednostka ma już [Bulgoczący Bąbel]: wartość [Bulgocz
 Moneta 1: - Przy najwyższym pełnym rezonansie Przygnębienia 4 lub wyższym: ta umiejętność daje [Bulgoczący Bąbel] o wartości 3  
 Moneta 1: - Przy rezonansie Przygnębienia 4 lub wyższym zyskuje dodatkowo Tarczę równą 10% maks. HP
 
-#### Pasywka: Film łzowy
+#### Pasywka: Film Łzowy
 
 Jeśli na początku tury ma Tarczę, zyskuje: [Ochrona] 1  
 Jeśli ma efekt [Bulgoczący Bąbel], zyskuje dodatkowo: [Ochrona] 1
@@ -484,7 +484,7 @@ Moneta 2: [Przy trafieniu] Przy rezonansie Zazdrości 4+ (z nią) nakłada: [Spa
 Moneta 2: [Przy trafieniu reszką] Nakłada na następną turę: [Spętanie] 2 (1 raz na turę)  
 Moneta 2: [Przy trafieniu reszką] Nakłada na następną turę: [Spadek Poziomu Obrony] 2 (1 raz na turę)
 
-#### Pasywka: Przywarta skóra
+#### Pasywka: Przywarta Skóra
 
 Jeśli na początku walki ma negatywny efekt, zyskuje: [Wzrost Siły Starcia] 1, [Wzrost Mocy Obrony] 1  
 - Za każde 3 negatywne efekty na sobie zyskuje: [Ochrona] 1 (maks. 2)
@@ -580,7 +580,7 @@ Moneta 2: Obrażenia +1% za każde 2% utraconego HP (maks. 40%)
 Moneta 2: [Przy trafieniu] Jeśli HP jest poniżej 30% maks. lub wartość [Szpila Grzebiąca Kwiaty] wynosi 20: ponowne użycie monety (1 raz na umiejętność)  
 Moneta 2: [Ponowne użycie: trafienie] Zużywa całe własne HP: obrażenia tej monety +20% (1 raz na turę)
 
-#### Pasywka: Ronienie łez
+#### Pasywka: Ronienie Łez
 
 - Jeśli na koniec tury ma w tej turze negatywny efekt lub spadło jej HP albo Poczytalność, odzyskuje 5 pkt Poczytalności.  
 - Po śmierci sojusznika lub własnej nakłada na następną turę na wszystkich wrogów: [Podatność] 1 (1 raz na turę)

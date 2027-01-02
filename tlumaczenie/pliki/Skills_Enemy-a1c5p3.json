@@ -31,7 +31,7 @@
       "en_sha256": "34877002e2e01c829c853ad54b20e615be8120d06b3a8d3e58be0432e8051155"
     },
     "dataList[id=9009802].levelList[level=1].name": {
-      "pl": "Rozdrapanie rany",
+      "pl": "Rozdrapanie Rany",
       "kr_sha256": "28a3369f33a79c23a4cd372145f5c5f8123ee80cdfbf1f672d5423dc1d902585",
       "en_sha256": "b78f821b5e4617c74b8d09e5c60ec4d47b2fbc25fda973c7b22e5d6d2ea7d307"
     },
@@ -121,7 +121,7 @@
       "en_sha256": "2ee8aa8eee792fd920bc42b796107c44e110dd1f3af47e28481340594f08a3a9"
     },
     "dataList[id=9009901].levelList[level=1].name": {
-      "pl": "Szybkie dźgnięcia",
+      "pl": "Szybkie Dźgnięcia",
       "kr_sha256": "a28b69aaa9d0e5fbf606519668d43eb16684c6ff9529a82e80dc265ed01370df",
       "en_sha256": "2b7a4c74d12d116bf615ee1da61517f6af3c108fc70f565d8b38c32ee6ad7679"
     },
@@ -151,7 +151,7 @@
       "en_sha256": "34877002e2e01c829c853ad54b20e615be8120d06b3a8d3e58be0432e8051155"
     },
     "dataList[id=9009902].levelList[level=1].name": {
-      "pl": "Wwiercanie się w ranę",
+      "pl": "Wwiercanie się w Ranę",
       "kr_sha256": "06734f4712239d7b5dde031cc770e41df605c6fae2d75d411dd327ab15d33c98",
       "en_sha256": "7901420e32bb903dda8fc33343741a44a9b5be1d5ad29c75af0e394b77cc5905"
     },

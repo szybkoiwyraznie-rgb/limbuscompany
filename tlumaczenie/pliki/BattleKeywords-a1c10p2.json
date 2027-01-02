@@ -231,7 +231,7 @@
       "en_sha256": "1fd78544bba2eed7c305ed00198a0a97cb8cf501033fb0b6584460915d1a1461"
     },
     "dataList[id=DamagedFabric].desc": {
-      "pl": "- Maks. wartość : 30\n- Na początku tury zyskuje Osłabienie Leczenia HP 1 za każde 6 punktów wartości (maks. 5)\n- W starciu z umiejętnościami ‘Kopiowanie wykroju’ i ‘Surfile à la Chaîne’ siła starcia maleje o wartość efektu",
+      "pl": "- Maks. wartość : 30\n- Na początku tury zyskuje Osłabienie Leczenia HP 1 za każde 6 punktów wartości (maks. 5)\n- W starciu z umiejętnościami ‘Kopiowanie Wykroju’ i ‘Surfile à la Chaîne’ siła starcia maleje o wartość efektu",
       "kr_sha256": "dfe581b31488f4316994d200f92a2b35648e16112e79947a18fb8d4ce261db76",
       "en_sha256": "895a83f61cdfd90276bde111c005c1b5e209be415bc48dcd850948ba6a2247ab"
     },

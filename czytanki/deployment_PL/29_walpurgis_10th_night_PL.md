@@ -47,13 +47,13 @@ Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 
 *Opis:* Część
 
-##### Umiejętność: Załatwienie zlecenia
+##### Umiejętność: Załatwienie Zlecenia
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ostrze barwy zachodu
+##### Umiejętność: Ostrze Barwy Zachodu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -110,25 +110,25 @@ Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 
 *Opis:* Część
 
-##### Umiejętność: Załatwienie zlecenia
+##### Umiejętność: Załatwienie Zlecenia
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Błysk świtu
+##### Umiejętność: Błysk Świtu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Ostrze barwy zachodu
+##### Umiejętność: Ostrze Barwy Zachodu
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Ostrze rozcinające świt
+##### Umiejętność: Ostrze Rozcinające Świt
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -146,7 +146,7 @@ Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: blok |          8 |         +6 |      1 |    1 |
 
-##### Umiejętność: Drżenie powietrza
+##### Umiejętność: Drżenie Powietrza
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -191,13 +191,13 @@ Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 
 *Opis:* Część
 
-##### Umiejętność: Załatwienie zlecenia
+##### Umiejętność: Załatwienie Zlecenia
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Cięcie motyla
+##### Umiejętność: Cięcie Motyla
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -221,7 +221,7 @@ Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | obrona: kontra |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Wspólne natarcie
+##### Umiejętność: Wspólne Natarcie
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -266,13 +266,13 @@ Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 
 *Opis:* Część
 
-##### Umiejętność: Błyskawiczne pchnięcia
+##### Umiejętność: Błyskawiczne Pchnięcia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Iskrząca włócznia
+##### Umiejętność: Iskrząca Włócznia
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -284,13 +284,13 @@ Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          8 |        +10 |      1 |    1 |
 
-##### Umiejętność: Szyk klina
+##### Umiejętność: Szyk Klina
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          5 |         +5 |      3 |    1 |
 
-##### Umiejętność: Złapanie oddechu
+##### Umiejętność: Złapanie Oddechu
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -347,25 +347,25 @@ Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Na fali natarcia
+##### Umiejętność: Na Fali Natarcia
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zamach włócznią
+##### Umiejętność: Zamach Włócznią
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          2 |         +3 |      4 |    1 |
 
-##### Umiejętność: Przebiję cię szybko i pewnie
+##### Umiejętność: Przebiję Cię Szybko i Pewnie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Złapanie oddechu
+##### Umiejętność: Złapanie Oddechu
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -416,13 +416,13 @@ Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Cios w lukę
+##### Umiejętność: Cios w Lukę
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zamach włócznią
+##### Umiejętność: Zamach Włócznią
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -434,7 +434,7 @@ Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Złapanie oddechu
+##### Umiejętność: Złapanie Oddechu
 
 | Poz. | Grzech    | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -479,13 +479,13 @@ Obrażenia przełamania zadawane wrogom z efektem [Drżenie] +10%
 
 *Opis:* Część
 
-##### Umiejętność: Załatwienie zlecenia
+##### Umiejętność: Załatwienie Zlecenia
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ostrze barwy zachodu
+##### Umiejętność: Ostrze Barwy Zachodu
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -548,31 +548,31 @@ Obrażenia zadawane wrogom z efektem [Oparzenie] +25%
 
 *Opis:* Część
 
-##### Umiejętność: Smętna zorza wieczorna
+##### Umiejętność: Smętna Zorza Wieczorna
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Tarcza z piór
+##### Umiejętność: Tarcza z Piór
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Rozżarzone ostrze
+##### Umiejętność: Rozżarzone Ostrze
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Zaciekła szarża
+##### Umiejętność: Zaciekła Szarża
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          7 |         +7 |      1 |    1 |
 
-##### Umiejętność: Płonący cios
+##### Umiejętność: Płonący Cios
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |

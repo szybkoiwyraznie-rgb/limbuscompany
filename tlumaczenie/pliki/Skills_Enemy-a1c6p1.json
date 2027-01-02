@@ -66,7 +66,7 @@
       "en_sha256": "87d1ec60d40262508f03a18c2176f5e6deb24f1203503d5dc030fffd6d6ef28a"
     },
     "dataList[id=9011501].levelList[level=1].name": {
-      "pl": "Nie przestawaj",
+      "pl": "Nie Przestawaj",
       "kr_sha256": "be467a297b3112487758ce950b0ae21febc82ae9a44cbc54872c13752409293f",
       "en_sha256": "3426a5976ee60a8173229516bcd867ef97f6e18d07df1fb8fa04e0bc561b35c5"
     },
@@ -446,7 +446,7 @@
       "en_sha256": "44c9f806d2d8a9ea15239365f016b2881c5e81455e00d60c203316c7452b7f52"
     },
     "dataList[id=9012001].levelList[level=1].name": {
-      "pl": "Technika łamania obrony",
+      "pl": "Technika Łamania Obrony",
       "kr_sha256": "1b48be7ae0ae5a6f5342793cc728a8f783942d8a56f70c0d3d12a18c29366c62",
       "en_sha256": "3c193ff756984f7def55169837485a56152086c83edf019fe5330adf0d2f7420"
     },
@@ -476,7 +476,7 @@
       "en_sha256": "29c73c4d04b3b822cfa1696745eab46eb08106e02a6af0e984cb5581a9e749ef"
     },
     "dataList[id=9012002].levelList[level=1].name": {
-      "pl": "Rozpoznanie słabości",
+      "pl": "Rozpoznanie Słabości",
       "kr_sha256": "111e22910224249de1e26fc674ac61c51bdabe50a77e2115f58d1131a9320b7b",
       "en_sha256": "30ec58a2f875abc0eb6dca144b9bf7f49fb82677510a7a59f86f258697c9b34d"
     },
@@ -506,7 +506,7 @@
       "en_sha256": "5b4f91a7449db57001f876fc7730aed660f35561a45ec74151a2b8ef9ebf5b19"
     },
     "dataList[id=9012003].levelList[level=1].name": {
-      "pl": "Kruszenie pancerza",
+      "pl": "Kruszenie Pancerza",
       "kr_sha256": "dac8da99e6e49be233ff6154e28d059060b5394865af1198f28257ff0581c03b",
       "en_sha256": "c64116220a0998e582cd4ce08ce139cb286bde99a323d5f13e8abc6747b39e36"
     },
@@ -561,7 +561,7 @@
       "en_sha256": "29c73c4d04b3b822cfa1696745eab46eb08106e02a6af0e984cb5581a9e749ef"
     },
     "dataList[id=9012102].levelList[level=1].name": {
-      "pl": "Technika obezwładniania",
+      "pl": "Technika Obezwładniania",
       "kr_sha256": "6a2c0715322e89f5ac98b53bea879b6b8ed63a687119b2da7dcc3674e17134c6",
       "en_sha256": "22ac729529a7674066f1d59fb19564c443139b1d8c949109efed93bfefc03a18"
     },
@@ -616,7 +616,7 @@
       "en_sha256": "652dce4b45d9a9e1e2b7f5746d1f27aa22d8701d47a286a356de18eb6fe2685b"
     },
     "dataList[id=9012201].levelList[level=1].name": {
-      "pl": "Odbicie z ukosa",
+      "pl": "Odbicie z Ukosa",
       "kr_sha256": "a4b5a455c27279ebd560d9e0735bbc4a9dc9023485dc3c0db9eaaf050f1c2628",
       "en_sha256": "eabe1e6e06463b875b9fa41377eb296b87769ddeb49382df1139e415dfd18ff9"
     },
@@ -646,7 +646,7 @@
       "en_sha256": "bca2e50438a317c2c81b4c995269b03123c99aed6f4e941e4d7aeccc1b9a7d11"
     },
     "dataList[id=9012202].levelList[level=1].name": {
-      "pl": "Technika powstrzymywania",
+      "pl": "Technika Powstrzymywania",
       "kr_sha256": "5d839ee09c2e87fdbf9046c4e457544b98b8680146c0c07c801c48ce2574c0bb",
       "en_sha256": "858c847b742b96bd9dd93f2739fbd0c7e10469ca79af5d73db307d722aa70947"
     },
@@ -691,7 +691,7 @@
       "en_sha256": "e162ed7b58af768208c23986ee2318848c2043a9586da85da3951d57024f7f7c"
     },
     "dataList[id=9012203].levelList[level=1].name": {
-      "pl": "Technika krępowania",
+      "pl": "Technika Krępowania",
       "kr_sha256": "76cfdcac0dab9fc7ad3aa5851667119e827e7a3248114bd23df9753799931b4d",
       "en_sha256": "c97261da3f00a8fdf3f2f27f0041e7ffec4e97d30b5ab95f8a986d2ab8be61d6"
     },
@@ -746,7 +746,7 @@
       "en_sha256": "c5bab9f2d727c6562a0f6771fa5334dbb31e4a66377129087843d0459707e5ac"
     },
     "dataList[id=9012301].levelList[level=1].name": {
-      "pl": "Łapanie szczurów",
+      "pl": "Łapanie Szczurów",
       "kr_sha256": "6e722a0bf3998d3a345e467762b5312cbc01deba8f63597765b9bafd16731097",
       "en_sha256": "06d83dec466e5e0c6365acc4c2d3492f1c5eaf2e1034a863b2c4d016ad2b13c3"
     },
@@ -806,7 +806,7 @@
       "en_sha256": "334ad1aeefc9d5ca53ad772c3241a0a5bca5e57764c5e8ed5d9cc19abb1d4f91"
     },
     "dataList[id=9012303].levelList[level=1].name": {
-      "pl": "Rozwieranie rany",
+      "pl": "Rozwieranie Rany",
       "kr_sha256": "97294d6fb68728667c3d245aa458df260ac55abee9f8970ee0e168f51fcc1396",
       "en_sha256": "b4c1f3defae3046f3b2c36dd69d16d90231e5d3b24937089c7411496d01ce0b6"
     },
@@ -851,7 +851,7 @@
       "en_sha256": "334ad1aeefc9d5ca53ad772c3241a0a5bca5e57764c5e8ed5d9cc19abb1d4f91"
     },
     "dataList[id=9012403].levelList[level=1].name": {
-      "pl": "Szarpanie nerwów",
+      "pl": "Szarpanie Nerwów",
       "kr_sha256": "7b851f10f1f9ae1f348d2964ab2f516c9dc0485c8f28bea11faf478d9fed705b",
       "en_sha256": "b02a0a0b39993491f23a3eab1de483502dbd588a6969831acd75340af5e92848"
     },
@@ -871,7 +871,7 @@
       "en_sha256": "5021a20127b1520d0d537fcc8e7f80925cc54fbd4b1498ebad57ddc5d6bd72ff"
     },
     "dataList[id=9012501].levelList[level=1].name": {
-      "pl": "Polowanie na szczury",
+      "pl": "Polowanie na Szczury",
       "kr_sha256": "5ce2687368cb177f64df1602e5cd79931636c2b29284cd38bec2c571b8595459",
       "en_sha256": "b138b07569ccf7296c92da957246434fa3ebfc7fb572ec824552d3aca36c5692"
     },
@@ -896,7 +896,7 @@
       "en_sha256": "e6f3508335ebf56f504eca99fbf16f3177f3a569965da3fc0508f8876cf36620"
     },
     "dataList[id=9012502].levelList[level=1].name": {
-      "pl": "Zaganianie szczurów",
+      "pl": "Zaganianie Szczurów",
       "kr_sha256": "30a7e756e182b5696e2686edb55e45ea681cd42b86ddeebbfdccf520e144af70",
       "en_sha256": "b26eca7a268302e37e3a4940fe1747a1daf2e8f2b7af22c58fa03e9423a24ac3"
     },
@@ -936,7 +936,7 @@
       "en_sha256": "19b72a303b61f24f7ee3fe7efc03a6ed92f08b2be3cffc6b224ce923a431e85c"
     },
     "dataList[id=9012503].levelList[level=1].name": {
-      "pl": "Technika pozbywania się intruzów",
+      "pl": "Technika Pozbywania się Intruzów",
       "kr_sha256": "97668e443f2c5bb4dff43d99fe80cb4548c91ab89cd6602f0962823697997235",
       "en_sha256": "02aac75e4bc9b0cf274e7f0d586978e92ad351a27c64f3a877664299db866a60"
     },
@@ -961,7 +961,7 @@
       "en_sha256": "cb4e7b5a009da86fc1c744fa1c4b041a48d6b86e5f956ae0fefef631c4a259d6"
     },
     "dataList[id=9012504].levelList[level=1].name": {
-      "pl": "Wręczenie pudła",
+      "pl": "Wręczenie Pudła",
       "kr_sha256": "6a0f768e7f59ac9b48c8841c01d8abb9bb4236f1e02e8ab79c1d652fd2d48a45",
       "en_sha256": "bf632d735586746603ef9e05a4e5ca2ce333cc8ed1c83bafef5f203380ede9cd"
     },
@@ -991,7 +991,7 @@
       "en_sha256": "c5bab9f2d727c6562a0f6771fa5334dbb31e4a66377129087843d0459707e5ac"
     },
     "dataList[id=9012601].levelList[level=1].name": {
-      "pl": "Początek sprzątania",
+      "pl": "Początek Sprzątania",
       "kr_sha256": "9c8270904853e4a6c78c569e2b72469eec7f0788924c6d08d9ffe18c707c58ce",
       "en_sha256": "18c56bda3db997f7ad614efac71bd123c3a010797375b1f527bb96ff28af298a"
     },
@@ -1011,7 +1011,7 @@
       "en_sha256": "eaa30e0869f0724897cfae6f58408a3aa5c877187f1c3a730fe7e17ca0fa62d4"
     },
     "dataList[id=9012602].levelList[level=1].name": {
-      "pl": "Powitanie intruza",
+      "pl": "Powitanie Intruza",
       "kr_sha256": "5afee78edf74a5f2e844a0ec0cacf8bfb357178ff062f3934df446f2cbf29902",
       "en_sha256": "8e74d687d6c874a8711779271e895ce41f87facaab0acc33550a311738860699"
     },
@@ -1081,7 +1081,7 @@
       "en_sha256": "22d0ef77e23de680febc1a6868e51f204f820841c74bafe7f773df41c70b1ff0"
     },
     "dataList[id=9012701].levelList[level=1].name": {
-      "pl": "Rozpoczęcie sprzątania",
+      "pl": "Rozpoczęcie Sprzątania",
       "kr_sha256": "186904177aec8e5d91825cd9e26172f4589965934ec4f0a2f597dee5a77e2973",
       "en_sha256": "3b55a07aa6a56cafd5872f33190c05ef63806e1c7872e92f609bef6d2fe0a214"
     },
@@ -1101,7 +1101,7 @@
       "en_sha256": "eaa30e0869f0724897cfae6f58408a3aa5c877187f1c3a730fe7e17ca0fa62d4"
     },
     "dataList[id=9012702].levelList[level=1].name": {
-      "pl": "Obsłużenie intruza",
+      "pl": "Obsłużenie Intruza",
       "kr_sha256": "a67f8778e16274f6605cb49c133b4959679c27de1762799c45419582dda9062b",
       "en_sha256": "14b8efd906f6d580942391a9df25a79e176bf405f94395a6c311e6b89aa88eb5"
     },

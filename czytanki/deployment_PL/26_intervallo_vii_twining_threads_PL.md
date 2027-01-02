@@ -31,19 +31,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Student fowizmu
 
-##### Umiejętność: Barbarzyński cios (×3)
+##### Umiejętność: Barbarzyński Cios (×3)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki szkic (×2)
+##### Umiejętność: Szybki Szkic (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
+##### Umiejętność: Fowizm - Nałożyć i Rozpostrzeć
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -57,12 +57,12 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Intensywny kolor podstawowy - Rouge** — Jeśli przed trafieniem atakiem cel nie miał efektu [Krwawienie], nakłada: [Krwawienie] (licznik +3) (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — Jeśli przed trafieniem atakiem cel nie miał efektu [Krwawienie], nakłada: [Krwawienie] (licznik +3) (1 raz na turę na wroga)
 - **Fowizm - Masque De Chien** — Przy trafieniu wroga umiejętnością nakłada: [Rozdarta Barwa [Rouge]] 1
 
 Za każde nałożone 4 [Rozdarta Barwa [Rouge]] zyskuje na następną turę: [Wzrost Mocy Ataku] 1 (2 razy na turę)
-- **Wzbierające natchnienie** — Po przyjęciu ciosu przez siebie lub sojusznika zyskuje na nast. turę: [Wzrost Poziomu Ataku] 1 (1 raz na umiejętność, maks. 3 na turę)
-- **Ostatnie pociągnięcie pędzla** — Po śmierci nakłada na 2 losowych wrogów: [Rozdarta Barwa [Rouge]] 3
+- **Wzbierające Natchnienie** — Po przyjęciu ciosu przez siebie lub sojusznika zyskuje na nast. turę: [Wzrost Poziomu Ataku] 1 (1 raz na umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — Po śmierci nakłada na 2 losowych wrogów: [Rozdarta Barwa [Rouge]] 3
 
 #### Dziki Student fowizmu Serdecznego Palca
 
@@ -87,25 +87,25 @@ Za każde nałożone 4 [Rozdarta Barwa [Rouge]] zyskuje na następną turę: [Wz
 
 *Opis:* Student fowizmu
 
-##### Umiejętność: Przygotowanie dzieła (×3)
+##### Umiejętność: Przygotowanie Dzieła (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Błyskawiczna ekspresja (×2)
+##### Umiejętność: Błyskawiczna Ekspresja (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ostatnie poprawki
+##### Umiejętność: Ostatnie Poprawki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Częściowa poprawka (×2)
+##### Umiejętność: Częściowa Poprawka (×2)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -113,13 +113,13 @@ Za każde nałożone 4 [Rozdarta Barwa [Rouge]] zyskuje na następną turę: [Wz
 
 **Pasywki:**
 
-- **Intensywny kolor podstawowy - Bleu** — Jeśli przed trafieniem atakiem cel nie miał efektu [Zatonięcie], nakłada: [Zatonięcie] (licznik +3) (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — Jeśli przed trafieniem atakiem cel nie miał efektu [Zatonięcie], nakłada: [Zatonięcie] (licznik +3) (1 raz na turę na wroga)
 - **Fowizm - Masque de Chèvre-Hibou** — Przy trafieniu wroga umiejętnością nakłada: [Rozdarta Barwa [Bleu]] 1
 - Jeśli ma efekt [Przyspieszenie]: nakładana wartość [Rozdarta Barwa [Bleu]] +1
 
 Za każde nałożone 4 [Rozdarta Barwa [Bleu]] zyskuje na następną turę: [Przyspieszenie] 1 (2 razy na turę)
-- **Żwawa ekspresja** — Przy szybkości wyższej niż u celu: siła starcia +1
-- **Ostatnie pociągnięcie pędzla** — Po śmierci nakłada na 2 losowych wrogów: [Rozdarta Barwa [Bleu]] 3
+- **Żwawa Ekspresja** — Przy szybkości wyższej niż u celu: siła starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — Po śmierci nakłada na 2 losowych wrogów: [Rozdarta Barwa [Bleu]] 3
 
 ### Etap 6 · Saru
 
@@ -180,7 +180,7 @@ Obrażenia otrzymywane od celów bez efektu [Cel Nakazu - Wskaziciel] +20%
 
 *Opis:* Część
 
-##### Umiejętność: Namierzono cel
+##### Umiejętność: Namierzono Cel
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -200,7 +200,7 @@ Obrażenia otrzymywane od celów bez efektu [Cel Nakazu - Wskaziciel] +20%
 
 **Pasywki:**
 
-- **Nakaz przekazany na karteczkach** — Na początku tury
+- **Nakaz Przekazany na Karteczkach** — Na początku tury
 - Zależnie od wartości [Błogosławieństwo Nakazu] zyskuje: [Nakaz [Karteczka] I]/[Nakaz [Karteczka] II]/[Nakaz [Karteczka] III]/[Nakaz [Karteczka] IV] 
 - Nakłada na 1 losowego Grzesznika: [Cel Nakazu - Wskaziciel]
 (w skupionej walce atakuje go w pierwszej kolejności)
@@ -267,19 +267,19 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Barbarzyński cios
+##### Umiejętność: Barbarzyński Cios
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Szybki szkic
+##### Umiejętność: Szybki Szkic
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Fowizm - Nałożyć i rozpostrzeć
+##### Umiejętność: Fowizm - Nałożyć i Rozpostrzeć
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -293,13 +293,13 @@ ZAYIN
 
 **Pasywki:**
 
-- **Intensywny kolor podstawowy - Rouge** — Jeśli przed trafieniem atakiem cel nie miał efektu [Krwawienie], nakłada: [Krwawienie] (licznik +3) (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Rouge** — Jeśli przed trafieniem atakiem cel nie miał efektu [Krwawienie], nakłada: [Krwawienie] (licznik +3) (1 raz na turę na wroga)
 - **Fowizm - Masque De Chien** — Przy trafieniu wroga umiejętnością nakłada: [Rozdarta Barwa [Rouge]] 1
 
 Za każde nałożone 4 [Rozdarta Barwa [Rouge]] zyskuje na następną turę: [Wzrost Mocy Ataku] 1 (2 razy na turę)
-- **Wzbierające natchnienie** — Po przyjęciu ciosu przez siebie lub sojusznika zyskuje na nast. turę: [Wzrost Poziomu Ataku] 1 (1 raz na umiejętność, maks. 3 na turę)
-- **Ostatnie pociągnięcie pędzla** — Po śmierci nakłada na 2 losowych wrogów: [Rozdarta Barwa [Rouge]] 3
-- **Ślad sztuki** — Po śmierci +2 zasoby E.G.O najrzadszego typu
+- **Wzbierające Natchnienie** — Po przyjęciu ciosu przez siebie lub sojusznika zyskuje na nast. turę: [Wzrost Poziomu Ataku] 1 (1 raz na umiejętność, maks. 3 na turę)
+- **Ostatnie Pociągnięcie Pędzla** — Po śmierci nakłada na 2 losowych wrogów: [Rozdarta Barwa [Rouge]] 3
+- **Ślad Sztuki** — Po śmierci +2 zasoby E.G.O najrzadszego typu
 
 #### Dziki Student fowizmu Serdecznego Palca (wariant 2)
 
@@ -338,25 +338,25 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Przygotowanie dzieła
+##### Umiejętność: Przygotowanie Dzieła
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Błyskawiczna ekspresja
+##### Umiejętność: Błyskawiczna Ekspresja
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Ostatnie poprawki
+##### Umiejętność: Ostatnie Poprawki
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Częściowa poprawka
+##### Umiejętność: Częściowa Poprawka
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -364,14 +364,14 @@ ZAYIN
 
 **Pasywki:**
 
-- **Intensywny kolor podstawowy - Bleu** — Jeśli przed trafieniem atakiem cel nie miał efektu [Zatonięcie], nakłada: [Zatonięcie] (licznik +3) (1 raz na turę na wroga)
+- **Intensywny Kolor Podstawowy - Bleu** — Jeśli przed trafieniem atakiem cel nie miał efektu [Zatonięcie], nakłada: [Zatonięcie] (licznik +3) (1 raz na turę na wroga)
 - **Fowizm - Masque de Chèvre-Hibou** — Przy trafieniu wroga umiejętnością nakłada: [Rozdarta Barwa [Bleu]] 1
 - Jeśli ma efekt [Przyspieszenie]: nakładana wartość [Rozdarta Barwa [Bleu]] +1
 
 Za każde nałożone 4 [Rozdarta Barwa [Bleu]] zyskuje na następną turę: [Przyspieszenie] 1 (2 razy na turę)
-- **Żwawa ekspresja** — Przy szybkości wyższej niż u celu: siła starcia +1
-- **Ostatnie pociągnięcie pędzla** — Po śmierci nakłada na 2 losowych wrogów: [Rozdarta Barwa [Bleu]] 3
-- **Ślad sztuki** — Po śmierci +2 zasoby E.G.O najrzadszego typu
+- **Żwawa Ekspresja** — Przy szybkości wyższej niż u celu: siła starcia +1
+- **Ostatnie Pociągnięcie Pędzla** — Po śmierci nakłada na 2 losowych wrogów: [Rozdarta Barwa [Bleu]] 3
+- **Ślad Sztuki** — Po śmierci +2 zasoby E.G.O najrzadszego typu
 
 #### Rufo
 
@@ -410,19 +410,19 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Wyraz barw podstawowych
+##### Umiejętność: Wyraz Barw Podstawowych
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Intensywne zamalowanie
+##### Umiejętność: Intensywne Zamalowanie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Fowizm - Pierwotne rozpętanie
+##### Umiejętność: Fowizm - Pierwotne Rozpętanie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |

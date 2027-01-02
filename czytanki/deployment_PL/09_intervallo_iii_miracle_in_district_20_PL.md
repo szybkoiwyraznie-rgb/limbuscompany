@@ -52,7 +52,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
+- **Świeży Człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
 - **Moje-um** — Jeśli na koniec tury żywych sojuszników jest mniej niż żywych wrogów, zyskuje na następną turę: [Przyspieszenie] 1, [Wzrost Mocy Ataku] 1.
 
 #### Czerwony Gnom
@@ -96,7 +96,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
+- **Świeży Człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
 - **Moje-um** — Jeśli na koniec tury żywych sojuszników jest mniej niż żywych wrogów, zyskuje na następną turę: [Przyspieszenie] 1, [Wzrost Mocy Ataku] 1.
 
 #### Czarny Gnom
@@ -126,7 +126,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          5 |         +1 |      2 |    1 |
 
-##### Umiejętność: Szybko przeniesim-um
+##### Umiejętność: Szybko Przeniesim-um
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -140,7 +140,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
+- **Świeży Człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
 - **Moje-um** — Jeśli na koniec tury żywych sojuszników jest mniej niż żywych wrogów, zyskuje na następną turę: [Przyspieszenie] 1, [Wzrost Mocy Ataku] 1.
 
 #### Dodoru
@@ -164,7 +164,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Nie wypuścim-um (×2)
+##### Umiejętność: Nie Wypuścim-um (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -190,7 +190,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
+- **Świeży Człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
 - **Moje-um** — Jeśli na koniec tury żywych sojuszników jest mniej niż żywych wrogów, zyskuje na następną turę: [Przyspieszenie] 1, [Wzrost Mocy Ataku] 1.
 
 ### Etap 4 · Prezenty potworów
@@ -238,7 +238,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Nie wypuścim-um (×2)
+##### Umiejętność: Nie Wypuścim-um (×2)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -264,7 +264,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Świeży człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
+- **Świeży Człowiek-um** — Szansa na orła +2% za każdego żywego wroga. (maks. 95%)
 - **Moje-um** — Jeśli na koniec tury żywych sojuszników jest mniej niż żywych wrogów, zyskuje na następną turę: [Przyspieszenie] 1, [Wzrost Mocy Ataku] 1.
 
 ### Etap 8 · Komu gnomy pakują prezenty
@@ -438,7 +438,7 @@ ZAYIN
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          5 |         +1 |      2 |    1 |
 
-##### Umiejętność: Szybko przeniesim-um (×2)
+##### Umiejętność: Szybko Przeniesim-um (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -485,7 +485,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Nie wypuścim-um (×3)
+##### Umiejętność: Nie Wypuścim-um (×3)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -556,31 +556,31 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Bądźcie radością
+##### Umiejętność: Bądźcie Radością
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +3 |      1 |    1 |
 
-##### Umiejętność: Bądźcie pociechą
+##### Umiejętność: Bądźcie Pociechą
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: To prezent
+##### Umiejętność: To Prezent
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          6 |         +8 |      1 |    1 |
 
-##### Umiejętność: Zapakuję was
+##### Umiejętność: Zapakuję Was
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          9 |         +3 |      3 |    1 |
 
-##### Umiejętność: Pora pakowania prezentów
+##### Umiejętność: Pora Pakowania Prezentów
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -590,8 +590,8 @@ ZAYIN
 
 - **Rechot Santaty** — Przy liczniku [Ładunek] min. 10, w następnej turze zyskuje: [Ho! Ho! Ho!].
 Przy HP korpusu do 30% co turę zyskuje: [Ho! Ho! Ho!].
-- **Zgaszone lampki** — W stanie przełamania traci cały licznik efektu [Ładunek].
-- **Rozproszony oddech** — Po przyjęciu ciosu umiejętnością ataku: [Oddech] (licznik -1)
+- **Zgaszone Lampki** — W stanie przełamania traci cały licznik efektu [Ładunek].
+- **Rozproszony Oddech** — Po przyjęciu ciosu umiejętnością ataku: [Oddech] (licznik -1)
 - **NIE MOGĘ ZAPAKOWAĆ PREZENTÓW!!** — Jeśli część Worek z Prezentami została zniszczona, moc bazowa umiejętności Zapakuję was -2
 
 ### Etap 13 · Santata

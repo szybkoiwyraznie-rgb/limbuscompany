@@ -142,7 +142,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
 **Efekt Paniki:** Nie działa przez 1 turę
 
-##### Umiejętność: Nieporadne cięcie
+##### Umiejętność: Nieporadne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -167,7 +167,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
 **Efekt Paniki:** Nie działa przez 1 turę
 
-##### Umiejętność: Niezgrabne dźgnięcie
+##### Umiejętność: Niezgrabne Dźgnięcie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -192,7 +192,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
 **Efekt Paniki:** Nie działa przez 1 turę
 
-##### Umiejętność: Słaby cios
+##### Umiejętność: Słaby Cios
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |

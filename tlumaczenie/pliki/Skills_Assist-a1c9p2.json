@@ -16,7 +16,7 @@
       "en_sha256": "72d0ef004e4fafe4b6113618477b3cbf3cd3de114d7b2e1640cdf19477db6eee"
     },
     "dataList[id=40000601].levelList[level=1].name": {
-      "pl": "Ostrożne powstrzymanie",
+      "pl": "Ostrożne Powstrzymanie",
       "kr_sha256": "1dac12a9038fbed5317170b2d98ea6f0f6153a26152ace3c10c4d59b42574ad4",
       "en_sha256": "7b8bd6be5f4fd18632f780e72f40e4286d4df003749928612b4fb28ae2b02b8d"
     },
@@ -36,7 +36,7 @@
       "en_sha256": "72d0ef004e4fafe4b6113618477b3cbf3cd3de114d7b2e1640cdf19477db6eee"
     },
     "dataList[id=40000602].levelList[level=1].name": {
-      "pl": "Podwójne cięcie łańcuchowe",
+      "pl": "Podwójne Cięcie Łańcuchowe",
       "kr_sha256": "3b8d735d886310fa76d5d87cd7b3099787870f077d5e85a2c206c09d2172268c",
       "en_sha256": "2d033edc1d1fb4c04ec601077f263d3ab0fc112327e8a9b0d0375247022f61c3"
     },
@@ -61,7 +61,7 @@
       "en_sha256": "4a9c6dd17c27c58793238974732e3101be44ecae87a5ac8ec77c6d0408106ca4"
     },
     "dataList[id=40000603].levelList[level=1].name": {
-      "pl": "Rzut harpunem",
+      "pl": "Rzut Harpunem",
       "kr_sha256": "df121a5b9f075a2f18b26eb677d251f4be23f16937d9cf58faa8371e43fb9449",
       "en_sha256": "9e00251c7c95a3c6225f35f34cd21980026ae2c593ed98c581100eb3c4a5a67f"
     },
@@ -101,7 +101,7 @@
       "en_sha256": "c9227f8132a8297afdba2d206f1cd08f0933e30681facfdc6aa35f5be2fa0727"
     },
     "dataList[id=40000605].levelList[level=1].name": {
-      "pl": "Odzyskanie harpuna",
+      "pl": "Odzyskanie Harpuna",
       "kr_sha256": "b1f571ff4f2be1ae3785f9d75b6f43e088f0112f4ac8698710495d160fe3e88a",
       "en_sha256": "f6da35b03a578ec1058719e2c9b17d8c01696d2bbe6d3b59f5c0fcc3e7d45da9"
     },

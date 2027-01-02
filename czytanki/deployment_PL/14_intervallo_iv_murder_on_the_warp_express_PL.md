@@ -29,19 +29,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Korpus
 
-##### Umiejętność: Stwardniałe ramię
+##### Umiejętność: Stwardniałe Ramię
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
+##### Umiejętność: Wzmocnione Pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie krwi
+##### Umiejętność: Zbieranie Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -55,11 +55,11 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+- **Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 #### Brutalny pasażer-Bukłak Krwi
@@ -83,19 +83,19 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 
 *Opis:* Korpus
 
-##### Umiejętność: Stwardniałe ramię
+##### Umiejętność: Stwardniałe Ramię
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione cięcie Twardej Krwi
+##### Umiejętność: Wzmocnione Cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie krwi
+##### Umiejętność: Zbieranie Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -109,11 +109,11 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+- **Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 ### Etap 6 · Obraz piekła
@@ -143,19 +143,19 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 
 *Opis:* Korpus
 
-##### Umiejętność: Stwardniałe ramię
+##### Umiejętność: Stwardniałe Ramię
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione uderzenie Twardej Krwi
+##### Umiejętność: Wzmocnione Uderzenie Twardej Krwi
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Zbieranie krwi
+##### Umiejętność: Zbieranie Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -169,11 +169,11 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+- **Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 ### Etap 7 · Obraz piekła 2
@@ -231,13 +231,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+- **Brutalne Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
@@ -264,7 +264,7 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Dźgnięcie w dół
+##### Umiejętność: Dźgnięcie w Dół
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -284,13 +284,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+- **Brutalne Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
@@ -317,13 +317,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 *Opis:* Korpus
 
-##### Umiejętność: Zamach włócznią
+##### Umiejętność: Zamach Włócznią
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozdrapanie rany
+##### Umiejętność: Rozdrapanie Rany
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -343,13 +343,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+- **Brutalne Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
@@ -382,13 +382,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 *Opis:* Korpus
 
-##### Umiejętność: Aktywacja protezy
+##### Umiejętność: Aktywacja Protezy
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Znacznik harpuna
+##### Umiejętność: Znacznik Harpuna
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -408,16 +408,16 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Krew do mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+- **Krew do Mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+- **Proteza Model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
 Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
 
 ### Etap 12 · Fikserzy z protezami
@@ -486,19 +486,19 @@ A, i obie ręce mają pokryte tym czerwonym i nagle tym dźgają, więc uważajc
 
 *Opis:* Część
 
-##### Umiejętność: Stwardniałe ramię
+##### Umiejętność: Stwardniałe Ramię
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
+##### Umiejętność: Wzmocnione Pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie krwi
+##### Umiejętność: Zbieranie Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -512,13 +512,13 @@ A, i obie ręce mają pokryte tym czerwonym i nagle tym dźgają, więc uważajc
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+- **Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
-- **Pęknięty bukłak krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
+- **Pęknięty Bukłak Krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
 
 #### Wygłodniały agent porządkowy-Bukłak Krwi (wariant 2)
 
@@ -574,13 +574,13 @@ Może zostały im wspomnienia sprzed tego, jak się w to zamienili, bo całkiem 
 
 *Opis:* Część
 
-##### Umiejętność: Zamach włócznią
+##### Umiejętność: Zamach Włócznią
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozdrapanie rany
+##### Umiejętność: Rozdrapanie Rany
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -600,16 +600,16 @@ Może zostały im wspomnienia sprzed tego, jak się w to zamienili, bo całkiem 
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+- **Brutalne Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Pęknięty bukłak krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
+- **Pęknięty Bukłak Krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
 
 #### Fikser z protezą-Bukłak Krwi (wariant 2)
 
@@ -667,13 +667,13 @@ I poza tymi czerwonymi naroślami z wyglądu trudno poznać, że to Bukłak Krwi
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja protezy
+##### Umiejętność: Aktywacja Protezy
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Znacznik harpuna
+##### Umiejętność: Znacznik Harpuna
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -693,18 +693,18 @@ I poza tymi czerwonymi naroślami z wyglądu trudno poznać, że to Bukłak Krwi
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Krew do mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+- **Krew do Mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+- **Proteza Model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
 Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
-- **Pęknięty bukłak krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
+- **Pęknięty Bukłak Krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
 
 #### Sasha
 
@@ -768,19 +768,19 @@ Zapytałem o to Faust i podobno to dlatego, że krewniaczką została niedawno.
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja protezy
+##### Umiejętność: Aktywacja Protezy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie krwi Twardej Krwi
+##### Umiejętność: Cofnięcie Krwi Twardej Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ładowanie z konwersji bioenergii
+##### Umiejętność: Ładowanie z Konwersji Bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -798,7 +798,7 @@ Zapytałem o to Faust i podobno to dlatego, że krewniaczką została niedawno.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Doładowanie z konwersji bioenergii
+##### Umiejętność: Doładowanie z Konwersji Bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -806,17 +806,17 @@ Zapytałem o to Faust i podobno to dlatego, że krewniaczką została niedawno.
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+- **Proteza Model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
 Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
-- **Młody krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+- **Młody Krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obrażeń
 
 #### Cassetti
@@ -882,13 +882,13 @@ Na tym kończę raport.
 
 *Opis:* Korpus
 
-##### Umiejętność: Padnij na twarz
+##### Umiejętność: Padnij na Twarz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Marny pyłku
+##### Umiejętność: Marny Pyłku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -900,7 +900,7 @@ Na tym kończę raport.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Książę parady
+##### Umiejętność: Książę Parady
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -935,9 +935,9 @@ Na tym kończę raport.
 - **Zatrzymana Krew** — Na koniec tury, zależnie od wartości efektu [Zatrzymana Krew]:
 - Przy 5 lub mniej: co turę zyskuje na następną turę po [Spętanie] 1, [Podatność] 1, [Spadek Poziomu Ataku] 1 za każdy punkt różnicy (6 - wartość)
 - Powyżej 5: co turę zyskuje na następną turę po [Wzrost Poziomu Ataku] 2, [Wzrost Poziomu Obrony] 2 za każdy punkt różnicy (wartość - 5)
-- **Nie wolno stracić krwi** — Gdy [Zatrzymana Krew] po raz pierwszy spadnie do 0, zmienia się wzorzec
+- **Nie Wolno Stracić Krwi** — Gdy [Zatrzymana Krew] po raz pierwszy spadnie do 0, zmienia się wzorzec
 Przy użyciu ‘Jestem… księciem… tej parady…!’ szybkość wynosi stale 10
-- **Szał księcia** — Gdy obecne HP spadnie do 30% maks. HP, zyskuje: [Szkarłatne Łaknienie]
+- **Szał Księcia** — Gdy obecne HP spadnie do 30% maks. HP, zyskuje: [Szkarłatne Łaknienie]
 - **Glewia Twardej Krwi** — Atakuje najpierw cel z najwyższą sumą mocy i licznika efektu [Krwawienie]
 Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje HP równe 2% maks. HP
 - **Krwiopijstwo - Krzepnięcie** — Gdy ma efekt [Krwawienie]:
@@ -945,7 +945,7 @@ Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje HP równe 2% maks. H
 - Za każde 10 pkt efektu [Krwawienie] zyskuje Wzrost Siły Starcia 1 (maks. 5)
 - Otrzymywane obrażenia od efektu [Krwawienie] -50% (z zaokrągleniem w dół)
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ## Część: Część `mowe`
 
@@ -979,13 +979,13 @@ Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje HP równe 2% maks. H
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja protezy
+##### Umiejętność: Aktywacja Protezy
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Znacznik harpuna
+##### Umiejętność: Znacznik Harpuna
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1005,16 +1005,16 @@ Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje HP równe 2% maks. H
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Krew do mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+- **Krew do Mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+- **Proteza Model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
 Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
 
 #### Sasha
@@ -1050,19 +1050,19 @@ Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły 
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja protezy
+##### Umiejętność: Aktywacja Protezy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie krwi Twardej Krwi
+##### Umiejętność: Cofnięcie Krwi Twardej Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ładowanie z konwersji bioenergii
+##### Umiejętność: Ładowanie z Konwersji Bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1080,7 +1080,7 @@ Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły 
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Doładowanie z konwersji bioenergii
+##### Umiejętność: Doładowanie z Konwersji Bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1088,17 +1088,17 @@ Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły 
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+- **Proteza Model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
 Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
-- **Młody krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+- **Młody Krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obrażeń
 
 #### Wygłodniały agent porządkowy-Bukłak Krwi
@@ -1129,13 +1129,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obra
 
 *Opis:* Część
 
-##### Umiejętność: Zamach włócznią
+##### Umiejętność: Zamach Włócznią
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozdrapanie rany
+##### Umiejętność: Rozdrapanie Rany
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1155,13 +1155,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+- **Brutalne Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
@@ -1193,19 +1193,19 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 *Opis:* Część
 
-##### Umiejętność: Stwardniałe ramię
+##### Umiejętność: Stwardniałe Ramię
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
+##### Umiejętność: Wzmocnione Pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie krwi
+##### Umiejętność: Zbieranie Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1219,11 +1219,11 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+- **Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 #### Cassetti
@@ -1260,13 +1260,13 @@ ZAYIN
 
 *Opis:* Korpus
 
-##### Umiejętność: Padnij na twarz
+##### Umiejętność: Padnij na Twarz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Marny pyłku
+##### Umiejętność: Marny Pyłku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1278,7 +1278,7 @@ ZAYIN
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Książę parady
+##### Umiejętność: Książę Parady
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1313,9 +1313,9 @@ ZAYIN
 - **Zatrzymana Krew** — Na koniec tury, zależnie od wartości efektu [Zatrzymana Krew]:
 - Przy 5 lub mniej: co turę zyskuje na następną turę po [Spętanie] 1, [Podatność] 1, [Spadek Poziomu Ataku] 1 za każdy punkt różnicy (6 - wartość)
 - Powyżej 5: co turę zyskuje na następną turę po [Wzrost Poziomu Ataku] 2, [Wzrost Poziomu Obrony] 2 za każdy punkt różnicy (wartość - 5)
-- **Nie wolno stracić krwi** — Gdy [Zatrzymana Krew] po raz pierwszy spadnie do 0, zmienia się wzorzec
+- **Nie Wolno Stracić Krwi** — Gdy [Zatrzymana Krew] po raz pierwszy spadnie do 0, zmienia się wzorzec
 Przy użyciu ‘Jestem… księciem… tej parady…!’ szybkość wynosi stale 10
-- **Szał księcia** — Gdy obecne HP spadnie do 30% maks. HP, zyskuje: [Szkarłatne Łaknienie]
+- **Szał Księcia** — Gdy obecne HP spadnie do 30% maks. HP, zyskuje: [Szkarłatne Łaknienie]
 - **Glewia Twardej Krwi** — Atakuje najpierw cel z najwyższą sumą mocy i licznika efektu [Krwawienie]
 Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje HP równe 2% maks. HP
 - **Krwiopijstwo - Krzepnięcie** — Gdy ma efekt [Krwawienie]:
@@ -1323,7 +1323,7 @@ Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje HP równe 2% maks. H
 - Za każde 10 pkt efektu [Krwawienie] zyskuje Wzrost Siły Starcia 1 (maks. 5)
 - Otrzymywane obrażenia od efektu [Krwawienie] -50% (z zaokrągleniem w dół)
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Fikser z protezą-Bukłak Krwi
 
@@ -1353,13 +1353,13 @@ Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje HP równe 2% maks. H
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja protezy
+##### Umiejętność: Aktywacja Protezy
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Znacznik harpuna
+##### Umiejętność: Znacznik Harpuna
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1379,18 +1379,18 @@ Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje HP równe 2% maks. H
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Krew do mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+- **Krew do Mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+- **Proteza Model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
 Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
-- **Pęknięty bukłak krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
+- **Pęknięty Bukłak Krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
 
 #### Sasha
 
@@ -1425,19 +1425,19 @@ Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły 
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja protezy
+##### Umiejętność: Aktywacja Protezy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie krwi Twardej Krwi
+##### Umiejętność: Cofnięcie Krwi Twardej Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ładowanie z konwersji bioenergii
+##### Umiejętność: Ładowanie z Konwersji Bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1455,7 +1455,7 @@ Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły 
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Doładowanie z konwersji bioenergii
+##### Umiejętność: Doładowanie z Konwersji Bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1463,17 +1463,17 @@ Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły 
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+- **Proteza Model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
 Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
-- **Młody krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+- **Młody Krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obrażeń
 
 #### Wygłodniały agent porządkowy-Bukłak Krwi
@@ -1504,13 +1504,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obra
 
 *Opis:* Część
 
-##### Umiejętność: Zamach włócznią
+##### Umiejętność: Zamach Włócznią
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozdrapanie rany
+##### Umiejętność: Rozdrapanie Rany
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1530,16 +1530,16 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+- **Brutalne Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Pęknięty bukłak krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
+- **Pęknięty Bukłak Krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
 
 #### Łaknący pasażer-Bukłak Krwi
 
@@ -1569,19 +1569,19 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 *Opis:* Część
 
-##### Umiejętność: Stwardniałe ramię
+##### Umiejętność: Stwardniałe Ramię
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
+##### Umiejętność: Wzmocnione Pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie krwi
+##### Umiejętność: Zbieranie Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1595,13 +1595,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+- **Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
-- **Pęknięty bukłak krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
+- **Pęknięty Bukłak Krwi** — Rozpoczyna walkę z HP równym połowie maks. HP
 
 #### Bezlitosny agent porządkowy-Bukłak Krwi
 
@@ -1637,7 +1637,7 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Dźgnięcie w dół
+##### Umiejętność: Dźgnięcie w Dół
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1657,13 +1657,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+- **Brutalne Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
@@ -1721,13 +1721,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+- **Brutalne Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
@@ -1759,13 +1759,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 *Opis:* Część
 
-##### Umiejętność: Zamach włócznią
+##### Umiejętność: Zamach Włócznią
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozdrapanie rany
+##### Umiejętność: Rozdrapanie Rany
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1785,13 +1785,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+- **Brutalne Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
@@ -1816,19 +1816,19 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 *Opis:* Korpus
 
-##### Umiejętność: Stwardniałe ramię
+##### Umiejętność: Stwardniałe Ramię
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione pchnięcie Twardej Krwi
+##### Umiejętność: Wzmocnione Pchnięcie Twardej Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie krwi
+##### Umiejętność: Zbieranie Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1842,11 +1842,11 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+- **Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 #### Brutalny pasażer-Bukłak Krwi
@@ -1870,19 +1870,19 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 
 *Opis:* Korpus
 
-##### Umiejętność: Stwardniałe ramię
+##### Umiejętność: Stwardniałe Ramię
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione cięcie Twardej Krwi
+##### Umiejętność: Wzmocnione Cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zbieranie krwi
+##### Umiejętność: Zbieranie Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1896,11 +1896,11 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+- **Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 #### Szarżujący pasażer-Bukłak Krwi
@@ -1924,19 +1924,19 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 
 *Opis:* Korpus
 
-##### Umiejętność: Stwardniałe ramię
+##### Umiejętność: Stwardniałe Ramię
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          2 |         +5 |      1 |    1 |
 
-##### Umiejętność: Wzmocnione uderzenie Twardej Krwi
+##### Umiejętność: Wzmocnione Uderzenie Twardej Krwi
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Zbieranie krwi
+##### Umiejętność: Zbieranie Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1950,11 +1950,11 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
+- **Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -10% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obrażeń
 
 #### Bezlitosny agent porządkowy-Bukłak Krwi
@@ -1980,7 +1980,7 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Dźgnięcie w dół
+##### Umiejętność: Dźgnięcie w Dół
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2000,13 +2000,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 10% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+- **Brutalne Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
@@ -2053,13 +2053,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+- **Brutalne Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
@@ -2080,13 +2080,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 *Opis:* Korpus
 
-##### Umiejętność: Zamach włócznią
+##### Umiejętność: Zamach Włócznią
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Rozdrapanie rany
+##### Umiejętność: Rozdrapanie Rany
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -2106,13 +2106,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Brutalne wysysanie krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
+- **Brutalne Wysysanie Krwi** — Obrażenia od efektu [Krwawienie] na sobie -20% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
 
@@ -2133,13 +2133,13 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 *Opis:* Korpus
 
-##### Umiejętność: Aktywacja protezy
+##### Umiejętność: Aktywacja Protezy
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Znacznik harpuna
+##### Umiejętność: Znacznik Harpuna
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2159,16 +2159,16 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obra
 
 **Pasywki:**
 
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Krew do mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+- **Krew do Mózgu** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 15% zadanych obrażeń
-- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+- **Proteza Model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
 Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
 
 #### Sasha
@@ -2192,19 +2192,19 @@ Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły 
 
 *Opis:* Korpus
 
-##### Umiejętność: Aktywacja protezy
+##### Umiejętność: Aktywacja Protezy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie krwi Twardej Krwi
+##### Umiejętność: Cofnięcie Krwi Twardej Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ładowanie z konwersji bioenergii
+##### Umiejętność: Ładowanie z Konwersji Bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2222,7 +2222,7 @@ Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły 
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Doładowanie z konwersji bioenergii
+##### Umiejętność: Doładowanie z Konwersji Bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2230,17 +2230,17 @@ Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły 
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+- **Proteza Model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
 Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
-- **Młody krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+- **Młody Krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obrażeń
 
 #### Sasha
@@ -2264,19 +2264,19 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obra
 
 *Opis:* Korpus
 
-##### Umiejętność: Aktywacja protezy
+##### Umiejętność: Aktywacja Protezy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie krwi Twardej Krwi
+##### Umiejętność: Cofnięcie Krwi Twardej Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ładowanie z konwersji bioenergii
+##### Umiejętność: Ładowanie z Konwersji Bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2294,7 +2294,7 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obra
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Doładowanie z konwersji bioenergii
+##### Umiejętność: Doładowanie z Konwersji Bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2302,17 +2302,17 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obra
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Proteza model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
+- **Proteza Model L37** — Początek tury, licznik efektu [Ładunek] poniżej 5: nakłada na siebie: [Spadek Mocy Ataku] 1
 Początek tury, licznik efektu [Ładunek] co najmniej 5: zyskuje: [Wzrost Siły Starcia] 2
-- **Młody krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+- **Młody Krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obrażeń
 
 ## Część: Część `mowe-re`
@@ -2405,19 +2405,19 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obra
 
 *Opis:* Część
 
-##### Umiejętność: Aktywacja protezy
+##### Umiejętność: Aktywacja Protezy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Cofnięcie krwi Twardej Krwi
+##### Umiejętność: Cofnięcie Krwi Twardej Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ładowanie z konwersji bioenergii
+##### Umiejętność: Ładowanie z Konwersji Bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2435,7 +2435,7 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obra
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Doładowanie z konwersji bioenergii
+##### Umiejętność: Doładowanie z Konwersji Bioenergii
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2443,21 +2443,21 @@ Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obra
 
 **Pasywki:**
 
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
-- **Krzepnięcie krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krzepnięcie Krwi** — Po każdym przyjęciu ciosu zyskuje: [Krwawienie] (licznik +1)
 Na koniec tury zużywa: [Krwawienie] (licznik 3) i zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Upływ prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
+- **Upływ Prądu** — Po każdym przyjęciu ciosu: jeśli atakujący użył umiejętności dającej efekt [Ładunek], przekazuje mu: [Ładunek] (licznik 1) 
 (1 raz na umiejętność; nie działa, gdy trafiony nie ma efektu [Ładunek])
 - **Nieustępliwość** — Obrażenia od własnych umiejętności nie obniżają HP poniżej 1
-- **Proteza model L37** — Przy pojawieniu się odzyskuje 20 pkt Poczytalności
+- **Proteza Model L37** — Przy pojawieniu się odzyskuje 20 pkt Poczytalności
 Na początku tury za każdy punkt licznika efektu [Ładunek] odzyskuje 1 pkt Poczytalności (maks. 15)
 Jeśli na początku tury [Ładunek] na sobie ma licznik poniżej 5, nakłada na siebie: [Spadek Mocy Ataku] 1
 Jeśli na początku tury [Ładunek] na sobie ma licznik co najmniej 5, zyskuje: [Wzrost Siły Starcia] 2
 Jeśli na początku tury [Ładunek] na sobie ma licznik co najmniej 10, zyskuje: [Wzmocnienie Monet Dodatnich] 1
 Jeśli na początku tury [Ładunek] na sobie ma licznik co najmniej 15, obrażenia podstawowych umiejętności ataku dodatkowo +(licznik efektu [Ładunek] na sobie x 2)%
-- **Młody krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
+- **Młody Krewniak** — Obrażenia od efektu [Krwawienie] na sobie -30% (zaokr. w dół)
 Przy trafieniu celu z efektem [Krwawienie] odzyskuje HP równe 25% zadanych obrażeń
 - **Koszmar La Manchalandu** — Jeśli wśród wrogów jest Krwiopijca z La Manchalandu, zyskuje poniższe efekty
 - W starciu z Krwiopijcą z La Manchalandu siła starcia -4
@@ -2498,13 +2498,13 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Padnij na twarz
+##### Umiejętność: Padnij na Twarz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Marny pyłku
+##### Umiejętność: Marny Pyłku
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2516,7 +2516,7 @@ ZAYIN
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Książę parady
+##### Umiejętność: Książę Parady
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2552,9 +2552,9 @@ ZAYIN
 - Za każdy 1 pkt wartości zyskuje na następną turę: [Krwawienie] 2 (licznik +1)
 - Przy 5 lub mniej: co turę za każdy punkt różnicy (6 - wartość) zyskuje na następną turę po [Spętanie] 1, [Podatność] 1, [Spadek Poziomu Ataku] 1, a Poczytalność -5 (ten efekt nie obniża Poczytalności poniżej -20)
 - Powyżej 5: co turę za każdy punkt różnicy (wartość - 5) zyskuje na następną turę po [Wzrost Poziomu Ataku] 1, [Wzrost Poziomu Obrony] 1 i odzyskuje 8 pkt Poczytalności (ten efekt nie podnosi Poczytalności powyżej 30)
-- **Nie wolno stracić krwi** — Gdy [Zatrzymana Krew] po raz pierwszy spadnie do 0, zmienia się wzorzec
+- **Nie Wolno Stracić Krwi** — Gdy [Zatrzymana Krew] po raz pierwszy spadnie do 0, zmienia się wzorzec
 Przy użyciu ‘Jestem… księciem… tej parady…!’ szybkość wynosi stale 10
-- **Szał księcia** — Gdy obecne HP spadnie do 30% maks. HP, zyskuje: [Szkarłatne Łaknienie]
+- **Szał Księcia** — Gdy obecne HP spadnie do 30% maks. HP, zyskuje: [Szkarłatne Łaknienie]
 - **Glewia Twardej Krwi** — Atakuje najpierw cel z najwyższą sumą mocy i licznika efektu [Krwawienie]
 Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje HP równe 2% maks. HP
 - **Krwiopijstwo - Krzepnięcie** — Przy pojawieniu się odzyskuje 30 pkt Poczytalności
@@ -2567,4 +2567,4 @@ Otrzymywane obrażenia od efektu [Krwawienie] -50% (z zaokrągleniem w dół)
 - Przy ataku na Krwiopijcę z La Manchalandu: Poczytalność -5 (maks. 1 raz na umiejętność, maks. 2 razy na turę)
 - Obrażenia zadawane umiejętnościami Krwiopijcom z La Manchalandu -20%
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.

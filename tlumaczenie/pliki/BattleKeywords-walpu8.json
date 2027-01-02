@@ -71,7 +71,7 @@
       "en_sha256": "14817a147a54352674974b551a2f3d41679919eef8763184efa3cc514df54f1d"
     },
     "dataList[id=RunHallway].desc": {
-      "pl": "- Maks. wartość: 3\n- Na początku walki maleje o 1\n- Gdy spadnie do 0, na początku tury używa umiejętności ‘Wędrówka stada’",
+      "pl": "- Maks. wartość: 3\n- Na początku walki maleje o 1\n- Gdy spadnie do 0, na początku tury używa umiejętności ‘Wędrówka Stada’",
       "kr_sha256": "cc350d95818b89e69c4cf41cc68c62a8a3067e4563cbaabf910da4205c942e81",
       "en_sha256": "6b8a44c8077581ddeb72dcb89c523eda4e363be054a70bfd3268ba467d835dc1"
     },

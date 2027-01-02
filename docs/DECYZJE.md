@@ -392,6 +392,78 @@ Python 3.11/3.12, przy pushu i PR — 8 przebiegów) dublował kontrole z
 `release.yml` — usunięty. Zostaje tylko `zbieracz.yml`: jedyny unikalny test
 (PowerShell na Windows), uruchamiany po zmianie zbieracza.
 
+### D-24 · 2026-12-24 · Piosenki zostają w przekładzie z `LC_PL12` (inny tłumacz)
+
+Wyjaśnienie właściciela po E-151: teksty piosenek zostały przetłumaczone
+przez innego tłumacza i pozostają dokładnie w wersji przekazanej
+w poprzedniej paczce (`LC_PL12`, plik `05_muzyka_i_piosenki.md`).
+Nie będzie już nowych tłumaczeń piosenek; w magazynie i paczce zostają
+tak, jak trafiły tam z `LC_PL12`.
+
+- Brak pliku piosenek w bazie `PL/` paczki zbiorczej Tłumacza
+  (`LC_PL_2026-12-24.zip`, `CZYTAJ_MNIE.md`: „celowo nieprzetłumaczone”)
+  **nie usuwa** ich z magazynu — importy addytywne (`LC_PL14` itd.)
+  zostawiają wpisy z `LC_PL12` nietknięte. Weryfikacja E-152: katalog
+  `tlumaczenie/pliki/BgmLyrics/` bajt w bajt identyczny przed i po
+  imporcie `LC_PL14` (17 plików, 662 wpisy, wszystkie ludzkie).
+- Wyjątek od zasady „nowa paczka zbiorcza zastępuje poprzednie pliki”
+  z `CZYTAJ_MNIE.md` Tłumacza; przyszłe paczki bez pliku piosenek
+  również ich nie ruszają.
+
+## D-25 · Długie nazwy aktywnych umiejętności i licznik wydarzenia (2026-12-24, E-153)
+
+Właściciel zgłosił po teście w grze dwie usterki wyświetlania i upoważnił
+agenta do samodzielnych poprawek:
+
+- **Nazwy aktywnych umiejętności walki** dłuższe niż 26 znaków gra ucina
+  nad uczestnikiem walki (np. 3. umiejętność Ishmael ze Stowarzyszenia
+  Liu: „Cios Łokciem Wewnętrznej Bramy”). Zakres: **wszystkie** rodziny
+  `Skills*` (Tożsamości, E.G.O, wrogowie, Anomalie, asysta) — nie pasywki
+  (zgłoszenie właściciela, E-153).
+- **Licznik wydarzenia** pokazywał `8 d12 godz.` — gra składa go
+  z fragmentów `remain_days` + `remain_hours` bez separatora; polski
+  fragment dni dostaje spację końcową (`{0} d `).
+
+Realizacja wyłącznie mechanizmem D-21: wyjątki `w_paczce` w rejestrze
+`wiedza/uwagi_tlumacza.json` (860 adresów umiejętności + fragment dni).
+Magazyn trzyma pełny tekst Tłumacza; krótszą formę podstawia dopiero
+builder paczki (i tylko gdy koreański oryginał się nie zmienił).
+**Czytanki PL zostają przy pełnych nazwach Tłumacza** (decyzja
+właściciela). Przy audycie aktualizacji gry rejestr uwag wymaga
+przeglądu limitów (nieaktualny KR wyłącza wyjątek).
+
+### D-26 · 2026-12-24 · Zapis tytułowy fraz-nazw umiejętności (E-154)
+
+Właściciel: nazwa „To co, robimy skok?” jest zapisana jak zdanie, nie jak
+nazwa; tam, gdzie to fraza-etykieta — wielkie litery, pełne zdania i kwestie
+mówione bez zmian, spójniki i przyimki małe.
+
+- Zakres: aktywne umiejętności gracza (Tożsamości, E.G.O, asysta,
+  `Skills.json`, Tutorial) — 120 odrębnych fraz, 262 adresy. Wrogowie
+  i Anomalie poza zakresem (osobny audyt na życzenie właściciela).
+- Realizacja: wyjątki `w_paczce` rodzaju `wielkosc_liter` w
+  `wiedza/uwagi_tlumacza.json` (uzupełnienie mechanizmu D-21/D-25):
+  magazyn trzyma tekst Tłumacza, formę tytułową podstawia builder —
+  w grze i w Czytankach (snapshot Czytanek stosuje wyłącznie wyjątki
+  wielkości liter, flaga `--tylko-wielkie-litery`). Wyjątek działa tylko,
+  gdy bieżący tekst zgadza się z zapisanym `pl`, a KR się nie zmienił;
+  gdy Tłumacz przyjmie formę tytułową w paczce, wyjątek sam się wyłącza.
+- Przy nakładce ze skróceniami D-25 (89 adresów) w grze nadal wygrywa
+  krótka forma ≤26 znaków; Czytanki pokazują pełną nazwę w zapisie
+  tytułowym.
+
+### D-27 · 2026-12-31 · Skrócenie nazwy „Skrzynka Enkefaliny” w wąskim slocie (E-156)
+
+Właściciel zgłosił zrzutem nachodzenie napisu „Skrzynka Enkefaliny” na licznik
+„Posiadane” i polecił agentowi skrócić tłumaczenie samodzielnie oraz dopisać
+do informacji przyrostowej dla Tłumacza.
+
+- Zakres: 3 adresy nazwy przedmiotu 301 (`Items.json`, `MainUIText.json`,
+  `ShopUI.json`; KR 엔케팔린 박스, EN „Enkephalin Box” — 14 znaków).
+- Realizacja mechanizmem D-21: wyjątki `w_paczce` (limit 14) z formą
+  „Box Enkefaliny” w `wiedza/uwagi_tlumacza.json`; magazyn trzyma pełny
+  tekst Tłumacza, a uwaga trafia do README pakietów dla Tłumacza.
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa

@@ -16,7 +16,7 @@
       "en_sha256": "44ebba1476a49779496a12cd53b9ab8231d975532cf0af9d70469559367c656a"
     },
     "dataList[id=135201].name": {
-      "pl": "Znak łowcy",
+      "pl": "Znak Łowcy",
       "kr_sha256": "d841bcceb7a98b800bba975002936a2b54faf73127be00493ab78850c74c4138",
       "en_sha256": "d3c050dcd5d3e90df06f42c2772e45b8e67b807196af064a26fcc5ce7007b678"
     },
@@ -26,7 +26,7 @@
       "en_sha256": "6d01c56dd9ed18338d0226d552973d6d98d5f03a099fcc6e206a2b2ef3fc2045"
     },
     "dataList[id=135501].name": {
-      "pl": "Nakaz przesłany na urządzenie",
+      "pl": "Nakaz Przesłany na Urządzenie",
       "kr_sha256": "295c73f7289f81cbfdb2b8b095efc137f0e0e6d88c3ae0f1d02e99ff0fb7eb97",
       "en_sha256": "4a8d8865a9a715d06dbb1aa9075c3c5c96615cd8dd3944de4fba3175c8bf33d7"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "7892d6e14d1ef9da2e567a4a6f405ae84205bde519d69631eb1d698c5354669d"
     },
     "dataList[id=137901].name": {
-      "pl": "Nienaruszony autorytet",
+      "pl": "Nienaruszony Autorytet",
       "kr_sha256": "41a5f2420dccf30a72161dba2cb056ad0a21c7536b000830e10e91382a3287c1",
       "en_sha256": "823cc0b7b506f1a6f5f578a90f273bae8c6bfa7deee3d14e38764e0dccfedcf9"
     },
@@ -101,7 +101,7 @@
       "en_sha256": "aa5f80179d3ccb7f9cd992c7dc33ddf27e9213886341f810d334aa4a2937269a"
     },
     "dataList[id=137906].desc": {
-      "pl": "Gdy ‘Uczeń Kciuka - Lucio’ stanie się niezdolny do walki, aktywuje się pasywka ‘Godzina łowów’",
+      "pl": "Gdy ‘Uczeń Kciuka - Lucio’ stanie się niezdolny do walki, aktywuje się pasywka ‘Godzina Łowów’",
       "kr_sha256": "7f774de36d258a250d99c96ed3843f400b6b2f29fe0babd75c23363b417c23ba",
       "en_sha256": "ce12c62be7f84cd74837453d6908238df8f419bffc78de931eac21f43212c655"
     },
@@ -151,7 +151,7 @@
       "en_sha256": "6e710fd047ae9d6c2580e3eea6a276db301f6909ee62ed5e0df7369915238857"
     },
     "dataList[id=137910].name": {
-      "pl": "Godzina łowów",
+      "pl": "Godzina Łowów",
       "kr_sha256": "cd048aa740b0592e062e8781f80ac740f70dbe80db5ed830f786973d315903f7",
       "en_sha256": "7eeeed3010aee8788a7033c54c99ebab6c70976cfa663372f0b68cbb39769318"
     },
@@ -331,7 +331,7 @@
       "en_sha256": "f163eee27a33e9acfde43486c8f2a729436fd2b620f0f4b9a35167145308e31e"
     },
     "dataList[id=138203].name": {
-      "pl": "Wychowanie córeczki",
+      "pl": "Wychowanie Córeczki",
       "kr_sha256": "70715ce4cd01455e62847b96da8e5b91ce7c7436f957b9d6fd48fc239584ceeb",
       "en_sha256": "bf31270ae2e2637e1e34c943afc63975a965d833da43258dacb74ba5ae9320a7"
     },
@@ -361,7 +361,7 @@
       "en_sha256": "74b4b52644a0b6317e8b8d9f4f44a430fcec8dfada890611e118f7007b5e3e9e"
     },
     "dataList[id=138301].name": {
-      "pl": "Całe moje ciało należy już do Tibii",
+      "pl": "Całe Moje Ciało Należy Już do Tibii",
       "kr_sha256": "f906850f61410194e3c7666bd94b55131e6731ab20c101e63cf68c17159b93fa",
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f"
     },
@@ -371,7 +371,7 @@
       "en_sha256": "3775e2684469b41193c2d713e87a4647a3de2f499305fcd3a5cbc11e6736f2e6"
     },
     "dataList[id=138302].name": {
-      "pl": "Biegających widzów prosimy o zajęcie miejsc",
+      "pl": "Biegających Widzów Prosimy o Zajęcie Miejsc",
       "kr_sha256": "9b7977a93b3b6b934fd24698183088d944d6b504c6609a5b084b13b85ac71c47",
       "en_sha256": "c84049809c0ed5553587181f3e92d6f1b8985f70880add7408cc7ede2287482e"
     },
@@ -381,7 +381,7 @@
       "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066"
     },
     "dataList[id=138306].name": {
-      "pl": "Pozwolę sobie obejrzeć wystawę ucznia",
+      "pl": "Pozwolę Sobie Obejrzeć Wystawę Ucznia",
       "kr_sha256": "784b3e6b2f7540104e87f5d520a9468cc58810b231294b49640dfce557324461",
       "en_sha256": "0c878e28cc8cc8c002aedb5655f103be7c675136eec5d980d3771c2ffd2ac351"
     },
@@ -411,7 +411,7 @@
       "en_sha256": "50a3a836c4cc29b2521281ef89be840dd051eb2d63bf07cc020a591ca235c04e"
     },
     "dataList[id=138802].name": {
-      "pl": "Tatuaże w stylu Środkowego Palca",
+      "pl": "Tatuaże w Stylu Środkowego Palca",
       "kr_sha256": "861672e0b2bae3a738a92980289596fdccd6ea5acc40257bde31cafa9cc1aae0",
       "en_sha256": "a70b30aad9624bcb1c1f7a240c040d6a0672dd2f50825918382449046bc56c08"
     },
@@ -421,7 +421,7 @@
       "en_sha256": "f063650e830aa5b4713405717ca69061c023031ba4084a3af9ca287a7cca107c"
     },
     "dataList[id=138803].name": {
-      "pl": "Pochwała i Kirę porwie do tańca",
+      "pl": "Pochwała i Kirę Porwie do Tańca",
       "kr_sha256": "8ad24b38431823d75cf1f3a31ee1cc718a0d903a484707aff8752b4f771a762a",
       "en_sha256": "ec267d8c660489137e829196569cc06a753e8c0a4bd6f5f65d3fa0b56d72ddf9"
     },
@@ -441,7 +441,7 @@
       "en_sha256": "ce017d7cc4ee94c6e7311d2ff1e3099630d637d705f4e0b3f0867e44bebb8066"
     },
     "dataList[id=141704].name": {
-      "pl": "Galeria ma własne zasady zwiedzania",
+      "pl": "Galeria Ma Własne Zasady Zwiedzania",
       "kr_sha256": "5410e9f78b0b71ceffcf149d579495929dabe77415d1b35f93b8dd61caf6823f",
       "en_sha256": "d593d833270c7afa712d37bf98d667902e4a5907a4a8f6de7f796ef348d37622"
     },
@@ -451,7 +451,7 @@
       "en_sha256": "64879bc846c1340601077ea87a72e17e376de3713a5324ddc26b36daa9f3732c"
     },
     "dataList[id=141706].name": {
-      "pl": "Dziełem dowiodę swej wartości przed Maestro",
+      "pl": "Dziełem Dowiodę Swej Wartości przed Maestro",
       "kr_sha256": "ea3180772cb49b793a5eedd1e004dc8bec75d6da990a9311105675fa28ff190a",
       "en_sha256": "98bd07ae3c92e36c9644c24bd6e69180bcf6fa343787b0d8198e311c040e8e2c"
     },
@@ -466,7 +466,7 @@
       "en_sha256": "a736cc979c7478f5bbef3badd2ed3bd17d5508fadf1b2f45400ae46b6567e38f"
     },
     "dataList[id=141801].name": {
-      "pl": "Rozpaczliwa walka",
+      "pl": "Rozpaczliwa Walka",
       "kr_sha256": "3e2f230814aad6431449e4dace8a76d89889bed29b18e9a29f84c86d22588a02",
       "en_sha256": "ebac85778c3d90a6fe9c50c82dfbc69e978b0cf4713efad0b051b59326eeef10"
     }

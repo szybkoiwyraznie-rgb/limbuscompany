@@ -29,10 +29,12 @@ nie uruchomiono żadnego testu albo któryś pominięto.
 Testy integracyjne zbieracza (`tests/test_collector_windows.py`) są
 definiowane **tylko w Windows** i uruchamiają prawdziwy `powershell.exe` 5.1
 na sztucznej instalacji gry. Lokalnie w Linuksie działają testy buildera,
-bajtów skryptów, walidatora i inspekcji. Pełną macierz (Ubuntu i Windows ×
-Python 3.11/3.12) wykonuje GitHub Actions (`.github/workflows/ci.yml`);
-wynik każdego commita sprawdzaj osobno. Wydania w GitHub Releases publikuje
-`.github/workflows/release.yml` (D-17).
+bajtów skryptów, walidatora i inspekcji. Kontrole w GitHub Actions (D-23):
+`.github/workflows/release.yml` na Linuksie (kontrola indeksu, testy,
+`rebuild_store.py --check`; PR do `main` tylko buduje, push do `main`
+publikuje wydanie — D-17) oraz `.github/workflows/zbieracz.yml` na Windows
+(prawdziwy PowerShell, tylko gdy PR zmienia zbieracz). Zwykły push na
+gałąź roboczą niczego nie uruchamia — kontrole robimy lokalnie.
 
 ## Narzędzia
 

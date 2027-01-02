@@ -11,7 +11,7 @@
       "en_sha256": "c725ec8b6136ac68ae63fb49933726ce9a2415b59c359eff9a62562517aef689"
     },
     "dataList[id=9008301].levelList[level=1].name": {
-      "pl": "Wymiotowanie pianą",
+      "pl": "Wymiotowanie Pianą",
       "kr_sha256": "ce50d3725cb0e1e16d859b60b1b27f2eb34255f0c9922d42e63f7d4c7be5902b",
       "en_sha256": "8643cf52c1f0ffe99a517ecd4bbdaf6c29f451e2045130e6aff86d65e8836144"
     },
@@ -41,7 +41,7 @@
       "en_sha256": "628a575ba1e3b241c7016ba0bcaaab67d7cb6b726c5366b2bd7e5b5b19d1621b"
     },
     "dataList[id=9008303].levelList[level=1].name": {
-      "pl": "Strumień wody",
+      "pl": "Strumień Wody",
       "kr_sha256": "4076ceb0709f48f0f9e4d962dac0fb6fcecad6929465eec66b8ecabc035f762f",
       "en_sha256": "faef308507739b98d91722854fc80d88ed736d7510ecf2d3756d8451ace34684"
     },
@@ -51,7 +51,7 @@
       "en_sha256": "72b4cd88517150f9700a396d4a2ccf5b03c3c88418834720c8be4eb8420e544b"
     },
     "dataList[id=9008304].levelList[level=1].name": {
-      "pl": "Śliska skóra",
+      "pl": "Śliska Skóra",
       "kr_sha256": "34f9264460a8caadb580ecc5098587ff6aca14c775ebdf712453f2eeef4b2dc5",
       "en_sha256": "3aff117adaf7a9db0c1a72ada75098583b2eba8186fad0ef0fb983773a0a9449"
     },
@@ -61,7 +61,7 @@
       "en_sha256": "6056f9de765a5c8d5f4d7e538c069c081fdb14e729b9a429978a16e9229fb650"
     },
     "dataList[id=9008401].levelList[level=1].name": {
-      "pl": "Cięcie hakiem",
+      "pl": "Cięcie Hakiem",
       "kr_sha256": "4b17dc5a7f237c3a842442e766baa9f1381baae8a3595146983df2b9e4e8a82e",
       "en_sha256": "9a516c421de46d4b9452c1f57aac6f5bd13e669b64ef5b1ce9d270fe0c7c2ccf"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "10ee4d07650ada42a62438c12d8b25d9ca4ff2c138f891759efdaa29c063b78c"
     },
     "dataList[id=9008402].levelList[level=1].name": {
-      "pl": "Seria cięć hakiem",
+      "pl": "Seria Cięć Hakiem",
       "kr_sha256": "b24e6f119c22d98728891c456fb2142a9ebae0ec6ff01a3e97fc8d49234ed0d7",
       "en_sha256": "d498f0375085a62f507a46caff401b0084880b48bd2b53dac3f7ca45f80958ea"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "c24f2bfe1c5f5b09722fff6140457b36f5bd28af67fa74f10b8586d37c43b00a"
     },
     "dataList[id=9008403].levelList[level=1].name": {
-      "pl": "Bojowy wrzask",
+      "pl": "Bojowy Wrzask",
       "kr_sha256": "1cb4ef4ac17a37403fc1b3b4a2f41a1092f2e91f1ff7770fb183960d9d90a277",
       "en_sha256": "4ec2d6b540d9e7b4b4973c1e0ed4a573eb89b74e303a7f8d51a9879699a0e15e"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "3701fd2e2230c8ae28512e74f8a9abdeb301ec68325b158d97a51d9f709f0d42"
     },
     "dataList[id=9008404].levelList[level=1].name": {
-      "pl": "Cios w lukę",
+      "pl": "Cios w Lukę",
       "kr_sha256": "19af138ccdff51efc2984448e6c47b1a9fc007f834142ff30d0d9b0df6249384",
       "en_sha256": "e769cc4ff627dc165c19c2c73437a11744cc92ac99f10158e0bfbe0c9b2a8d64"
     },
@@ -131,7 +131,7 @@
       "en_sha256": "1a2814f69f7c014e9a554cb59a535717a65d94e9b3dd80dec4992e8609b2ae30"
     },
     "dataList[id=9008502].levelList[level=1].name": {
-      "pl": "Cios hakiem",
+      "pl": "Cios Hakiem",
       "kr_sha256": "90004ba3f8c709f3cf2ed91294f9089804c2b92724d5a319898c6d6c125de6d4",
       "en_sha256": "85d03a7766861fd3e4339256f27920dcdec1b87d766e7f73c73dfc4d50ff33c2"
     },
@@ -141,7 +141,7 @@
       "en_sha256": "c24f2bfe1c5f5b09722fff6140457b36f5bd28af67fa74f10b8586d37c43b00a"
     },
     "dataList[id=9008503].levelList[level=1].name": {
-      "pl": "Bojowy wrzask",
+      "pl": "Bojowy Wrzask",
       "kr_sha256": "1cb4ef4ac17a37403fc1b3b4a2f41a1092f2e91f1ff7770fb183960d9d90a277",
       "en_sha256": "4ec2d6b540d9e7b4b4973c1e0ed4a573eb89b74e303a7f8d51a9879699a0e15e"
     },
@@ -161,7 +161,7 @@
       "en_sha256": "3701fd2e2230c8ae28512e74f8a9abdeb301ec68325b158d97a51d9f709f0d42"
     },
     "dataList[id=9008504].levelList[level=1].name": {
-      "pl": "Cios w lukę",
+      "pl": "Cios w Lukę",
       "kr_sha256": "19af138ccdff51efc2984448e6c47b1a9fc007f834142ff30d0d9b0df6249384",
       "en_sha256": "e769cc4ff627dc165c19c2c73437a11744cc92ac99f10158e0bfbe0c9b2a8d64"
     },
@@ -176,7 +176,7 @@
       "en_sha256": "6056f9de765a5c8d5f4d7e538c069c081fdb14e729b9a429978a16e9229fb650"
     },
     "dataList[id=9008601].levelList[level=1].name": {
-      "pl": "Rozdarcie skóry",
+      "pl": "Rozdarcie Skóry",
       "kr_sha256": "da5ccc95613062a4bd593857c0488558fa4e6008b1498eaa8e27dba698091e4d",
       "en_sha256": "5011c48ffa7d00794fd6ef57f13a80938cd38728c0e832b362f2fffbd7eac4a7"
     },
@@ -216,7 +216,7 @@
       "en_sha256": "c24f2bfe1c5f5b09722fff6140457b36f5bd28af67fa74f10b8586d37c43b00a"
     },
     "dataList[id=9008604].levelList[level=1].name": {
-      "pl": "Bojowy wrzask",
+      "pl": "Bojowy Wrzask",
       "kr_sha256": "1cb4ef4ac17a37403fc1b3b4a2f41a1092f2e91f1ff7770fb183960d9d90a277",
       "en_sha256": "4ec2d6b540d9e7b4b4973c1e0ed4a573eb89b74e303a7f8d51a9879699a0e15e"
     },
@@ -246,7 +246,7 @@
       "en_sha256": "e77ec1ba1e8a32260317b4ec548363482d0f37076c66d1d1ffa661ae12b5d992"
     },
     "dataList[id=9008701].levelList[level=1].name": {
-      "pl": "Bij mocniej",
+      "pl": "Bij Mocniej",
       "kr_sha256": "41e574ab2b117e117e1bd5f8df9c75494a5622643622591426102ef5d573f7c3",
       "en_sha256": "db7b947f83d5911df71147b2d27c245719418becffebcc9235de0d1cc76a635a"
     },
@@ -276,7 +276,7 @@
       "en_sha256": "e77ec1ba1e8a32260317b4ec548363482d0f37076c66d1d1ffa661ae12b5d992"
     },
     "dataList[id=9008702].levelList[level=1].name": {
-      "pl": "Tutaj bij",
+      "pl": "Tutaj Bij",
       "kr_sha256": "4530583371935caa89959a110fbaab5ddd77ae59bc7deb782a5ce73c53ab4405",
       "en_sha256": "a52a87c7f6f5d1362c4b10dcd0faf2d5529826887ff357c8d66b626bc0e23510"
     },
@@ -301,7 +301,7 @@
       "en_sha256": "68bb026d44ccc91ceb67a6d111a0343904f306c419a915b4fb7c868e632ac16b"
     },
     "dataList[id=9008703].levelList[level=1].name": {
-      "pl": "Jeszcze twardszy",
+      "pl": "Jeszcze Twardszy",
       "kr_sha256": "86c7fbee203aa411d3a13ac4c399e363f7b5c1df6a7f84f0d67bf75642bfff3b",
       "en_sha256": "453abde0e40f7a960dec2601672a19582f8d6b65332c8a6f036b68cb8416c187"
     },
@@ -336,7 +336,7 @@
       "en_sha256": "84cd760504d4ed12d247a302eb125c6575b5cf352e36d683478baf21d114b9e7"
     },
     "dataList[id=9101101].levelList[level=1].name": {
-      "pl": "Strumień wody",
+      "pl": "Strumień Wody",
       "kr_sha256": "4076ceb0709f48f0f9e4d962dac0fb6fcecad6929465eec66b8ecabc035f762f",
       "en_sha256": "faef308507739b98d91722854fc80d88ed736d7510ecf2d3756d8451ace34684"
     },
@@ -356,7 +356,7 @@
       "en_sha256": "f63416514e5fd28551a8a2a546735cb46106948fe6eb29fa72c3f1c8a65e831c"
     },
     "dataList[id=9101102].levelList[level=1].name": {
-      "pl": "Wilgotny cios",
+      "pl": "Wilgotny Cios",
       "kr_sha256": "d80fe81d53352e336023204347670e1506fd6bef3cd22ffa0b97d8c9adb49d12",
       "en_sha256": "ce9c5af4d3e4c8c85897a0418abda5dcab671e07ae67230e2f50e47178b2eae9"
     },
@@ -381,7 +381,7 @@
       "en_sha256": "eab61ea4f8d17c3fbda0db307d34a59e8c32b52a032e695f507fbeca48ec58c2"
     },
     "dataList[id=9101103].levelList[level=1].name": {
-      "pl": "Uścisk fal",
+      "pl": "Uścisk Fal",
       "kr_sha256": "7ef73866a514841272e489d0590fbc10eaa324dedc6c2accacc621f8b05c9536",
       "en_sha256": "bb07f17b8ec4e446261b959f8e69ab1d88737527e4fd5ff29552908cf2883939"
     },
@@ -396,7 +396,7 @@
       "en_sha256": "4a11fc27215260a837f7f4f040f7462f1f0cd6f4f87117fe7cb822c652d65e46"
     },
     "dataList[id=9101104].levelList[level=1].name": {
-      "pl": "Wyjące fale",
+      "pl": "Wyjące Fale",
       "kr_sha256": "f4bf0ecce1e0bfeb43eb7fdabc39fc58e266abacfe96c3e2a33425c90109bf18",
       "en_sha256": "98fefa60162883c5d2f3d654c273906a8d97faa6b62e211db3f6e80a9dfca35b"
     },
@@ -406,7 +406,7 @@
       "en_sha256": "72b4cd88517150f9700a396d4a2ccf5b03c3c88418834720c8be4eb8420e544b"
     },
     "dataList[id=9101105].levelList[level=1].name": {
-      "pl": "Śliska skóra",
+      "pl": "Śliska Skóra",
       "kr_sha256": "34f9264460a8caadb580ecc5098587ff6aca14c775ebdf712453f2eeef4b2dc5",
       "en_sha256": "3aff117adaf7a9db0c1a72ada75098583b2eba8186fad0ef0fb983773a0a9449"
     },
@@ -456,7 +456,7 @@
       "en_sha256": "9e0b222f08f3491a9237291873a3d3f6b51595f4cb8e35bdf1f434852ef5d5fa"
     },
     "dataList[id=9101203].levelList[level=1].name": {
-      "pl": "Dowodzenie w boju",
+      "pl": "Dowodzenie w Boju",
       "kr_sha256": "8581bb59c8471eb97c68cc7d15f8b57b1a3076e55f3c68caabe3760bb60dafb1",
       "en_sha256": "c0a325c0d8ed16e91a9b8fcbefd2b5f01d73394862b8ac7b6e8a4061462175bb"
     },

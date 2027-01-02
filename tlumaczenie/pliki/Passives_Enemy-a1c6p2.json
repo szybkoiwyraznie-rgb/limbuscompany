@@ -6,7 +6,7 @@
       "en_sha256": "5f20c3014ee87245a8e6421420db7ea42012f9e6695e2c56fe7bc5bd75087e2f"
     },
     "dataList[id=9012801].name": {
-      "pl": "Niedbałe wypełnianie przepisów",
+      "pl": "Niedbałe Wypełnianie Przepisów",
       "kr_sha256": "6eb9f38f3026820e6538922ed1ecf379ea2e57bda611a8f03ff1b537ff5ebd61",
       "en_sha256": "09e03d8571c50117a03ff4c6a6a15b1192d61fe19d4fe1079aa0a7b27941ef5b"
     },
@@ -21,7 +21,7 @@
       "en_sha256": "6d86fc0c3c729bcc7ea069208748d2e23714a7963dc168f48e75337e7fe9c5b0"
     },
     "dataList[id=9012802].name": {
-      "pl": "Krwawy punkt",
+      "pl": "Krwawy Punkt",
       "kr_sha256": "2a521c629807accb6f99af7147a27ca73318e212c3d36030a2b8b16802e53a9e",
       "en_sha256": "4f69935217f6dded462dc132927b0449e22132ef7ac64d3646708fbc51c79c92"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "20fce2fb07f4005ec9be05054833a822b5e221d8ed23848076927887395c24d0"
     },
     "dataList[id=9013101].name": {
-      "pl": "Naturalny styl",
+      "pl": "Naturalny Styl",
       "kr_sha256": "d90154e7c77c1ead23fce36969f11d9871f8f0bd3ee0a78ad73f34a5f9fcce54",
       "en_sha256": "76c64189512469b1e448d6dfa805964b231fe00828b5784b844115d61187798e"
     },
@@ -61,7 +61,7 @@
       "en_sha256": "6d86fc0c3c729bcc7ea069208748d2e23714a7963dc168f48e75337e7fe9c5b0"
     },
     "dataList[id=9013102].name": {
-      "pl": "Krwawy pointylizm",
+      "pl": "Krwawy Pointylizm",
       "kr_sha256": "81ad6f93af4a54819afa59a0f23814384a9506883f82d17f2ec14d475c9b267e",
       "en_sha256": "25157572eb5522ec273abfe9b5201c0ecf161a82c455940c1c0d055cd9b75a18"
     },
@@ -81,7 +81,7 @@
       "en_sha256": "7ab2915b1f0a558edfe0c63c4eb6a7457bbd0d29434ce6108fdf1936fedcdd82"
     },
     "dataList[id=9013302].name": {
-      "pl": "Jeden punkt sztuki",
+      "pl": "Jeden Punkt Sztuki",
       "kr_sha256": "63a5d153f001543c9607fa0bd6993dcb505bd2e8d4a3af3f626c0874885162fe",
       "en_sha256": "eb3ba59e85415169bce65ba925b730292baa1df15838cdd6000d6b131c7b1000"
     },
@@ -91,7 +91,7 @@
       "en_sha256": "63ab2a26a66af2e001b1c50007cc1d783d5e864541fadcb963f2b97788dab2e9"
     },
     "dataList[id=9101501].name": {
-      "pl": "Augmentacja ciała - Wzmocnienie fizyczne",
+      "pl": "Augmentacja Ciała - Wzmocnienie Fizyczne",
       "kr_sha256": "0f3a8e7d773abfbd2ecd9aa46d457e5e897b25b89c76653ca0ca479e419b0a0c",
       "en_sha256": "3d9938adc5e0405db411bc55aa55bcfa3d07e2cf081a743730ce98b70038ee59"
     },
@@ -111,7 +111,7 @@
       "en_sha256": "9183bd86b9ea4d783cb99818225192178f783155e47f301e585a7e7595a4f19c"
     },
     "dataList[id=9101503].name": {
-      "pl": "Augmentacja ciała - Cooldown",
+      "pl": "Augmentacja Ciała - Cooldown",
       "kr_sha256": "a6c0e3cab3ec32052e78c58f225dc97ab323e1ad665e920c56680f1ac86ae381",
       "en_sha256": "2258e112ac1359ed031ad66238447d4db848701fd10cd43bdf4ee7e5c6515943"
     },
@@ -121,7 +121,7 @@
       "en_sha256": "bb5c89765f49736b5a4cd556f2a18c871ee31211ec5a2cfaf8f3917bc65fea8c"
     },
     "dataList[id=9101504].name": {
-      "pl": "To niemożliwe",
+      "pl": "To Niemożliwe",
       "kr_sha256": "32b789a5348b37f5887ba4d01baa3bb2c758d4f19682812be08f46aff9b2666c",
       "en_sha256": "7dcb68ef212c6289050eb702866df8a803fae560271ce5bb74960d81a07d4c16"
     },
@@ -161,7 +161,7 @@
       "en_sha256": "e21c3dbc9643262d0ab13492cda1292f85448606cc1a7fe106f60bd776ecb5f4"
     },
     "dataList[id=9101605].name": {
-      "pl": "Kolczasty kij",
+      "pl": "Kolczasty Kij",
       "kr_sha256": "7d6aa76bb7108698211e34a7aa81d1815dc6c531634bfe388c6a1ad9ae5dbaff",
       "en_sha256": "3c0b0f0245bd60224b7462caebf669bed83524c87a633fb8da540aff4ad9c40b"
     }

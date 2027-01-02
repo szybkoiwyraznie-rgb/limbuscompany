@@ -631,7 +631,7 @@
       "en_sha256": "b46cf38ff42793d9957582840f3323d5c8e19f917ad31bc18cbdb25adfc29ff3"
     },
     "dataList[id=147504].levelList[level=1].name": {
-      "pl": "Czekanie w strefie gastronomicznej",
+      "pl": "Czekanie w Strefie Gastronomicznej",
       "kr_sha256": "b3d2bc45e266fbc9b61fb7763f268e297dd28a95468c80b1c03d30ee679c0b78",
       "en_sha256": "d5f3d957bbf2957de2d578830f6c0626eda5523ca4945ad046c8bb61aa04b319"
     },
@@ -666,7 +666,7 @@
       "en_sha256": "7656ead5d56f7492d528382b9cd4ec6dfb982dd86f309c1da3d9b4bd26737cfe"
     },
     "dataList[id=148003].levelList[level=1].name": {
-      "pl": "Beknięcie na pusty żołądek",
+      "pl": "Beknięcie na Pusty Żołądek",
       "kr_sha256": "a5584a9bc9a68d958de6575db9d8337890f9b054950426839ea698db8bf3ca86",
       "en_sha256": "c15dafd5dac375a71a5618c36202ce6a4b3a6e61925791c88f2db1b13d29a2e0"
     },
@@ -726,7 +726,7 @@
       "en_sha256": "44a75dbdbe2244fe6a0a7bfad30c0a7790f6d7900190a00550d12e7e856e22fe"
     },
     "dataList[id=148102].levelList[level=1].name": {
-      "pl": "Komunikat ostrzegawczy",
+      "pl": "Komunikat Ostrzegawczy",
       "kr_sha256": "fdb3b76a2c0c5c18c9c6c793f8060b55871891e2be66fe967bb40ede54a5e61b",
       "en_sha256": "40cd327d9a6cd996a1902d4a64a6ed17b2d2b4fe10d9edf88b0607d0e6ff80b6"
     },
@@ -791,7 +791,7 @@
       "en_sha256": "01f4a075bfc60a8c9ac0492190fb8af91162215f187dff0d96c6b4710fb44e32"
     },
     "dataList[id=148105].levelList[level=1].name": {
-      "pl": "Ciężka szarża",
+      "pl": "Ciężka Szarża",
       "kr_sha256": "2c12e159cee8b75c2a290be44fa839dcc70ba3f2eac7aaa03f4cbe99ba51ea8b",
       "en_sha256": "b7be14bb3a6af77d028651294457ded2405e7433f40881ad844506451b3263f1"
     },
@@ -816,7 +816,7 @@
       "en_sha256": "84b31fc7887fc68fb79203dae61dadac39c9db28fde03fee4456836c37a48de2"
     },
     "dataList[id=148106].levelList[level=1].name": {
-      "pl": "Dudnienie na całe piętro",
+      "pl": "Dudnienie na Całe Piętro",
       "kr_sha256": "deda7b945d09a36bd70750bd52fe65b90ac71c6ffd4bc100838bac58e3931b52",
       "en_sha256": "fff3714e3c6271d5c8847e234d1657b11c87b986ca907f85bd28c660083c7fec"
     },
@@ -881,7 +881,7 @@
       "en_sha256": "d296c5da4c15219169243966eb02cc06e6da618a3aa0249440d5df3636b3dc32"
     },
     "dataList[id=148108].levelList[level=1].name": {
-      "pl": "Dudnienie na całe piętro",
+      "pl": "Dudnienie na Całe Piętro",
       "kr_sha256": "deda7b945d09a36bd70750bd52fe65b90ac71c6ffd4bc100838bac58e3931b52",
       "en_sha256": "fff3714e3c6271d5c8847e234d1657b11c87b986ca907f85bd28c660083c7fec"
     },
@@ -1831,7 +1831,7 @@
       "en_sha256": "61c2c84c522d449865937c448c06d3d6c541aba5b1ae6cabc6f0917e8f7d2515"
     },
     "dataList[id=149404].levelList[level=1].name": {
-      "pl": "Agresywny marketing",
+      "pl": "Agresywny Marketing",
       "kr_sha256": "f1412d0840639e927bba605ef86714713ec300422d3acdf51d39b74d343d1307",
       "en_sha256": "278ef057e6b7d7d60587f7d568b8b810bc4f30e88de3440012ee7b58eb47f407"
     },
@@ -2121,7 +2121,7 @@
       "en_sha256": "3c2f6c92ac859be28bcea85fe982a9ab18fe32c6f9b9b56331f034d935056bfc"
     },
     "dataList[id=149701].levelList[level=1].name": {
-      "pl": "Słabe skinienie",
+      "pl": "Słabe Skinienie",
       "kr_sha256": "f6196da082c4077bff7f6631f34b212e8bc818c47c21aa9293f1e6d43744c26a",
       "en_sha256": "97d6b9494536179bc23639624761ce39f2106747849107276d2aed4000f5d6b4"
     }

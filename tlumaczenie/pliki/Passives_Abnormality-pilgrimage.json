@@ -16,17 +16,17 @@
       "en_sha256": "4ef524991a0f95d3360a0597354b7cb34c0af783fb1767026ed3692b69cb9d84"
     },
     "dataList[id=128802].name": {
-      "pl": "Ryk wzburzonych fal",
+      "pl": "Ryk Wzburzonych Fal",
       "kr_sha256": "b00c9131d405ec06033b923a1c682a9c60c49c0633cc959080401e1658e1e34a",
       "en_sha256": "ab7bd8d9d7608127721b43362a4935a944d02023e6075ce2195830de540cd63a"
     },
     "dataList[id=128803].desc": {
-      "pl": "Gdy aktywuje się pasywka ‘Wybraniec losu’:\n- Na koniec tury zyskuje na następną turę: [Binding] 1\n- Po przyjęciu ciosu nakłada na cel: [ColdAirDOQ] 1 (1 raz na umiejętność)",
+      "pl": "Gdy aktywuje się pasywka ‘Wybraniec Losu’:\n- Na koniec tury zyskuje na następną turę: [Binding] 1\n- Po przyjęciu ciosu nakłada na cel: [ColdAirDOQ] 1 (1 raz na umiejętność)",
       "kr_sha256": "59cfa60f6f70f7989b1dc7a4b89a10b3bf862253af05741973fd99c4c39cb9a8",
       "en_sha256": "dd387f2af127aaf6fc8c66af2ba0dcc5e4f4d68d8cd300cb2d79e6a1b0b659a2"
     },
     "dataList[id=128803].name": {
-      "pl": "Spojrzenie z góry na wszelkie życie",
+      "pl": "Spojrzenie z Góry na Wszelkie Życie",
       "kr_sha256": "83920a0e9677ecf27cef60a8390a5a4cd00f49ef9403d2a3f7a118ce8ff3bf08",
       "en_sha256": "e20974d57a1e608fc863745af641bb51c0dcd7d5c6c60532a8a4da41a8d277d1"
     },
@@ -36,7 +36,7 @@
       "en_sha256": "c68970df4593d19badc9bac87a3776f2c8cad1e7beb81bbbda2a0b60cb6fde00"
     },
     "dataList[id=128804].name": {
-      "pl": "Wróg fal",
+      "pl": "Wróg Fal",
       "kr_sha256": "6890843d42e3f8f58a82ecde62ef8de9bf267bf11bc3e27776e323fd0cad7cfc",
       "en_sha256": "87220764f028f1b8605039b827166b42b6a546b2bf6f42d5ab0e0e141150eed9"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "9c4de0a6f412fad564073001f4f8a8ad1178ee4a749ba3a80323131e68402408"
     },
     "dataList[id=128805].name": {
-      "pl": "Wybraniec losu",
+      "pl": "Wybraniec Losu",
       "kr_sha256": "c869bdd2c804b8b688b343296f4dc581c43c170e55b66b90af0e3af7a6eacef4",
       "en_sha256": "d65c7d01d25b0085419de32b7a7c2333755db17a41a57320c4fb4f36ae42ac8d"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "385d70f7594c32ab4c905299d0fbf1d93e85e6de47b4bd6ce5a28c3a91f2ace4"
     },
     "dataList[id=128806].name": {
-      "pl": "Gniew na fale",
+      "pl": "Gniew na Fale",
       "kr_sha256": "d769fd4e062d9f5d4d99363acb69eaf1b155c65d5bc0ba116c9bda33f4eb53ae",
       "en_sha256": "fcc8f4c8bed2a2ccd9eabebbfef4cea170f2f7bfcb007252c68ca0b4a862f612"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "15dd7d5e2fd6a8df0eaff66b7f9ab4f773b89cc14c83f1e5ad7dca0c1aaa485f"
     },
     "dataList[id=128807].name": {
-      "pl": "Rosynant w galopie",
+      "pl": "Rosynant w Galopie",
       "kr_sha256": "5b133d4655d6219321c5328039b19ba40ae330dd73b9276d174917d686bc2f6c",
       "en_sha256": "2275cf3faa7dbaec88bfbe4ac9e1bfc464c2ce24dbf3713efa4fffb1aa29b46f"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "e5976f5ba399a4674310359252415e88c9f981b07bda5dd4517f30f9f344c65c"
     },
     "dataList[id=128808].name": {
-      "pl": "Urojenie rycerza",
+      "pl": "Urojenie Rycerza",
       "kr_sha256": "17addeb32464e2b3504e71985f0896c0898a585a9cd455e73287b7a55a1841fd",
       "en_sha256": "a55f8655cbf493d5f2d66f081a4eee7477e3ace2ee104bc638720d2fa7880bdd"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "e04b0f79902b3d750ab9b3c221875ca0968e2b9f5a4f93f9705a13dec489eb35"
     },
     "dataList[id=129103].name": {
-      "pl": "Błona komórkowa",
+      "pl": "Błona Komórkowa",
       "kr_sha256": "d9385e521b5f4dd1f4d7504d508e699144d92c9d930780ff80056f6df701ae24",
       "en_sha256": "a9bd13ba6e2b6f4a3a01cd4d85dde8500c85eee85b2ac5cbcd7d59044b610095"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "e6f195ea93be9a0ae4e57e0f428fe574619d881727fe8c4b1ae2afe56781735e"
     },
     "dataList[id=129104].name": {
-      "pl": "Wezwanie współbraci",
+      "pl": "Wezwanie Współbraci",
       "kr_sha256": "de277368b9a6d3c2a8893360c9f598a5c81ccc5b7118fb43ffcd105a1ddc88bc",
       "en_sha256": "782a675f62602d5a65c0765689985aec6ed62fbd983236205f316081f8efe850"
     },
@@ -131,7 +131,7 @@
       "en_sha256": "a580a6fdb9baa2418eefa61c71d21323c56c035d03682b5d54f05f97ba886cda"
     },
     "dataList[id=129701].name": {
-      "pl": "Fototaktyczny pochód",
+      "pl": "Fototaktyczny Pochód",
       "kr_sha256": "49c7714ef29a2f5631d6f653a81a3891ca50f804e69f8112d046f0a19aa76ef1",
       "en_sha256": "a1d9ae06116d1c3232d3b28b54a2758c0d363959e90394cf1e9ebecd91c195ac"
     },
@@ -146,17 +146,17 @@
       "en_sha256": "662e7db5de0df6d5263fb2aac08b49008f4c844a29b98841dd65b8ec23654b16"
     },
     "dataList[id=129702].name": {
-      "pl": "Ego odpowiedzialności",
+      "pl": "Ego Odpowiedzialności",
       "kr_sha256": "4806ec542f7b86c21576117b5edff95e6ce87489bb5f933e8d490cc8e6599f88",
       "en_sha256": "96e741ce113f62f3221a19fc2b0d88d26c090443e71a27eb59925015fae41925"
     },
     "dataList[id=129703].desc": {
-      "pl": "Gdy HP spadnie do 50% lub mniej, walka natychmiast się kończy, a wzorzec się zmienia\n- Pasywka ‘Fototaktyczny pochód’ przestaje działać\n- Zyskuje: [AbyssalVitality] 100\n- Po zyskaniu tej pasywki lub wyjściu z przełamania zyskuje Tarczę równą utraconemu HP (maks. 1 raz na turę)\n- Gdy jednostka zyskuje Tarczę, działa efekt [IndelibleGoodwill]\n\nNa początku tury:\n- Nakłada na wszystkich wrogów z [NervousImpairment] poniżej 15: [NervousImpairment] 5\n- Zyskuje: [Vulnerable] o wartości (liczba użyć umiejętności ‘Zanim dobroć, w którą wierzą, straci wartość’ w tej walce x 2) (maks. 6)\n\nPo zmianie wzorca co turę liczba własnych slotów umiejętności maleje o liczbę przełamanych wrogów (maks. 6; nie dotyczy tur z potężną umiejętnością)",
+      "pl": "Gdy HP spadnie do 50% lub mniej, walka natychmiast się kończy, a wzorzec się zmienia\n- Pasywka ‘Fototaktyczny Pochód’ przestaje działać\n- Zyskuje: [AbyssalVitality] 100\n- Po zyskaniu tej pasywki lub wyjściu z przełamania zyskuje Tarczę równą utraconemu HP (maks. 1 raz na turę)\n- Gdy jednostka zyskuje Tarczę, działa efekt [IndelibleGoodwill]\n\nNa początku tury:\n- Nakłada na wszystkich wrogów z [NervousImpairment] poniżej 15: [NervousImpairment] 5\n- Zyskuje: [Vulnerable] o wartości (liczba użyć umiejętności ‘Zanim dobroć, w którą wierzą, straci wartość’ w tej walce x 2) (maks. 6)\n\nPo zmianie wzorca co turę liczba własnych slotów umiejętności maleje o liczbę przełamanych wrogów (maks. 6; nie dotyczy tur z potężną umiejętnością)",
       "kr_sha256": "adf6f28c746eda2daaf579108175ff6b2646357f1baeefabae80715403d993d0",
       "en_sha256": "e4570c01cb21b5c8a893c2850ac456c96479e1507e3d1907f31325a66b260d20"
     },
     "dataList[id=129703].name": {
-      "pl": "Dryfująca życzliwość",
+      "pl": "Dryfująca Życzliwość",
       "kr_sha256": "d38d9d86938f8a88e08213eba1a95d6d69d6f77f09f6eee68ce235e1a6fd0126",
       "en_sha256": "90a03fc2d43ce97fc2345fca04cc09158146b86be71ab41ece61957b3a1cbb5a"
     },
@@ -181,7 +181,7 @@
       "en_sha256": "ee82d0a37e2944137c2b7202128265079b80166b9e75ad4dab680755a7bfa2a1"
     },
     "dataList[id=129705].name": {
-      "pl": "Kuszenie pobratymców",
+      "pl": "Kuszenie Pobratymców",
       "kr_sha256": "8679edaa238269cc3a50ac720fd4da3383041b033ec6ce60ae5a9b8771b34d4a",
       "en_sha256": "741bc09af3b4bc5387034996a2c279b96cca5c74ab4264e2c1c810ffca142092"
     }

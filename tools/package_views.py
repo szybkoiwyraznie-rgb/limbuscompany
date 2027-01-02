@@ -207,12 +207,28 @@ def visible_len(raw: str) -> int:
 
 
 def label_exceptions(path: Path | None = None) -> dict[str, dict[str, dict]]:
-    """``{plik: {adres: uwaga}}`` dla uwag z polem ``w_paczce`` (D-21)."""
+    """``{plik: {adres: uwaga}}`` dla uwag długościowych z polem ``w_paczce`` (D-21, D-25)."""
     source = path or ROOT / "wiedza" / "uwagi_tlumacza.json"
     out: dict[str, dict[str, dict]] = {}
     if source.is_file():
         for item in (load_json(source.read_bytes()) or {}).get("uwagi") or []:
-            if item.get("w_paczce"):
+            if item.get("w_paczce") and item.get("rodzaj") != "wielkosc_liter":
+                out.setdefault(item["plik"], {})[item["adres"]] = item
+    return out
+
+
+def title_exceptions(path: Path | None = None) -> dict[str, dict[str, dict]]:
+    """``{plik: {adres: uwaga}}`` dla uwag zapisu tytułowego ``w_paczce`` (D-26, E-154).
+
+    Osobny rejestr niż :func:`label_exceptions`, bo ten sam adres może mieć
+    jednocześnie skrócenie długościowe (tylko gra, D-25) i formę tytułową
+    pełnego tekstu (gra i Czytanki).
+    """
+    source = path or ROOT / "wiedza" / "uwagi_tlumacza.json"
+    out: dict[str, dict[str, dict]] = {}
+    if source.is_file():
+        for item in (load_json(source.read_bytes()) or {}).get("uwagi") or []:
+            if item.get("w_paczce") and item.get("rodzaj") == "wielkosc_liter":
                 out.setdefault(item["plik"], {})[item["adres"]] = item
     return out
 
@@ -236,10 +252,18 @@ def uwagi_lines(path: Path | None = None) -> list[str]:
         "## Uwagi do przekładu (poza zmianami w grze)",
         "",
         "Te pozycje **nie zmieniły się w grze**, ale ich przekład ma sprawdzony "
-        "w interfejsie limit długości — trzymaj się go, gdy będziesz je tłumaczyć.",
+        "w interfejsie limit długości albo przyjęty zapis tytułowy — trzymaj się go, gdy będziesz je tłumaczyć.",
         "",
     ]
     for item in items:
+        if item.get("rodzaj") == "wielkosc_liter":
+            lines.append(
+                f"- `{item['plik']} :: {item['adres']}` — **zapis tytułowy** "
+                f"(KR „{item['kr']}”, EN „{item['en']}”, obecnie „{item['pl']}”) — {item['powod']}."
+                + (f" Do czasu Twojej poprawki w paczce do gry i w Czytankach stoi „{item['w_paczce']}”."
+                   if item.get("w_paczce") else "")
+            )
+            continue
         lines.append(
             f"- `{item['plik']} :: {item['adres']}` — **do {item['limit']} znaków** "
             f"(KR „{item['kr']}”, EN „{item['en']}”, obecnie „{item['pl']}”) — {item['powod']}."

@@ -35,19 +35,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Miażdżenie ran
+##### Umiejętność: Miażdżenie Ran
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Dzikie uderzenie z góry
+##### Umiejętność: Dzikie Uderzenie z Góry
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Tamowanie krwi
+##### Umiejętność: Tamowanie Krwi
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -56,10 +56,10 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Pasywki:**
 
 - **Łowca Krwiopijców** — Jeśli cel to \<Krwiopijca> lub \<Bukłak Krwi>, obrażenia +10%
-- **Agresywne techniki łowieckie** — Przy trafieniu wroga umiejętnością ataku 10% szans: [Rozerwanie] (licznik +2)
+- **Agresywne Techniki Łowieckie** — Przy trafieniu wroga umiejętnością ataku 10% szans: [Rozerwanie] (licznik +2)
 - **Młot na Krwiopijców** — Jeśli przy użyciu umiejętności [Rozerwanie] celu wynosi co najmniej 10, umiejętność zamiast nakładać [Rozerwanie] zadaje o 30% większe obrażenia
-- **Środki hemostatyczne** — Jeśli na koniec tury ma na sobie efekt [Krwawienie]: [Krwawienie] licznik -1
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Środki Hemostatyczne** — Jeśli na koniec tury ma na sobie efekt [Krwawienie]: [Krwawienie] licznik -1
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Dumny Fikser z Biura Łowców Kłów
 
@@ -88,19 +88,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Miażdżenie ran
+##### Umiejętność: Miażdżenie Ran
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Dzikie uderzenie z góry
+##### Umiejętność: Dzikie Uderzenie z Góry
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Tamowanie krwi
+##### Umiejętność: Tamowanie Krwi
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -109,10 +109,10 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Pasywki:**
 
 - **Łowca Krwiopijców** — Jeśli cel to \<Krwiopijca> lub \<Bukłak Krwi>, obrażenia +10%
-- **Agresywne techniki łowieckie** — Przy trafieniu wroga umiejętnością ataku 10% szans: [Rozerwanie] (licznik +2)
+- **Agresywne Techniki Łowieckie** — Przy trafieniu wroga umiejętnością ataku 10% szans: [Rozerwanie] (licznik +2)
 - **Młot na Krwiopijców** — Jeśli przy użyciu umiejętności [Rozerwanie] celu wynosi co najmniej 10, umiejętność zamiast nakładać [Rozerwanie] zadaje o 30% większe obrażenia
-- **Środki hemostatyczne** — Jeśli na koniec tury ma na sobie efekt [Krwawienie]: [Krwawienie] licznik -1
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Środki Hemostatyczne** — Jeśli na koniec tury ma na sobie efekt [Krwawienie]: [Krwawienie] licznik -1
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 7-4 · O tym, co nas spotkało, gdyśmy opuścili opiekuńcze ramiona Szkarłatnego Spojrzenia
 
@@ -233,7 +233,7 @@ ZAYIN
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wzmocnione cięcie Twardej Krwi
+##### Umiejętność: Wzmocnione Cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -247,11 +247,11 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Krwawe ostrza nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 1, ostrza nożyc zostają wzmocnione.
+- **Krwawe Ostrza Nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 1, ostrza nożyc zostają wzmocnione.
 - **Bukłak Krwi** — Po przyjęciu ciosu [Krwawienie] na sobie: licznik +1.
 Za każde 20% utraconego HP zyskuje: [Stwardniała Krew] 1.
 Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Uczta] rośnie o 30
@@ -290,7 +290,7 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wzmocnione rozpłatanie Twardej Krwi
+##### Umiejętność: Wzmocnione Rozpłatanie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -304,11 +304,11 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 
 **Pasywki:**
 
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Krwawe ostrza nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 1, ostrza nożyc zostają wzmocnione.
+- **Krwawe Ostrza Nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 1, ostrza nożyc zostają wzmocnione.
 - **Bukłak Krwi** — Po przyjęciu ciosu [Krwawienie] na sobie: licznik +1.
 Za każde 20% utraconego HP zyskuje: [Stwardniała Krew] 1.
 Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Uczta] rośnie o 30
@@ -347,7 +347,7 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przebierzemy cię
+##### Umiejętność: Przebierzemy Cię
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -359,7 +359,7 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nie poganiaj mnie
+##### Umiejętność: Nie Poganiaj Mnie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -374,15 +374,15 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 **Pasywki:**
 
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
-- **Krwawe ostrza nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 2, ostrza nożyc zostają wzmocnione.
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krwawe Ostrza Nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 2, ostrza nożyc zostają wzmocnione.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 7-11 · O bitwie, jaka przytrafiła się Limbus Company i Don Quixote
 
@@ -418,7 +418,7 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zjem jeszcze trochę
+##### Umiejętność: Zjem Jeszcze Trochę
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -445,15 +445,15 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 **Pasywki:**
 
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
-- **Krwawe ostrza nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 2, ostrza nożyc zostają wzmocnione.
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krwawe Ostrza Nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 2, ostrza nożyc zostają wzmocnione.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 7-12 · O opowieści, którą powaleni Krwiopijcy chcieli snuć, lecz nie zdołali
 
@@ -525,7 +525,7 @@ ZAYIN
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Jeszcze ostrzej
+##### Umiejętność: Jeszcze Ostrzej
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -543,7 +543,7 @@ ZAYIN
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +7 |      2 |    1 |
 
-##### Umiejętność: Teraz twoja kolej
+##### Umiejętność: Teraz Twoja Kolej
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -576,9 +576,9 @@ ZAYIN
 Gdy panika ustaje:
 - Zużywa 30: [Krwawa Uczta]; na następną turę [Wzrost Mocy Ataku] 2, [Krwawe Ostrza Nożyc] 1; +20 pkt Poczytalności.
 - Jeśli nie zużyje: [Krwawienie] 30, obrażenia od [Krwawienie] od razu, licznik -3, na następną turę [Wzrost Mocy Ataku] 2, [Wzrost Obrażeń] 2; +20 pkt Poczytalności.
-- **To jeszcze nie koniec** — Przy 40% maks. HP zmienia schemat
+- **To Jeszcze nie Koniec** — Przy 40% maks. HP zmienia schemat
 Po zmianie co turę zyskuje: [Krwawienie] 10, [Krwawe Ostrza Nożyc] 2.
-- **Krwawa uczta** — Gdy jest w walce lub na liście wrogów, od 1. tury [Krwawa Uczta] rośnie o obrażenia od efektu [Krwawienie] wszystkich postaci.
+- **Krwawa Uczta** — Gdy jest w walce lub na liście wrogów, od 1. tury [Krwawa Uczta] rośnie o obrażenia od efektu [Krwawienie] wszystkich postaci.
 Gdy wejdzie do walki, mocniej ujawnia się uśpiona krew rozlana po polu bitwy.
 
 ### Etap 7-17 · Gdzie ciągnie się dalej opowieść o licznych dawnych przygodach Don Quixote
@@ -602,7 +602,7 @@ Gdy wejdzie do walki, mocniej ujawnia się uśpiona krew rozlana po polu bitwy.
 
 *Opis:* Pachołek
 
-##### Umiejętność: Zwykłe łajdactwo
+##### Umiejętność: Zwykłe Łajdactwo
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -616,8 +616,8 @@ Gdy wejdzie do walki, mocniej ujawnia się uśpiona krew rozlana po polu bitwy.
 
 **Pasywki:**
 
-- **Piętno słabeusza** — Po wygranym starciu nakłada na cel negatywny efekt [Słabeusz]
-- **Banda nikczemników** — Lubi znęcać się nad słabymi
+- **Piętno Słabeusza** — Po wygranym starciu nakłada na cel negatywny efekt [Słabeusz]
+- **Banda Nikczemników** — Lubi znęcać się nad słabymi
 - **Podłość** — Przy ataku wroga z negatywnym efektem [Słabeusz] siła starcia +1
 
 ### Etap 7-18 · O przygodzie zdobycia hełmu Mambryna i o rozdanych rolach
@@ -673,8 +673,8 @@ Gdy wejdzie do walki, mocniej ujawnia się uśpiona krew rozlana po polu bitwy.
 
 **Pasywki:**
 
-- **Niebanalna walka** — Obrażenia zadawane przez tę postać +15%
-- **Niedźwiedź ludojad** — Obrażenia zadawane celom z najwyżej 50% maks. HP +25%
+- **Niebanalna Walka** — Obrażenia zadawane przez tę postać +15%
+- **Niedźwiedź Ludojad** — Obrażenia zadawane celom z najwyżej 50% maks. HP +25%
 - **Straszliwość** — W starciu Poczytalność celu może zmaleć o 1
 
 ## Część: Canto VII · część 2 (`a1c7p2`)
@@ -725,9 +725,9 @@ Gdy wejdzie do walki, mocniej ujawnia się uśpiona krew rozlana po polu bitwy.
 
 **Pasywki:**
 
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
 - **Bukłak Krwi** — Po przyjęciu ciosu [Krwawienie] na sobie: licznik +1.
 Za każde 20% utraconego HP zyskuje: [Stwardniała Krew] 1.
@@ -767,7 +767,7 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wyblakła cierpliwość
+##### Umiejętność: Wyblakła Cierpliwość
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -782,14 +782,14 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 **Pasywki:**
 
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 7-22 · O ukrytych Krwiopijcach i Fikserach, którzy przeszli tędy przed nami
 
@@ -847,49 +847,49 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Smok ze źródła
+##### Umiejętność: Smok ze Źródła
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         11 |         +8 |      2 |    1 |
 
-##### Umiejętność: Lotos jesienią
+##### Umiejętność: Lotos Jesienią
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         11 |         +8 |      2 |    1 |
 
-##### Umiejętność: Mglisty ślad
+##### Umiejętność: Mglisty Ślad
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          8 |        +11 |      2 |    1 |
 
-##### Umiejętność: Blady ślad
+##### Umiejętność: Blady Ślad
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |         10 |        +10 |      2 |    1 |
 
-##### Umiejętność: Czerwona strzała
+##### Umiejętność: Czerwona Strzała
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          7 |        +12 |      2 |    1 |
 
-##### Umiejętność: Czarna strzała
+##### Umiejętność: Czarna Strzała
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Przebicie |          7 |        +12 |      2 |    1 |
 
-##### Umiejętność: Wodne lustro
+##### Umiejętność: Wodne Lustro
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: blok |         15 |        +15 |      1 |    1 |
 
-##### Umiejętność: Aktywacja szyny akceleratora elektronów
+##### Umiejętność: Aktywacja Szyny Akceleratora Elektronów
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -927,7 +927,7 @@ ZAYIN
 
 *Opis:* Pachołek
 
-##### Umiejętność: Cięcie w dół Twardej Krwi
+##### Umiejętność: Cięcie w Dół Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -947,15 +947,15 @@ ZAYIN
 
 **Pasywki:**
 
-- **Odgłosy festynu** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Odgłosy Festynu** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 
 Jeśli [Festynowy Żar] wynosi co najmniej 8, używa potężnej umiejętności
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
 - **Bukłak Krwi** — Po przyjęciu ciosu [Krwawienie] na sobie: licznik +1
 Za każde 20% utraconego HP zyskuje: [Stwardniała Krew] 1, [Kwitnący Cierń] 2.
@@ -989,7 +989,7 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie dźgnięcia Twardej Krwi
+##### Umiejętność: Dzikie Dźgnięcia Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1003,15 +1003,15 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 
 **Pasywki:**
 
-- **Odgłosy festynu** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Odgłosy Festynu** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 
 Jeśli [Festynowy Żar] wynosi co najmniej 8, używa potężnej umiejętności
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
 - **Bukłak Krwi** — Po przyjęciu ciosu [Krwawienie] na sobie: licznik +1
 Za każde 20% utraconego HP zyskuje: [Stwardniała Krew] 1, [Kwitnący Cierń] 2.
@@ -1065,22 +1065,22 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 
 **Pasywki:**
 
-- **Festynowy nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Festynowy Nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 Na koniec tury odzyskuje Poczytalność o wartości efektu [Festynowy Żar] na sobie (nie aktywuje się przy Poczytalności -45)
 
 Jeśli na koniec tury [Festynowy Żar] wynosi co najmniej 8, w następnej turze używa potężnej umiejętności
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Krwiopijca z Radosnego Pochodu
 
@@ -1130,22 +1130,22 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 
 **Pasywki:**
 
-- **Festynowy nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Festynowy Nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 Na koniec tury odzyskuje Poczytalność o wartości efektu [Festynowy Żar] na sobie (nie aktywuje się przy Poczytalności -45)
 
 Jeśli na koniec tury [Festynowy Żar] wynosi co najmniej 8, w następnej turze używa potężnej umiejętności
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ### Etap 7-32 · Gdzie się opowiada o wyrodności Cassettiego i żałosnych słowach piosenki
 
@@ -1223,13 +1223,13 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Parada cudów
+##### Umiejętność: Parada Cudów
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    6 |
 
-##### Umiejętność: Parada będzie trwać w nieskończoność
+##### Umiejętność: Parada Będzie Trwać w Nieskończoność
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1249,27 +1249,27 @@ ZAYIN
 
 **Pasywki:**
 
-- **Parada szczęścia** — Gdy HP po raz pierwszy spadnie do 66% maks. HP lub niżej, wzorzec się nasila
+- **Parada Szczęścia** — Gdy HP po raz pierwszy spadnie do 66% maks. HP lub niżej, wzorzec się nasila
 
 Po zmianie wzorca
 - Minimalna i maks. szybkość +1
 - Efekt [Kwitnący Cierń] na sobie zmienia się w: [Cierń z Uplecionej Krwi]
 - Co turę wszyscy sojusznicy zyskują: [Festynowy Żar] 3, [Kwitnący Cierń] 3
-- **Wieczna parada szczęścia** — Gdy HP po raz pierwszy spadnie do 33% maks. HP lub niżej, wzorzec się nasila
+- **Wieczna Parada Szczęścia** — Gdy HP po raz pierwszy spadnie do 33% maks. HP lub niżej, wzorzec się nasila
 
 Po zmianie wzorca
 - Minimalna i maks. szybkość +2
 - Używa potężnej umiejętności, po czym odporności na Cięcie, Przebicie i Uderzenie słabną (+0,5)
 - Efekty [Kwitnący Cierń], [Cierń z Uplecionej Krwi] na sobie zmieniają się w: [Cierń Ulepiony z Krwi]
 - Co turę wszyscy sojusznicy zyskują: [Festynowy Żar] 5, [Kwitnący Cierń] 5
-- **Parada będzie trwać w nieskończoność** — Jeśli na koniec tury [Niepełna Parada] wynosi co najmniej 5, w następnej turze używa potężnej umiejętności
-- **Bohaterka parady** — Na początku tury zyskuje: [Ochrona] 8
+- **Parada Będzie Trwać w Nieskończoność** — Jeśli na koniec tury [Niepełna Parada] wynosi co najmniej 5, w następnej turze używa potężnej umiejętności
+- **Bohaterka Parady** — Na początku tury zyskuje: [Ochrona] 8
 - Po każdej śmierci sojusznika wartość zyskiwana na początku tury maleje o 1
 Jeśli na koniec tury nie ma obrażeń HP otrzymanych w tej turze, zyskuje na następną turę: [Przyspieszenie] 2
-- **Tak to się nie może skończyć** — Jeśli na koniec tury nie ma żywych sojuszników ani sojuszników mogących jeszcze dołączyć, w następnej turze zużywa całość: [Festynowy Żar], [Niepełna Parada] i wpada w stan przełamania (jeśli brak żywych sojuszników na początku tury, aktywuje się od razu)
+- **Tak to się nie Może Skończyć** — Jeśli na koniec tury nie ma żywych sojuszników ani sojuszników mogących jeszcze dołączyć, w następnej turze zużywa całość: [Festynowy Żar], [Niepełna Parada] i wpada w stan przełamania (jeśli brak żywych sojuszników na początku tury, aktywuje się od razu)
 
 W turze po przełamaniu przywołuje 2 Krwiopijców-krewniaków
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, utajona krew rozproszona po polu bitwy ujawnia się jeszcze wyraźniej.
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
 
@@ -1332,17 +1332,17 @@ Gdy ta postać pojawia się w walce, utajona krew rozproszona po polu bitwy ujaw
 
 **Pasywki:**
 
-- **Festynowy nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Festynowy Nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 Na koniec tury odzyskuje Poczytalność o wartości efektu [Festynowy Żar] na sobie (nie aktywuje się przy Poczytalności -45)
 
 Jeśli na koniec tury [Festynowy Żar] wynosi co najmniej 8, w następnej turze używa potężnej umiejętności
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
 
@@ -1384,13 +1384,13 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Bezcelowy gniew
+##### Umiejętność: Bezcelowy Gniew
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Niepohamowane uderzenie z góry
+##### Umiejętność: Niepohamowane Uderzenie z Góry
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1404,7 +1404,7 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 
 **Pasywki:**
 
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
 
 #### Bukłak Krwi z Bolesnego Pochodu (wariant 2)
@@ -1440,7 +1440,7 @@ Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: 
 
 *Opis:* Część
 
-##### Umiejętność: Cięcie w dół Twardej Krwi
+##### Umiejętność: Cięcie w Dół Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1460,13 +1460,13 @@ Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: 
 
 **Pasywki:**
 
-- **Odgłosy festynu** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Odgłosy Festynu** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 
 Jeśli [Festynowy Żar] wynosi co najmniej 8, używa potężnej umiejętności
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
 - **Bukłak Krwi** — Po przyjęciu ciosu [Krwawienie] na sobie: licznik +1
 Za każde 20% utraconego HP zyskuje: [Stwardniała Krew] 1, [Kwitnący Cierń] 2.
@@ -1510,13 +1510,13 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Bezcelowy gniew
+##### Umiejętność: Bezcelowy Gniew
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Niepohamowane uderzenie z góry
+##### Umiejętność: Niepohamowane Uderzenie z Góry
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1530,7 +1530,7 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 
 **Pasywki:**
 
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
 
 #### Bukłak Krwi z Ogona Pochodu (wariant 2)
@@ -1572,7 +1572,7 @@ Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: 
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie dźgnięcia Twardej Krwi
+##### Umiejętność: Dzikie Dźgnięcia Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -1586,13 +1586,13 @@ Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: 
 
 **Pasywki:**
 
-- **Odgłosy festynu** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Odgłosy Festynu** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 
 Jeśli [Festynowy Żar] wynosi co najmniej 8, używa potężnej umiejętności
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
 - **Bukłak Krwi** — Po przyjęciu ciosu [Krwawienie] na sobie: licznik +1
 Za każde 20% utraconego HP zyskuje: [Stwardniała Krew] 1, [Kwitnący Cierń] 2.
@@ -1657,17 +1657,17 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 
 **Pasywki:**
 
-- **Festynowy nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Festynowy Nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 Na koniec tury odzyskuje Poczytalność o wartości efektu [Festynowy Żar] na sobie (nie aktywuje się przy Poczytalności -45)
 
 Jeśli na koniec tury [Festynowy Żar] wynosi co najmniej 8, w następnej turze używa potężnej umiejętności
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
 
@@ -1829,7 +1829,7 @@ HE
 
 **Pasywki:**
 
-- **Ostatnie podrygi** — Przy HP na poziomie 15% szybkość to zawsze 1. Zyskuje co turę Spadek Mocy Ataku 1
+- **Ostatnie Podrygi** — Przy HP na poziomie 15% szybkość to zawsze 1. Zyskuje co turę Spadek Mocy Ataku 1
 Nowo przywołane Stare Parasole mają +30% HP. Co turę używa ‘Płaczu, który czegoś szuka’
 
 #### Stary Parasol
@@ -1871,7 +1871,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Porzucony stary parasol** — Po śmierci Grzesznik, który dokonał zabicia, zyskuje w następnej turze Przyspieszenie 2.
+- **Porzucony Stary Parasol** — Po śmierci Grzesznik, który dokonał zabicia, zyskuje w następnej turze Przyspieszenie 2.
 Nakłada na następną turę na wszystkie części Włóczęgi Lisa Spętanie 2 i Odłamki Parasola 1.
 
 #### Wróżkowy Dżentelmen
@@ -2088,8 +2088,8 @@ TETH
 
 **Pasywki:**
 
-- **Utracone narzędzie** — Po zniszczeniu ramienia co turę zyskuje Spadek Mocy Ataku 2
-- **Zniszczony cień** — Po zniszczeniu głowy co turę zyskuje Spadek Poziomu Obrony 4 i Podatność 1
+- **Utracone Narzędzie** — Po zniszczeniu ramienia co turę zyskuje Spadek Mocy Ataku 2
+- **Zniszczony Cień** — Po zniszczeniu głowy co turę zyskuje Spadek Poziomu Obrony 4 i Podatność 1
 
 #### Olbrzymi Liść
 
@@ -2127,7 +2127,7 @@ TETH
 
 **Pasywki:**
 
-- **Skażający liść** — Na początku każdej tury nakłada na Wróżkę-Długonóżkę wzrost leczenia 1 i Wzrost Mocy Ataku 1.
+- **Skażający Liść** — Na początku każdej tury nakłada na Wróżkę-Długonóżkę wzrost leczenia 1 i Wzrost Mocy Ataku 1.
 
 #### Spiżowy Byk - Łzawiący
 
@@ -2198,7 +2198,7 @@ TETH
 
 **Pasywki:**
 
-- **Całkowite obezwładnienie** — Po zniszczeniu głowy w następnej turze przełamane są wszystkie części. Potem do końca walki wszystkie części mają Spadek Mocy Ataku 3.
+- **Całkowite Obezwładnienie** — Po zniszczeniu głowy w następnej turze przełamane są wszystkie części. Potem do końca walki wszystkie części mają Spadek Mocy Ataku 3.
 
 #### kqe-1j-23
 
@@ -2286,7 +2286,7 @@ HE
 
 **Pasywki:**
 
-- **Start zwiedzania miasteczka** — Jeśli na początku tury Ładunek wynosi co najmniej 10, zmienia się schemat.
+- **Start Zwiedzania Miasteczka** — Jeśli na początku tury Ładunek wynosi co najmniej 10, zmienia się schemat.
 
 #### Serce Mieszkańców Miasteczka
 
@@ -2447,13 +2447,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Bezcelowy gniew
+##### Umiejętność: Bezcelowy Gniew
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Niepohamowane uderzenie z góry
+##### Umiejętność: Niepohamowane Uderzenie z Góry
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2467,9 +2467,9 @@ ZAYIN
 
 **Pasywki:**
 
-- **Niezdarne wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 5 ~ 10% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Niezdarne Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 5 ~ 10% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
 - **Młot na Krwiopijców** — Jeśli przy użyciu umiejętności [Rozerwanie] celu wynosi co najmniej 10, umiejętność zamiast nakładać [Rozerwanie] zadaje o 30% większe obrażenia
 
@@ -2500,13 +2500,13 @@ Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: 
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Bezcelowy gniew
+##### Umiejętność: Bezcelowy Gniew
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          5 |         +3 |      3 |    1 |
 
-##### Umiejętność: Niepohamowane uderzenie z góry
+##### Umiejętność: Niepohamowane Uderzenie z Góry
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2520,9 +2520,9 @@ Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: 
 
 **Pasywki:**
 
-- **Niezdarne wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 5 ~ 10% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Niezdarne Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 5 ~ 10% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
 - **Młot na Krwiopijców** — Jeśli przy użyciu umiejętności [Rozerwanie] celu wynosi co najmniej 10, umiejętność zamiast nakładać [Rozerwanie] zadaje o 30% większe obrażenia
 
@@ -2553,7 +2553,7 @@ Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: 
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przebierzemy cię
+##### Umiejętność: Przebierzemy Cię
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2565,7 +2565,7 @@ Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: 
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nie poganiaj mnie
+##### Umiejętność: Nie Poganiaj Mnie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2580,15 +2580,15 @@ Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: 
 **Pasywki:**
 
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
-- **Krwawe ostrza nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 2, ostrza nożyc zostają wzmocnione.
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krwawe Ostrza Nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 2, ostrza nożyc zostają wzmocnione.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Obłąkany Krwiopijca Elegant
 
@@ -2617,7 +2617,7 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zjem jeszcze trochę
+##### Umiejętność: Zjem Jeszcze Trochę
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2644,15 +2644,15 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 **Pasywki:**
 
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
-- **Krwawe ostrza nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 2, ostrza nożyc zostają wzmocnione.
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krwawe Ostrza Nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 2, ostrza nożyc zostają wzmocnione.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Krwiopijca ze Szczęśliwego Pochodu
 
@@ -2701,22 +2701,22 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 
 **Pasywki:**
 
-- **Festynowy nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Festynowy Nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 Na koniec tury odzyskuje Poczytalność o wartości efektu [Festynowy Żar] na sobie (nie aktywuje się przy Poczytalności -45)
 
 Jeśli na koniec tury [Festynowy Żar] wynosi co najmniej 8, w następnej turze używa potężnej umiejętności
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Krwiopijca z Radosnego Pochodu
 
@@ -2765,22 +2765,22 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 
 **Pasywki:**
 
-- **Festynowy nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Festynowy Nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 Na koniec tury odzyskuje Poczytalność o wartości efektu [Festynowy Żar] na sobie (nie aktywuje się przy Poczytalności -45)
 
 Jeśli na koniec tury [Festynowy Żar] wynosi co najmniej 8, w następnej turze używa potężnej umiejętności
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Krwiopijca “Duch” Bez Skruchy
 
@@ -2815,7 +2815,7 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wyblakła cierpliwość
+##### Umiejętność: Wyblakła Cierpliwość
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2830,14 +2830,14 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 **Pasywki:**
 
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 #### Krwiopijca “Duch” Modlitwy
 
@@ -2872,7 +2872,7 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wyblakła cierpliwość
+##### Umiejętność: Wyblakła Cierpliwość
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -2887,14 +2887,14 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 **Pasywki:**
 
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 
 ## Część: Canto VII · część 3 (`a1c7p3`)
 
@@ -2945,7 +2945,7 @@ ZAYIN
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Pyszne zmiażdżenie
+##### Umiejętność: Pyszne Zmiażdżenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -2981,13 +2981,13 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rąbnięcie z góry
+##### Umiejętność: Rąbnięcie z Góry
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Przeszywająca żądza
+##### Umiejętność: Przeszywająca Żądza
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3054,13 +3054,13 @@ Ach…  Przepraszam… niedobrze mi się zrobiło, dopiszę później…
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Przebite pożądanie
+##### Umiejętność: Przebite Pożądanie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Stłumione pożądanie
+##### Umiejętność: Stłumione Pożądanie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3133,7 +3133,7 @@ Po prostu dlatego, że może.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zmiażdżenie pychą
+##### Umiejętność: Zmiażdżenie Pychą
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -3366,7 +3366,7 @@ TETH
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wybuch gniewu
+##### Umiejętność: Wybuch Gniewu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3568,7 +3568,7 @@ A jednak szczęśliwe podrygi misia chyba wyraźnie poprawiły Grzesznikowi nast
 
 *Opis:* Część
 
-##### Umiejętność: Okazywanie czułości
+##### Umiejętność: Okazywanie Czułości
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3580,31 +3580,31 @@ A jednak szczęśliwe podrygi misia chyba wyraźnie poprawiły Grzesznikowi nast
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie drapanie
+##### Umiejętność: Dzikie Drapanie
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Nieśmiała czułość
+##### Umiejętność: Nieśmiała Czułość
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: kontra |          6 |         +6 |      1 |    1 |
 
-##### Umiejętność: Szorstka czułość
+##### Umiejętność: Szorstka Czułość
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          8 |         +8 |      1 |    1 |
 
-##### Umiejętność: Smutny uścisk
+##### Umiejętność: Smutny Uścisk
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          1 |         +1 |      1 |    1 |
 
-##### Umiejętność: Tęskny uścisk z dawnych lat
+##### Umiejętność: Tęskny Uścisk z Dawnych Lat
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3955,25 +3955,25 @@ Na widok Grzesznika jęczącego z bólu Łowczyni Róż nabiera jeszcze większe
 
 *Opis:* Część
 
-##### Umiejętność: Kolczasty bicz
+##### Umiejętność: Kolczasty Bicz
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          4 |         +7 |      1 |    1 |
 
-##### Umiejętność: Trzask bicza
+##### Umiejętność: Trzask Bicza
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Dusząca korona cierniowa
+##### Umiejętność: Dusząca Korona Cierniowa
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Zwinięcie bicza
+##### Umiejętność: Zwinięcie Bicza
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -3985,13 +3985,13 @@ Na widok Grzesznika jęczącego z bólu Łowczyni Róż nabiera jeszcze większe
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          4 |         +4 |      4 |    5 |
 
-##### Umiejętność: Owinięcie biczem
+##### Umiejętność: Owinięcie Biczem
 
 | Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Chwytająca pętla
+##### Umiejętność: Chwytająca Pętla
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -3999,8 +3999,8 @@ Na widok Grzesznika jęczącego z bólu Łowczyni Róż nabiera jeszcze większe
 
 **Pasywki:**
 
-- **Rumak spleciony z pnączy** — Szybkość rośnie o liczbę powstałych Kolczastych Pętli.
-- **Splątane cierniste pnącza** — Przy 40% maks. HP lub mniej wzorzec się zmienia.
+- **Rumak Spleciony z Pnączy** — Szybkość rośnie o liczbę powstałych Kolczastych Pętli.
+- **Splątane Cierniste Pnącza** — Przy 40% maks. HP lub mniej wzorzec się zmienia.
 Co turę nakłada na wszystkich wrogów: [Rozerwanie] o wartości szybkości wroga
 Nakładany [Kolczasta Pętla] wynosi 2
 Z każdą turą zyskuje: [Wzrost Poziomu Ataku], [Spadek Poziomu Obrony] po 2 (maks. 12)
@@ -4083,7 +4083,7 @@ HE
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wzmocnione cięcie Twardej Krwi
+##### Umiejętność: Wzmocnione Cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4105,13 +4105,13 @@ Zależnie od odsetka odzyskanego HP kumulują się efekty:
 - Wartość 2+: na początku każdej tury zyskuje: [Wzrost Poziomu Ataku] 3
 - Wartość 3+: na początku każdej tury minimalna szybkość +2, maks. +2
 - Wartość 5+: na początku każdej tury zyskuje: [Wzrost Mocy Ataku] 3
-- **Jeden dławiący kwiat** — Po ataku nakłada: [Mała Carmilla] 1
+- **Jeden Dławiący Kwiat** — Po ataku nakłada: [Mała Carmilla] 1
 Jeśli cel ma efekt [Krwawienie], po ataku dodatkowo: [Mała Carmilla] 1
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Krwawe ostrza nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 1, ostrza nożyc zostają wzmocnione.
+- **Krwawe Ostrza Nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 1, ostrza nożyc zostają wzmocnione.
 - **Bukłak Krwi** — Po przyjęciu ciosu [Krwawienie] na sobie: licznik +1.
 Za każde 20% utraconego HP zyskuje: [Stwardniała Krew] 1.
 Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Uczta] rośnie o 30
@@ -4144,7 +4144,7 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przebierzemy cię
+##### Umiejętność: Przebierzemy Cię
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4156,7 +4156,7 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nie poganiaj mnie
+##### Umiejętność: Nie Poganiaj Mnie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4178,18 +4178,18 @@ Zależnie od odsetka odzyskanego HP kumulują się efekty:
 - Wartość 2+: na początku każdej tury zyskuje: [Wzrost Poziomu Ataku] 3
 - Wartość 3+: na początku każdej tury minimalna szybkość +2, maks. +2
 - Wartość 5+: na początku każdej tury zyskuje: [Wzrost Mocy Ataku] 3
-- **Jeden dławiący kwiat** — Po ataku nakłada: [Mała Carmilla] 1
+- **Jeden Dławiący Kwiat** — Po ataku nakłada: [Mała Carmilla] 1
 Jeśli cel ma efekt [Krwawienie], po ataku dodatkowo: [Mała Carmilla] 1
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
-- **Krwawe ostrza nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 2, ostrza nożyc zostają wzmocnione.
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Krwawe Ostrza Nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 2, ostrza nożyc zostają wzmocnione.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### Rozkwitły Krwiopijca
@@ -4226,7 +4226,7 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wyblakła cierpliwość
+##### Umiejętność: Wyblakła Cierpliwość
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4248,17 +4248,17 @@ Zależnie od odsetka odzyskanego HP kumulują się efekty:
 - Wartość 2+: na początku każdej tury zyskuje: [Wzrost Poziomu Ataku] 3
 - Wartość 3+: na początku każdej tury minimalna szybkość +2, maks. +2
 - Wartość 5+: na początku każdej tury zyskuje: [Wzrost Mocy Ataku] 3
-- **Jeden dławiący kwiat** — Po ataku nakłada: [Mała Carmilla] 1
+- **Jeden Dławiący Kwiat** — Po ataku nakłada: [Mała Carmilla] 1
 Jeśli cel ma efekt [Krwawienie], po ataku dodatkowo: [Mała Carmilla] 1
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 #### W pełni rozkwitły Krwiopijca
@@ -4317,24 +4317,24 @@ Zależnie od odsetka odzyskanego HP kumulują się efekty:
 - Wartość 2+: na początku każdej tury zyskuje: [Wzrost Poziomu Ataku] 3
 - Wartość 3+: na początku każdej tury minimalna szybkość +2, maks. +2
 - Wartość 5+: na początku każdej tury zyskuje: [Wzrost Mocy Ataku] 3
-- **Jeden dławiący kwiat** — Po ataku nakłada: [Mała Carmilla] 1
+- **Jeden Dławiący Kwiat** — Po ataku nakłada: [Mała Carmilla] 1
 Jeśli cel ma efekt [Krwawienie], po ataku dodatkowo: [Mała Carmilla] 1
-- **Festynowy nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Festynowy Nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 Na koniec tury odzyskuje Poczytalność o wartości efektu [Festynowy Żar] na sobie (nie aktywuje się przy Poczytalności -45)
 
 Jeśli na koniec tury [Festynowy Żar] wynosi co najmniej 8, w następnej turze używa potężnej umiejętności
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wyjście z paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
+- **Wyjście z Paniki** — Jeśli na koniec tury trwa panika, Poczytalność wraca do 0.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
 
 **Spotkanie 5 · Walka** (sektor 1) — *Przytułek dla tych, co nie porzucili pragnień*
@@ -4497,7 +4497,7 @@ WAW
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Kii iik
+##### Umiejętność: Kii Iik
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4597,7 +4597,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          5 |         +4 |      3 |    1 |
 
-##### Umiejętność: Poświęcenie dla rodziny
+##### Umiejętność: Poświęcenie dla Rodziny
 
 | Poz. | Grzech        | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -4612,7 +4612,7 @@ ZAYIN
 **Pasywki:**
 
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Krwawa uczta** — Gdy jest w walce lub na liście wrogów, od 1. tury [Krwawa Uczta] rośnie o obrażenia od efektu [Krwawienie] wszystkich postaci.
+- **Krwawa Uczta** — Gdy jest w walce lub na liście wrogów, od 1. tury [Krwawa Uczta] rośnie o obrażenia od efektu [Krwawienie] wszystkich postaci.
 Gdy wejdzie do walki, mocniej ujawnia się uśpiona krew rozlana po polu bitwy.
 
 #### Balwierz
@@ -4657,7 +4657,7 @@ ZAYIN
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          5 |         +6 |      1 |    1 |
 
-##### Umiejętność: Jeszcze ostrzej
+##### Umiejętność: Jeszcze Ostrzej
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -4669,7 +4669,7 @@ ZAYIN
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Teraz twoja kolej
+##### Umiejętność: Teraz Twoja Kolej
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -4696,9 +4696,9 @@ ZAYIN
 Gdy panika ustaje:
 - Zużywa 30: [Krwawa Uczta]; na następną turę [Wzrost Mocy Ataku] 2, [Krwawe Ostrza Nożyc] 1; +20 pkt Poczytalności.
 - Jeśli nie zużyje: [Krwawienie] 30, obrażenia od [Krwawienie] od razu, licznik -3, na następną turę [Wzrost Mocy Ataku] 2, [Wzrost Obrażeń] 2; +20 pkt Poczytalności.
-- **To jeszcze nie koniec** — Przy 40% maks. HP zmienia schemat
+- **To Jeszcze nie Koniec** — Przy 40% maks. HP zmienia schemat
 Po zmianie co turę zyskuje: [Krwawienie] 10, [Krwawe Ostrza Nożyc] 2.
-- **Krwawa uczta** — Gdy jest w walce lub na liście wrogów, od 1. tury [Krwawa Uczta] rośnie o obrażenia od efektu [Krwawienie] wszystkich postaci.
+- **Krwawa Uczta** — Gdy jest w walce lub na liście wrogów, od 1. tury [Krwawa Uczta] rośnie o obrażenia od efektu [Krwawienie] wszystkich postaci.
 Gdy wejdzie do walki, mocniej ujawnia się uśpiona krew rozlana po polu bitwy.
 
 #### Dulcynea (wariant 2)
@@ -4761,7 +4761,7 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          5 |         +4 |      2 |    1 |
 
-##### Umiejętność: Parada cudów
+##### Umiejętność: Parada Cudów
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4781,20 +4781,20 @@ ZAYIN
 
 **Pasywki:**
 
-- **Parada szczęścia** — Gdy HP po raz pierwszy spadnie do 66% maks. HP lub niżej, wzorzec się nasila
+- **Parada Szczęścia** — Gdy HP po raz pierwszy spadnie do 66% maks. HP lub niżej, wzorzec się nasila
 
 Po zmianie wzorca
 - Minimalna i maks. szybkość +1
 - Efekt [Kwitnący Cierń] na sobie zmienia się w: [Cierń z Uplecionej Krwi]
 - Co turę wszyscy sojusznicy zyskują: [Festynowy Żar] 3, [Kwitnący Cierń] 3
-- **Wieczna parada szczęścia** — Gdy HP po raz pierwszy spadnie do 33% maks. HP lub niżej, wzorzec się nasila
+- **Wieczna Parada Szczęścia** — Gdy HP po raz pierwszy spadnie do 33% maks. HP lub niżej, wzorzec się nasila
 
 Po zmianie wzorca
 - Minimalna i maks. szybkość +2
 - Używa potężnej umiejętności, po czym odporności na Cięcie, Przebicie i Uderzenie słabną (+0,5)
 - Efekty [Kwitnący Cierń], [Cierń z Uplecionej Krwi] na sobie zmieniają się w: [Cierń Ulepiony z Krwi]
 - Co turę wszyscy sojusznicy zyskują: [Festynowy Żar] 5, [Kwitnący Cierń] 5
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, utajona krew rozproszona po polu bitwy ujawnia się jeszcze wyraźniej.
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
 
@@ -4849,13 +4849,13 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Krwawa radość
+##### Umiejętność: Krwawa Radość
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Ekstaza krwi
+##### Umiejętność: Ekstaza Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4907,7 +4907,7 @@ ZAYIN
 
 - **Opowieści, w które się zasłuchałam, i bicie serca** — Przy 80%, 60% i 40% HP przestaje spadać, a wzorzec się zmienia
 Po zmianie wzorca wychodzi z przełamania, a w następnej turze szybkość wynosi 10
-- **Jak we śnie** — Na początku walki zyskuje: [Senne Wahanie].
+- **Jak we Śnie** — Na początku walki zyskuje: [Senne Wahanie].
 Na początku walki utajona krew rozproszona po polu bitwy ujawnia się, a [Krwawa Uczta] rośnie o 400.
 
 **Spotkanie 10 · Walka z bossem** (sektor 1) — *La Manchaland, który śni*
@@ -4943,13 +4943,13 @@ ZAYIN
 
 *Opis:* Boss
 
-##### Umiejętność: Niekończący się festyn
+##### Umiejętność: Niekończący się Festyn
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |         10 |         +5 |      1 |    7 |
 
-##### Umiejętność: Wieczny festyn
+##### Umiejętność: Wieczny Festyn
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -4959,7 +4959,7 @@ ZAYIN
 
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Głód i Zgrzybiałość]
 - **Wymuszony Arbitraż Złotej Gałęzi** — Na początku walki zyskuje: [Wymuszony Arbitraż Złotej Gałęzi].
-- **HP rdzenia nie spada poniżej 1** — HP Korpusu nie spada poniżej 1.
+- **HP Rdzenia nie Spada Poniżej 1** — HP Korpusu nie spada poniżej 1.
 - **Porzucony, gnijący La Manchaland** — W stałym cyklu powstaje gondola z Krwiopijcami i Bukłakami Krwi. Wraz z nią może pojawić się określona liczba Krwiopijców i Bukłaków Krwi.
 - **Znów… znów się kręcimy.** — Jeśli na koniec tury lub w trakcie walki [Kręcący się Diabelski Młyn] wynosi 0 i w następnej turze nie pojawi się żaden wróg, następuje kolejna faza.
 
@@ -5052,7 +5052,7 @@ ZAYIN
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wzmocnione cięcie Twardej Krwi
+##### Umiejętność: Wzmocnione Cięcie Twardej Krwi
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5066,11 +5066,11 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
-- **Krwawe ostrza nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 1, ostrza nożyc zostają wzmocnione.
+- **Krwawe Ostrza Nożyc** — Jeśli [Krwawe Ostrza Nożyc] wynosi co najmniej 1, ostrza nożyc zostają wzmocnione.
 - **Bukłak Krwi** — Po przyjęciu ciosu [Krwawienie] na sobie: licznik +1.
 Za każde 20% utraconego HP zyskuje: [Stwardniała Krew] 1.
 Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Uczta] rośnie o 30
@@ -5114,7 +5114,7 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Przebierzemy cię
+##### Umiejętność: Przebierzemy Cię
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5126,7 +5126,7 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          6 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nie poganiaj mnie
+##### Umiejętność: Nie Poganiaj Mnie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -5141,12 +5141,12 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 **Pasywki:**
 
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
 - **Chcę oszaleć i wybuchnąć!** — Jeśli przeżyje koniec tury, w następnej turze używa umiejętności samozniszczenia. Jeśli nie ginie do końca tury, w której jej używa, ginie.
 
@@ -5194,7 +5194,7 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wzmocnione uderzenie Twardej Krwi
+##### Umiejętność: Wzmocnione Uderzenie Twardej Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -5208,9 +5208,9 @@ Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po pol
 
 **Pasywki:**
 
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadano w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
 - **Bukłak Krwi** — Po przyjęciu ciosu [Krwawienie] na sobie: licznik +1.
 Za każde 20% utraconego HP zyskuje: [Stwardniała Krew] 1.
@@ -5261,7 +5261,7 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          6 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wyblakła cierpliwość
+##### Umiejętność: Wyblakła Cierpliwość
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -5282,9 +5282,9 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 **Pasywki:**
 
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
 - **Chcę oszaleć i wybuchnąć!** — Jeśli przeżyje koniec tury, w następnej turze używa umiejętności samozniszczenia. Jeśli nie ginie do końca tury, w której jej używa, ginie.
@@ -5327,7 +5327,7 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Dzikie dźgnięcia Twardej Krwi
+##### Umiejętność: Dzikie Dźgnięcia Twardej Krwi
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -5347,15 +5347,15 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 
 **Pasywki:**
 
-- **Odgłosy festynu** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Odgłosy Festynu** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 
 Jeśli [Festynowy Żar] wynosi co najmniej 8, używa potężnej umiejętności
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 15% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 8, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — Atakuje najpierw cele z efektem [Krwawienie]
 Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: [Podatność] 2, [Wzrost Poziomu Ataku] 2
 - **Bukłak Krwi** — Po przyjęciu ciosu [Krwawienie] na sobie: licznik +1
 Za każde 20% utraconego HP zyskuje: [Stwardniała Krew] 1, [Kwitnący Cierń] 2.
@@ -5427,19 +5427,19 @@ Jeśli wśród sojuszników lub wrogów jest Krwiopijca, po śmierci [Krwawa Ucz
 **Pasywki:**
 
 - **Głód i Zgrzybiałość** — Na początku walki zyskuje: [Zgrzybiałość]
-- **Festynowy nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
+- **Festynowy Nastrój** — Za każde zyskanie z umiejętności pozytywnego wzmocnienia zyskuje: [Festynowy Żar] 1 (1 raz na rodzaj)
 
 Na początku tury zyskuje: [Festynowy Żar] za każdego innego sojusznika (maks. 3)
 Na koniec tury traci: [Festynowy Żar] za każdego sojusznika, który ginie w tej turze
 Na koniec tury odzyskuje Poczytalność o wartości efektu [Festynowy Żar] na sobie (nie aktywuje się przy Poczytalności -45)
 
 Jeśli na koniec tury [Festynowy Żar] wynosi co najmniej 8, w następnej turze używa potężnej umiejętności
-- **Wysysanie krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
-- **Krzepnięcie krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
-- **Pragnienie krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
+- **Wysysanie Krwi** — Jeśli przy trafieniu atakiem cel ma efekt [Krwawienie], odzyskuje HP równe 20% zadanych obrażeń
+- **Krzepnięcie Krwi** — Po ataku, jeśli [Krwawienie] celu wynosi co najmniej 5, zyskuje: [Stwardniała Krew] 1
+- **Pragnienie Krwi** — - Atakuje najpierw cele z efektem [Krwawienie]
 - Jeśli na koniec tury nie zadaje w niej obrażeń, zyskuje na następną turę: Podatność 2, Wzrost Poziomu Ataku 2
 - Jeśli na koniec tury zadaje w niej obrażenia, odzyskuje 5 pkt Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, odsłania utajoną krew rozproszoną po polu bitwy.
 - **Chcę oszaleć i wybuchnąć!** — Jeśli przeżyje koniec tury, w następnej turze używa umiejętności samozniszczenia. Jeśli nie ginie do końca tury, w której jej używa, ginie.
 
@@ -5482,13 +5482,13 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Palące pragnienie
+##### Umiejętność: Palące Pragnienie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Daj się przebić
+##### Umiejętność: Daj się Przebić
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -5506,13 +5506,13 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          3 |         +4 |      3 |    2 |
 
-##### Umiejętność: Żądza krwi
+##### Umiejętność: Żądza Krwi
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          2 |         +5 |      4 |    7 |
 
-##### Umiejętność: Pora krwawej uczty
+##### Umiejętność: Pora Krwawej Uczty
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -5542,13 +5542,13 @@ ZAYIN
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          2 |         +2 |      4 |    7 |
 
-##### Umiejętność: Daj się nabić
+##### Umiejętność: Daj się Nabić
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Sekretna technika Twardej Krwi Don Quixote - Kula
+##### Umiejętność: Sekretna Technika Twardej Krwi Don Quixote - Kula
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -5569,9 +5569,9 @@ Po zakończeniu Paniki:
 - zużywa [Krwawa Uczta] 30 i zyskuje na następną turę: [Wzrost Mocy Ataku] 2, [Przyspieszenie] 1 oraz odzyskuje 30 pkt Poczytalności
 - Jeśli nie uda się zużyć efektu [Krwawa Uczta], zyskuje: [Krwawienie] 40, od razu wywołuje ten efekt, a [Krwawienie] na sobie: licznik -5.
 - Potem na następną turę zyskuje: [Wzrost Mocy Ataku] 2 i odzyskuje 30 pkt Poczytalności
-- **Spróbuj jeszcze raz** — Przy zmianie wzorca moc efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] na częściach jednostki maleje o połowę.
+- **Spróbuj Jeszcze Raz** — Przy zmianie wzorca moc efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] na częściach jednostki maleje o połowę.
 - **Stała Panika** — Przy zyskaniu wzmocnienia zmieniającego typ paniki typ się nie zmienia, lecz nakładany jest efekt przeznaczony dla celów bez Poczytalności
-- **Krwawa uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
+- **Krwawa Uczta** — Jeśli ta postać bierze udział w walce lub jest na liście do wystawienia, od 1. tury [Krwawa Uczta] rośnie o obrażenia, które wszystkie postacie otrzymują od efektu [Krwawienie].
 Gdy ta postać pojawia się w walce, utajona krew rozproszona po polu bitwy ujawnia się w pełni.
 
 #### Skrzepły Sen
@@ -5612,7 +5612,7 @@ ZAYIN
 
 - **Odłamek próżnego, naiwnego snu** — Gdy ta jednostka zostanie usunięta, [Krwawa Uczta] rośnie o 30
 Po zabiciu przez Grzesznika powstaje Wspomnienie wyśnionej przygody
-- **Samolubne pragnienie kosztem rodziny** — Gdy zabije tę jednostkę Don Quixote:
+- **Samolubne Pragnienie Kosztem Rodziny** — Gdy zabije tę jednostkę Don Quixote:
 - Don Quixote zyskuje: [Powracająca Żądza Krwi] 5.
 - Wszyscy Grzesznicy otrzymują 30 obrażeń od Żądzy i zyskują: [Krwawienie] (moc 8, licznik 8).
 - **To był nieodpowiedzialny sen, którego nie wolno mi było śnić** — Jeśli ma efekt [Nieodpowiedzialny Sen], po jej zabiciu nie powstaje Wspomnienie wyśnionej przygody.
@@ -5654,11 +5654,11 @@ ZAYIN
 
 **Pasywki:**
 
-- **Więzy klina Twardej Krwi** — Po usunięciu tej jednostki w następnej turze z przebitych przez nią sojuszników schodzi efekt [Tężejąca Krew].
+- **Więzy Klina Twardej Krwi** — Po usunięciu tej jednostki w następnej turze z przebitych przez nią sojuszników schodzi efekt [Tężejąca Krew].
 - **Rozpryskująca się Twarda Krew** — Po usunięciu tej jednostki otrzymuje się po 3 najrzadsze i 3 losowe zasoby E.G.O.
-- **Krew krystalizująca się od środka** — Jeśli nie zginie do następnej tury po powstaniu, na jej koniec znika i aktywuje się efekt usunięcia.
+- **Krew Krystalizująca się od Środka** — Jeśli nie zginie do następnej tury po powstaniu, na jej koniec znika i aktywuje się efekt usunięcia.
 Przebici przez nią sojusznicy otrzymują stałe obrażenia równe 30% maks. HP i zyskują: [Krwawienie] (moc 10, licznik 5).
-- **Krew zakrzepła do cna** — Gdy zabije ją prawdziwa Don Quixote, aktywuje się efekt po śmierci, a przebici przez tę jednostkę sojusznicy giną.
+- **Krew Zakrzepła do Cna** — Gdy zabije ją prawdziwa Don Quixote, aktywuje się efekt po śmierci, a przebici przez tę jednostkę sojusznicy giną.
 
 #### Wspomnienia Wyśnionej Przygody
 
@@ -5689,7 +5689,7 @@ ZAYIN
 
 *Opis:* Pachołek
 
-##### Umiejętność: Lśniące wspomnienia przygody
+##### Umiejętność: Lśniące Wspomnienia Przygody
 
 | Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
@@ -5697,9 +5697,9 @@ ZAYIN
 
 **Pasywki:**
 
-- **Wspomnienia minionych przygód** — Na początku każdej tury wszyscy Grzesznicy odzyskują 5 pkt Poczytalności.
+- **Wspomnienia Minionych Przygód** — Na początku każdej tury wszyscy Grzesznicy odzyskują 5 pkt Poczytalności.
 Don Quixote otrzymuje specjalny efekt
-- **Przypomniana determinacja** — Gdy zabije tę jednostkę Don Quixote, w tej i następnej turze zyskuje: [Spadek Mocy Ataku] 3.
+- **Przypomniana Determinacja** — Gdy zabije tę jednostkę Don Quixote, w tej i następnej turze zyskuje: [Spadek Mocy Ataku] 3.
 
 ## Spotkania z Anomalią — Canto VII
 
@@ -5766,7 +5766,7 @@ Mam coś do zrobienia, natychmiast. Teraz, tuż przede mną…(Dalej chyba coś 
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Cięcie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Wybuch gniewu
+##### Umiejętność: Wybuch Gniewu
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |

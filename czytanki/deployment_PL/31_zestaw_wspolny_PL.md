@@ -37,13 +37,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Aktywacja pocisków HP
+##### Umiejętność: Aktywacja Pocisków HP
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |         10 |        +10 |      1 |    1 |
 
-##### Umiejętność: Obezwładnienie celu
+##### Umiejętność: Obezwładnienie Celu
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -53,7 +53,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 - **Pociski HP** — Na początku tury odzyskuje 15 pkt HP
 Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
-- **Urządzenie grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
+- **Urządzenie Grozy** — Gdy sojusznik atakuje sojusznika, zadaje 3 pkt obrażeń Poczytalności
 
 #### Pracownik ekscyzji 3. klasy K Corp.
 
@@ -96,8 +96,8 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Przeciążony pocisk HP** — Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 2.
-- **Wstrzyknięcie ampułki HP** — Jeśli na początku tury brakuje HP, odzyskuje 25% maks. HP (maks. 3 razy; w stanie przełamania wychodzi z niego)
+- **Przeciążony Pocisk HP** — Na początku tury zyskuje: Wzrost Obrażeń 2, Podatność 2.
+- **Wstrzyknięcie Ampułki HP** — Jeśli na początku tury brakuje HP, odzyskuje 25% maks. HP (maks. 3 razy; w stanie przełamania wychodzi z niego)
 
 #### Podły weteran
 
@@ -120,7 +120,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Zamaszysty cios (×3)
+##### Umiejętność: Zamaszysty Cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -128,7 +128,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Ranne wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
+- **Ranne Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
 
 #### Pyskaty weteran
 
@@ -157,7 +157,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Szybkie dźgnięcia
+##### Umiejętność: Szybkie Dźgnięcia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -165,7 +165,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Ranne wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
+- **Ranne Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
 
 #### Ostry weteran
 
@@ -202,7 +202,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Ranne wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
+- **Ranne Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
 
 #### Zahartowany weteran
 
@@ -225,7 +225,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Zamaszysty cios (×3)
+##### Umiejętność: Zamaszysty Cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -239,7 +239,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
+- **Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
 
 #### Posępny weteran
 
@@ -268,7 +268,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          2 |         +7 |      1 |    1 |
 
-##### Umiejętność: Szybkie dźgnięcia
+##### Umiejętność: Szybkie Dźgnięcia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -276,7 +276,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
+- **Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
 
 #### Zgorzkniały weteran
 
@@ -313,7 +313,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
+- **Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
 
 #### Wspominany zbłąkany weteran
 
@@ -336,13 +336,13 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Zamaszysty cios (×3)
+##### Umiejętność: Zamaszysty Cios (×3)
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Seria bloków
+##### Umiejętność: Seria Bloków
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -350,7 +350,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Skorodowane wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
+- **Skorodowane Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
 
 #### Wspominany zrozpaczony weteran
 
@@ -379,7 +379,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          2 |         +9 |      1 |    1 |
 
-##### Umiejętność: Szybkie dźgnięcia
+##### Umiejętność: Szybkie Dźgnięcia
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -387,7 +387,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Skorodowane wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
+- **Skorodowane Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
 
 #### Wspominany skorodowany weteran
 
@@ -424,7 +424,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Skorodowane wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
+- **Skorodowane Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
 
 #### Dyrektor z dawnego G Corp.
 
@@ -453,13 +453,13 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Rozkaz obrony
+##### Umiejętność: Rozkaz Obrony
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozkaz natarcia
+##### Umiejętność: Rozkaz Natarcia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -473,7 +473,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
+- **Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
 
 #### Wspominany gnijący dyrektor z dawnego G Corp.
 
@@ -502,19 +502,19 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Rozkaz natarcia (×2)
+##### Umiejętność: Rozkaz Natarcia (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          2 |         +8 |      1 |    1 |
 
-##### Umiejętność: Fala mentalna
+##### Umiejętność: Fala Mentalna
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          4 |        +10 |      1 |    2 |
 
-##### Umiejętność: Rozkaz obrony
+##### Umiejętność: Rozkaz Obrony
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -528,7 +528,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Skorodowane wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
+- **Skorodowane Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
 
 #### Wyprężony ochroniarz kasyna
 
@@ -668,7 +668,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Taniec pokoju (×2)
+##### Umiejętność: Taniec Pokoju (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -680,7 +680,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Pojedynek taneczny
+##### Umiejętność: Pojedynek Taneczny
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -713,19 +713,19 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Przebicie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Taniec namiętności (×2)
+##### Umiejętność: Taniec Namiętności (×2)
 
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pojedynek taneczny (×2)
+##### Umiejętność: Pojedynek Taneczny (×2)
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Wesołe dźgnięcia
+##### Umiejętność: Wesołe Dźgnięcia
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -752,7 +752,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Krwawe powitanie (×2)
+##### Umiejętność: Krwawe Powitanie (×2)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -797,7 +797,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Grad wyzwisk (×2)
+##### Umiejętność: Grad Wyzwisk (×2)
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -842,25 +842,25 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Namierzono intruza (×2)
+##### Umiejętność: Namierzono Intruza (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Nie ma mowy (×2)
+##### Umiejętność: Nie Ma Mowy (×2)
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: kontra |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Ostrożne powstrzymanie
+##### Umiejętność: Ostrożne Powstrzymanie
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Bezwzględne obezwładnienie
+##### Umiejętność: Bezwzględne Obezwładnienie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -887,7 +887,7 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 *Opis:* Wrogi boss
 
-##### Umiejętność: Porywający taniec namiętności (×2)
+##### Umiejętność: Porywający Taniec Namiętności (×2)
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -925,9 +925,9 @@ Przy HP poniżej 50% odzyskuje dodatkowo 15 pkt HP
 
 **Pasywki:**
 
-- **Czas na imprezę** — Co turę wszyscy sojusznicy (z sobą) odzyskują 10 pkt Poczytalności
+- **Czas na Imprezę** — Co turę wszyscy sojusznicy (z sobą) odzyskują 10 pkt Poczytalności
 Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Mocy Obrony 1
-- **Koniec imprezy** — Po śmierci tej postaci Poczytalność wszystkich sojuszników -45
+- **Koniec Imprezy** — Po śmierci tej postaci Poczytalność wszystkich sojuszników -45
 
 #### Usłużny Inkwizytor N Corp.
 
@@ -956,13 +956,13 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          2 |         +3 |      3 |    1 |
 
-##### Umiejętność: Przybijanie gwoździem (×2)
+##### Umiejętność: Przybijanie Gwoździem (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Sąd nad herezją
+##### Umiejętność: Sąd nad Herezją
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -970,7 +970,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Szlachetna to Ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
 
 #### Posłuszny Inkwizytor N Corp.
 
@@ -1005,7 +1005,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Sąd nad herezją
+##### Umiejętność: Sąd nad Herezją
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1013,7 +1013,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Szlachetna to Ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
 
 #### Oddany Inkwizytor N Corp.
 
@@ -1036,7 +1036,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Przybijanie gwoździem (×2)
+##### Umiejętność: Przybijanie Gwoździem (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1048,7 +1048,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +8 |      1 |    1 |
 
-##### Umiejętność: Sąd nad herezją
+##### Umiejętność: Sąd nad Herezją
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1056,7 +1056,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Szlachetna to Ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
 
 #### Inkwizytor-oprawca N Corp.
 
@@ -1079,7 +1079,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Brutalne przybijanie (×2)
+##### Umiejętność: Brutalne Przybijanie (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1091,13 +1091,13 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Napastliwe kazanie
+##### Umiejętność: Napastliwe Kazanie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +3 |      2 |    1 |
 
-##### Umiejętność: Brutalny sąd nad herezją
+##### Umiejętność: Brutalny Sąd nad Herezją
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1105,8 +1105,8 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
-- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
+- **Szlachetna to Ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość Egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Inkwizytor N Corp. biegły w przesłuchaniach
 
@@ -1129,7 +1129,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Zawzięte młotkowanie (×2)
+##### Umiejętność: Zawzięte Młotkowanie (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1141,13 +1141,13 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Przytłaczające kazanie
+##### Umiejętność: Przytłaczające Kazanie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Brutalny sąd nad herezją
+##### Umiejętność: Brutalny Sąd nad Herezją
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1155,8 +1155,8 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
-- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
+- **Szlachetna to Ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość Egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Inkwizytor-sadysta N Corp.
 
@@ -1179,25 +1179,25 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Brutalne przybijanie (×2)
+##### Umiejętność: Brutalne Przybijanie (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          3 |         +3 |      3 |    1 |
 
-##### Umiejętność: Zawzięte młotkowanie (×2)
+##### Umiejętność: Zawzięte Młotkowanie (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          2 |         +5 |      2 |    1 |
 
-##### Umiejętność: Przytłaczające kazanie
+##### Umiejętność: Przytłaczające Kazanie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          5 |         +9 |      1 |    1 |
 
-##### Umiejętność: Brutalny sąd nad herezją
+##### Umiejętność: Brutalny Sąd nad Herezją
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1205,8 +1205,8 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
-- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
+- **Szlachetna to Ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość Egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Opętany obsesją Inkwizytor N Corp.
 
@@ -1229,13 +1229,13 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Przebijający gwóźdź (×2)
+##### Umiejętność: Przebijający Gwóźdź (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Twarda wiara (×2)
+##### Umiejętność: Twarda Wiara (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1247,7 +1247,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Ciężki sąd nad herezją
+##### Umiejętność: Ciężki Sąd nad Herezją
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1255,8 +1255,8 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
-- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
+- **Szlachetna to Ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość Egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Rozradowany Inkwizytor N Corp.
 
@@ -1279,13 +1279,13 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Młot władzy (×2)
+##### Umiejętność: Młot Władzy (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          4 |         +6 |      1 |    1 |
 
-##### Umiejętność: Twarda wiara (×2)
+##### Umiejętność: Twarda Wiara (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1297,7 +1297,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Ciężki sąd nad herezją
+##### Umiejętność: Ciężki Sąd nad Herezją
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1305,8 +1305,8 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
-- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
+- **Szlachetna to Ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość Egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Nieustraszony Inkwizytor N Corp.
 
@@ -1329,13 +1329,13 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Przebijający gwóźdź (×2)
+##### Umiejętność: Przebijający Gwóźdź (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Młot władzy (×2)
+##### Umiejętność: Młot Władzy (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1347,7 +1347,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Ciężki sąd nad herezją
+##### Umiejętność: Ciężki Sąd nad Herezją
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1355,8 +1355,8 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
-- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
+- **Szlachetna to Ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość Egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 
 #### Guido Wytrwały
 
@@ -1379,7 +1379,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Wbicie kołka (×3)
+##### Umiejętność: Wbicie Kołka (×3)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1391,7 +1391,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Niezłomna wiara (×2)
+##### Umiejętność: Niezłomna Wiara (×2)
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1421,7 +1421,7 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Zagłada heretyków
+##### Umiejętność: Zagłada Heretyków
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1429,11 +1429,11 @@ Przy Poczytalności 20+ na początku tury zyskuje Wzrost Mocy Ataku i Wzrost Moc
 
 **Pasywki:**
 
-- **Szlachetna to ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
-- **Radość egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
+- **Szlachetna to Ofiara** — Gdy zginie sojusznik, na początku następnej tury zyskuje Wzrost Mocy Ataku 1.
+- **Radość Egzekucji** — Po zabiciu wroga na początku następnej tury zyskuje Wzrost Obrażeń 2.
 - **Młot Dzierżącego** — Póki żyje, sojusznicy na początku tury odzyskują 10 pkt Poczytalności
 Po jej śmierci Poczytalność sojuszników -45
-- **Będziesz kuć** — Gdy ma Fanatyzm: obrażenia +50%
+- **Będziesz Kuć** — Gdy ma Fanatyzm: obrażenia +50%
 - **Zawziętość** — Gdy HP spadnie poniżej 50%, na początku następnej tury usuwa z siebie negatywne efekty i co turę zyskuje: Fanatyzm 4, Wzrost Mocy Ataku 1, Wzrost Mocy Obrony 1.
 
 #### Wygłodniały zbir
@@ -1455,7 +1455,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Słaby cios
+##### Umiejętność: Słaby Cios
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1480,7 +1480,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Nieporadne cięcie
+##### Umiejętność: Nieporadne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1505,7 +1505,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Niezgrabne dźgnięcie
+##### Umiejętność: Niezgrabne Dźgnięcie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1530,7 +1530,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Nieporadne cięcie
+##### Umiejętność: Nieporadne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1555,7 +1555,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Niezgrabne dźgnięcie
+##### Umiejętność: Niezgrabne Dźgnięcie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1581,7 +1581,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Słaby cios
+##### Umiejętność: Słaby Cios
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1607,7 +1607,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Nieporadne cięcie
+##### Umiejętność: Nieporadne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1633,7 +1633,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Niezgrabne dźgnięcie
+##### Umiejętność: Niezgrabne Dźgnięcie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1659,7 +1659,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Nieporadne cięcie
+##### Umiejętność: Nieporadne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1685,7 +1685,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Niezgrabne dźgnięcie
+##### Umiejętność: Niezgrabne Dźgnięcie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1711,7 +1711,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Nieporadne cięcie
+##### Umiejętność: Nieporadne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1737,7 +1737,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Słaby cios
+##### Umiejętność: Słaby Cios
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1763,7 +1763,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Nieporadne cięcie
+##### Umiejętność: Nieporadne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1789,7 +1789,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Słaby cios
+##### Umiejętność: Słaby Cios
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1821,7 +1821,7 @@ Po jej śmierci Poczytalność sojuszników -45
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Ciężkie uderzenie
+##### Umiejętność: Ciężkie Uderzenie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1847,7 +1847,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Nieporadne cięcie
+##### Umiejętność: Nieporadne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1873,7 +1873,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Słaby cios
+##### Umiejętność: Słaby Cios
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1899,7 +1899,7 @@ Po jej śmierci Poczytalność sojuszników -45
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Niezgrabne dźgnięcie
+##### Umiejętność: Niezgrabne Dźgnięcie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |

@@ -546,7 +546,7 @@
       "en_sha256": "0d0dae68437e6838a3ff26670a3afaa404b541ecf1a84e1d9c4ce5370d9a5121"
     },
     "dataList[id=GoldenHideWarderSecondPhase].desc": {
-      "pl": "- Na początku tury losowy Grzesznik zyskuje ten efekt\n- Jeśli Grzesznik z tym efektem <color=#ff6000><mark=#ff000040><b><u>wygra starcie</u></b></mark></color> z umiejętnością <color=#ff6000><mark=#ff000040><b><u>‘Wykonanie wyroku’</u></b></mark></color> Strażnika Więziennego, zyskuje <color=#ff6000><mark=#ff000040><b><u>Tarczę równą 250% maks. HP</u></b></mark></color> (po ataku ‘Wykonanie wyroku’ Tarcza z tego efektu jest odejmowana)\n- Siła starcia +2, otrzymywane obrażenia -25%\n- Znika na koniec tury",
+      "pl": "- Na początku tury losowy Grzesznik zyskuje ten efekt\n- Jeśli Grzesznik z tym efektem <color=#ff6000><mark=#ff000040><b><u>wygra starcie</u></b></mark></color> z umiejętnością <color=#ff6000><mark=#ff000040><b><u>‘Wykonanie Wyroku’</u></b></mark></color> Strażnika Więziennego, zyskuje <color=#ff6000><mark=#ff000040><b><u>Tarczę równą 250% maks. HP</u></b></mark></color> (po ataku ‘Wykonanie Wyroku’ Tarcza z tego efektu jest odejmowana)\n- Siła starcia +2, otrzymywane obrażenia -25%\n- Znika na koniec tury",
       "kr_sha256": "9d6a6963a9f7c2c53b24779cf19ff06e16b24cf8df63893c0ea386b4683ac4b1",
       "en_sha256": "275513f17066c8fb3c540b39b496d03bf9382e74119f97881d536eb301487515"
     },
@@ -566,7 +566,7 @@
       "en_sha256": "853d7745466fc8b9ec8918ca8710ab0e7f2da65907ef2b2d4d19a12b99ea9ff3"
     },
     "dataList[id=GoldenHideWarderThirdPhase].desc": {
-      "pl": "- Na początku tury losowy Grzesznik zyskuje ten efekt\n- Jeśli Grzesznik z tym efektem <color=#ff6000><mark=#ff000040><b><u>wygra starcie</u></b></mark></color> z umiejętnością <color=#ff6000><mark=#ff000040><b><u>‘Przymusowe usunięcie’</u></b></mark></color> kapelana, zyskuje <color=#ff6000><mark=#ff000040><b><u>Tarczę równą 250% maks. HP</u></b></mark></color> (po ataku ‘Przymusowe usunięcie’ Tarcza z tego efektu jest odejmowana)\n- Siła starcia +3, otrzymywane obrażenia -50%\n- Po trafieniu nakłada Spadek Poziomu Ataku 1 (maks. 9)\n- Znika na koniec tury",
+      "pl": "- Na początku tury losowy Grzesznik zyskuje ten efekt\n- Jeśli Grzesznik z tym efektem <color=#ff6000><mark=#ff000040><b><u>wygra starcie</u></b></mark></color> z umiejętnością <color=#ff6000><mark=#ff000040><b><u>‘Przymusowe Usunięcie’</u></b></mark></color> kapelana, zyskuje <color=#ff6000><mark=#ff000040><b><u>Tarczę równą 250% maks. HP</u></b></mark></color> (po ataku ‘Przymusowe Usunięcie’ Tarcza z tego efektu jest odejmowana)\n- Siła starcia +3, otrzymywane obrażenia -50%\n- Po trafieniu nakłada Spadek Poziomu Ataku 1 (maks. 9)\n- Znika na koniec tury",
       "kr_sha256": "f8801056cef21f489f8a109c7a0a6ca2152d07c2484b48eacea422b6d5c6e80c",
       "en_sha256": "8e67c102b1d326fdf735f1cfe1ba10acf0105d14d9bce8a1f1bb206d92c117a7"
     },

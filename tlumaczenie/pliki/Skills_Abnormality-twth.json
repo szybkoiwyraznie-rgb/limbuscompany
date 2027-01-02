@@ -26,7 +26,7 @@
       "en_sha256": "18d21327f0f4bcc77ec1a94db22a091c92e9bbbbc1a2d487bcfc71f6f3d72134"
     },
     "dataList[id=142201].levelList[level=1].name": {
-      "pl": "Wyraz barw podstawowych",
+      "pl": "Wyraz Barw Podstawowych",
       "kr_sha256": "1fb702298544fd9b536b5440716fdf6cd33843857f7580ee3a6f55c4827bf881",
       "en_sha256": "5e7c1a7799976f32ea92ef62fd805783dfd8346bc70a1c5210c0e23116034550"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "18d21327f0f4bcc77ec1a94db22a091c92e9bbbbc1a2d487bcfc71f6f3d72134"
     },
     "dataList[id=142202].levelList[level=1].name": {
-      "pl": "Intensywne zamalowanie",
+      "pl": "Intensywne Zamalowanie",
       "kr_sha256": "14dc0c956789914b66add7a6c950ba7a8af522a620b9a17fdecadbb5afd10e8d",
       "en_sha256": "264b3637cfeb8600b68751912f437904fe479d136c401be19ca2178c5978c8f7"
     },
@@ -96,7 +96,7 @@
       "en_sha256": "24881a6e7df23310852290237e1bb9d12a632e59403eb1aee01c07e4067dd9c1"
     },
     "dataList[id=142203].levelList[level=1].name": {
-      "pl": "Fowizm - Pierwotne rozpętanie",
+      "pl": "Fowizm - Pierwotne Rozpętanie",
       "kr_sha256": "5ce3ef2053966266b7943259b63ec113656d96a7a170d2cb57c6fe04193eaf86",
       "en_sha256": "dba15c70aeddaa2d4608575fb376b94a741f782b22e67441daafab27c993403d"
     },
@@ -156,7 +156,7 @@
       "en_sha256": "f83e514d9d947b0b87d996cf07df230f18988bb0654982e9f220d7ddc87d957f"
     },
     "dataList[id=142301].levelList[level=1].name": {
-      "pl": "Kolory podstawowe",
+      "pl": "Kolory Podstawowe",
       "kr_sha256": "52e51c5e0b6dec3cb4a1beef59543df3861b530aba96fd409050d7e0d3a28e24",
       "en_sha256": "030d8ecffc09508fee7c518923910510b126e1c601fea3b82c3be9605881e364"
     },
@@ -191,7 +191,7 @@
       "en_sha256": "24881a6e7df23310852290237e1bb9d12a632e59403eb1aee01c07e4067dd9c1"
     },
     "dataList[id=142302].levelList[level=1].name": {
-      "pl": "Gwałtowne zamalowanie",
+      "pl": "Gwałtowne Zamalowanie",
       "kr_sha256": "439010f3fe2b064762cfff62a76bc593b45fd36957e4c216186aa6b9abe7d433",
       "en_sha256": "3337dc8e88446446c2276bc0935fdf213b55cfa14090095977c8429c285e4526"
     },
@@ -231,7 +231,7 @@
       "en_sha256": "1ba3540cbf0b0d79990ade8f6b1095ca663e1005a742e43dc47b3b9937e5fd18"
     },
     "dataList[id=142303].levelList[level=1].name": {
-      "pl": "Fowizm - Brutalne rozwinięcie",
+      "pl": "Fowizm - Brutalne Rozwinięcie",
       "kr_sha256": "2b0fde26a7d057439a18cd025bf462d2fcf9f09c8ebf22ff3af2de4145eda27e",
       "en_sha256": "e94d584c4dd7478bbcdd73737ec7e03dd7e3aace2ec56de7f3f43ecf21c227c8"
     },
@@ -271,7 +271,7 @@
       "en_sha256": "84013ace5a1ba184e950eab92048ddfc9e9402481bc99589d3babbdf15945f57"
     },
     "dataList[id=142304].levelList[level=1].name": {
-      "pl": "Dreszcz natchnienia",
+      "pl": "Dreszcz Natchnienia",
       "kr_sha256": "ac5e065312fe5f4c4806224c3281961d74fa99f6d4d266efd971137eeaa604bc",
       "en_sha256": "5b28805a3d68d51ed0bda4c63b7dbe669e50f1a88320fb7508bab3dbc0d7dda5"
     },
@@ -401,7 +401,7 @@
       "en_sha256": "84013ace5a1ba184e950eab92048ddfc9e9402481bc99589d3babbdf15945f57"
     },
     "dataList[id=500704].levelList[level=1].name": {
-      "pl": "Dreszcz natchnienia",
+      "pl": "Dreszcz Natchnienia",
       "kr_sha256": "ac5e065312fe5f4c4806224c3281961d74fa99f6d4d266efd971137eeaa604bc",
       "en_sha256": "5b28805a3d68d51ed0bda4c63b7dbe669e50f1a88320fb7508bab3dbc0d7dda5"
     },

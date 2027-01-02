@@ -104,31 +104,31 @@ Na tym kończę raport.
 
 *Opis:* Część Rycerza Rozpaczy
 
-##### Umiejętność: Nawałnica rozpaczy
+##### Umiejętność: Nawałnica Rozpaczy
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ostre łzy
+##### Umiejętność: Ostre Łzy
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Rzeka łez rozpaczy
+##### Umiejętność: Rzeka Łez Rozpaczy
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +3 |      5 |    1 |
 
-##### Umiejętność: Dzielony smutek tępieje
+##### Umiejętność: Dzielony Smutek Tępieje
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          5 |        +11 |      1 |    1 |
 
-##### Umiejętność: Gwałtowna nawałnica pustej rozpaczy
+##### Umiejętność: Gwałtowna Nawałnica Pustej Rozpaczy
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -144,14 +144,14 @@ Na tym kończę raport.
 
 - **Rycerz Rozpaczy** — Obrażenia otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -50% (z zaokrągleniem w dół)
 Gdy trafia własna zniszczona [Niezniszczalna Moneta], nie wywołuje efektu [Zatonięcie] celu (nie zużywa licznika)
-- **Rzeka bezradnych łez** — Jeśli na początku tury żaden miecz na polu nie ma efektu [Bezsilne Łzy], nakłada na 1 losowy miecz: [Bezsilne Łzy] (1 raz na turę; nie działa, gdy któryś miecz już go ma)
-- **Dzielony smutek** — Po pierwszym przełamaniu w następnej turze usuwa przełamanie i co turę zyskuje: [Ochrona] 10 oraz 500 pkt Tarczy
+- **Rzeka Bezradnych Łez** — Jeśli na początku tury żaden miecz na polu nie ma efektu [Bezsilne Łzy], nakłada na 1 losowy miecz: [Bezsilne Łzy] (1 raz na turę; nie działa, gdy któryś miecz już go ma)
+- **Dzielony Smutek** — Po pierwszym przełamaniu w następnej turze usuwa przełamanie i co turę zyskuje: [Ochrona] 10 oraz 500 pkt Tarczy
 W następnej turze przyzywa Miecz Zapomnianego Rycerza
-- **Wysłużony rycerz** — Za każdym razem, gdy miecz wbija się w tę jednostkę, zyskiwany co turę efekt [Ochrona] maleje o 3, a Tarcza o 100; zyskuje: [Zdruzgotana Duma] 1
+- **Wysłużony Rycerz** — Za każdym razem, gdy miecz wbija się w tę jednostkę, zyskiwany co turę efekt [Ochrona] maleje o 3, a Tarcza o 100; zyskuje: [Zdruzgotana Duma] 1
 Gdy [Zdruzgotana Duma] na sobie wynosi 3, nie przyrastają już efekt [Ochrona] ani Tarcza, a w następnej turze popada w przełamanie i zyskuje: [Wysłużony Rycerz]
-- **Marna duma** — Po pierwszym przełamaniu: jeśli na koniec tury któryś Grzesznik ma efekt [Zimne, Czarne Łzy] o wartości co najmniej 5, w następnej turze używa ataku obszarowego
+- **Marna Duma** — Po pierwszym przełamaniu: jeśli na koniec tury któryś Grzesznik ma efekt [Zimne, Czarne Łzy] o wartości co najmniej 5, w następnej turze używa ataku obszarowego
 Po pierwszym przełamaniu: jeśli na koniec tury wszyscy Grzesznicy mają efekt [Zimne, Czarne Łzy], w następnej turze zyskuje: [Błogosławieństwo Rozpaczy]
-- **Ostatnia sprawiedliwość** — Po trafieniu przez Arcana Slave, gdy ma efekt [Wysłużony Rycerz], HP nie spada poniżej 5%, a na koniec tury odbiera sobie życie
+- **Ostatnia Sprawiedliwość** — Po trafieniu przez Arcana Slave, gdy ma efekt [Wysłużony Rycerz], HP nie spada poniżej 5%, a na koniec tury odbiera sobie życie
 
 #### Miecz Zapomnianego Rycerza
 
@@ -182,7 +182,7 @@ WAW
 
 *Opis:* Część miecza Rycerza Rozpaczy
 
-##### Umiejętność: Wyblakła wiara
+##### Umiejętność: Wyblakła Wiara
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -194,7 +194,7 @@ WAW
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Niekończąca się rozpacz
+##### Umiejętność: Niekończąca się Rozpacz
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -206,7 +206,7 @@ WAW
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Miecz spowity żalem
+##### Umiejętność: Miecz Spowity Żalem
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -214,7 +214,7 @@ WAW
 
 **Pasywki:**
 
-- **Miecz przebijający rozpacz** — Gdy HP miecza z efektem [Bezsilne Łzy] spadnie do 0, wbija się on w Rycerza Rozpaczy
+- **Miecz Przebijający Rozpacz** — Gdy HP miecza z efektem [Bezsilne Łzy] spadnie do 0, wbija się on w Rycerza Rozpaczy
 - **Miecz Zapomnianego Rycerza** — Gdy trafia własna zniszczona [Niezniszczalna Moneta], nie wywołuje efektu [Zatonięcie] celu
 - **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — Jeśli któryś wróg ma efekt [Inkantacja - Arcana Slave], obiera go za cel w pierwszej kolejności
 - **Odpoczynek** — Bez efektu [Bezsilne Łzy] HP nie spada poniżej 1.
@@ -254,31 +254,31 @@ WAW
 
 *Opis:* Część Rycerza Rozpaczy
 
-##### Umiejętność: Nawałnica rozpaczy
+##### Umiejętność: Nawałnica Rozpaczy
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ostre łzy
+##### Umiejętność: Ostre Łzy
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Rzeka łez rozpaczy
+##### Umiejętność: Rzeka Łez Rozpaczy
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +3 |      5 |    1 |
 
-##### Umiejętność: Dzielony smutek tępieje
+##### Umiejętność: Dzielony Smutek Tępieje
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          5 |        +11 |      1 |    1 |
 
-##### Umiejętność: Gwałtowna nawałnica pustej rozpaczy
+##### Umiejętność: Gwałtowna Nawałnica Pustej Rozpaczy
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -294,14 +294,14 @@ WAW
 
 - **Rycerz Rozpaczy** — Obrażenia otrzymywane od efektów [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie], [Zatonięcie] -50% (z zaokrągleniem w dół)
 Gdy trafia własna zniszczona [Niezniszczalna Moneta], nie wywołuje efektu [Zatonięcie] celu (nie zużywa licznika)
-- **Rzeka bezradnych łez** — Jeśli na początku tury żaden miecz na polu nie ma efektu [Bezsilne Łzy], nakłada na 1 losowy miecz: [Bezsilne Łzy] (1 raz na turę; nie działa, gdy któryś miecz już go ma)
-- **Dzielony smutek** — Po pierwszym przełamaniu w następnej turze usuwa przełamanie i co turę zyskuje: [Ochrona] 10 oraz 500 pkt Tarczy
+- **Rzeka Bezradnych Łez** — Jeśli na początku tury żaden miecz na polu nie ma efektu [Bezsilne Łzy], nakłada na 1 losowy miecz: [Bezsilne Łzy] (1 raz na turę; nie działa, gdy któryś miecz już go ma)
+- **Dzielony Smutek** — Po pierwszym przełamaniu w następnej turze usuwa przełamanie i co turę zyskuje: [Ochrona] 10 oraz 500 pkt Tarczy
 W następnej turze przyzywa Miecz Kruszący Serca, Miecz Rozdzierający Serca i Miecz Przeszywający Serca
-- **Wysłużony rycerz** — Za każdym razem, gdy miecz wbija się w tę jednostkę, zyskiwany co turę efekt [Ochrona] maleje o 3, a Tarcza o 100; zyskuje: [Zdruzgotana Duma] 1
+- **Wysłużony Rycerz** — Za każdym razem, gdy miecz wbija się w tę jednostkę, zyskiwany co turę efekt [Ochrona] maleje o 3, a Tarcza o 100; zyskuje: [Zdruzgotana Duma] 1
 Gdy [Zdruzgotana Duma] na sobie wynosi 3, nie przyrastają już efekt [Ochrona] ani Tarcza, a w następnej turze popada w przełamanie i zyskuje: [Wysłużony Rycerz]
-- **Marna duma** — Po pierwszym przełamaniu: jeśli na koniec tury któryś Grzesznik ma efekt [Zimne, Czarne Łzy] o wartości co najmniej 5, w następnej turze używa ataku obszarowego
+- **Marna Duma** — Po pierwszym przełamaniu: jeśli na koniec tury któryś Grzesznik ma efekt [Zimne, Czarne Łzy] o wartości co najmniej 5, w następnej turze używa ataku obszarowego
 Po pierwszym przełamaniu: jeśli na koniec tury wszyscy Grzesznicy mają efekt [Zimne, Czarne Łzy], w następnej turze zyskuje: [Błogosławieństwo Rozpaczy]
-- **Ostatnia sprawiedliwość** — Po trafieniu przez Arcana Slave, gdy ma efekt [Wysłużony Rycerz] i poniżej 600 HP, HP nie spada poniżej 5%, a na koniec tury odbiera sobie życie
+- **Ostatnia Sprawiedliwość** — Po trafieniu przez Arcana Slave, gdy ma efekt [Wysłużony Rycerz] i poniżej 600 HP, HP nie spada poniżej 5%, a na koniec tury odbiera sobie życie
 
 #### Miecz Kruszący Serca
 
@@ -333,7 +333,7 @@ WAW
 
 *Opis:* Część miecza Rycerza Rozpaczy
 
-##### Umiejętność: Wyblakła wiara
+##### Umiejętność: Wyblakła Wiara
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -345,7 +345,7 @@ WAW
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Niekończąca się rozpacz
+##### Umiejętność: Niekończąca się Rozpacz
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -357,7 +357,7 @@ WAW
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Miecz spowity żalem
+##### Umiejętność: Miecz Spowity Żalem
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -365,7 +365,7 @@ WAW
 
 **Pasywki:**
 
-- **Miecz przebijający rozpacz** — Gdy HP miecza z efektem [Bezsilne Łzy] spadnie do 0, wbija się on w Rycerza Rozpaczy, a w następnej turze 1 losowy miecz zyskuje te same Podatności fizyczne, które ma ten miecz
+- **Miecz Przebijający Rozpacz** — Gdy HP miecza z efektem [Bezsilne Łzy] spadnie do 0, wbija się on w Rycerza Rozpaczy, a w następnej turze 1 losowy miecz zyskuje te same Podatności fizyczne, które ma ten miecz
 - **Miecz Zapomnianego Rycerza** — Gdy trafia własna zniszczona [Niezniszczalna Moneta], nie wywołuje efektu [Zatonięcie] celu
 - **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — Jeśli któryś wróg ma efekt [Inkantacja - Arcana Slave], obiera go za cel w pierwszej kolejności
 - **Odpoczynek** — Bez efektu [Bezsilne Łzy] HP nie spada poniżej 1.
@@ -401,7 +401,7 @@ WAW
 
 *Opis:* Część miecza Rycerza Rozpaczy
 
-##### Umiejętność: Wyblakła wiara
+##### Umiejętność: Wyblakła Wiara
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -413,7 +413,7 @@ WAW
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Niekończąca się rozpacz
+##### Umiejętność: Niekończąca się Rozpacz
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -425,7 +425,7 @@ WAW
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Cięcie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Miecz spowity żalem
+##### Umiejętność: Miecz Spowity Żalem
 
 | Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -433,7 +433,7 @@ WAW
 
 **Pasywki:**
 
-- **Miecz przebijający rozpacz** — Gdy HP miecza z efektem [Bezsilne Łzy] spadnie do 0, wbija się on w Rycerza Rozpaczy, a w następnej turze 1 losowy miecz zyskuje te same Podatności fizyczne, które ma ten miecz
+- **Miecz Przebijający Rozpacz** — Gdy HP miecza z efektem [Bezsilne Łzy] spadnie do 0, wbija się on w Rycerza Rozpaczy, a w następnej turze 1 losowy miecz zyskuje te same Podatności fizyczne, które ma ten miecz
 - **Miecz Zapomnianego Rycerza** — Gdy trafia własna zniszczona [Niezniszczalna Moneta], nie wywołuje efektu [Zatonięcie] celu
 - **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — Jeśli któryś wróg ma efekt [Inkantacja - Arcana Slave], obiera go za cel w pierwszej kolejności
 - **Odpoczynek** — Bez efektu [Bezsilne Łzy] HP nie spada poniżej 1.
@@ -469,7 +469,7 @@ WAW
 
 *Opis:* Część miecza Rycerza Rozpaczy
 
-##### Umiejętność: Wyblakła wiara
+##### Umiejętność: Wyblakła Wiara
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -481,7 +481,7 @@ WAW
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Niekończąca się rozpacz
+##### Umiejętność: Niekończąca się Rozpacz
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -493,7 +493,7 @@ WAW
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Przebicie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Miecz spowity żalem
+##### Umiejętność: Miecz Spowity Żalem
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -501,7 +501,7 @@ WAW
 
 **Pasywki:**
 
-- **Miecz przebijający rozpacz** — Gdy HP miecza z efektem [Bezsilne Łzy] spadnie do 0, wbija się on w Rycerza Rozpaczy, a w następnej turze 1 losowy miecz zyskuje te same Podatności fizyczne, które ma ten miecz
+- **Miecz Przebijający Rozpacz** — Gdy HP miecza z efektem [Bezsilne Łzy] spadnie do 0, wbija się on w Rycerza Rozpaczy, a w następnej turze 1 losowy miecz zyskuje te same Podatności fizyczne, które ma ten miecz
 - **Miecz Zapomnianego Rycerza** — Gdy trafia własna zniszczona [Niezniszczalna Moneta], nie wywołuje efektu [Zatonięcie] celu
 - **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — Jeśli któryś wróg ma efekt [Inkantacja - Arcana Slave], obiera go za cel w pierwszej kolejności
 - **Odpoczynek** — Bez efektu [Bezsilne Łzy] HP nie spada poniżej 1.

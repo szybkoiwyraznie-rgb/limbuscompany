@@ -41,7 +41,7 @@
       "en_sha256": "78bdb91df4acbfcb35b362e9e2eec95a495127ab20289871cf0da51d73d625d9"
     },
     "dataList[id=7104702].levelList[level=1].name": {
-      "pl": "Obezwładnienie celu",
+      "pl": "Obezwładnienie Celu",
       "kr_sha256": "1a9c411c06aae5c3b3f66d651a3aed042915fdebeddf6ce115eb2c42c1b904f2",
       "en_sha256": "73fb327166af80738dfec0140cddde0a6039ec5724aeeb445c3b28ade33bca19"
     },
@@ -51,7 +51,7 @@
       "en_sha256": "ea28a494c34efb920e1c698d00e24c74ad8e622fce9939cc956bda569f771f55"
     },
     "dataList[id=7104703].levelList[level=1].name": {
-      "pl": "Aktywacja pocisków HP",
+      "pl": "Aktywacja Pocisków HP",
       "kr_sha256": "8e558e9d37439c562574a07fee365c86e9b5943348e523812b8aebc424e1847c",
       "en_sha256": "8be74878ef2b3db5eeda9d6ed6605d3a2933248a2432411e7b0c4ce4ae02fe71"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "ea28a494c34efb920e1c698d00e24c74ad8e622fce9939cc956bda569f771f55"
     },
     "dataList[id=7104801].levelList[level=1].name": {
-      "pl": "Aktywacja pocisków HP",
+      "pl": "Aktywacja Pocisków HP",
       "kr_sha256": "8e558e9d37439c562574a07fee365c86e9b5943348e523812b8aebc424e1847c",
       "en_sha256": "8be74878ef2b3db5eeda9d6ed6605d3a2933248a2432411e7b0c4ce4ae02fe71"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "75acf2e364216d44c8d6e744931f3859a361369331038c24a5082ecb4696300a"
     },
     "dataList[id=7104901].levelList[level=1].name": {
-      "pl": "Wstęp wzbroniony",
+      "pl": "Wstęp Wzbroniony",
       "kr_sha256": "f8849d58f6aa475a22daa3eaf195bb0eac3688f79b97255adc1060d4df578d76",
       "en_sha256": "9349619170d1fc6ac19acf4486d7c073825d2e8f595d33803c8dc6b1f8a98c3b"
     },
@@ -156,7 +156,7 @@
       "en_sha256": "e1fa6e7f8ed35de55957ca6c6b8dc05195294f3b2374146454c8a65fe19e60f7"
     },
     "dataList[id=7104903].levelList[level=1].name": {
-      "pl": "Odcięcie wejścia",
+      "pl": "Odcięcie Wejścia",
       "kr_sha256": "9a1c17324ae7647bfbdd42f43186bc7be2ade1edf9132efe48188f2f790280ec",
       "en_sha256": "208528a9841f9f658ea55928edbcf921ea71461600e19a9caefa172e73faab88"
     },
@@ -491,7 +491,7 @@
       "en_sha256": "a2d24989cee2c77c48d5119f6e8efee106b8362375c8c9c4d36614e0435ec628"
     },
     "dataList[id=7105502].levelList[level=1].name": {
-      "pl": "Obezwładnienie celu",
+      "pl": "Obezwładnienie Celu",
       "kr_sha256": "1a9c411c06aae5c3b3f66d651a3aed042915fdebeddf6ce115eb2c42c1b904f2",
       "en_sha256": "73fb327166af80738dfec0140cddde0a6039ec5724aeeb445c3b28ade33bca19"
     },
@@ -501,7 +501,7 @@
       "en_sha256": "9a41a23c110e964dade7ca90266524cae29a8c76c18ba0d013a632f59a4149ad"
     },
     "dataList[id=7105503].levelList[level=1].name": {
-      "pl": "Aktywacja pocisków HP",
+      "pl": "Aktywacja Pocisków HP",
       "kr_sha256": "8e558e9d37439c562574a07fee365c86e9b5943348e523812b8aebc424e1847c",
       "en_sha256": "8be74878ef2b3db5eeda9d6ed6605d3a2933248a2432411e7b0c4ce4ae02fe71"
     },
@@ -566,7 +566,7 @@
       "en_sha256": "a2d24989cee2c77c48d5119f6e8efee106b8362375c8c9c4d36614e0435ec628"
     },
     "dataList[id=7105701].levelList[level=1].name": {
-      "pl": "Wstęp wzbroniony",
+      "pl": "Wstęp Wzbroniony",
       "kr_sha256": "f8849d58f6aa475a22daa3eaf195bb0eac3688f79b97255adc1060d4df578d76",
       "en_sha256": "9349619170d1fc6ac19acf4486d7c073825d2e8f595d33803c8dc6b1f8a98c3b"
     },
@@ -606,7 +606,7 @@
       "en_sha256": "43a47ff27d52acfe54416df2e90e75333b9f29162e79a6399e5c4ff877ae67d7"
     },
     "dataList[id=7105703].levelList[level=1].name": {
-      "pl": "Odcięcie wejścia",
+      "pl": "Odcięcie Wejścia",
       "kr_sha256": "9a1c17324ae7647bfbdd42f43186bc7be2ade1edf9132efe48188f2f790280ec",
       "en_sha256": "208528a9841f9f658ea55928edbcf921ea71461600e19a9caefa172e73faab88"
     },

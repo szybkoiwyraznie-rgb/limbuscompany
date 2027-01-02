@@ -82,7 +82,7 @@ Takie coś po prostu się łapie i zabija!
 
 **Pasywki:**
 
-- **Nieuchronny rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
+- **Nieuchronny Rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
 
 #### Owoc Zrozumienia (wariant 2)
 
@@ -140,7 +140,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Nieuchronny rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
+- **Nieuchronny Rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
 
 #### Owoc Zrozumienia (wariant 3)
 
@@ -192,7 +192,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Nieuchronny rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
+- **Nieuchronny Rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
 
 ### Etap 5-59
 
@@ -354,7 +354,7 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          6 |         +5 |      2 |    3 |
 
-##### Umiejętność: Migoczące znaki zrozumienia
+##### Umiejętność: Migoczące Znaki Zrozumienia
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -366,7 +366,7 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Nacierające ramiona spoczynku
+##### Umiejętność: Nacierające Ramiona Spoczynku
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -375,7 +375,7 @@ Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem
 **Pasywki:**
 
 - **Korozja** — Na koniec tury zadaje wszystkim wrogom 3 pkt obrażeń
-- **Pasywka części Ramię** — Po zniszczeniu części ciała Ramię nie można używać niektórych umiejętności
+- **Pasywka Części Ramię** — Po zniszczeniu części ciała Ramię nie można używać niektórych umiejętności
 
 ### Etap 5-60
 
@@ -446,7 +446,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Nieuchronny rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
+- **Nieuchronny Rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
 
 #### Owoc Zrozumienia
 
@@ -504,7 +504,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Nieuchronny rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
+- **Nieuchronny Rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
 
 #### Owoc Zrozumienia
 
@@ -556,7 +556,7 @@ ZAYIN
 
 **Pasywki:**
 
-- **Nieuchronny rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
+- **Nieuchronny Rozpad** — Po określonej liczbie tur ta jednostka ulega samozniszczeniu
 
 #### Obdarz Nas Miłością
 
@@ -623,7 +623,7 @@ ZAYIN
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | Uderzenie |          6 |         +5 |      2 |    3 |
 
-##### Umiejętność: Migoczące znaki zrozumienia
+##### Umiejętność: Migoczące Znaki Zrozumienia
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -635,7 +635,7 @@ ZAYIN
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Zazdrość | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Nacierające ramiona spoczynku
+##### Umiejętność: Nacierające Ramiona Spoczynku
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -644,4 +644,4 @@ ZAYIN
 **Pasywki:**
 
 - **Korozja** — Na koniec tury zadaje wszystkim wrogom 3 pkt obrażeń
-- **Pasywka części Ramię** — Po zniszczeniu części ciała Ramię nie można używać niektórych umiejętności
+- **Pasywka Części Ramię** — Po zniszczeniu części ciała Ramię nie można używać niektórych umiejętności

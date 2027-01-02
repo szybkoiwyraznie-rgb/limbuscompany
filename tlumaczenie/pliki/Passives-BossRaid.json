@@ -16,7 +16,7 @@
       "en_sha256": "eea02b232d04a233c15b1336c0fcdbe885075343539c00dccf42477fa449f65e"
     },
     "dataList[id=40004402].desc": {
-      "pl": "Przy pierwszym pojawieniu się na etapie minimalna i maksymalna szybkość +15 i dodatkowo zakłada <color=#ff6000><mark color=#ff000040><b><u>‘Wyrównanie oddechu’</color></mark></b></u>\n\nJeśli Nocny Wędrowiec założył umiejętność dającą <color=#ff6000><mark color=#ff000040><b><u>Tarczę</color></mark></b></u> lub ma <color=#ff6000><mark color=#ff000040><b><u>Tarczę</color></mark></b></u>, zakłada <color=#ff6000><mark color=#ff000040><b><u>‘Rozbicie formy’</color></mark></b></u>\n\nGdy Nocny Wędrowiec <color=#ff6000><mark color=#ff000040><b><u>zakłada ‘Prawda - Ostateczne ścięcie’</color></mark></b></u>, ma szybkość ustaloną na 1 i zakłada <color=#ff6000><mark color=#ff000040><b><u>‘Pijacki sen, rozkołysane fale’</color></mark></b></u>",
+      "pl": "Przy pierwszym pojawieniu się na etapie minimalna i maksymalna szybkość +15 i dodatkowo zakłada <color=#ff6000><mark color=#ff000040><b><u>‘Wyrównanie Oddechu’</color></mark></b></u>\n\nJeśli Nocny Wędrowiec założył umiejętność dającą <color=#ff6000><mark color=#ff000040><b><u>Tarczę</color></mark></b></u> lub ma <color=#ff6000><mark color=#ff000040><b><u>Tarczę</color></mark></b></u>, zakłada <color=#ff6000><mark color=#ff000040><b><u>‘Rozbicie Formy’</color></mark></b></u>\n\nGdy Nocny Wędrowiec <color=#ff6000><mark color=#ff000040><b><u>zakłada ‘Prawda - Ostateczne Ścięcie’</color></mark></b></u>, ma szybkość ustaloną na 1 i zakłada <color=#ff6000><mark color=#ff000040><b><u>‘Pijacki sen, rozkołysane fale’</color></mark></b></u>",
       "kr_sha256": "5bf01e438e74b9787ae6147d23f5627ba05561207f294d4956b5ce91e97fc7f8",
       "en_sha256": "279d947f56f036c14827b7183822f31b52b9038af212f3e05adc89c9287e65cd"
     },
@@ -31,7 +31,7 @@
       "en_sha256": "35328046512e65b55f3537bcd45777b861af6bdea8089097d2358367d8a24bea"
     },
     "dataList[id=500101].name": {
-      "pl": "Dość tych zabaw",
+      "pl": "Dość Tych Zabaw",
       "kr_sha256": "0516751cf716cf2ed8134682f8c114f09536db9eb44b1a2260905925aec7089b",
       "en_sha256": "a4692fae59dfda7124c3b53ad828de772524f23ef8a8c21e80e6c0e45acaf782"
     },
@@ -41,7 +41,7 @@
       "en_sha256": "fb241f73a0912043dde336ff5d398e1851a36099f1a7e513d0031bf9c3e4e61b"
     },
     "dataList[id=500102].name": {
-      "pl": "Zapiszę to w księdze",
+      "pl": "Zapiszę to w Księdze",
       "kr_sha256": "95c3cebf180d0b9c0abea00151d4f7fe0d12a7fc81166619ec3436862e3069c6",
       "en_sha256": "63afc6ca8331c0ecd03794e43cc64294291ed84f627217334ba2d56a3185f72f"
     },
@@ -51,7 +51,7 @@
       "en_sha256": "024587834e56c0d467869b33314dc885f31162d3c23a92940c1a31931cfc97ed"
     },
     "dataList[id=500103].name": {
-      "pl": "Zbyt wielki to grzech",
+      "pl": "Zbyt Wielki to Grzech",
       "kr_sha256": "c49f52076be60548388e65266108670de670f95110cf382c575fdc2fc2ddaef8",
       "en_sha256": "49c3579401f352fe46bc500b79ac40d61695054784ee3e2cd712432d098836e6"
     },
@@ -61,7 +61,7 @@
       "en_sha256": "df1ba760e0716e6cac6149f9ba0b6976196eac08400da1b212024c8cdbe999aa"
     },
     "dataList[id=500104].name": {
-      "pl": "Grzecznie poddaj się egzekucji",
+      "pl": "Grzecznie Poddaj się Egzekucji",
       "kr_sha256": "ea894b8967150973a11e11f3936a127c160fd548886eb1ce02e46206d3cdeaa6",
       "en_sha256": "ec466dd835af3032606db45e0a9952633fd7db694e698f96ae1f00c7accdb485"
     },
@@ -71,7 +71,7 @@
       "en_sha256": "45d7b5588e8ef172faa37e65ab9e19d4e988b3aa081a57db6f1aef0521163216"
     },
     "dataList[id=500105].name": {
-      "pl": "Miłość rodzinna",
+      "pl": "Miłość Rodzinna",
       "kr_sha256": "d7ffceb1a800a7013bce46fba678045f7e3683727c56d45420cd9a609062a0d6",
       "en_sha256": "788124cbf4a6715ec67bb4eca497c7de82a3d05d87ed03cff07e1dd2f492bb73"
     },
@@ -81,7 +81,7 @@
       "en_sha256": "9059cf899a61768a126f9a65bb7ee70ef824bde87bd4064347d515ea435732cf"
     },
     "dataList[id=500106].name": {
-      "pl": "Rana od tego Heishou wciąż mnie rwie",
+      "pl": "Rana od Tego Heishou Wciąż Mnie Rwie",
       "kr_sha256": "774d18cd8b1d0a47eff4ce150e729c962ff396531eb8a6254af6383a495e7313",
       "en_sha256": "8bd6e228068074f36819e501f3004c84ccaefbe70755b8c770f6fa68e871653d"
     },
@@ -91,7 +91,7 @@
       "en_sha256": "c251e96bd1d7c6b2053bf75e094d4402e3485e1eec893fba4adc1138b97dae6e"
     },
     "dataList[id=500107].name": {
-      "pl": "Jesteś pierwszy na liście zemsty Środkowego Palca",
+      "pl": "Jesteś Pierwszy na Liście Zemsty Środkowego Palca",
       "kr_sha256": "37cbaca4bfab063aee4d4161dfaf3670634cc958a11f988f54d9d9be2b1a9027",
       "en_sha256": "242a760116f5c2cd4d27fd48fda6aafefe89dcea82e673d3d737f0ad9409983d"
     },
@@ -166,7 +166,7 @@
       "en_sha256": "a1ef2e1a0e4b49761a24d6ab4ff68b0eab3a97c8f82c597d435bdf65f316bd71"
     },
     "dataList[id=501203].name": {
-      "pl": "Szlifowanie sztuk walki",
+      "pl": "Szlifowanie Sztuk Walki",
       "kr_sha256": "ec5779a0d828089be2b847b3afb473f70f98178db483d3375f80c113b6064bb9",
       "en_sha256": "1b6e790e35ac939fdfc77e38dfe58f45cdc1ac3ba041e3bd66573c06029114f1"
     },
@@ -196,7 +196,7 @@
       "en_sha256": "b927f3c7a15839bfdee6fe8a787429f3a7287957b1965505608a3c4530a8a639"
     },
     "dataList[id=501206].name": {
-      "pl": "Bój odbić",
+      "pl": "Bój Odbić",
       "kr_sha256": "b434bcdbec69b70038646e62c70bf4394fdf0399d97e87d9fa81c9c4c4584a2d",
       "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447"
     },
@@ -206,7 +206,7 @@
       "en_sha256": "834dfe08ef1c9ad04c3ad529fe26dabe1cef5229c1b5766795aa877ebd3c80b3"
     },
     "dataList[id=501207].name": {
-      "pl": "Rozbieżne wspomnienia",
+      "pl": "Rozbieżne Wspomnienia",
       "kr_sha256": "7a457614ea9d3c29b1faf2ecbe843241af0ec4534cb9ef8fa1713d373ae3e01a",
       "en_sha256": "03f555f668918a353cb766487704d4b3eb842fb3710b570af463e4de25a82a17"
     },
@@ -256,7 +256,7 @@
       "en_sha256": "10cdb561cbebd02840df80beb59b1159d591e08eb0d362a2581d014eb14d1669"
     },
     "dataList[id=501401].name": {
-      "pl": "Zniekształcenie miejsca: Ciemnia",
+      "pl": "Zniekształcenie Miejsca: Ciemnia",
       "kr_sha256": "01744b367bdf2ccb1cb3675af0c4e8c6e5b769364345408b60038be022cd1c22",
       "en_sha256": "97b7fc8a8f4684d7d41bd03f435c961d64f347e316a2d7c3c340f6ec57bfeb0f"
     },
@@ -266,7 +266,7 @@
       "en_sha256": "c1f1a050cd7ee7d3d68a79260b30695740a25c6c5947bb7830c8c50afd9285a2"
     },
     "dataList[id=501501].name": {
-      "pl": "Rozwiewające się wspomnienia",
+      "pl": "Rozwiewające się Wspomnienia",
       "kr_sha256": "1051edaf4f7cec42938951ade3a06dbf057ed27aa31f94ab0f4643cda4d39b17",
       "en_sha256": "8562e3e3273ef8bcd2c3201df9059ca5c2d9a33e1ed7620d54295c2d05bed975"
     },
@@ -301,7 +301,7 @@
       "en_sha256": "0d5018d40995b2c0b930eb35b38d04f79adbf71100d1a37b0ff8b3dd20aabefb"
     },
     "dataList[id=501903].name": {
-      "pl": "Wybór zwierzyny",
+      "pl": "Wybór Zwierzyny",
       "kr_sha256": "413218540755005fe4f1944e16a6cc9a7a8780f6c0fb177db58561ccfd8680c1",
       "en_sha256": "e7fd96dd41815ee18d9bb2ce6dc8db7c760f9100d09cb6f19b6dcc5b001a5745"
     },
@@ -321,12 +321,12 @@
       "en_sha256": "ae3e9735fae03b1f57f81239d68e4f5bb2dc3f27b8b654181218d287141656a3"
     },
     "dataList[id=501905].name": {
-      "pl": "Ładowanie tygrysiego pocisku",
+      "pl": "Ładowanie Tygrysiego Pocisku",
       "kr_sha256": "3605648a0ec2b6530724880ebb5d934d36a013611f8439b2f5da8f0e8283a2a8",
       "en_sha256": "47243f08d809250a6357089c60c4b9997bf8869f49a4debd2a9f3bcf634b4ad5"
     },
     "dataList[id=501906].desc": {
-      "pl": "Gdy na koniec tury HP spadnie do 85% lub mniej albo na koniec drugiej tury, w następnej turze zmienia się wzorzec\n- Używa potężnego ataku (‘Przecięcie węzła gordyjskiego’) i powtarza go co 3. turę. W turze z tą umiejętnością minimalna i maksymalna szybkość +10\n- Na początku tej tury zyskuje: [BattleSense] 25\n- Jeśli trwa przełamanie, zostaje przerwane",
+      "pl": "Gdy na koniec tury HP spadnie do 85% lub mniej albo na koniec drugiej tury, w następnej turze zmienia się wzorzec\n- Używa potężnego ataku (‘Przecięcie Węzła Gordyjskiego’) i powtarza go co 3. turę. W turze z tą umiejętnością minimalna i maksymalna szybkość +10\n- Na początku tej tury zyskuje: [BattleSense] 25\n- Jeśli trwa przełamanie, zostaje przerwane",
       "kr_sha256": "c9e273baa2a0764d916762c34eebf3d01d2b2b456310d942c826f9db8c9aa3a5",
       "en_sha256": "089b774b87153ad4d9ca0958fbfc6afc585c47cc8c3577729c0451ac530b25ef"
     },
@@ -346,7 +346,7 @@
       "en_sha256": "d1c7efebf5a98e3d3aa34b0589eb7d5693958a551702a1ba48f1f9ca87083ee9"
     },
     "dataList[id=501908].desc": {
-      "pl": "Gdy na koniec tury HP spadnie do 50% lub mniej, w następnej turze zmienia się wzorzec\n- Potężny atak ‘Przecięcie węzła gordyjskiego’ zmienia się w ‘Doskonała nawała ostrzy Pogromcy Tygrysów’. W turze z tą umiejętnością minimalna i maksymalna szybkość +15\n- [BattleSense] przechodzi w nowy efekt: [RestoredBattleSense]\n- [Irritation] przechodzi w nowy efekt: [HugeIrritation]\n- Jeśli trwa przełamanie, zostaje przerwane",
+      "pl": "Gdy na koniec tury HP spadnie do 50% lub mniej, w następnej turze zmienia się wzorzec\n- Potężny atak ‘Przecięcie Węzła Gordyjskiego’ zmienia się w ‘Doskonała Nawała Ostrzy Pogromcy Tygrysów’. W turze z tą umiejętnością minimalna i maksymalna szybkość +15\n- [BattleSense] przechodzi w nowy efekt: [RestoredBattleSense]\n- [Irritation] przechodzi w nowy efekt: [HugeIrritation]\n- Jeśli trwa przełamanie, zostaje przerwane",
       "kr_sha256": "81da4b10036124b952aea43d0869e732c74648b03693ec51ae1bad6ee30fe800",
       "en_sha256": "38235d71a87eada8b08ad317906b29e37118ff86a97a57a77b1eb307ab1cc926"
     },
@@ -371,17 +371,17 @@
       "en_sha256": "524369828b9b6e23f4cbf124c8f7260ebe7434d89cdf41254fb7e4ce6661c11f"
     },
     "dataList[id=501911].name": {
-      "pl": "Bój odbić",
+      "pl": "Bój Odbić",
       "kr_sha256": "b434bcdbec69b70038646e62c70bf4394fdf0399d97e87d9fa81c9c4c4584a2d",
       "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447"
     },
     "dataList[id=501912].desc": {
-      "pl": "Po użyciu potężnego ataku (‘Przecięcie węzła gordyjskiego’, ‘Doskonała nawała ostrzy Pogromcy Tygrysów’) zyskuje na następną turę: [Complacency] w wartości równej liczbie użyć potężnych ataków w tej walce (maks. 5)",
+      "pl": "Po użyciu potężnego ataku (‘Przecięcie Węzła Gordyjskiego’, ‘Doskonała Nawała Ostrzy Pogromcy Tygrysów’) zyskuje na następną turę: [Complacency] w wartości równej liczbie użyć potężnych ataków w tej walce (maks. 5)",
       "kr_sha256": "8c88e5c7ad236441372c07b348957b231e2162c96566fa3a17aaf139d84a1f86",
       "en_sha256": "62d75394acb5de6dab0df49618a0f7cae3974b71e20afc559caf51fab968f579"
     },
     "dataList[id=501912].name": {
-      "pl": "Ostrze Gwiazdy Odwrotu Niebios - przegrzanie",
+      "pl": "Ostrze Gwiazdy Odwrotu Niebios - Przegrzanie",
       "kr_sha256": "b1777961f058279d78a8d72bba6e7f134dc46a8750366b89c090f4c40878b661",
       "en_sha256": "4f261ae5aa7be01cd43373a7723371efd04d57850fe15336eb9c1b739670919a"
     },
@@ -391,12 +391,12 @@
       "en_sha256": "c35d54b1ab9bf3863e4e26ba90e9509a353b9c990ea4daf7f42295d34bcb0f02"
     },
     "dataList[id=502001].name": {
-      "pl": "Wsparcie dzikim tygrysim pociskiem",
+      "pl": "Wsparcie Dzikim Tygrysim Pociskiem",
       "kr_sha256": "ecee0bd70d5cf67b139d604b2c455c69991fe2c68ddb4885ea51ca793b3a9d16",
       "en_sha256": "932c682270fe97e59df00a69ea29de658e839d67fd80b40c12670b4469e2b04a"
     },
     "dataList[id=502101].desc": {
-      "pl": "Co określoną liczbę tur używa umiejętności <color=#ff6000><mark color=#ff000040><b><u>‘Szykuj się na łowy na węże’</color></mark></b></u> na celu: 1 żyjący sojusznik <color=#ff6000><mark color=#ff000040><b><u>Heishou - Si</color></mark></b></u>\n\nJeśli na koniec tej tury <color=#ff6000><mark color=#ff000040><b><u>wskazany Heishou - Si nie żyje</color></mark></b></u>, Nocny Wędrowiec zyskuje: [DrunkTeacher] 1\n- Na początku tury nakłada: [DrunkTeaching] na tylu Grzeszników bez efektu [DrunkTeaching], ile wynosi [DrunkTeacher]\n\n<color=#ff6000><mark color=#ff000040><b><u>Jeśli nie został zabity, w następnej turze ten Heishou - Si używa ‘Wymiatania węży’</color></mark></b></u>\n- Jeśli na koniec tury ten Heishou - Si jest przełamany, na początku następnej przełamanie znika\n\nPrzy HP 60% lub mniej zmienia fazę\n- Jeśli jest przełamany, znosi przełamanie\n- [DrunkTeaching] zyskany w 1. fazie zostaje po zmianie fazy",
+      "pl": "Co określoną liczbę tur używa umiejętności <color=#ff6000><mark color=#ff000040><b><u>‘Szykuj się na Łowy na Węże’</color></mark></b></u> na celu: 1 żyjący sojusznik <color=#ff6000><mark color=#ff000040><b><u>Heishou - Si</color></mark></b></u>\n\nJeśli na koniec tej tury <color=#ff6000><mark color=#ff000040><b><u>wskazany Heishou - Si nie żyje</color></mark></b></u>, Nocny Wędrowiec zyskuje: [DrunkTeacher] 1\n- Na początku tury nakłada: [DrunkTeaching] na tylu Grzeszników bez efektu [DrunkTeaching], ile wynosi [DrunkTeacher]\n\n<color=#ff6000><mark color=#ff000040><b><u>Jeśli nie został zabity, w następnej turze ten Heishou - Si używa ‘Wymiatania węży’</color></mark></b></u>\n- Jeśli na koniec tury ten Heishou - Si jest przełamany, na początku następnej przełamanie znika\n\nPrzy HP 60% lub mniej zmienia fazę\n- Jeśli jest przełamany, znosi przełamanie\n- [DrunkTeaching] zyskany w 1. fazie zostaje po zmianie fazy",
       "kr_sha256": "ea87c4a16ba1d836d921bd1a4a49589fb0465674fef3bada154581fde435797b",
       "en_sha256": "8e9a5a34bb37a6f2a9b0ce68e17a5854c75d8a5f6fe84a2d5a0e8df3605ba931"
     },
@@ -441,7 +441,7 @@
       "en_sha256": "7e8e89da7dd575c88060fd38e5166c3dbc2d556e25f07c35e2fb9caba30f2447"
     },
     "dataList[id=502201].desc": {
-      "pl": "Na cel wybiera najpierw Grzesznika z najniższym HP (przy remisie szybszego)\n\nW turze po tym, jak Grzesznik staje się <color=#ff6000><mark color=#ff000040><b><u>celem umiejętności ‘Szykuj się na łowy na węże’</color></mark></b></u> Nocnego Wędrowca, używa na nim ‘Wymiatania węży’",
+      "pl": "Na cel wybiera najpierw Grzesznika z najniższym HP (przy remisie szybszego)\n\nW turze po tym, jak Grzesznik staje się <color=#ff6000><mark color=#ff000040><b><u>celem umiejętności ‘Szykuj się na Łowy na Węże’</color></mark></b></u> Nocnego Wędrowca, używa na nim ‘Wymiatania węży’",
       "kr_sha256": "2130d677c345088c1c7d0a5bcc9a0e0fc20b438ebc6f43560b898280d0c2cfb9",
       "en_sha256": "0eb12838ed72fa3ee1fae73012ba789922f219896702c982775f1f94cccba9a5"
     },
@@ -506,7 +506,7 @@
       "en_sha256": "924fa5ba6ae6820ec1cebfb966ae36a0fed19852ceb9a512dea177f44f19b192"
     },
     "dataList[id=502305].desc": {
-      "pl": "Przy zmianie fazy i na początku etapu odzyskuje Poczytalność do 30 i <color=#ff6000><mark color=#ff000040><b><u>zakłada umiejętność ‘Pijackie oparcie’</color></mark></b></u>\n\nJeśli [DrunkShieldTurn] wynosi 0, <color=#ff6000><mark color=#ff000040><b><u>zakłada umiejętność ‘Pijackie oparcie’</color></mark></b></u>\n- Po jej użyciu <color=#ff6000><mark color=#ff000040><b><u>Tarcza utrzymuje się do końca następnej tury</color></mark></b></u>; jeśli wtedy zostanie, <color=#ff6000><mark color=#ff000040><b><u>zyskuje: [DrunkIntoxication] 1, a Tarcza znika</color></mark></b></u>\n- Jeśli <color=#ff6000><mark color=#ff000040><b><u>cała Tarcza</color></mark></b></u> z tej umiejętności zostanie zniszczona, <color=#ff6000><mark color=#ff000040><b><u>w następnej turze zyskuje: [Vulnerable] 2 i kończy tę turę</color></mark></b></u>\n\nPo usunięciu Tarczy w następnej turze zyskuje: [DrunkShieldTurn] 3, [DrunkEmpty] 1\n\nNa koniec tury, w której zyskał [DrunkEmpty], usuwa [DrunkEmpty], a <color=#ff6000><mark color=#ff000040><b><u>w następnej turze ma szybkość ustaloną na 1 i najpierw używa ‘Prawda - Ostateczne ścięcie’ na Jia Xichun</color></mark></b></u>\n- Jeśli celem tej umiejętności jest <color=#ff6000><mark color=#ff000040><b><u>Jia Xichun, nie można go zmienić</color></mark></b></u>",
+      "pl": "Przy zmianie fazy i na początku etapu odzyskuje Poczytalność do 30 i <color=#ff6000><mark color=#ff000040><b><u>zakłada umiejętność ‘Pijackie Oparcie’</color></mark></b></u>\n\nJeśli [DrunkShieldTurn] wynosi 0, <color=#ff6000><mark color=#ff000040><b><u>zakłada umiejętność ‘Pijackie Oparcie’</color></mark></b></u>\n- Po jej użyciu <color=#ff6000><mark color=#ff000040><b><u>Tarcza utrzymuje się do końca następnej tury</color></mark></b></u>; jeśli wtedy zostanie, <color=#ff6000><mark color=#ff000040><b><u>zyskuje: [DrunkIntoxication] 1, a Tarcza znika</color></mark></b></u>\n- Jeśli <color=#ff6000><mark color=#ff000040><b><u>cała Tarcza</color></mark></b></u> z tej umiejętności zostanie zniszczona, <color=#ff6000><mark color=#ff000040><b><u>w następnej turze zyskuje: [Vulnerable] 2 i kończy tę turę</color></mark></b></u>\n\nPo usunięciu Tarczy w następnej turze zyskuje: [DrunkShieldTurn] 3, [DrunkEmpty] 1\n\nNa koniec tury, w której zyskał [DrunkEmpty], usuwa [DrunkEmpty], a <color=#ff6000><mark color=#ff000040><b><u>w następnej turze ma szybkość ustaloną na 1 i najpierw używa ‘Prawda - Ostateczne Ścięcie’ na Jia Xichun</color></mark></b></u>\n- Jeśli celem tej umiejętności jest <color=#ff6000><mark color=#ff000040><b><u>Jia Xichun, nie można go zmienić</color></mark></b></u>",
       "kr_sha256": "6db1bafbf9a4892e1ce7856932e209b4cf79f0ea3479f5d1abd9ec63890f5f5c",
       "en_sha256": "c0bad2156426c639684405c15ec41fe9678e0f3de4aad6d6048b7c4cc0a6a675"
     },

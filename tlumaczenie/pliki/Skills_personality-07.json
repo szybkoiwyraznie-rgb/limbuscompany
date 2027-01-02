@@ -11,7 +11,7 @@
       "en_sha256": "6515cdbb3386eb62e85ab4bdf41423119d49688d92e88e12e39db6f4b901f64c"
     },
     "dataList[id=1070701].levelList[level=1].name": {
-      "pl": "Tropienie zwierzyny",
+      "pl": "Tropienie Zwierzyny",
       "kr_sha256": "7c249b2f40b89eec6e4d8f6d5858c41a77b27ef117092e8d04f31305f1a5a480",
       "en_sha256": "3ba851a478726b9481b352ef41b840fb561768d7eb4cd7dcbb4b428fbbeedc38"
     },
@@ -26,7 +26,7 @@
       "en_sha256": "d3a6ed2c12f158b332146b24f5dafb4d50a8e534d3288326690b341d54fcc1c0"
     },
     "dataList[id=1070701].levelList[level=2].name": {
-      "pl": "Tropienie zwierzyny",
+      "pl": "Tropienie Zwierzyny",
       "kr_sha256": "7c249b2f40b89eec6e4d8f6d5858c41a77b27ef117092e8d04f31305f1a5a480",
       "en_sha256": "3ba851a478726b9481b352ef41b840fb561768d7eb4cd7dcbb4b428fbbeedc38"
     },
@@ -41,7 +41,7 @@
       "en_sha256": "cb58c47b2596eb1d63a79f1b05ee722522e281e17979009f82b78588d485aa63"
     },
     "dataList[id=1070701].levelList[level=4].name": {
-      "pl": "Tropienie zwierzyny",
+      "pl": "Tropienie Zwierzyny",
       "kr_sha256": "7c249b2f40b89eec6e4d8f6d5858c41a77b27ef117092e8d04f31305f1a5a480",
       "en_sha256": "3ba851a478726b9481b352ef41b840fb561768d7eb4cd7dcbb4b428fbbeedc38"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "d901fde27d6b9198a9de3b18227f27bec149a3c0f989b68659bd149dd6e85351"
     },
     "dataList[id=1070702].levelList[level=1].name": {
-      "pl": "Wbity harpun",
+      "pl": "Wbity Harpun",
       "kr_sha256": "58a396963b0d0e985537105c9815a31f6a4f53cce1fbd7e0ffa9551baadca001",
       "en_sha256": "afc9096ca15d879ea11e7e681e91dd9a1090920a05798381235216b7929a0d79"
     },
@@ -71,7 +71,7 @@
       "en_sha256": "9f82031319c7435b193e15c40743dd027038a4d1e3e241fbe68769e3627e10f2"
     },
     "dataList[id=1070702].levelList[level=2].name": {
-      "pl": "Wbity harpun",
+      "pl": "Wbity Harpun",
       "kr_sha256": "58a396963b0d0e985537105c9815a31f6a4f53cce1fbd7e0ffa9551baadca001",
       "en_sha256": "afc9096ca15d879ea11e7e681e91dd9a1090920a05798381235216b7929a0d79"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "4a6908da2f023dcff7a5fec701833f50e8aadf1e61bcd1a849b2c13085b11291"
     },
     "dataList[id=1070702].levelList[level=4].name": {
-      "pl": "Wbity harpun",
+      "pl": "Wbity Harpun",
       "kr_sha256": "58a396963b0d0e985537105c9815a31f6a4f53cce1fbd7e0ffa9551baadca001",
       "en_sha256": "afc9096ca15d879ea11e7e681e91dd9a1090920a05798381235216b7929a0d79"
     },
@@ -121,7 +121,7 @@
       "en_sha256": "4feed6cea144ec4e89ddc00eb3a9de562225e453255b4360f752d9348eb276ec"
     },
     "dataList[id=1070703].levelList[level=3].name": {
-      "pl": "Przecięcie węzła",
+      "pl": "Przecięcie Węzła",
       "kr_sha256": "dab0a417469120085a8b161229a2b3772fa42aad3ef3b4a96938a55f1865cd3c",
       "en_sha256": "60306d425b1271c944d01e112152f878ecb3a7b6fb3ecb8ef7ba90de82874c8e"
     },
@@ -166,7 +166,7 @@
       "en_sha256": "83aab280b40c949a23001d8d7a7929b85f1470e2ff9f03cab323e1832bfb11d4"
     },
     "dataList[id=1070703].levelList[level=4].name": {
-      "pl": "Przecięcie węzła",
+      "pl": "Przecięcie Węzła",
       "kr_sha256": "dab0a417469120085a8b161229a2b3772fa42aad3ef3b4a96938a55f1865cd3c",
       "en_sha256": "60306d425b1271c944d01e112152f878ecb3a7b6fb3ecb8ef7ba90de82874c8e"
     },
@@ -196,7 +196,7 @@
       "en_sha256": "3e976f86972fd6ab1b45ff8291a6777bb6029d51927e472fa88532ce42269a17"
     },
     "dataList[id=1070801].levelList[level=1].name": {
-      "pl": "Zalecone wykonanie",
+      "pl": "Zalecone Wykonanie",
       "kr_sha256": "54f9c939cc1b5ca473d6a8e5cc3f9ec707b41c937fac0f7409a7b45bb0817669",
       "en_sha256": "64d9911cc423b21e7e2bb1a965ff37077b4fda934106376eaf305ac229c745c1"
     },
@@ -211,7 +211,7 @@
       "en_sha256": "8af2ccfef99913454f6c267567f76c9741b7d3e16d8f77f639d04a343502a244"
     },
     "dataList[id=1070801].levelList[level=2].name": {
-      "pl": "Zalecone wykonanie",
+      "pl": "Zalecone Wykonanie",
       "kr_sha256": "54f9c939cc1b5ca473d6a8e5cc3f9ec707b41c937fac0f7409a7b45bb0817669",
       "en_sha256": "64d9911cc423b21e7e2bb1a965ff37077b4fda934106376eaf305ac229c745c1"
     },
@@ -226,7 +226,7 @@
       "en_sha256": "459926c2eb9c2fa595c54f6e50bef4c68d0fe441f19247786b8188fcfd06a501"
     },
     "dataList[id=1070801].levelList[level=4].name": {
-      "pl": "Zalecone wykonanie",
+      "pl": "Zalecone Wykonanie",
       "kr_sha256": "54f9c939cc1b5ca473d6a8e5cc3f9ec707b41c937fac0f7409a7b45bb0817669",
       "en_sha256": "64d9911cc423b21e7e2bb1a965ff37077b4fda934106376eaf305ac229c745c1"
     },
@@ -241,7 +241,7 @@
       "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60"
     },
     "dataList[id=1070802].levelList[level=1].name": {
-      "pl": "Ostatnie ostrzeżenie",
+      "pl": "Ostatnie Ostrzeżenie",
       "kr_sha256": "435e7401a15414f337a83e67be34240a402f91f69cb73b2d5822d6efbbe29471",
       "en_sha256": "c951e5386a08fa8f5e9386c08921fabef490d01345b439c19a6093d3071c4a3c"
     },
@@ -261,7 +261,7 @@
       "en_sha256": "2dfd1eb81385168d08d33b3118152a889db2ed5aa83c973d2e9cee3bb523bca5"
     },
     "dataList[id=1070802].levelList[level=2].name": {
-      "pl": "Ostatnie ostrzeżenie",
+      "pl": "Ostatnie Ostrzeżenie",
       "kr_sha256": "435e7401a15414f337a83e67be34240a402f91f69cb73b2d5822d6efbbe29471",
       "en_sha256": "c951e5386a08fa8f5e9386c08921fabef490d01345b439c19a6093d3071c4a3c"
     },
@@ -281,7 +281,7 @@
       "en_sha256": "a47daa362617f6adbcefb0900144c20b141410a03ed1f5527580e2dab3a8393c"
     },
     "dataList[id=1070802].levelList[level=4].name": {
-      "pl": "Ostatnie ostrzeżenie",
+      "pl": "Ostatnie Ostrzeżenie",
       "kr_sha256": "435e7401a15414f337a83e67be34240a402f91f69cb73b2d5822d6efbbe29471",
       "en_sha256": "c951e5386a08fa8f5e9386c08921fabef490d01345b439c19a6093d3071c4a3c"
     },
@@ -306,7 +306,7 @@
       "en_sha256": "2dfd1eb81385168d08d33b3118152a889db2ed5aa83c973d2e9cee3bb523bca5"
     },
     "dataList[id=1070803].levelList[level=3].name": {
-      "pl": "Ogłoszenie egzekucji",
+      "pl": "Ogłoszenie Egzekucji",
       "kr_sha256": "ba3a704900a5e0b09ad0d9198073dc6c698ecced768845e89ce1d75cee97c4f9",
       "en_sha256": "c566938144a42b4fbbbbbc61438115f70498eca179e2c2b42b34ae7d6758320d"
     },
@@ -331,7 +331,7 @@
       "en_sha256": "a47daa362617f6adbcefb0900144c20b141410a03ed1f5527580e2dab3a8393c"
     },
     "dataList[id=1070803].levelList[level=4].name": {
-      "pl": "Ogłoszenie egzekucji",
+      "pl": "Ogłoszenie Egzekucji",
       "kr_sha256": "ba3a704900a5e0b09ad0d9198073dc6c698ecced768845e89ce1d75cee97c4f9",
       "en_sha256": "c566938144a42b4fbbbbbc61438115f70498eca179e2c2b42b34ae7d6758320d"
     },
@@ -421,7 +421,7 @@
       "en_sha256": "6e9836b80e7fec01770d6b71c31c49b32b0ac61b174f2448483dd2d108625bd2"
     },
     "dataList[id=1070902].levelList[level=1].name": {
-      "pl": "Znacznik fotoelektryczny",
+      "pl": "Znacznik Fotoelektryczny",
       "kr_sha256": "66060c4984dc5154aaa175e1f4956ba857833f4fbc0730eff2c6e1177cf1e769",
       "en_sha256": "fc594b55f145e0a0c6a98eba9438f978be082a5032e4abfb5e1b3a91adf5a60b"
     },
@@ -446,7 +446,7 @@
       "en_sha256": "37023fe9976c2686705528b98e6261dc41ff5b747fc24b4ec891ff9ce2f89e5e"
     },
     "dataList[id=1070902].levelList[level=2].name": {
-      "pl": "Znacznik fotoelektryczny",
+      "pl": "Znacznik Fotoelektryczny",
       "kr_sha256": "66060c4984dc5154aaa175e1f4956ba857833f4fbc0730eff2c6e1177cf1e769",
       "en_sha256": "fc594b55f145e0a0c6a98eba9438f978be082a5032e4abfb5e1b3a91adf5a60b"
     },
@@ -476,7 +476,7 @@
       "en_sha256": "86c77dc10e15f8d6d63c4677f185e6ace2233080d0072141051684701692ff42"
     },
     "dataList[id=1070902].levelList[level=4].name": {
-      "pl": "Znacznik fotoelektryczny",
+      "pl": "Znacznik Fotoelektryczny",
       "kr_sha256": "66060c4984dc5154aaa175e1f4956ba857833f4fbc0730eff2c6e1177cf1e769",
       "en_sha256": "fc594b55f145e0a0c6a98eba9438f978be082a5032e4abfb5e1b3a91adf5a60b"
     },
@@ -501,7 +501,7 @@
       "en_sha256": "9ff1826c1f1cf41d67b36f9001b4fdbea2ec183889ba3bf4891dd015c1c4f08b"
     },
     "dataList[id=1070903].levelList[level=3].name": {
-      "pl": "Harpun fotoelektryczny",
+      "pl": "Harpun Fotoelektryczny",
       "kr_sha256": "c5b7c2446372c61710b431ef097f3dc725eda18766232c4acde199f144f2cae1",
       "en_sha256": "fee32d036d4e8fc8de19d7b32a48075e58f8317f1b409da5957fc248f6513ffc"
     },
@@ -531,7 +531,7 @@
       "en_sha256": "eca33148a8dba873eb52582e0668dbd6f8b17e401df9065170cfeee28613b6a4"
     },
     "dataList[id=1070903].levelList[level=4].name": {
-      "pl": "Harpun fotoelektryczny",
+      "pl": "Harpun Fotoelektryczny",
       "kr_sha256": "c5b7c2446372c61710b431ef097f3dc725eda18766232c4acde199f144f2cae1",
       "en_sha256": "fee32d036d4e8fc8de19d7b32a48075e58f8317f1b409da5957fc248f6513ffc"
     },
@@ -621,7 +621,7 @@
       "en_sha256": "7af6f6c40970cccf495268b41a73e677d8cc8ab31c1a0967b76f385448029f2c"
     },
     "dataList[id=1071002].levelList[level=1].name": {
-      "pl": "Pochód żałobny",
+      "pl": "Pochód Żałobny",
       "kr_sha256": "d69d79c52156a0e148c28459d41e470084a288e5fa18b28b98263662b919b7c9",
       "en_sha256": "5bd639696ff009da3bb52bc8f6209b40a04e5f40dd93cd295d72935275c0224c"
     },
@@ -646,7 +646,7 @@
       "en_sha256": "d9cd81778b797ee1c09352fad7d89d55ddd58e26113c647a4eb03fa66cdacf11"
     },
     "dataList[id=1071002].levelList[level=2].name": {
-      "pl": "Pochód żałobny",
+      "pl": "Pochód Żałobny",
       "kr_sha256": "d69d79c52156a0e148c28459d41e470084a288e5fa18b28b98263662b919b7c9",
       "en_sha256": "5bd639696ff009da3bb52bc8f6209b40a04e5f40dd93cd295d72935275c0224c"
     },
@@ -671,7 +671,7 @@
       "en_sha256": "ea46a75c91f215dc8f44e1076d783b894f0764a9c9a6770e6ffc6a3c71650446"
     },
     "dataList[id=1071002].levelList[level=4].name": {
-      "pl": "Pochód żałobny",
+      "pl": "Pochód Żałobny",
       "kr_sha256": "d69d79c52156a0e148c28459d41e470084a288e5fa18b28b98263662b919b7c9",
       "en_sha256": "5bd639696ff009da3bb52bc8f6209b40a04e5f40dd93cd295d72935275c0224c"
     },
@@ -941,7 +941,7 @@
       "en_sha256": "1cf73c8e22e654454c8af614fc4f30bee5d45aca58cb2247ed4a10ac3e2c23d1"
     },
     "dataList[id=1071101].levelList[level=1].name": {
-      "pl": "Ogień w odpowiedzi",
+      "pl": "Ogień w Odpowiedzi",
       "kr_sha256": "d4e583ff8990c5d4fbfcda01c829ff3d1911016601e6c3e0a8abec0de22b9780",
       "en_sha256": "cd9a55d711590d9a7ab2eb21505131e22f1eec71f692c22e421d3d86f9e5c4fd"
     },
@@ -971,7 +971,7 @@
       "en_sha256": "88667c70e6eeadb3e34120098c0afed219095cd29a57c58e7b30328378627722"
     },
     "dataList[id=1071101].levelList[level=2].name": {
-      "pl": "Ogień w odpowiedzi",
+      "pl": "Ogień w Odpowiedzi",
       "kr_sha256": "d4e583ff8990c5d4fbfcda01c829ff3d1911016601e6c3e0a8abec0de22b9780",
       "en_sha256": "cd9a55d711590d9a7ab2eb21505131e22f1eec71f692c22e421d3d86f9e5c4fd"
     },
@@ -1001,7 +1001,7 @@
       "en_sha256": "9666fd0f5e8454a5dcb47ac72bda1b5ca2597f1be3e99a1a9a78177464bd38b7"
     },
     "dataList[id=1071101].levelList[level=4].name": {
-      "pl": "Ogień w odpowiedzi",
+      "pl": "Ogień w Odpowiedzi",
       "kr_sha256": "d4e583ff8990c5d4fbfcda01c829ff3d1911016601e6c3e0a8abec0de22b9780",
       "en_sha256": "cd9a55d711590d9a7ab2eb21505131e22f1eec71f692c22e421d3d86f9e5c4fd"
     },
@@ -1021,7 +1021,7 @@
       "en_sha256": "ce478c0d01387d75a847dc205cfa4eae7bb8119b523163ffa46bfd1c0dffb9f5"
     },
     "dataList[id=1071102].levelList[level=1].name": {
-      "pl": "Strzał w głowę",
+      "pl": "Strzał w Głowę",
       "kr_sha256": "4320f0258e0a25142791cd5fe112a9506a49c2b943d876ff4267af2de35930b9",
       "en_sha256": "a44abc56eb5b97328a27db00b047ec3a3eb7704312edbfc54ef5e00e8e936a84"
     },
@@ -1051,7 +1051,7 @@
       "en_sha256": "44ad340f32ccc904c5ac5b11aad5e540c00f826b6d42c0dc86448a641a3e61a8"
     },
     "dataList[id=1071102].levelList[level=2].name": {
-      "pl": "Strzał w głowę",
+      "pl": "Strzał w Głowę",
       "kr_sha256": "4320f0258e0a25142791cd5fe112a9506a49c2b943d876ff4267af2de35930b9",
       "en_sha256": "a44abc56eb5b97328a27db00b047ec3a3eb7704312edbfc54ef5e00e8e936a84"
     },
@@ -1081,7 +1081,7 @@
       "en_sha256": "c5dd607fe7fd4c4f579a8aaf996aadaea357d7b3ba1d84392b15706cd3fa33c0"
     },
     "dataList[id=1071102].levelList[level=4].name": {
-      "pl": "Strzał w głowę",
+      "pl": "Strzał w Głowę",
       "kr_sha256": "4320f0258e0a25142791cd5fe112a9506a49c2b943d876ff4267af2de35930b9",
       "en_sha256": "a44abc56eb5b97328a27db00b047ec3a3eb7704312edbfc54ef5e00e8e936a84"
     },
@@ -1101,12 +1101,12 @@
       "en_sha256": "d31143ec01d3f259b3d8bdf9133e07335f44591830cf833767eb15e31556b0ac"
     },
     "dataList[id=1071103].levelList[level=3].desc": {
-      "pl": "[BeforeUse] Jeśli ma efekt [Bullet_LogicAtelier], aktywuje się jako ‘Pocisk miażdżący HV Logic Atelier’\nJeśli cel jest wolniejszy: obrażenia +10% za każdy 1 różnicy szybkości (maks. 50%)\n[WhenUse] Zyskuje: [Breath] 5\n[WhenUse] Zużywa całość: [LogicAtelierAM]; zyskuje moc Oddechu równą (zużyta wartość x 2), obrażenia +(zużyta wartość x 12,5)%",
+      "pl": "[BeforeUse] Jeśli ma efekt [Bullet_LogicAtelier], aktywuje się jako ‘Pocisk Miażdżący HV Logic Atelier’\nJeśli cel jest wolniejszy: obrażenia +10% za każdy 1 różnicy szybkości (maks. 50%)\n[WhenUse] Zyskuje: [Breath] 5\n[WhenUse] Zużywa całość: [LogicAtelierAM]; zyskuje moc Oddechu równą (zużyta wartość x 2), obrażenia +(zużyta wartość x 12,5)%",
       "kr_sha256": "21a537d6bbaab8a2458516023650460248295c4cd163b8d3f2a682c7bbbb6ce3",
       "en_sha256": "65e549d85b4fcc495852053044eb440462c6ff3201b1b8b63bfaf7d173705c67"
     },
     "dataList[id=1071103].levelList[level=3].name": {
-      "pl": "Celuję w jeden punkt",
+      "pl": "Celuję w Jeden Punkt",
       "kr_sha256": "849d8ad0300e9712e5c2915565a03f12998703c072d4398c3836b204de07f879",
       "en_sha256": "4b31f212bc3b93c48e5f5e4f644b8c8357de33ae1cb7e01e222c132ea3a9680c"
     },
@@ -1131,12 +1131,12 @@
       "en_sha256": "570dca8f961fe4ab2f6b6263da867c6800f8770922c4a0b89b5271674c1a9adb"
     },
     "dataList[id=1071103].levelList[level=4].desc": {
-      "pl": "[BeforeUse] Jeśli ma efekt [Bullet_LogicAtelier], aktywuje się jako ‘Pocisk miażdżący HV Logic Atelier’\nJeśli cel jest wolniejszy: obrażenia +10% za każdy 1 różnicy szybkości (maks. 50%)\n[WhenUse] Zyskuje: [Breath] 5\n[WhenUse] Zużywa całość: [LogicAtelierAM]; zyskuje moc Oddechu równą (zużyta wartość x 2), obrażenia +(zużyta wartość x 12,5)%\n<style=\"highlight\">[EndSkill] Zyskuje: [Breath] (licznik +2)</style>",
+      "pl": "[BeforeUse] Jeśli ma efekt [Bullet_LogicAtelier], aktywuje się jako ‘Pocisk Miażdżący HV Logic Atelier’\nJeśli cel jest wolniejszy: obrażenia +10% za każdy 1 różnicy szybkości (maks. 50%)\n[WhenUse] Zyskuje: [Breath] 5\n[WhenUse] Zużywa całość: [LogicAtelierAM]; zyskuje moc Oddechu równą (zużyta wartość x 2), obrażenia +(zużyta wartość x 12,5)%\n<style=\"highlight\">[EndSkill] Zyskuje: [Breath] (licznik +2)</style>",
       "kr_sha256": "39096af0c132be2f8cf3f4d558cb6c264ca5c5df1c0f37517e174e0ccebe0c91",
       "en_sha256": "b57929badecd75f9063d66197d7d004ce5f8986ef2a0b026a0945c1ef80ae5b9"
     },
     "dataList[id=1071103].levelList[level=4].name": {
-      "pl": "Celuję w jeden punkt",
+      "pl": "Celuję w Jeden Punkt",
       "kr_sha256": "849d8ad0300e9712e5c2915565a03f12998703c072d4398c3836b204de07f879",
       "en_sha256": "4b31f212bc3b93c48e5f5e4f644b8c8357de33ae1cb7e01e222c132ea3a9680c"
     },
@@ -1181,7 +1181,7 @@
       "en_sha256": "24e2ad1f6d1932eb73ad3d30283126cfb2e383b0ac01eaf8b9dcecbb0f3a35a1"
     },
     "dataList[id=1071105].levelList[level=3].name": {
-      "pl": "Pocisk miażdżący HV Logic Atelier",
+      "pl": "Pocisk Miażdżący HV Logic Atelier",
       "kr_sha256": "2d40a19005fa81af32492fc40691460c84018108b5c4df34cc0da5f8f466b4f4",
       "en_sha256": "09cfbe5c3abbf087bc292367bf78f8f800c289b9f675c277876fbd6b892e4164"
     },
@@ -1211,7 +1211,7 @@
       "en_sha256": "0695a53670cf205ef9805359693e234f64995351511130c1cbba846f25bff2f2"
     },
     "dataList[id=1071105].levelList[level=4].name": {
-      "pl": "Pocisk miażdżący HV Logic Atelier",
+      "pl": "Pocisk Miażdżący HV Logic Atelier",
       "kr_sha256": "2d40a19005fa81af32492fc40691460c84018108b5c4df34cc0da5f8f466b4f4",
       "en_sha256": "09cfbe5c3abbf087bc292367bf78f8f800c289b9f675c277876fbd6b892e4164"
     },
@@ -1266,7 +1266,7 @@
       "en_sha256": "3366fcc0789601ffd7ad753cd7cc1a3daf69fb7a4e65cc3150b5f88e15a2c615"
     },
     "dataList[id=1071201].levelList[level=1].name": {
-      "pl": "Cięcie chmur",
+      "pl": "Cięcie Chmur",
       "kr_sha256": "30efc265325237b1ef3bc5671c6ff8a8118e84690a4030211f3fe9b224c1edd0",
       "en_sha256": "5e485648790bacd0cf21e841101a3235b88139696cf6e31f5688c9a791198cba"
     },
@@ -1291,7 +1291,7 @@
       "en_sha256": "ac5d0fb7f53b7a3aa3a168534e54e13e0a5a3293452aefb3fd65e3f12d172517"
     },
     "dataList[id=1071201].levelList[level=2].name": {
-      "pl": "Cięcie chmur",
+      "pl": "Cięcie Chmur",
       "kr_sha256": "30efc265325237b1ef3bc5671c6ff8a8118e84690a4030211f3fe9b224c1edd0",
       "en_sha256": "5e485648790bacd0cf21e841101a3235b88139696cf6e31f5688c9a791198cba"
     },
@@ -1316,7 +1316,7 @@
       "en_sha256": "293cbe7ef864d2afb7ea8a67c68de0cf03340ceaf976c17ca55d859b89dc853e"
     },
     "dataList[id=1071201].levelList[level=4].name": {
-      "pl": "Cięcie chmur",
+      "pl": "Cięcie Chmur",
       "kr_sha256": "30efc265325237b1ef3bc5671c6ff8a8118e84690a4030211f3fe9b224c1edd0",
       "en_sha256": "5e485648790bacd0cf21e841101a3235b88139696cf6e31f5688c9a791198cba"
     },
@@ -1336,7 +1336,7 @@
       "en_sha256": "9d21ec48bd2602ad621bb0bdd3b685f47a89f6e3810415af424d11d28395e286"
     },
     "dataList[id=1071202].levelList[level=1].name": {
-      "pl": "Burzowa chmura",
+      "pl": "Burzowa Chmura",
       "kr_sha256": "6db2a155ac6e0cb4868a94ef976b62ae52a1b12ded5e930098175a3240e15038",
       "en_sha256": "0288fe258b56bbacd5ade2d98c3c99e59573758d37bf52dcaf780dfaacf9ebc5"
     },
@@ -1366,7 +1366,7 @@
       "en_sha256": "614cfd591bab0464b852d825eba72cf66b5e6387476c242246af0e3736d79d8c"
     },
     "dataList[id=1071202].levelList[level=2].name": {
-      "pl": "Burzowa chmura",
+      "pl": "Burzowa Chmura",
       "kr_sha256": "6db2a155ac6e0cb4868a94ef976b62ae52a1b12ded5e930098175a3240e15038",
       "en_sha256": "0288fe258b56bbacd5ade2d98c3c99e59573758d37bf52dcaf780dfaacf9ebc5"
     },
@@ -1396,7 +1396,7 @@
       "en_sha256": "00681a79ea3abedebd592785800ab8cbe7f454692eb024b7f34bb90f54ae772f"
     },
     "dataList[id=1071202].levelList[level=4].name": {
-      "pl": "Burzowa chmura",
+      "pl": "Burzowa Chmura",
       "kr_sha256": "6db2a155ac6e0cb4868a94ef976b62ae52a1b12ded5e930098175a3240e15038",
       "en_sha256": "0288fe258b56bbacd5ade2d98c3c99e59573758d37bf52dcaf780dfaacf9ebc5"
     },
@@ -1436,7 +1436,7 @@
       "en_sha256": "5ad0ab453640575a9ee4daf706de6b1bebfb1152eef28869887df9e7e95e17ce"
     },
     "dataList[id=1071203].levelList[level=3].name": {
-      "pl": "Cięcie gromu",
+      "pl": "Cięcie Gromu",
       "kr_sha256": "3dc94bc2612f38e159fdafcaf16d6a4b21bc2b37720bf4a6cf34ee6065156b15",
       "en_sha256": "72ca6146897ddaef39d99e8beccfd416be2c1c52d2861873a60eed57bd289b82"
     },
@@ -1476,7 +1476,7 @@
       "en_sha256": "b1064d15f0082497f06b058059ede78212e5940e4414e9fb00251489f2fbfc3e"
     },
     "dataList[id=1071203].levelList[level=4].name": {
-      "pl": "Cięcie gromu",
+      "pl": "Cięcie Gromu",
       "kr_sha256": "3dc94bc2612f38e159fdafcaf16d6a4b21bc2b37720bf4a6cf34ee6065156b15",
       "en_sha256": "72ca6146897ddaef39d99e8beccfd416be2c1c52d2861873a60eed57bd289b82"
     },
@@ -1591,7 +1591,7 @@
       "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de"
     },
     "dataList[id=1071301].levelList[level=1].name": {
-      "pl": "Rozładowanie tłoku",
+      "pl": "Rozładowanie Tłoku",
       "kr_sha256": "f2c74e01dd98984e84e2dd78cc7b46fcf71781ad765f2e621f845ad99c77472e",
       "en_sha256": "c7388fc81e763e779e507a1beb59ad534efad6f3d278f30060b8518d61f1bd0a"
     },
@@ -1611,7 +1611,7 @@
       "en_sha256": "f22c1c8ec95e8794305c3b8b928dd8670c6fdcfd5d810113b926e47f28b27076"
     },
     "dataList[id=1071301].levelList[level=2].name": {
-      "pl": "Rozładowanie tłoku",
+      "pl": "Rozładowanie Tłoku",
       "kr_sha256": "f2c74e01dd98984e84e2dd78cc7b46fcf71781ad765f2e621f845ad99c77472e",
       "en_sha256": "c7388fc81e763e779e507a1beb59ad534efad6f3d278f30060b8518d61f1bd0a"
     },
@@ -1636,7 +1636,7 @@
       "en_sha256": "2ad3b8c09f776cfab3785615c9abf65f408f7afca2bcdf267b240cd34f2a472e"
     },
     "dataList[id=1071301].levelList[level=4].name": {
-      "pl": "Rozładowanie tłoku",
+      "pl": "Rozładowanie Tłoku",
       "kr_sha256": "f2c74e01dd98984e84e2dd78cc7b46fcf71781ad765f2e621f845ad99c77472e",
       "en_sha256": "c7388fc81e763e779e507a1beb59ad534efad6f3d278f30060b8518d61f1bd0a"
     },
@@ -1736,7 +1736,7 @@
       "en_sha256": "f2d2db3022b1383c358321c93a9eec0311872621cd6d9dc92b482f76e753504d"
     },
     "dataList[id=1071303].levelList[level=3].name": {
-      "pl": "Rozdarcie przestrzeni - CCA Overdrive",
+      "pl": "Rozdarcie Przestrzeni - CCA Overdrive",
       "kr_sha256": "a57c99c4c2269de890a5329b42d00c1b221aad22b923814d0663b98b63ab7251",
       "en_sha256": "be7861942dd22b500716fa31ebb526c6e41f0176f3db48f99444b1c8ae7d69cf"
     },
@@ -1776,7 +1776,7 @@
       "en_sha256": "6c8a22ccff94e15a4d66b2081f0ad7f684fcd1de7c72355d3322ebcc4278356f"
     },
     "dataList[id=1071303].levelList[level=4].name": {
-      "pl": "Rozdarcie przestrzeni - CCA Overdrive",
+      "pl": "Rozdarcie Przestrzeni - CCA Overdrive",
       "kr_sha256": "a57c99c4c2269de890a5329b42d00c1b221aad22b923814d0663b98b63ab7251",
       "en_sha256": "be7861942dd22b500716fa31ebb526c6e41f0176f3db48f99444b1c8ae7d69cf"
     },
@@ -1801,7 +1801,7 @@
       "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78"
     },
     "dataList[id=1071304].levelList[level=4].desc": {
-      "pl": "[CanDuelGuard]\n[StartBattle] Jeśli [Charge] ma licznik poniżej 15, działa:\n- Zyskuje na następną turę: [WOverCharge] (1 raz na turę)\n- Na koniec tury usuwa 1 swój najwyższy próg przełamania (1 raz na walkę)\n<style=\"highlight\">- Na koniec tury dodaje 1 ‘Rozdarcie przestrzeni - CCA Overdrive’ do listy umiejętności na następną turę (1 raz na turę)</style>",
+      "pl": "[CanDuelGuard]\n[StartBattle] Jeśli [Charge] ma licznik poniżej 15, działa:\n- Zyskuje na następną turę: [WOverCharge] (1 raz na turę)\n- Na koniec tury usuwa 1 swój najwyższy próg przełamania (1 raz na walkę)\n<style=\"highlight\">- Na koniec tury dodaje 1 ‘Rozdarcie Przestrzeni - CCA Overdrive’ do listy umiejętności na następną turę (1 raz na turę)</style>",
       "kr_sha256": "709bf15c36d99e041a544c9ae812ae4fdefd2984d03dc20b23699ae4a414b663",
       "en_sha256": "bc7babab7f7453da17e7ce3e3a93f9ceb1b5aa642a308937ade62c9d63385711"
     },
@@ -1901,7 +1901,7 @@
       "en_sha256": "a6577941a9d93327b912fe2e3b2aa1b85f57727482ad63a54e10874af90237ee"
     },
     "dataList[id=1071402].levelList[level=1].name": {
-      "pl": "Rozszarpię szponami",
+      "pl": "Rozszarpię Szponami",
       "kr_sha256": "625580decaef78c77c6ff4b4512ad304bb06844731c50f5334105e05ee4d4e6e",
       "en_sha256": "a731ca9bd446e30527eb2d7d8397b4e0521d8ad7f1ace14fa520b4e5a13b3565"
     },
@@ -1931,7 +1931,7 @@
       "en_sha256": "9e9296d7ead3837c4c20b1c9e5f86719fd4116a6bc41480d258e311d19b05c5f"
     },
     "dataList[id=1071402].levelList[level=2].name": {
-      "pl": "Rozszarpię szponami",
+      "pl": "Rozszarpię Szponami",
       "kr_sha256": "625580decaef78c77c6ff4b4512ad304bb06844731c50f5334105e05ee4d4e6e",
       "en_sha256": "a731ca9bd446e30527eb2d7d8397b4e0521d8ad7f1ace14fa520b4e5a13b3565"
     },
@@ -1976,7 +1976,7 @@
       "en_sha256": "a21e8779f23df4153b28f794a7ad415ced52ec4dbb2e55558cc59ee4f83d2a83"
     },
     "dataList[id=1071402].levelList[level=4].name": {
-      "pl": "Rozszarpię szponami",
+      "pl": "Rozszarpię Szponami",
       "kr_sha256": "625580decaef78c77c6ff4b4512ad304bb06844731c50f5334105e05ee4d4e6e",
       "en_sha256": "a731ca9bd446e30527eb2d7d8397b4e0521d8ad7f1ace14fa520b4e5a13b3565"
     },
@@ -2016,12 +2016,12 @@
       "en_sha256": "def411e0029fc653c2c0d9ee156167cea89249559701b38167a7e48c350cfb28"
     },
     "dataList[id=1071403].levelList[level=3].desc": {
-      "pl": "[WideAreaRampage]\n[StartBattle] Jeśli ma efekt [ChickenStance] lub obecne HP jest poniżej 50% maks. HP, wszystkie monety zmieniają się: [SuperCoin]\n[BeforeUse] Jeśli [ChickenFightlust] wynosi 20, aktywuje się jako ‘Szaleńcze ostrza koguta pod skrwawionym niebem’\n[WhenUse] Zyskuje: [ChickenStance] 3\n[EndSkill] Zyskuje: [Combustion] (licznik +2)",
+      "pl": "[WideAreaRampage]\n[StartBattle] Jeśli ma efekt [ChickenStance] lub obecne HP jest poniżej 50% maks. HP, wszystkie monety zmieniają się: [SuperCoin]\n[BeforeUse] Jeśli [ChickenFightlust] wynosi 20, aktywuje się jako ‘Szaleńcze Ostrza Koguta pod Skrwawionym Niebem’\n[WhenUse] Zyskuje: [ChickenStance] 3\n[EndSkill] Zyskuje: [Combustion] (licznik +2)",
       "kr_sha256": "489a61a200a4a0cf059e43b582d75b2a6514d08297215d50482076c4c36f8d3e",
       "en_sha256": "66abc33207bfe0671a41a9be35766a978fe874bdd50dc009a09408cba1f82c29"
     },
     "dataList[id=1071403].levelList[level=3].name": {
-      "pl": "Rzeź krwawego płomienia",
+      "pl": "Rzeź Krwawego Płomienia",
       "kr_sha256": "62a154c438934d17bf514af358cf8584cda976e247f8b6e7386bc6be6ccd89f1",
       "en_sha256": "783208944831691ab617e72201a16d90f7903cc6793996010c641f1f005d85e6"
     },
@@ -2066,12 +2066,12 @@
       "en_sha256": "b5767dc5d4415a2f7f51bcdd42dc90362f97721a6fa4171e79ebea474cffa078"
     },
     "dataList[id=1071403].levelList[level=4].desc": {
-      "pl": "[WideAreaRampage]\n<style=\"highlight\">Obrażenia +1,5% za każdy punkt efektu [Combustion] na sobie (maks. 30%)</style>\n[StartBattle] Jeśli ma efekt [ChickenStance] lub obecne HP jest poniżej 50% maks. HP, wszystkie monety zmieniają się: [SuperCoin]\n[BeforeUse] Jeśli [ChickenFightlust] wynosi 20, aktywuje się jako ‘Szaleńcze ostrza koguta pod skrwawionym niebem’\n[WhenUse] Zyskuje: [ChickenStance] 3\n<style=\"highlight\">[WhenUse] Za każde 6 pkt sumy efektów [Combustion] i [Burst] głównego celu: moc monety +1 (maks. 2)\n[WhenUse] Za każde 20% utraconego HP: siła starcia +1 (maks. 3)</style>\n[EndSkill] Zyskuje: [Combustion] (licznik +2)",
+      "pl": "[WideAreaRampage]\n<style=\"highlight\">Obrażenia +1,5% za każdy punkt efektu [Combustion] na sobie (maks. 30%)</style>\n[StartBattle] Jeśli ma efekt [ChickenStance] lub obecne HP jest poniżej 50% maks. HP, wszystkie monety zmieniają się: [SuperCoin]\n[BeforeUse] Jeśli [ChickenFightlust] wynosi 20, aktywuje się jako ‘Szaleńcze Ostrza Koguta pod Skrwawionym Niebem’\n[WhenUse] Zyskuje: [ChickenStance] 3\n<style=\"highlight\">[WhenUse] Za każde 6 pkt sumy efektów [Combustion] i [Burst] głównego celu: moc monety +1 (maks. 2)\n[WhenUse] Za każde 20% utraconego HP: siła starcia +1 (maks. 3)</style>\n[EndSkill] Zyskuje: [Combustion] (licznik +2)",
       "kr_sha256": "fcbe2b70fbf7dd11de0d0a4ab0d9ccb34c581a5fd75e2a1831c94a4feabf0e6b",
       "en_sha256": "b8213936116d6e22940c7d70387aacbc29a81570634dd2e986b33fa643f5348c"
     },
     "dataList[id=1071403].levelList[level=4].name": {
-      "pl": "Rzeź krwawego płomienia",
+      "pl": "Rzeź Krwawego Płomienia",
       "kr_sha256": "62a154c438934d17bf514af358cf8584cda976e247f8b6e7386bc6be6ccd89f1",
       "en_sha256": "783208944831691ab617e72201a16d90f7903cc6793996010c641f1f005d85e6"
     },
@@ -2166,7 +2166,7 @@
       "en_sha256": "29bd88035fe1b156fba373f79fb506ce6ec4e5b8d06c860b28a68348e3e041dc"
     },
     "dataList[id=1071405].levelList[level=3].name": {
-      "pl": "Szaleńcze ostrza koguta pod skrwawionym niebem",
+      "pl": "Szaleńcze Ostrza Koguta pod Skrwawionym Niebem",
       "kr_sha256": "837bdf9b9b01d095287440447dfaee01d4bd8fb44650b8ce2c79df9318e4f50b",
       "en_sha256": "9a780f5a0eaba466b9dfcfdfc0dcd2e6aceb671b60f7176295f28815a2d12656"
     },
@@ -2226,7 +2226,7 @@
       "en_sha256": "4194df3a8eb25a7249bdb20987ab37b0730907c02caa095a51a0ff78db7cc9a8"
     },
     "dataList[id=1071405].levelList[level=4].name": {
-      "pl": "Szaleńcze ostrza koguta pod skrwawionym niebem",
+      "pl": "Szaleńcze Ostrza Koguta pod Skrwawionym Niebem",
       "kr_sha256": "837bdf9b9b01d095287440447dfaee01d4bd8fb44650b8ce2c79df9318e4f50b",
       "en_sha256": "9a780f5a0eaba466b9dfcfdfc0dcd2e6aceb671b60f7176295f28815a2d12656"
     },

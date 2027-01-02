@@ -51,7 +51,7 @@
       "en_sha256": "d4d69b32a97023d9f05035dd4fec536a14a7ca978afa3a46b92ab9602e512b02"
     },
     "dataList[id=DrunkShieldTurn].desc": {
-      "pl": "Po określonej liczbie tur używa umiejętności ‘Pijackie oparcie’",
+      "pl": "Po określonej liczbie tur używa umiejętności ‘Pijackie Oparcie’",
       "kr_sha256": "ed60686e2c55c4c4c5b85c848ea208772a53cc4bfc07c4a6a0ede70a56f417e6",
       "en_sha256": "8e6665d745b2228342fe81138ab1799676f5b287e103b9978f2742052a9ee706"
     },
@@ -346,7 +346,7 @@
       "en_sha256": "72a8f5e3c1ebd568bd626e0629374af044d74f654684d665c3fe927f37f2dc8e"
     },
     "dataList[id=FavorBuff5021HardForUI].desc": {
-      "pl": "- <color=#ff0000>Maks. HP</color> +25%\n- [Efekt tylko w 1. fazie]\n- Nakładana <color=#ff0000>moc i licznik Krwawienia oraz Rozerwania</color> +1\n- [Efekt tylko w 2. fazie]\n- Nakładana <color=#ff0000>moc i licznik Krwawienia</color> +1\n· Na początku tury zyskuje <color=#ff0000>Oddech (moc 5, licznik 3)</color>\n· Umiejętność ‘Pijackie oparcie’ daje <color=#ff0000>Tarczę większą o 300</color>",
+      "pl": "- <color=#ff0000>Maks. HP</color> +25%\n- [Efekt tylko w 1. fazie]\n- Nakładana <color=#ff0000>moc i licznik Krwawienia oraz Rozerwania</color> +1\n- [Efekt tylko w 2. fazie]\n- Nakładana <color=#ff0000>moc i licznik Krwawienia</color> +1\n· Na początku tury zyskuje <color=#ff0000>Oddech (moc 5, licznik 3)</color>\n· Umiejętność ‘Pijackie Oparcie’ daje <color=#ff0000>Tarczę większą o 300</color>",
       "kr_sha256": "8253bb1b613461486d55bb245fc156d3fe6efca3557801d88204b536275f1afc",
       "en_sha256": "c46f4e7fd63af39bccf5c42574590cf8d9cb48404da73acd54d946d30e5761a0"
     },
@@ -356,7 +356,7 @@
       "en_sha256": "0eccedd7d949c787bdef5a46b801853094ddc76dd890b5b859d1adc37f6c2cb9"
     },
     "dataList[id=FavorBuff5021HardTwo].desc": {
-      "pl": "- Maks. HP +25%\n- Nakładana moc i licznik Krwawienia +1\n- [Efekt tylko w 2. fazie]\n· Na początku tury zyskuje Oddech (moc 5, licznik 3)\n· Tarcza z umiejętności ‘Pijackie oparcie’ większa o 300",
+      "pl": "- Maks. HP +25%\n- Nakładana moc i licznik Krwawienia +1\n- [Efekt tylko w 2. fazie]\n· Na początku tury zyskuje Oddech (moc 5, licznik 3)\n· Tarcza z umiejętności ‘Pijackie Oparcie’ większa o 300",
       "kr_sha256": "f676c6bec8fb3e4282507aca48dc8dcda6d693f37af378fde0dc20eaf64abd26",
       "en_sha256": "c7e0706b588b2fce07a89998b644e53bfd3f707305275f2806e757ff07ede263"
     },
@@ -396,7 +396,7 @@
       "en_sha256": "f144ca48fc4fdd26b883a7dbb488cdb6ac55b95bce32408b57d9f3de723979ca"
     },
     "dataList[id=FavorBuffLeihengHardForUI].desc": {
-      "pl": "- <color=#ff0000>Maks. HP</color> +80%\n- Poczytalność nie spada poniżej 0\n- Przeciw celowi z efektem <color=#ff0000>Zwierzyna</color> zadawane obrażenia +50% (nie dotyczy celu z umiejętnością obronną), otrzymywane obrażenia -50%\n- Przy użyciu umiejętności ‘Wybuchowe cięcie kruszące’, jeśli <color=#ff0000>Nabój Tygrysiego Znaku wynosi co najmniej 3</color>, obrażenia +100%\n- [Efekt tylko w fazie 2]\n· Przy użyciu umiejętności, jeśli <color=#ff0000>główny cel ma efekt Zwierzyna</color>, <color=#ff0000>moc bazowa +5 i obrażenia +200%</color> (nie dotyczy celu z umiejętnością obronną), a wszystkie monety tej umiejętności stają się <color=#ff0000>Niezniszczalnymi Monetami</color>\n· Po przegranym starciu z celem z efektem <color=#ff0000>Zwierzyna</color> zyskuje <color=#ff0000>Odcinające Cięcie</color> 1",
+      "pl": "- <color=#ff0000>Maks. HP</color> +80%\n- Poczytalność nie spada poniżej 0\n- Przeciw celowi z efektem <color=#ff0000>Zwierzyna</color> zadawane obrażenia +50% (nie dotyczy celu z umiejętnością obronną), otrzymywane obrażenia -50%\n- Przy użyciu umiejętności ‘Wybuchowe Cięcie Kruszące’, jeśli <color=#ff0000>Nabój Tygrysiego Znaku wynosi co najmniej 3</color>, obrażenia +100%\n- [Efekt tylko w fazie 2]\n· Przy użyciu umiejętności, jeśli <color=#ff0000>główny cel ma efekt Zwierzyna</color>, <color=#ff0000>moc bazowa +5 i obrażenia +200%</color> (nie dotyczy celu z umiejętnością obronną), a wszystkie monety tej umiejętności stają się <color=#ff0000>Niezniszczalnymi Monetami</color>\n· Po przegranym starciu z celem z efektem <color=#ff0000>Zwierzyna</color> zyskuje <color=#ff0000>Odcinające Cięcie</color> 1",
       "kr_sha256": "3e3a4f7ed780697e80a59700f75d0ecde060bae11b50f57d3380e9d715a504ca",
       "en_sha256": "4a30e2e4d011c1827285794084f7ece1165e500667b3c20e047cc780945fc168"
     },
@@ -406,7 +406,7 @@
       "en_sha256": "0eccedd7d949c787bdef5a46b801853094ddc76dd890b5b859d1adc37f6c2cb9"
     },
     "dataList[id=FavorBuffLeihengHardTwo].desc": {
-      "pl": "- <color=#ff0000>Maks. HP</color> +80%\n- Poczytalność nie spada poniżej 0\n- Przeciw celowi z efektem <color=#ff0000>Zwierzyna</color> zadawane obrażenia +50% (nie dotyczy celu z umiejętnością obronną), otrzymywane obrażenia -50%\n- Przy użyciu umiejętności ‘Wybuchowe cięcie kruszące’, jeśli <color=#ff0000>Nabój Tygrysiego Znaku wynosi co najmniej 3</color>, obrażenia +100%\n- [Efekt tylko w fazie 2]\n· Przy użyciu umiejętności, jeśli <color=#ff0000>główny cel ma efekt Zwierzyna</color>, <color=#ff0000>moc bazowa +5 i obrażenia +200%</color> (nie dotyczy celu z umiejętnością obronną), a wszystkie monety tej umiejętności stają się <color=#ff0000>Niezniszczalnymi Monetami</color>\n· Po przegranym starciu z celem z efektem <color=#ff0000>Zwierzyna</color> zyskuje <color=#ff0000>Odcinające Cięcie</color> 1",
+      "pl": "- <color=#ff0000>Maks. HP</color> +80%\n- Poczytalność nie spada poniżej 0\n- Przeciw celowi z efektem <color=#ff0000>Zwierzyna</color> zadawane obrażenia +50% (nie dotyczy celu z umiejętnością obronną), otrzymywane obrażenia -50%\n- Przy użyciu umiejętności ‘Wybuchowe Cięcie Kruszące’, jeśli <color=#ff0000>Nabój Tygrysiego Znaku wynosi co najmniej 3</color>, obrażenia +100%\n- [Efekt tylko w fazie 2]\n· Przy użyciu umiejętności, jeśli <color=#ff0000>główny cel ma efekt Zwierzyna</color>, <color=#ff0000>moc bazowa +5 i obrażenia +200%</color> (nie dotyczy celu z umiejętnością obronną), a wszystkie monety tej umiejętności stają się <color=#ff0000>Niezniszczalnymi Monetami</color>\n· Po przegranym starciu z celem z efektem <color=#ff0000>Zwierzyna</color> zyskuje <color=#ff0000>Odcinające Cięcie</color> 1",
       "kr_sha256": "3e3a4f7ed780697e80a59700f75d0ecde060bae11b50f57d3380e9d715a504ca",
       "en_sha256": "9df95688a4c427ba5c48975e53e62fb6e44bc373019dfe8a9f279359db20fe2c"
     },
@@ -421,7 +421,7 @@
       "en_sha256": "5662765fdbdbf2dcf24d5fb89e1b5fffb240d9a142abc56568705732281c9e2e"
     },
     "dataList[id=FavorBuffLeihengHard].desc": {
-      "pl": "- <color=#ff0000>Maks. HP</color> +80%\n- Poczytalność nie spada poniżej 0\n- Przeciw celowi z efektem <color=#ff0000>Zwierzyna</color> zadawane obrażenia +50% (nie działa, gdy cel ma wyposażoną umiejętność obronną), otrzymywane obrażenia -50%\n- Przy użyciu umiejętności ‘Wybuchowe cięcie kruszące’, jeśli <color=#ff0000>Nabój Tygrysiego Znaku wynosi co najmniej 3</color>, obrażenia +100%",
+      "pl": "- <color=#ff0000>Maks. HP</color> +80%\n- Poczytalność nie spada poniżej 0\n- Przeciw celowi z efektem <color=#ff0000>Zwierzyna</color> zadawane obrażenia +50% (nie działa, gdy cel ma wyposażoną umiejętność obronną), otrzymywane obrażenia -50%\n- Przy użyciu umiejętności ‘Wybuchowe Cięcie Kruszące’, jeśli <color=#ff0000>Nabój Tygrysiego Znaku wynosi co najmniej 3</color>, obrażenia +100%",
       "kr_sha256": "f676b860628bb0c8cfceee541d1e3432099252d8001d1d4d877f6d5d29461d85",
       "en_sha256": "aa641752cac3f811874c138fb25804eceb9e8f9d40efcd73428d6df26c227abd"
     },
@@ -576,7 +576,7 @@
       "en_sha256": "84c9b1a7579f159e0a8a4ac596908391291760630fbd22553b4c23b8e72a8b10"
     },
     "dataList[id=HugeIrritationReflectrial].desc": {
-      "pl": "- Na początku tury za każde 15% utraconego HP zyskuje Wzrost Obrażeń 1 i Wzrost Mocy 1 (maks. po 5)\n- Nakładane wrogom umiejętnościami: moc Drżenia +3, licznik Drżenia +1\n- Jeśli własna szybkość jest o co najmniej 3 wyższa od szybkości celu, obrażenia +(różnica szybkości x 5)% (maks. 40%)\n- Ostatnia moneta umiejętności ‘Podwójne cięcie - Wybuch’ i ‘Potrójny cios - Wybuch’ staje się Niezniszczalną Monetą",
+      "pl": "- Na początku tury za każde 15% utraconego HP zyskuje Wzrost Obrażeń 1 i Wzrost Mocy 1 (maks. po 5)\n- Nakładane wrogom umiejętnościami: moc Drżenia +3, licznik Drżenia +1\n- Jeśli własna szybkość jest o co najmniej 3 wyższa od szybkości celu, obrażenia +(różnica szybkości x 5)% (maks. 40%)\n- Ostatnia moneta umiejętności ‘Podwójne Cięcie - Wybuch’ i ‘Potrójny Cios - Wybuch’ staje się Niezniszczalną Monetą",
       "kr_sha256": "41590d545f67ef8ea4c7e4c62f4a27e01e3e050be3408b5604ccdb522fb0fc48",
       "en_sha256": "45fec4a3a697e5a191ee0d52627f34029937f988bca58c7b57fe617145e6ed1c"
     },

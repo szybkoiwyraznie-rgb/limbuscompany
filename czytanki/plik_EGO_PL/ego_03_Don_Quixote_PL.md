@@ -28,7 +28,7 @@
 | Czerwony Arkusz                   | E.G.O: Don Quixote        |
 | W Imię Miłości i Nienawiści       | E.G.O: Don Quixote        |
 | Ja pokażę nożyce, a ty?           | E.G.O: Don Quixote        |
-| Wydanie specjalne: Praca w Święta | E.G.O: Don Quixote        |
+| Wydanie Specjalne: Praca w Święta | E.G.O: Don Quixote        |
 
 ## Karty
 
@@ -70,7 +70,7 @@ Moneta 1: [Przy trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] 8  
 Moneta 1: [Przy trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 
-#### Pasywka: Nadmierna pasja
+#### Pasywka: Nadmierna Pasja
 
 Przy trafieniu: jeśli cel ma efekt [Krwawienie], odzyskuje 3 pkt HP
 
@@ -129,7 +129,7 @@ Moneta 1: [Przy trafieniu] Nakłada: Drżenie 10
 Moneta 1: [Przy trafieniu] Nakłada: Zatonięcie 10  
 Moneta 1: Jeśli cel nie jest w stanie przełamania, niskiego morale ani paniki, dodatkowe obrażenia równe 50% zadanych obrażeń
 
-#### Pasywka: Fala przygnębienia
+#### Pasywka: Fala Przygnębienia
 
 Po ataku zadaje celowi atakowanemu umiejętnością najbardziej na prawo na panelu sterowania obrażenia Poczytalności: (pełny rezonans Przygnębienia x 2)  
 (celom bez Poczytalności zadaje je jako obrażenia od Przygnębienia)
@@ -175,7 +175,7 @@ Moneta 1: [Przy trafieniu orłem] Nakłada na wszystkich sojuszników: Podatnoś
 *Od ulepszenia 4:* Moneta 1: [Przy trafieniu] Zyskuje: Ładunek (licznik +10), Rozerwanie 10  
 Moneta 1: [Po ataku] Nakłada na wszystkich sojuszników: Podatność 5, Rozerwanie 10, Ładunek (licznik +12)
 
-#### Pasywka: Chaotyczne wyładowanie
+#### Pasywka: Chaotyczne Wyładowanie
 
 Na początku walki licznik Ładunku losowego sojusznika z efektem [Ładunek] rośnie o (pełny rezonans Zazdrości / 2)
 
@@ -254,11 +254,11 @@ Moneta 1: [Niezniszczalna Moneta]
 Moneta 1: [Przy trafieniu] Nakłada: [Oparzenie] (licznik +4)  
 Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +4)
 
-#### Pasywka: Kocioł obżarstwa
+#### Pasywka: Kocioł Obżarstwa
 
 Na początku tury zamienia 2 zasoby E.G.O losowego typu innego niż Żądza na 1 zasób E.G.O Żądzy
 
-#### Pasywka: Kocioł obżarstwa
+#### Pasywka: Kocioł Obżarstwa
 
 Na początku tury zamienia 1 zasób E.G.O losowego typu innego niż Żądza na 1 zasób E.G.O Żądzy  
 - Od 20 zasobów E.G.O Żądzy ten efekt nie działa; zamiast tego zyskuje: [Wzrost Mocy Żądzy] 1  
@@ -320,7 +320,7 @@ Moneta 1: [Przy trafieniu krytycznym] Nakłada: [Krwawienie] 8
 Moneta 1: [Przy trafieniu reszką] Wywołuje: [Wybuch Drżenia]  
 Moneta 1: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie]: licznik -2
 
-#### Pasywka: Rozwalona kamienna wieża
+#### Pasywka: Rozwalona Kamienna Wieża
 
 Po zabiciu wroga z efektem [Krwawienie] zyskuje: Oddech (moc 2, licznik +2) (3 razy na turę)
 
@@ -384,7 +384,7 @@ Atakuje losowy cel
 [Przed atakiem] Zużywa do 20 licznika efektu [Ładunek]: obrażenia +5% za każdy zużyty 1 (maks. 100%)  
 Moneta 1: [Po zabiciu wroga] Zyskuje: [Ładunek] (licznik +3)
 
-#### Pasywka: Wrzask niczym burza
+#### Pasywka: Wrzask Niczym Burza
 
 Jeśli po własnej umiejętności typu Cięcie lub typu Zazdrość cel zginął, zyskuje na następną turę: [Wzrost Mocy Ataku] 1 (1 raz na turę)
 
@@ -494,7 +494,7 @@ Moneta 2: Obrażenia +20% za 100 efektu [Wspólnie Zużyta Krwawa Uczta] (maks. 
 Moneta 2: [Trafienie po wygranym starciu] Nakłada: [Spragniona Róża] wg najwyższego pełnego rezonansu Żądzy (maks. 5)  
 Moneta 2: [Trafienie po wygranym starciu] Odzyskuje HP równe 50% zadanych obrażeń HP (maks. 10)
 
-#### Pasywka: Strzelisty szkarłatny kwiat
+#### Pasywka: Strzelisty Szkarłatny Kwiat
 
 Za każdym razem, gdy efekt [Krwawienie] zadaje co najmniej 10 obrażeń, odzyskuje 1 pkt Poczytalności (maks. 10 na turę)
 
@@ -555,7 +555,7 @@ Moneta 2: Obrażenia +10% za punkt efektu [Splątany Talizman Klątwy] celu (mak
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] ([Splątany Talizman Klątwy] celu / 2) (maks. 4, w dół)  
 Moneta 2: [Przy trafieniu] Nakłada: [Rozerwanie] (licznik +([Splątany Talizman Klątwy] celu / 3)) (maks. 2, w dół)
 
-#### Pasywka: Talizman osłabienia
+#### Pasywka: Talizman Osłabienia
 
 Przy trafieniu własną umiejętnością: jeśli [Rozerwanie] celu wynosi co najmniej 15 lub zadano obrażenia krytyczne, nakłada: [Spadek Poziomu Obrony] 1 (maks. 6)  
 - Gdy działa efekt tej pasywki, nie aktywuje się razem z efektem E.G.O Gift “Stara Drewniana Lalka”.
@@ -696,7 +696,7 @@ Moneta 2: [Przy trafieniu] Nakłada na następną turę na główny cel: [Znak Z
 Moneta 2: [Przy trafieniu] Nakłada: [Zatonięcie] równe (wartość efektu [Ładunek] - 1) (maks. 4)  
 Moneta 2: - Jeśli ma efekt [Zwrot Wstecz - Reversed], nakłada: [Zatonięcie] (licznik +1)
 
-#### Pasywka: Obwód predyspozycji Arcana
+#### Pasywka: Obwód Predyspozycji Arcana
 
 Za każde łącznie 10 licznika efektu [Ładunek] zużyte w walce zyskuje: [Ładunek] 1  
 - Nie kumuluje się, jeśli już zyskuje efekt [Ładunek] za zużywanie własnego licznika  
@@ -792,7 +792,7 @@ Na początku tury zyskuje: [Wzrost Poziomu Ataku] w liczbie (obrażenia HP otrzy
   
 Jeśli na początku walki nastąpił pełny rezonans Zazdrości, nakłada na wszystkich wrogów: [Igła] 1 (w skupionej walce liczy się część)
 
-### Wydanie specjalne: Praca w Święta
+### Wydanie Specjalne: Praca w Święta
 — · Dziesiąty renifer · —
 
 *E.G.O: Don Quixote*

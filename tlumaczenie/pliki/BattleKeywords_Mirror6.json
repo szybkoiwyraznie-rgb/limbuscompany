@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=DerivativeHugeIrritation].desc": {
-      "pl": "- Na początku tury za każde 15% utraconego HP zyskuje Wzrost Obrażeń 1 i Wzrost Mocy 1 (maks. po 5)\n- Nakładane wrogom umiejętnościami: moc Drżenia +3, licznik Drżenia +1\n- Jeśli własna szybkość jest o co najmniej 3 wyższa od szybkości celu, obrażenia +(różnica szybkości x 5)% (maks. 40%)\n- Ostatnia moneta umiejętności ‘Podwójne cięcie - Wybuch’ i ‘Potrójny cios - Wybuch’ staje się Niezniszczalną Monetą",
+      "pl": "- Na początku tury za każde 15% utraconego HP zyskuje Wzrost Obrażeń 1 i Wzrost Mocy 1 (maks. po 5)\n- Nakładane wrogom umiejętnościami: moc Drżenia +3, licznik Drżenia +1\n- Jeśli własna szybkość jest o co najmniej 3 wyższa od szybkości celu, obrażenia +(różnica szybkości x 5)% (maks. 40%)\n- Ostatnia moneta umiejętności ‘Podwójne Cięcie - Wybuch’ i ‘Potrójny Cios - Wybuch’ staje się Niezniszczalną Monetą",
       "kr_sha256": "41590d545f67ef8ea4c7e4c62f4a27e01e3e050be3408b5604ccdb522fb0fc48",
       "en_sha256": "b395df445a42649d338ce34af243d0924050afba498e02208c3f7745ff0340b1"
     },

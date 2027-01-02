@@ -21,7 +21,7 @@
       "en_sha256": "c88409286355f03326cb484f129c1dd805337971c7df93d3eb10202bda74117f"
     },
     "dataList[id=144801].levelList[level=1].name": {
-      "pl": "Zaciskanie powrozu",
+      "pl": "Zaciskanie Powrozu",
       "kr_sha256": "ec25a463fda8b80575b8205c81782273b69175c82de1d7808861904812618850",
       "en_sha256": "695d23f33ecc56fdb6a1ce5f8107fd85e2f1b8bfb5ef27411121df7fffc6720d"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "5d12fbb4a6aa790ca804280ac4fb1a2b45792c0b2466e4532302367f29627922"
     },
     "dataList[id=144802].levelList[level=1].name": {
-      "pl": "Cięcie ścięgien",
+      "pl": "Cięcie Ścięgien",
       "kr_sha256": "65caf3dc1e9b78b33291aa92b2c0980aa10258af850a4ab0349308f733b36369",
       "en_sha256": "d820e955ed37c63f0976ced2fcebf857cdb8905c3cb7ab0d61d289b74a04316f"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "9e7403237c8620d8db1d0602786748376198748e56074549be6d1639e1d3c152"
     },
     "dataList[id=144803].levelList[level=1].name": {
-      "pl": "Cięcie rozrywające",
+      "pl": "Cięcie Rozrywające",
       "kr_sha256": "d1621ef59cf0e502264d998eed7885c57b16e8edc7ac3b4c1cce4466451fb853",
       "en_sha256": "275e7921347081ada9a8f075b06ca556a4b79baabbac2679262e4b4c36c2c165"
     },
@@ -131,7 +131,7 @@
       "en_sha256": "492b5ae31cc1a47528793d3d065cc56bba0f724b5ef359f5b3ca183547ab6375"
     },
     "dataList[id=144805].levelList[level=1].name": {
-      "pl": "Odcięcie ucieczki",
+      "pl": "Odcięcie Ucieczki",
       "kr_sha256": "4110ae429658c8c608d4705a2b39c9e47dd1ae87847daad66f286900e7ac2493",
       "en_sha256": "d78288f14e44ce64640b3224676f6ddffeb87bc73fc9a3d1aa6ee615a8ead3a5"
     },
@@ -221,7 +221,7 @@
       "en_sha256": "9e7403237c8620d8db1d0602786748376198748e56074549be6d1639e1d3c152"
     },
     "dataList[id=144903].levelList[level=1].name": {
-      "pl": "Obława łowcy",
+      "pl": "Obława Łowcy",
       "kr_sha256": "08d8a26c3ed5171f82bc93e4e8948e20386fdf475c02e8d11789c5c3b7c79d6a",
       "en_sha256": "330a5d7a9f9638049fcc6acccabd96d8161fc4fedd4f1759c32d6d314204fce8"
     },
@@ -266,7 +266,7 @@
       "en_sha256": "492b5ae31cc1a47528793d3d065cc56bba0f724b5ef359f5b3ca183547ab6375"
     },
     "dataList[id=144905].levelList[level=1].name": {
-      "pl": "Odcięcie odwrotu",
+      "pl": "Odcięcie Odwrotu",
       "kr_sha256": "cb12272de40bc5ac623017dce2c920cb513324fa3cf0fef22f9e618759582507",
       "en_sha256": "ff9a61348f3ef79b43f49ef42526e5983a9ad678937c54ca831f0f29c5ba1ec9"
     },
@@ -286,7 +286,7 @@
       "en_sha256": "54d458124374da41f78976291bcf37ad116a6cf98f623de2dc7134cf8a1a0bea"
     },
     "dataList[id=145001].levelList[level=1].name": {
-      "pl": "Rozpłatanie wołu",
+      "pl": "Rozpłatanie Wołu",
       "kr_sha256": "3bf901cc550546ec4a32f6706b47fe34778cda9860d5d19bd16d6e9d7762e505",
       "en_sha256": "73664eb2693c152ea9bc8d804005b7d46614a3e49f9ef7e624323e05af89e2eb"
     },
@@ -306,7 +306,7 @@
       "en_sha256": "46a93f3174e0cc6ea0f2f57205e1d1b77f15688d2b13d69a415014e29c82fcf9"
     },
     "dataList[id=145002].levelList[level=1].name": {
-      "pl": "Rozpłatanie niedźwiedzia",
+      "pl": "Rozpłatanie Niedźwiedzia",
       "kr_sha256": "c8f7ffd45b55ccbb3b3d46d2e4f0e5296fe4846b3b6b95ab0d6153b4005a7e93",
       "en_sha256": "ddac955edc4da9a1568c9fe27d46b964a09f5ca13a4a147a4380ce6b4f54f0f9"
     },
@@ -326,7 +326,7 @@
       "en_sha256": "aa0444569046dd4fe88a23f733418c142470f7466c577c75c26093297ca3f8fb"
     },
     "dataList[id=145003].levelList[level=1].name": {
-      "pl": "Łamanie niedźwiedziego grzbietu",
+      "pl": "Łamanie Niedźwiedziego Grzbietu",
       "kr_sha256": "c620cabc345a7eacee8f9576b7839fc6a28f7c3edda1ddea6d184d1ebfd6fd72",
       "en_sha256": "b446b0d3b23e193144598d4f3c80138d26f22a3a37ea24d353dca55a07ba9735"
     },
@@ -351,7 +351,7 @@
       "en_sha256": "54d458124374da41f78976291bcf37ad116a6cf98f623de2dc7134cf8a1a0bea"
     },
     "dataList[id=145005].levelList[level=1].name": {
-      "pl": "Ojczysta forma miecza - Cięcie Sala",
+      "pl": "Ojczysta Forma Miecza - Cięcie Sala",
       "kr_sha256": "5196fa3708152e4e309f1853dceddcc86868412ea8c051ff9a86e25a1993e59b",
       "en_sha256": "74a08dcd36fae8cecdc3005ed66c2ad60c266ccfd47dc74a04ecc72a44bb9a48"
     },
@@ -376,7 +376,7 @@
       "en_sha256": "46a93f3174e0cc6ea0f2f57205e1d1b77f15688d2b13d69a415014e29c82fcf9"
     },
     "dataList[id=145006].levelList[level=1].name": {
-      "pl": "Polowanie na tygrysa",
+      "pl": "Polowanie na Tygrysa",
       "kr_sha256": "1dc669e0cfbaecc85f5503e9551527ed0dd0eedc3cfccf8c35c21697b7bb3d96",
       "en_sha256": "43b6fc86c2a0a6d4da4b8711ae32134767948d1cc9c545841ae9816cd9d7ef99"
     },
@@ -406,7 +406,7 @@
       "en_sha256": "9ac3367f86df698490aeaa7dee53c9798b225acfb9c684dec109c41e68dc6767"
     },
     "dataList[id=145007].levelList[level=1].name": {
-      "pl": "Rozpłatanie tygrysa",
+      "pl": "Rozpłatanie Tygrysa",
       "kr_sha256": "c7b53d45fe8b29b26310aaadaab870bda19d46b0015bcc8c21ade53b340d4246",
       "en_sha256": "f0cdbca20fe7db461748577658873b190f98bb43423dd48fdabfe3035a9c1dc4"
     },
@@ -511,7 +511,7 @@
       "en_sha256": "54d458124374da41f78976291bcf37ad116a6cf98f623de2dc7134cf8a1a0bea"
     },
     "dataList[id=145101].levelList[level=1].name": {
-      "pl": "Rozpłatanie wołu",
+      "pl": "Rozpłatanie Wołu",
       "kr_sha256": "3bf901cc550546ec4a32f6706b47fe34778cda9860d5d19bd16d6e9d7762e505",
       "en_sha256": "73664eb2693c152ea9bc8d804005b7d46614a3e49f9ef7e624323e05af89e2eb"
     },
@@ -531,7 +531,7 @@
       "en_sha256": "46a93f3174e0cc6ea0f2f57205e1d1b77f15688d2b13d69a415014e29c82fcf9"
     },
     "dataList[id=145102].levelList[level=1].name": {
-      "pl": "Rozpłatanie niedźwiedzia",
+      "pl": "Rozpłatanie Niedźwiedzia",
       "kr_sha256": "c8f7ffd45b55ccbb3b3d46d2e4f0e5296fe4846b3b6b95ab0d6153b4005a7e93",
       "en_sha256": "ddac955edc4da9a1568c9fe27d46b964a09f5ca13a4a147a4380ce6b4f54f0f9"
     },
@@ -551,7 +551,7 @@
       "en_sha256": "2e3d949ab7017717501bdd375ced46e88edc9060fc2954578eba4996e7435033"
     },
     "dataList[id=145103].levelList[level=1].name": {
-      "pl": "Łamanie niedźwiedziego grzbietu",
+      "pl": "Łamanie Niedźwiedziego Grzbietu",
       "kr_sha256": "c620cabc345a7eacee8f9576b7839fc6a28f7c3edda1ddea6d184d1ebfd6fd72",
       "en_sha256": "b446b0d3b23e193144598d4f3c80138d26f22a3a37ea24d353dca55a07ba9735"
     },
@@ -581,7 +581,7 @@
       "en_sha256": "8109bfdc6785020763c1e889bab0c95858bb824cf16b3fc4ea668f5a31a46dae"
     },
     "dataList[id=145104].levelList[level=1].name": {
-      "pl": "Nawet Pan Gór padnie rozpłatany pod tym ostrzem",
+      "pl": "Nawet Pan Gór Padnie Rozpłatany pod Tym Ostrzem",
       "kr_sha256": "bf21b0b066b17026c1d48d9834d21501275a3d79093c7270f8889e4e2355237f",
       "en_sha256": "6f18c375167c3a9969a9736596cc1d4999a5df022b5d9d81670bf7ea8f0ba75a"
     },
@@ -606,7 +606,7 @@
       "en_sha256": "54d458124374da41f78976291bcf37ad116a6cf98f623de2dc7134cf8a1a0bea"
     },
     "dataList[id=145105].levelList[level=1].name": {
-      "pl": "Ojczysta forma miecza - Cięcie Sala",
+      "pl": "Ojczysta Forma Miecza - Cięcie Sala",
       "kr_sha256": "5196fa3708152e4e309f1853dceddcc86868412ea8c051ff9a86e25a1993e59b",
       "en_sha256": "74a08dcd36fae8cecdc3005ed66c2ad60c266ccfd47dc74a04ecc72a44bb9a48"
     },
@@ -631,7 +631,7 @@
       "en_sha256": "46a93f3174e0cc6ea0f2f57205e1d1b77f15688d2b13d69a415014e29c82fcf9"
     },
     "dataList[id=145106].levelList[level=1].name": {
-      "pl": "Polowanie na tygrysa",
+      "pl": "Polowanie na Tygrysa",
       "kr_sha256": "1dc669e0cfbaecc85f5503e9551527ed0dd0eedc3cfccf8c35c21697b7bb3d96",
       "en_sha256": "43b6fc86c2a0a6d4da4b8711ae32134767948d1cc9c545841ae9816cd9d7ef99"
     },
@@ -661,7 +661,7 @@
       "en_sha256": "9ac3367f86df698490aeaa7dee53c9798b225acfb9c684dec109c41e68dc6767"
     },
     "dataList[id=145107].levelList[level=1].name": {
-      "pl": "Rozpłatanie tygrysa",
+      "pl": "Rozpłatanie Tygrysa",
       "kr_sha256": "c7b53d45fe8b29b26310aaadaab870bda19d46b0015bcc8c21ade53b340d4246",
       "en_sha256": "f0cdbca20fe7db461748577658873b190f98bb43423dd48fdabfe3035a9c1dc4"
     },
@@ -731,7 +731,7 @@
       "en_sha256": "320c934c2ff631ccb06dcb71341bdb5f17b137a9d66f1af7ff70dec870c48529"
     },
     "dataList[id=145108].levelList[level=1].name": {
-      "pl": "Rozetnę ciało każdego górskiego tygrysa",
+      "pl": "Rozetnę Ciało Każdego Górskiego Tygrysa",
       "kr_sha256": "da8700e5f3b30abeab68e7806a44fa91320cc30c80b9f7840eb43244e4407892",
       "en_sha256": "cf4b2f20b8e8688ff0ff71923876e201921da88d24fa2ff7ea0ec99f372888a7"
     },
@@ -846,7 +846,7 @@
       "en_sha256": "d29d4a96509f9a4f0f93be6a07a3709854d76680a11ea30a216c9be1bec24f61"
     },
     "dataList[id=145201].levelList[level=1].name": {
-      "pl": "Cios rogiem teczki",
+      "pl": "Cios Rogiem Teczki",
       "kr_sha256": "6c8c1a4689385b8e1ade0037218965ccbe34f8a29b822d3234dc1facd192ba5f",
       "en_sha256": "d9e5e9469f09be9b5ba406cb8089e2e7c3e748b586fc485f135890876071c658"
     },
@@ -881,7 +881,7 @@
       "en_sha256": "87d71b24877146e1e625d67e048ae7567517786aca787d553728e3d3db608afd"
     },
     "dataList[id=145202].levelList[level=1].name": {
-      "pl": "Cios z całym ciężarem",
+      "pl": "Cios z Całym Ciężarem",
       "kr_sha256": "66582bb118ac0559aba0c97f802dbe58c18178bc3655fa8d12d6920752081220",
       "en_sha256": "630a2a24d7ccf08149fae9427e40ea4fb4524035a4a7b1ea5602d36b8413cbe6"
     },
@@ -926,7 +926,7 @@
       "en_sha256": "d27adee995137c0f24a2589b812849ea4f83d882650cfe3a0574c55189e210ed"
     },
     "dataList[id=145203].levelList[level=1].name": {
-      "pl": "Ujęcie obiektu",
+      "pl": "Ujęcie Obiektu",
       "kr_sha256": "6825d7b746b1468a7269d8fcf94a74e937de31afd9c131f606c93188d193bdf1",
       "en_sha256": "9b358b41b9071065f4338953acb12407f34ca475ef8834b57332c50a7c7e2c2b"
     },
@@ -951,7 +951,7 @@
       "en_sha256": "738c6122eed82d7e34cbaae2ed21c35ff8e684f398bcb2fb09a33d8c4d875619"
     },
     "dataList[id=145204].levelList[level=1].name": {
-      "pl": "Uchwycenie chwili",
+      "pl": "Uchwycenie Chwili",
       "kr_sha256": "6d2f63d27da80823caeab5489594685c200b94072c001ed15740511332d5f412",
       "en_sha256": "6ad27bd4ec33b079208334dfea86ff96900f95ca640dda1d2638d694d077668b"
     },
@@ -981,7 +981,7 @@
       "en_sha256": "d29d4a96509f9a4f0f93be6a07a3709854d76680a11ea30a216c9be1bec24f61"
     },
     "dataList[id=145301].levelList[level=1].name": {
-      "pl": "Uderzenie stalową płytą",
+      "pl": "Uderzenie Stalową Płytą",
       "kr_sha256": "49474687e23c42ff8f5741304c7e81b99726f82efff473e59b4cf8bdee0c86ee",
       "en_sha256": "92af6a8f38920c377d0fae1afe01f53202e2c945f3c43299b6e3e6fa7c6fd8f8"
     },
@@ -1016,7 +1016,7 @@
       "en_sha256": "87d71b24877146e1e625d67e048ae7567517786aca787d553728e3d3db608afd"
     },
     "dataList[id=145302].levelList[level=1].name": {
-      "pl": "Cios w łeb gwoździa",
+      "pl": "Cios w Łeb Gwoździa",
       "kr_sha256": "63a8c55236f86b14591d5c475e535b4452914390a25f4d473749148300bf9bb1",
       "en_sha256": "2ffb5409f0f4c903f265c27a2f90b15a4dd2a280960af9f743f985123cf1e97c"
     },
@@ -1061,7 +1061,7 @@
       "en_sha256": "d27adee995137c0f24a2589b812849ea4f83d882650cfe3a0574c55189e210ed"
     },
     "dataList[id=145303].levelList[level=1].name": {
-      "pl": "Korekta ostrości",
+      "pl": "Korekta Ostrości",
       "kr_sha256": "11498b86830da53f6bdba41a55c3c47817c4e501c7128ad568c36368b6f7f4d6",
       "en_sha256": "c7e5b7df452b057cec0215578ed63a554c9229118f00e18a2cb416eacfa46a10"
     },
@@ -1086,7 +1086,7 @@
       "en_sha256": "738c6122eed82d7e34cbaae2ed21c35ff8e684f398bcb2fb09a33d8c4d875619"
     },
     "dataList[id=145304].levelList[level=1].name": {
-      "pl": "Uchwycenie chwili",
+      "pl": "Uchwycenie Chwili",
       "kr_sha256": "6d2f63d27da80823caeab5489594685c200b94072c001ed15740511332d5f412",
       "en_sha256": "6ad27bd4ec33b079208334dfea86ff96900f95ca640dda1d2638d694d077668b"
     }

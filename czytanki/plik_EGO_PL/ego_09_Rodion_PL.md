@@ -247,7 +247,7 @@ Moneta 1: [Przy trafieniu] Odzyskuje HP równe 30% zadanych obrażeń
 Moneta 1: [Przy trafieniu] Nakłada: Spadek Poziomu Obrony 5  
 Moneta 1: [Przy trafieniu] Wywołuje: Wybuch Drżenia
 
-#### Pasywka: Lepki brud
+#### Pasywka: Lepki Brud
 
 Przy trafieniu orłem umiejętnością typu Przebicie nakłada: Spętanie 1 (maks. 2 razy na turę)
 
@@ -305,7 +305,7 @@ Moneta 1: [Przy trafieniu] Wywołuje: Wybuch Drżenia
 Moneta 1: [Przy trafieniu] Zadaje celowi 20 pkt obrażeń Poczytalności  
 Moneta 1: [Przy trafieniu] Jeśli cel został przełamany lub zginął, odzyskuje 7 pkt Poczytalności
 
-#### Pasywka: Wyrok z niebios
+#### Pasywka: Wyrok z Niebios
 
 Za każdym razem, gdy wróg wpada w przełamanie, 1 sojusznik z najniższym procentem HP odzyskuje HP równe 4% swoich maks. HP (1 raz na turę)
 
@@ -453,7 +453,7 @@ Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)
 Moneta 2: [Przy trafieniu] Nakłada: [Klątwa] 3  
 Moneta 2: [Przy trafieniu reszką] Nakłada: [Gwoździe] 3
 
-#### Pasywka: Żelazny kołek w sercu
+#### Pasywka: Żelazny Kołek w Sercu
 
 Gdy bazową umiejętnością ataku nakłada na wroga [Krwawienie] lub specjalne Krwawienie, nakłada: [Spadek Poziomu Obrony] 1 (1 raz na turę)  
 - Jeśli ten wróg ma efekt [Krwawienie] lub specjalne Krwawienie, nakłada dodatkowo: [Krwawienie] 2 (1 raz na turę)  
@@ -530,7 +530,7 @@ Moneta 2: [Niezniszczalna Moneta]
 Moneta 2: Obrażenia zadawane głównemu celowi +2% za 1 moc [Oparzenie] celu (maks. 100%)  
 Moneta 2: [Po zabiciu wroga] Nakłada: [Wzrost Mocy Gniewu] 1, [Wzrost Obrażeń od Gniewu] 1 na (1 + najwyższy rezonans) sojuszników z najniższym procentem HP (maks. 6, 1 raz na umiejętność)
 
-#### Pasywka: Ognista zabawa
+#### Pasywka: Ognista Zabawa
 
 Gdy zginie cel z licznikiem [Oparzenie] co najmniej 10, rozdziela ten licznik między wszystkich wrogów, a ta jednostka odzyskuje 8 pkt Poczytalności (w skupionej walce między wszystkie części; maks. 3 na cel, 2 razy na turę)  
 - Przy maks. Poczytalności zamiast tego 1 sojusznik z najniższą Poczytalnością odzyskuje 5 pkt
@@ -625,7 +625,7 @@ Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] 2
 Moneta 2: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +2)  
 Moneta 2: [Po ataku tą monetą] Nakłada na trafiony cel na następną turę: [Podatność na Żądzę] 1 (1 raz na turę)
 
-#### Pasywka: Czym ćma różni się od motyla
+#### Pasywka: Czym Ćma Różni się od Motyla
 
 Jeśli bazowa umiejętność ataku skrajnie z lewej na panelu  
 jest typu Gniew lub Żądza, to po ataku zadaje 1 losowemu wrogowi obrażenia tego typu grzechu  
@@ -742,7 +742,7 @@ Moneta 3: [Przy trafieniu] Nakłada: [Drżenie] (licznik +2)
 Moneta 3: [Przy trafieniu] Nakłada: [Spadek Poziomu Ataku] 3  
 Moneta 3: [Przy trafieniu] Wywołuje: [Wybuch Drżenia]. [Drżenie] celu: licznik -1
 
-#### Pasywka: Rozszczepiony dotyk
+#### Pasywka: Rozszczepiony Dotyk
 
 Przy zyskaniu mocy lub licznika efektu [Oddech]: [Oddech]: licznik +1 (2 razy na turę)  
   

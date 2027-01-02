@@ -81,7 +81,7 @@
       "en_sha256": "6f813b3340baf0cdecf920ac1742572b6a8512f4bb8cadae1889d110f7b9d8d9"
     },
     "dataList[id=SharpSensibility].desc": {
-      "pl": "- Maks. wartość: 100\n- Po trafieniu monetą umiejętności, gdy w slocie umiejętności jest ‘Postawa dobycia’, zyskuje 10 (1 raz na umiejętność)\n- Zużywane przez określone umiejętności",
+      "pl": "- Maks. wartość: 100\n- Po trafieniu monetą umiejętności, gdy w slocie umiejętności jest ‘Postawa Dobycia’, zyskuje 10 (1 raz na umiejętność)\n- Zużywane przez określone umiejętności",
       "kr_sha256": "098c5d2f5a9675cdd33e3c9b33dbf4c71bafdce3f797fa451d2bdd8a4a439443",
       "en_sha256": "0bd534fb4b3e56b7b03bae5cacccbd574867c602cc746a406ed9e43e374761a5"
     },

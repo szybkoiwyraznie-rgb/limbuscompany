@@ -1378,7 +1378,7 @@
     "dataList[id=164803].levelList[level=1].name": {
       "pl": "Sąd",
       "kr_sha256": "54f768cdd8d6148f792886ada93f95b8b0a74d444cdeb4b8b41e67510678107f",
-      "en_sha256": "18d3597ca7321b870805999b94b4303977f1a29cdfe6eabea08163a478156d73"
+      "en_sha256": "c011634b292d658b304c275576b3d250d522e7a0b7f893eee99c1fc6b2352da9"
     },
     "dataList[id=164805].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada: [MarkingNail] 1",

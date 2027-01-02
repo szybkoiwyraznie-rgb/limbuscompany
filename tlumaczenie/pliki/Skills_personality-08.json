@@ -11,7 +11,7 @@
       "en_sha256": "43cb87e4e7e3dbe12fe8db084a35fcbc2970783172fbc81b053e1de26e1e3b8c"
     },
     "dataList[id=1080701].levelList[level=1].name": {
-      "pl": "Gotowa do miażdżenia",
+      "pl": "Gotowa do Miażdżenia",
       "kr_sha256": "18817aadda5bec42e4881e33efe2c6d0c871e043c68a968858afef5d59dc6ba2",
       "en_sha256": "04894d63eebdf289966472cb23ad8f46c0b9b27413ee26429f4326957e7521d5"
     },
@@ -31,7 +31,7 @@
       "en_sha256": "3939caa39eb2421176f8e80a23ec09473acff935e240daefbeb499cb90b13ee2"
     },
     "dataList[id=1080701].levelList[level=2].name": {
-      "pl": "Gotowa do miażdżenia",
+      "pl": "Gotowa do Miażdżenia",
       "kr_sha256": "18817aadda5bec42e4881e33efe2c6d0c871e043c68a968858afef5d59dc6ba2",
       "en_sha256": "04894d63eebdf289966472cb23ad8f46c0b9b27413ee26429f4326957e7521d5"
     },
@@ -51,7 +51,7 @@
       "en_sha256": "3939caa39eb2421176f8e80a23ec09473acff935e240daefbeb499cb90b13ee2"
     },
     "dataList[id=1080701].levelList[level=4].name": {
-      "pl": "Gotowa do miażdżenia",
+      "pl": "Gotowa do Miażdżenia",
       "kr_sha256": "18817aadda5bec42e4881e33efe2c6d0c871e043c68a968858afef5d59dc6ba2",
       "en_sha256": "04894d63eebdf289966472cb23ad8f46c0b9b27413ee26429f4326957e7521d5"
     },
@@ -166,7 +166,7 @@
       "en_sha256": "bac213bd4c8801e4faf8eca6bfa24341c9adf7e7366f783f3aff997fe523cbf3"
     },
     "dataList[id=1080703].levelList[level=3].name": {
-      "pl": "Ryzykowna decyzja",
+      "pl": "Ryzykowna Decyzja",
       "kr_sha256": "afacecb8bd468741ae44c091a3eb7db8dbfc04d733dbd21c0e5e7ac01dcf0cfe",
       "en_sha256": "e4f3972d57db675299621929fd132d806d15e988b21fecb3adf3e9cbeacb8c11"
     },
@@ -201,7 +201,7 @@
       "en_sha256": "b157cd2456392528329352231c1c2d3cbd6e40e45ed87f85b3a2808156d8919f"
     },
     "dataList[id=1080703].levelList[level=4].name": {
-      "pl": "Ryzykowna decyzja",
+      "pl": "Ryzykowna Decyzja",
       "kr_sha256": "afacecb8bd468741ae44c091a3eb7db8dbfc04d733dbd21c0e5e7ac01dcf0cfe",
       "en_sha256": "e4f3972d57db675299621929fd132d806d15e988b21fecb3adf3e9cbeacb8c11"
     },
@@ -341,7 +341,7 @@
       "en_sha256": "85e03b0b8e4ef032348fcdc88af9e32b299488745ba4210db8d21b7ab80f4c67"
     },
     "dataList[id=1080803].levelList[level=3].name": {
-      "pl": "Harpun obsesji",
+      "pl": "Harpun Obsesji",
       "kr_sha256": "0331ae61e710cb59845c7739a17f96d31482884cb3f13c2665fc5175b486619d",
       "en_sha256": "157c1ae4fa39658c2f6f393f4d5728702dbbe5d0dd877962023ca24d9545b471"
     },
@@ -366,7 +366,7 @@
       "en_sha256": "3778a8a7c873705b19408ea86bf5562f5ad035bd1e910839fba6fc9e3ee8cd90"
     },
     "dataList[id=1080803].levelList[level=4].name": {
-      "pl": "Harpun obsesji",
+      "pl": "Harpun Obsesji",
       "kr_sha256": "0331ae61e710cb59845c7739a17f96d31482884cb3f13c2665fc5175b486619d",
       "en_sha256": "157c1ae4fa39658c2f6f393f4d5728702dbbe5d0dd877962023ca24d9545b471"
     },
@@ -401,7 +401,7 @@
       "en_sha256": "0c2bb3834680c86c334a37c52447b0ec1901ea1ec0d69aab722e36a47d4b891f"
     },
     "dataList[id=1080901].levelList[level=1].name": {
-      "pl": "Odbicie z ukosa",
+      "pl": "Odbicie z Ukosa",
       "kr_sha256": "a4b5a455c27279ebd560d9e0735bbc4a9dc9023485dc3c0db9eaaf050f1c2628",
       "en_sha256": "717db80b93bd334001b93e6ac938768db07693a47b447c5746dd706835bf7fa0"
     },
@@ -421,7 +421,7 @@
       "en_sha256": "1cf73c8e22e654454c8af614fc4f30bee5d45aca58cb2247ed4a10ac3e2c23d1"
     },
     "dataList[id=1080901].levelList[level=2].name": {
-      "pl": "Odbicie z ukosa",
+      "pl": "Odbicie z Ukosa",
       "kr_sha256": "a4b5a455c27279ebd560d9e0735bbc4a9dc9023485dc3c0db9eaaf050f1c2628",
       "en_sha256": "717db80b93bd334001b93e6ac938768db07693a47b447c5746dd706835bf7fa0"
     },
@@ -446,7 +446,7 @@
       "en_sha256": "a5a48d06133e31e653774163107cf868485e6256836bd9ad64e0ae56eeec5c45"
     },
     "dataList[id=1080901].levelList[level=4].name": {
-      "pl": "Odbicie z ukosa",
+      "pl": "Odbicie z Ukosa",
       "kr_sha256": "a4b5a455c27279ebd560d9e0735bbc4a9dc9023485dc3c0db9eaaf050f1c2628",
       "en_sha256": "717db80b93bd334001b93e6ac938768db07693a47b447c5746dd706835bf7fa0"
     },
@@ -561,7 +561,7 @@
       "en_sha256": "337104f47ab9af3aee43405d8700a36ff03c670c34e88ee885ae95f6d351b706"
     },
     "dataList[id=1080903].levelList[level=3].name": {
-      "pl": "Technika krępowania",
+      "pl": "Technika Krępowania",
       "kr_sha256": "76cfdcac0dab9fc7ad3aa5851667119e827e7a3248114bd23df9753799931b4d",
       "en_sha256": "c97261da3f00a8fdf3f2f27f0041e7ffec4e97d30b5ab95f8a986d2ab8be61d6"
     },
@@ -596,7 +596,7 @@
       "en_sha256": "a4f589a340e7e2d015c2b706c92bb0d30ba59872b0fe5e58e1e58c57b1911f2e"
     },
     "dataList[id=1080903].levelList[level=4].name": {
-      "pl": "Technika krępowania",
+      "pl": "Technika Krępowania",
       "kr_sha256": "76cfdcac0dab9fc7ad3aa5851667119e827e7a3248114bd23df9753799931b4d",
       "en_sha256": "c97261da3f00a8fdf3f2f27f0041e7ffec4e97d30b5ab95f8a986d2ab8be61d6"
     },
@@ -641,7 +641,7 @@
       "en_sha256": "02c4adafe13fd002c0ef7b00dd68c1923a6bd44f27bfca428cac5a2dbfa362cf"
     },
     "dataList[id=1081001].levelList[level=1].name": {
-      "pl": "Forma wielkiego miecza rycerzy Zwei",
+      "pl": "Forma Wielkiego Miecza Rycerzy Zwei",
       "kr_sha256": "ad9098293625806433180583a54c6e35335509d1618bc5afa32da0775c48d60d",
       "en_sha256": "56d154fbfbd949d65979982215a3596ee5abff92039a2d0d401b6fc8ba5c268c"
     },
@@ -671,7 +671,7 @@
       "en_sha256": "b004f567a6241820da88282287e58340c12491f9b70ded43822e58ccc8de4a4d"
     },
     "dataList[id=1081001].levelList[level=2].name": {
-      "pl": "Forma wielkiego miecza rycerzy Zwei",
+      "pl": "Forma Wielkiego Miecza Rycerzy Zwei",
       "kr_sha256": "ad9098293625806433180583a54c6e35335509d1618bc5afa32da0775c48d60d",
       "en_sha256": "56d154fbfbd949d65979982215a3596ee5abff92039a2d0d401b6fc8ba5c268c"
     },
@@ -701,7 +701,7 @@
       "en_sha256": "f0eb9096335d6f231b92df73c20420947a88ca58231c4588b023d6b738d801b8"
     },
     "dataList[id=1081001].levelList[level=4].name": {
-      "pl": "Forma wielkiego miecza rycerzy Zwei",
+      "pl": "Forma Wielkiego Miecza Rycerzy Zwei",
       "kr_sha256": "ad9098293625806433180583a54c6e35335509d1618bc5afa32da0775c48d60d",
       "en_sha256": "56d154fbfbd949d65979982215a3596ee5abff92039a2d0d401b6fc8ba5c268c"
     },
@@ -981,7 +981,7 @@
       "en_sha256": "07d8e3fdca4178ca2f09f145b96ea96a26cfe1a974ed9f9e884aa39a00634fb5"
     },
     "dataList[id=1081102].levelList[level=1].name": {
-      "pl": "Wyostrzone ostrze",
+      "pl": "Wyostrzone Ostrze",
       "kr_sha256": "bb879ad6f2e1c3f03c40c07aaee1a08513143edf1d7006e60080f85acc0b5b39",
       "en_sha256": "ca6c6b04b859b0bd7d141281169677adfa8da4130c86edf9f540af183686efd8"
     },
@@ -1011,7 +1011,7 @@
       "en_sha256": "9b7e3cadac086a6382e5d46cc071cf7160ee0406e035cf5187b9f40b00f28cc2"
     },
     "dataList[id=1081102].levelList[level=2].name": {
-      "pl": "Wyostrzone ostrze",
+      "pl": "Wyostrzone Ostrze",
       "kr_sha256": "bb879ad6f2e1c3f03c40c07aaee1a08513143edf1d7006e60080f85acc0b5b39",
       "en_sha256": "ca6c6b04b859b0bd7d141281169677adfa8da4130c86edf9f540af183686efd8"
     },
@@ -1046,7 +1046,7 @@
       "en_sha256": "b6976bb35fe9570935718fd27ae8537c088978e53947193f927b1861e939e2b4"
     },
     "dataList[id=1081102].levelList[level=4].name": {
-      "pl": "Wyostrzone ostrze",
+      "pl": "Wyostrzone Ostrze",
       "kr_sha256": "bb879ad6f2e1c3f03c40c07aaee1a08513143edf1d7006e60080f85acc0b5b39",
       "en_sha256": "ca6c6b04b859b0bd7d141281169677adfa8da4130c86edf9f540af183686efd8"
     },
@@ -1071,7 +1071,7 @@
       "en_sha256": "c3d8364c16e12f008e3609afe76d3c3caf515a53e0575f6307495fc68e0ce4d2"
     },
     "dataList[id=1081103].levelList[level=3].name": {
-      "pl": "Zamazanie tuszem",
+      "pl": "Zamazanie Tuszem",
       "kr_sha256": "d089d027e46a5336bc2d451000c5a47bbcf69a4aa8dc1747153254c7d7a6b660",
       "en_sha256": "5612d9614317081ec70f2b49cfcd6321c62b522541c16d89efa1564974ac6ac8"
     },
@@ -1101,7 +1101,7 @@
       "en_sha256": "cce4d3671a3cc977f23e2cd97a8d8a0781adfe357109109846d0716d6b3fa133"
     },
     "dataList[id=1081103].levelList[level=4].name": {
-      "pl": "Zamazanie tuszem",
+      "pl": "Zamazanie Tuszem",
       "kr_sha256": "d089d027e46a5336bc2d451000c5a47bbcf69a4aa8dc1747153254c7d7a6b660",
       "en_sha256": "5612d9614317081ec70f2b49cfcd6321c62b522541c16d89efa1564974ac6ac8"
     },
@@ -1146,7 +1146,7 @@
       "en_sha256": "79022e19853009a7b7e5f53d82aa61188b6f300b6aa0888d14d83adf73401f59"
     },
     "dataList[id=1081201].levelList[level=1].name": {
-      "pl": "Szkarłatny cios",
+      "pl": "Szkarłatny Cios",
       "kr_sha256": "d006d16cb4cb34ee18179ea701e513c169d94d84c0e67281e199c1a9ee1c0465",
       "en_sha256": "f887df992ab882f78b9cb2ca69a7f02156b15bb32846ca427301343ad20fd340"
     },
@@ -1171,7 +1171,7 @@
       "en_sha256": "2539f4b4a1dc21108d253da351845509567cd47f590a7befa1c69be885b12435"
     },
     "dataList[id=1081201].levelList[level=2].name": {
-      "pl": "Szkarłatny cios",
+      "pl": "Szkarłatny Cios",
       "kr_sha256": "d006d16cb4cb34ee18179ea701e513c169d94d84c0e67281e199c1a9ee1c0465",
       "en_sha256": "f887df992ab882f78b9cb2ca69a7f02156b15bb32846ca427301343ad20fd340"
     },
@@ -1196,7 +1196,7 @@
       "en_sha256": "964edf9048417ed29dab2535aacd1bbf0842691587239d90fc606a8b3745115b"
     },
     "dataList[id=1081201].levelList[level=4].name": {
-      "pl": "Szkarłatny cios",
+      "pl": "Szkarłatny Cios",
       "kr_sha256": "d006d16cb4cb34ee18179ea701e513c169d94d84c0e67281e199c1a9ee1c0465",
       "en_sha256": "f887df992ab882f78b9cb2ca69a7f02156b15bb32846ca427301343ad20fd340"
     },
@@ -1231,7 +1231,7 @@
       "en_sha256": "7da149e1dc98445a718af5af9027b86bab985ba12c9334c2ee4da52c3b70e5dc"
     },
     "dataList[id=1081202].levelList[level=1].name": {
-      "pl": "Szkarłatny feniks",
+      "pl": "Szkarłatny Feniks",
       "kr_sha256": "eeb098870ed0f9de95c99afccbfcd169b4947b68305c84a1b6c49728c4b0053a",
       "en_sha256": "b549f2ba946556c435132bebf3da52a50deba42d9dae2ea4dcfed36059657b81"
     },
@@ -1281,7 +1281,7 @@
       "en_sha256": "7da149e1dc98445a718af5af9027b86bab985ba12c9334c2ee4da52c3b70e5dc"
     },
     "dataList[id=1081202].levelList[level=2].name": {
-      "pl": "Szkarłatny feniks",
+      "pl": "Szkarłatny Feniks",
       "kr_sha256": "eeb098870ed0f9de95c99afccbfcd169b4947b68305c84a1b6c49728c4b0053a",
       "en_sha256": "b549f2ba946556c435132bebf3da52a50deba42d9dae2ea4dcfed36059657b81"
     },
@@ -1331,7 +1331,7 @@
       "en_sha256": "841c7b1f927618579f8fe048a3e45c4677041243552abcddea5d2b629cff3aa3"
     },
     "dataList[id=1081202].levelList[level=4].name": {
-      "pl": "Szkarłatny feniks",
+      "pl": "Szkarłatny Feniks",
       "kr_sha256": "eeb098870ed0f9de95c99afccbfcd169b4947b68305c84a1b6c49728c4b0053a",
       "en_sha256": "b549f2ba946556c435132bebf3da52a50deba42d9dae2ea4dcfed36059657b81"
     },
@@ -1376,7 +1376,7 @@
       "en_sha256": "4290e4283f338a95665e200cd90541505a3d83792d8dda2b1ac169fa2ad29131"
     },
     "dataList[id=1081203].levelList[level=3].name": {
-      "pl": "Szkarłatna wiosna",
+      "pl": "Szkarłatna Wiosna",
       "kr_sha256": "85d1b76979fca9feaa2ca14068ea6957ef19c8b17a0c75454ccaacf7ac6ff125",
       "en_sha256": "542d9cee5eb48a07ac0b539685ee7ccf7cc89d13a6d25ecfc769737f6736b568"
     },
@@ -1426,7 +1426,7 @@
       "en_sha256": "58503980b9afacc9aab8f99eb07fc04572cb88d2b310611c5248811756675e5d"
     },
     "dataList[id=1081203].levelList[level=4].name": {
-      "pl": "Szkarłatna wiosna",
+      "pl": "Szkarłatna Wiosna",
       "kr_sha256": "85d1b76979fca9feaa2ca14068ea6957ef19c8b17a0c75454ccaacf7ac6ff125",
       "en_sha256": "542d9cee5eb48a07ac0b539685ee7ccf7cc89d13a6d25ecfc769737f6736b568"
     },
@@ -1461,7 +1461,7 @@
       "en_sha256": "05f3a65462cb25bf9fdc64e0d5d9fb19ae0223c2f7d0d11f44b6c0044b973c28"
     },
     "dataList[id=1081205].levelList[level=1].name": {
-      "pl": "Szkarłatny cios - Inicjacja",
+      "pl": "Szkarłatny Cios - Inicjacja",
       "kr_sha256": "dca40faf25a8e013a76371a2b1a65a89d694e9e3eb13d9c8bd639aaccb7b6a59",
       "en_sha256": "f5420a2b23ca02e2d9c3982c5deefb22f9584613dd555945b318a1f0c57a656f"
     },
@@ -1476,7 +1476,7 @@
       "en_sha256": "8b8ce09e7c6e6e8915bfcab4860064e70322085c88704391b5085a3e266c0496"
     },
     "dataList[id=1081205].levelList[level=2].name": {
-      "pl": "Szkarłatny cios - Inicjacja",
+      "pl": "Szkarłatny Cios - Inicjacja",
       "kr_sha256": "dca40faf25a8e013a76371a2b1a65a89d694e9e3eb13d9c8bd639aaccb7b6a59",
       "en_sha256": "f5420a2b23ca02e2d9c3982c5deefb22f9584613dd555945b318a1f0c57a656f"
     },
@@ -1491,7 +1491,7 @@
       "en_sha256": "1b16b36ce55ffa1766dec8d4af484e4ddb360852f6c1347b36ed2cf7bdf1cc75"
     },
     "dataList[id=1081205].levelList[level=4].name": {
-      "pl": "Szkarłatny cios - Inicjacja",
+      "pl": "Szkarłatny Cios - Inicjacja",
       "kr_sha256": "dca40faf25a8e013a76371a2b1a65a89d694e9e3eb13d9c8bd639aaccb7b6a59",
       "en_sha256": "f5420a2b23ca02e2d9c3982c5deefb22f9584613dd555945b318a1f0c57a656f"
     },
@@ -1591,7 +1591,7 @@
       "en_sha256": "726a367b243541c57785ad94b1c5a3ca136d9643fd0fb6bff46792883bf2b6ad"
     },
     "dataList[id=1081302].levelList[level=1].name": {
-      "pl": "Zmyłka miskanta",
+      "pl": "Zmyłka Miskanta",
       "kr_sha256": "c238c98cbd48b1c5840bf01774e2d84ee86abf63b8483988184a4f0cbc53a1df",
       "en_sha256": "5c65d56e1bf865670b5fff40fc892e9111d51bc62fb14c389c3f9426486430d6"
     },
@@ -1621,7 +1621,7 @@
       "en_sha256": "ffac5f09e052cc4761d63b65eb6b19b069e52c1bef3fc50325203c437fc70537"
     },
     "dataList[id=1081302].levelList[level=2].name": {
-      "pl": "Zmyłka miskanta",
+      "pl": "Zmyłka Miskanta",
       "kr_sha256": "c238c98cbd48b1c5840bf01774e2d84ee86abf63b8483988184a4f0cbc53a1df",
       "en_sha256": "5c65d56e1bf865670b5fff40fc892e9111d51bc62fb14c389c3f9426486430d6"
     },
@@ -1656,7 +1656,7 @@
       "en_sha256": "fd7dc013d1c0da4bf479862c480326bbb8caf4f9b14f7a6541fc58dd324733c4"
     },
     "dataList[id=1081302].levelList[level=4].name": {
-      "pl": "Zmyłka miskanta",
+      "pl": "Zmyłka Miskanta",
       "kr_sha256": "c238c98cbd48b1c5840bf01774e2d84ee86abf63b8483988184a4f0cbc53a1df",
       "en_sha256": "5c65d56e1bf865670b5fff40fc892e9111d51bc62fb14c389c3f9426486430d6"
     },
@@ -1861,7 +1861,7 @@
       "en_sha256": "ed977299986a1aa4ad30274a5a5c49622fcfa92c94ad205c37d303a790577cb3"
     },
     "dataList[id=1081401].levelList[level=1].name": {
-      "pl": "Kozackie skopanie tyłka",
+      "pl": "Kozackie Skopanie Tyłka",
       "kr_sha256": "9b30ed4e1cff2cc3119759ff72a4b2932eb48802795d1cf7a5fc2d030c50c574",
       "en_sha256": "d0b27c35a2c39ededc203db254c56162edfb500f4b8b3884892632c9e712ed2c"
     },
@@ -1881,7 +1881,7 @@
       "en_sha256": "13268f14ae54956d488f9ac8f17bc68e47177dcc0dd627b5f5e50b69f6a8bc3e"
     },
     "dataList[id=1081401].levelList[level=2].name": {
-      "pl": "Kozackie skopanie tyłka",
+      "pl": "Kozackie Skopanie Tyłka",
       "kr_sha256": "9b30ed4e1cff2cc3119759ff72a4b2932eb48802795d1cf7a5fc2d030c50c574",
       "en_sha256": "d0b27c35a2c39ededc203db254c56162edfb500f4b8b3884892632c9e712ed2c"
     },
@@ -1906,7 +1906,7 @@
       "en_sha256": "7fc109130728b3b9ce1e266df237920011a49a385217820faa70e8b0aed95215"
     },
     "dataList[id=1081401].levelList[level=4].name": {
-      "pl": "Kozackie skopanie tyłka",
+      "pl": "Kozackie Skopanie Tyłka",
       "kr_sha256": "9b30ed4e1cff2cc3119759ff72a4b2932eb48802795d1cf7a5fc2d030c50c574",
       "en_sha256": "d0b27c35a2c39ededc203db254c56162edfb500f4b8b3884892632c9e712ed2c"
     },
@@ -1926,7 +1926,7 @@
       "en_sha256": "c858f80fa65ab2d2968c72c3614aa6fcbd2a3d2d94a64dcdf6c5d5dd3ec3b127"
     },
     "dataList[id=1081402].levelList[level=1].name": {
-      "pl": "Krzyżowy szał",
+      "pl": "Krzyżowy Szał",
       "kr_sha256": "f43391c6c8ebc881dd870aaae148b18a0acc061cf982e4f0f21297c60840bfe1",
       "en_sha256": "25ff5940c46f345757448360e66b6e47a66ae63fdb73fd4d70169c010f6d3376"
     },
@@ -1951,7 +1951,7 @@
       "en_sha256": "3e060925b9d2df6d95f22ec2afc5c36cb7dd1b81107033b8f9f2bab2d7e85f13"
     },
     "dataList[id=1081402].levelList[level=2].name": {
-      "pl": "Krzyżowy szał",
+      "pl": "Krzyżowy Szał",
       "kr_sha256": "f43391c6c8ebc881dd870aaae148b18a0acc061cf982e4f0f21297c60840bfe1",
       "en_sha256": "25ff5940c46f345757448360e66b6e47a66ae63fdb73fd4d70169c010f6d3376"
     },
@@ -1981,7 +1981,7 @@
       "en_sha256": "2ef5a8c7513c3931c6e5c107a4734925fb32a92b219e155e973e015ee0dbb628"
     },
     "dataList[id=1081402].levelList[level=4].name": {
-      "pl": "Krzyżowy szał",
+      "pl": "Krzyżowy Szał",
       "kr_sha256": "f43391c6c8ebc881dd870aaae148b18a0acc061cf982e4f0f21297c60840bfe1",
       "en_sha256": "25ff5940c46f345757448360e66b6e47a66ae63fdb73fd4d70169c010f6d3376"
     },
@@ -2106,7 +2106,7 @@
       "en_sha256": "8dc20c8c04c4b320765dca4c876dc25b2793c9c5127d88b122e4d9361d4b3661"
     },
     "dataList[id=1081501].levelList[level=1].name": {
-      "pl": "Sztuka cięcia",
+      "pl": "Sztuka Cięcia",
       "kr_sha256": "fe1320f488e03cbae4563166eb9f39c2c8b569bfc7ad6330d99e0f3f859f5282",
       "en_sha256": "af468cd9085073abf673ef2486edef860b27889b8630982ba186c3039bec386e"
     },
@@ -2131,7 +2131,7 @@
       "en_sha256": "cfcb2f5827950bebd208369752a8fb4463bfb7f9169fb8ab766ca104f70f6559"
     },
     "dataList[id=1081501].levelList[level=2].name": {
-      "pl": "Sztuka cięcia",
+      "pl": "Sztuka Cięcia",
       "kr_sha256": "fe1320f488e03cbae4563166eb9f39c2c8b569bfc7ad6330d99e0f3f859f5282",
       "en_sha256": "af468cd9085073abf673ef2486edef860b27889b8630982ba186c3039bec386e"
     },
@@ -2161,7 +2161,7 @@
       "en_sha256": "74b8b021b7994e9a9badc015bd015cf0ba5e30742ed5f19a0141ba1eb2dac512"
     },
     "dataList[id=1081501].levelList[level=4].name": {
-      "pl": "Sztuka cięcia",
+      "pl": "Sztuka Cięcia",
       "kr_sha256": "fe1320f488e03cbae4563166eb9f39c2c8b569bfc7ad6330d99e0f3f859f5282",
       "en_sha256": "af468cd9085073abf673ef2486edef860b27889b8630982ba186c3039bec386e"
     },
@@ -2321,7 +2321,7 @@
       "en_sha256": "8d05af4372fd7d5bf0049ff11f0e79ad9b4b73d38f03546d1ef9444595ab9833"
     },
     "dataList[id=1081503].levelList[level=1].name": {
-      "pl": "Lśniący falisty płomień",
+      "pl": "Lśniący Falisty Płomień",
       "kr_sha256": "e9520795b82309b332168ed082177ce72218ad2c1624cfd0eb78b6feac5a7f43",
       "en_sha256": "1f73e580b68708e77654edaa54033d817dab6e3a4185872aff849eef9f896f5c"
     },
@@ -2371,7 +2371,7 @@
       "en_sha256": "347e8ecd1bb919d7ea319f712c2775275d5a09aaf6ebd588f67c9508ac9e6a1f"
     },
     "dataList[id=1081503].levelList[level=4].name": {
-      "pl": "Lśniący falisty płomień",
+      "pl": "Lśniący Falisty Płomień",
       "kr_sha256": "e9520795b82309b332168ed082177ce72218ad2c1624cfd0eb78b6feac5a7f43",
       "en_sha256": "1f73e580b68708e77654edaa54033d817dab6e3a4185872aff849eef9f896f5c"
     },
@@ -2431,7 +2431,7 @@
       "en_sha256": "1269afbab99ceba26126c60f6920e5a6cfd434f07b9fe0d77864b04d8c7a2c37"
     },
     "dataList[id=1081505].levelList[level=1].name": {
-      "pl": "Zmiażdżyć kości",
+      "pl": "Zmiażdżyć Kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
       "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     },
@@ -2461,7 +2461,7 @@
       "en_sha256": "1f309e266211d01a64b5b64eae7cd97dada98ad44e6825afad294a92a2e9ae45"
     },
     "dataList[id=1081505].levelList[level=2].name": {
-      "pl": "Zmiażdżyć kości",
+      "pl": "Zmiażdżyć Kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
       "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     },
@@ -2491,7 +2491,7 @@
       "en_sha256": "8cd9df49afbf7f7a5593f181e0eb1e59a7d7347c18216a2713d324a72f1c8ed9"
     },
     "dataList[id=1081505].levelList[level=4].name": {
-      "pl": "Zmiażdżyć kości",
+      "pl": "Zmiażdżyć Kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
       "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     },
@@ -2531,7 +2531,7 @@
       "en_sha256": "874852604907a548c2cf16f7806fd4612f2303c164623b276bb82676ca78710f"
     },
     "dataList[id=1081506].levelList[level=1].name": {
-      "pl": "Wyrównanie szans - Lśniący falisty płomień",
+      "pl": "Wyrównanie Szans - Lśniący Falisty Płomień",
       "kr_sha256": "cf897a2bb23936f3b7717e2a98ab33a36225220c53b1db38f90daa5fa5d1377a",
       "en_sha256": "407fc2197aaf97d2ce5f7a02ddbd2256ac7dfdd3912998c0af4d587a13d866b5"
     },
@@ -2586,7 +2586,7 @@
       "en_sha256": "42d595aa525a66de2eaff330993e8c77b0fb439ee63cef25c1e234789d168350"
     },
     "dataList[id=1081506].levelList[level=4].name": {
-      "pl": "Wyrównanie szans - Lśniący falisty płomień",
+      "pl": "Wyrównanie Szans - Lśniący Falisty Płomień",
       "kr_sha256": "cf897a2bb23936f3b7717e2a98ab33a36225220c53b1db38f90daa5fa5d1377a",
       "en_sha256": "407fc2197aaf97d2ce5f7a02ddbd2256ac7dfdd3912998c0af4d587a13d866b5"
     },
@@ -3026,7 +3026,7 @@
       "en_sha256": "22491bdb373127d6d8c8ba46790d94b21609d4c99fe4a304c29c5ca8a1be09fe"
     },
     "dataList[id=1081702].levelList[level=1].name": {
-      "pl": "Ścieg łańcuszkowy i stębnowy",
+      "pl": "Ścieg Łańcuszkowy i Stębnowy",
       "kr_sha256": "38ed7dc654c87a12fd32b5e99fe3d1e8997512b3cd699687e424966e98de2e3d",
       "en_sha256": "2549c1340b8f1276b9b87be5ad1486f6098b1e871a1d4e00f946cc45198a4ce1"
     },
@@ -3051,7 +3051,7 @@
       "en_sha256": "017be43d7ebdfaf511cd00aa1405121ba5b9a3802caef81497cd2a5c7c1aa858"
     },
     "dataList[id=1081702].levelList[level=2].name": {
-      "pl": "Ścieg łańcuszkowy i stębnowy",
+      "pl": "Ścieg Łańcuszkowy i Stębnowy",
       "kr_sha256": "38ed7dc654c87a12fd32b5e99fe3d1e8997512b3cd699687e424966e98de2e3d",
       "en_sha256": "2549c1340b8f1276b9b87be5ad1486f6098b1e871a1d4e00f946cc45198a4ce1"
     },
@@ -3076,7 +3076,7 @@
       "en_sha256": "9e8fca24aeecb92cc90b5c63a7d98ca23d12e12842d778c1954d9ce20b6395ef"
     },
     "dataList[id=1081702].levelList[level=4].name": {
-      "pl": "Ścieg łańcuszkowy i stębnowy",
+      "pl": "Ścieg Łańcuszkowy i Stębnowy",
       "kr_sha256": "38ed7dc654c87a12fd32b5e99fe3d1e8997512b3cd699687e424966e98de2e3d",
       "en_sha256": "2549c1340b8f1276b9b87be5ad1486f6098b1e871a1d4e00f946cc45198a4ce1"
     },

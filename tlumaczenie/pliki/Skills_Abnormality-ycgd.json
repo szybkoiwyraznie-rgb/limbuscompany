@@ -21,7 +21,7 @@
       "en_sha256": "007de36844137a9c3f3b11b946de70af39b577776ff9493084d15f39c80b68bf"
     },
     "dataList[id=815102].levelList[level=1].name": {
-      "pl": "Smagnięcie ogonem",
+      "pl": "Smagnięcie Ogonem",
       "kr_sha256": "cb42108e99ee13e68fd6ede1a82c57ed915775da213e6dd5279c16504a0627ac",
       "en_sha256": "032b86c554fe85ae206596c237763df5ba5448163fca0708206d2cbb5057f814"
     },
@@ -51,7 +51,7 @@
       "en_sha256": "4fd95931dfac9820a81db9daa0b84da7b163ef90b472376350070ac0feb71289"
     },
     "dataList[id=815103].levelList[level=1].name": {
-      "pl": "Tchnięcie oddechu",
+      "pl": "Tchnięcie Oddechu",
       "kr_sha256": "ef7a7c58c065bd5ec76410951523edb8a4f2a0eae2200a34ba6919066d817e9b",
       "en_sha256": "4cab7fd4a16d3ea38ab295d31c28adfaf9a240bca2cef989e44ded22680214d2"
     },
@@ -96,7 +96,7 @@
       "en_sha256": "fd4901ae6a55fb6070f7ffa72acff0ffa94fd75ed42aa2248dfb99fd49233f53"
     },
     "dataList[id=815202].levelList[level=1].name": {
-      "pl": "Ostra odpowiedź",
+      "pl": "Ostra Odpowiedź",
       "kr_sha256": "0673d9b05eab5e3a81bed492ebd6c6f245bb8db8c574b52c1509691a4d75d051",
       "en_sha256": "47cd91d6d8bba3819f26df8f70e249b39dc8933036b3f6849d4007aa81cc7fa7"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "6f6fad58c6e7732f46f18b2a5425bfc25942bfa6227a498a4fe5f81d9d7e3d43"
     },
     "dataList[id=815203].levelList[level=1].name": {
-      "pl": "Bomba wodna",
+      "pl": "Bomba Wodna",
       "kr_sha256": "b3574b7e1ac1dd19ed4024f7a414e18cb9f1b9bc2e041ea0a9974b09fa76cead",
       "en_sha256": "db9b18ee60649063efec0457e63e8a8901fe75fc8e67d5010673aabfba9e8434"
     },
@@ -146,7 +146,7 @@
       "en_sha256": "2e8d8ed6111a0ccb1bbf36f7a460bd2582604ee0840885c1cd016b4df60f7641"
     },
     "dataList[id=815301].levelList[level=1].name": {
-      "pl": "Dobycie miecza",
+      "pl": "Dobycie Miecza",
       "kr_sha256": "4df915a1488bb4ab09941c0fd95a8974a67b304879bf81487c4bb7304b9d13b4",
       "en_sha256": "207d026e1ef460be4af9b61111bc8534d4e2e92e9469a7ccfcb6bf552b9bd59d"
     },
@@ -291,7 +291,7 @@
       "en_sha256": "77c5954f242cef1a822ca38400616485456ece7c276e5a16ef4fe537c0a93bd9"
     },
     "dataList[id=815305].levelList[level=1].name": {
-      "pl": "Zmiażdżyć kości",
+      "pl": "Zmiażdżyć Kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
       "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     },
@@ -311,7 +311,7 @@
       "en_sha256": "7f2034429c8f7405353deeb0e603e660f10d6c316fe681a6f37a8bcd1d949791"
     },
     "dataList[id=815307].levelList[level=1].name": {
-      "pl": "Poświęcić ciało",
+      "pl": "Poświęcić Ciało",
       "kr_sha256": "d944fcaef320d3d7fe1dff98413f36a7bc465c43fdebcb234ed1718cbbdb2034",
       "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0"
     },
@@ -346,7 +346,7 @@
       "en_sha256": "532c8853f8cae17e4deae295a552c01c823a2af58163f26a1056dfc3ea60d1d2"
     },
     "dataList[id=815405].levelList[level=1].name": {
-      "pl": "Zmiażdżyć kości",
+      "pl": "Zmiażdżyć Kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
       "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     },
@@ -356,7 +356,7 @@
       "en_sha256": "a9ce0e4b93eabfcf42d70e6a7c5153f02f7b5cca2e037de123bb29182bfa732d"
     },
     "dataList[id=815408].levelList[level=1].name": {
-      "pl": "Taniec ostrzy",
+      "pl": "Taniec Ostrzy",
       "kr_sha256": "bdd3dcd95e4961d3f3645f0dc3776cda437cd3af7217161704f6c2f6a0eeefdb",
       "en_sha256": "d2f6facf21cd28d0a109a216d4c4288d1b2cc6d08016aae335c9538012108c7f"
     },
@@ -371,7 +371,7 @@
       "en_sha256": "4504311b7cfe794cb6052d8e85e4c259346cd77ff0e7f5469152dbd403b8dc9a"
     },
     "dataList[id=815409].levelList[level=1].name": {
-      "pl": "Zmiażdżyć kości",
+      "pl": "Zmiażdżyć Kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
       "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     }

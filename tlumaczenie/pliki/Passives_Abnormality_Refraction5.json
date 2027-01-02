@@ -6,7 +6,7 @@
       "en_sha256": "923706032b6face191d7436e889ce0d8cad1b6f4c69509a15e566c4c7a3ce235"
     },
     "dataList[id=863001].name": {
-      "pl": "Walka wręcz",
+      "pl": "Walka Wręcz",
       "kr_sha256": "8d48200582edabe5b9674fff03c42905796e2ba13214ab978828755d43040693",
       "en_sha256": "e5e8c7833f6074c6319801d9cd14b31f04e4151dd05e4d6ad91bbfdea4e899a1"
     },
@@ -26,7 +26,7 @@
       "en_sha256": "688c4524a0f66aea2ae6e4399f022bbb6a6aac36cdc7c66cfd44af65a7340e2c"
     },
     "dataList[id=863003].name": {
-      "pl": "Przywołanie celów",
+      "pl": "Przywołanie Celów",
       "kr_sha256": "1f0303b4de29f67d4879ea97accea388ab152327b4697b8e7b1760515201546d",
       "en_sha256": "6f8af9e1ed9b8bf14625c79374022bfa96226a68c4f7d232902de5ba609aee0c"
     },
@@ -36,7 +36,7 @@
       "en_sha256": "2205b85c20a9d43adcd4e2aaf26b7d2736b277bb6ed6cfc5d62c244c718502f8"
     },
     "dataList[id=863004].name": {
-      "pl": "Wyznaczenie celu",
+      "pl": "Wyznaczenie Celu",
       "kr_sha256": "4f306a14096115226395696bc0e843f092bdff6f30f4b9c97355580f28adf05c",
       "en_sha256": "d8e71032b725ade3580e62f80395b91d91fa3223b1e7fe27a3510f587cdb835a"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "b9ed7ddd5050eca60b9ac61f10ca1ffa17e3a4b03b3377ad205a4229566ca02a"
     },
     "dataList[id=863101].name": {
-      "pl": "Wyznaczona egzekucja",
+      "pl": "Wyznaczona Egzekucja",
       "kr_sha256": "5ea7e5f301db45e0b8a407166c788689e5c656e757b297cbe15d653bc5954e6e",
       "en_sha256": "a3e70fa97da3e3195e5a98ef79cdf0f5acabaa2ff3d62536375707808b0aa336"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "ee42f0180769a7c792457c0e5d28586bb7f8c6b35f14f45a35d6278558c8371f"
     },
     "dataList[id=863103].name": {
-      "pl": "To nie ja",
+      "pl": "To nie Ja",
       "kr_sha256": "275d990715b3febce8d88b4a66189bbb9fd7e1747d0fbb30c6cd9af7f031af40",
       "en_sha256": "1a77138de0a5b9fe40f635effaf177032035514172bcae8a8152f4d0667e5f66"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "eeec44041332ed0a5d90c64de365cad40919faad327e8bac2e7a28213ab410bf"
     },
     "dataList[id=863201].name": {
-      "pl": "Dopływ tlenu",
+      "pl": "Dopływ Tlenu",
       "kr_sha256": "42b406eeb8368928f6063f3ba1a49b003bc0f79bd2d4f8a490d12741daae5955",
       "en_sha256": "23726c20268e231ed86e2a88ea988e62fed0ef3713709777d81ff6298ac79a08"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "3557c36a51cee176146a49a22ec1048f7769c2346cdf5d42ac17257b5d088665"
     },
     "dataList[id=863202].name": {
-      "pl": "Głęboki wdech",
+      "pl": "Głęboki Wdech",
       "kr_sha256": "83337333dafa5d66eeb4bc6939edccd18de9c870bded1e2955aafa43e7f8d619",
       "en_sha256": "8f8d76b7e801d45220934647817151e1cd466b866ffc97611dc4f02830177a6b"
     },
@@ -96,7 +96,7 @@
       "en_sha256": "7dac2a3a62cfa318686b86f855206c43aba7cbabd2db83c1c57038a369fd00bd"
     },
     "dataList[id=863203].name": {
-      "pl": "Nasycenie tlenem",
+      "pl": "Nasycenie Tlenem",
       "kr_sha256": "46cdc6d3a46ef340392a97f0a9d859e0e7d56105b34a881f127ef4c98bd951a7",
       "en_sha256": "33aeff45639b03c13f8b49da0aed702f28bc39851e6ed7cc12ab80756df83275"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "d3b8b14242f57ac5bfefb5343219cf91b5dd18453a6dd25220b7c4254bdc48b3"
     },
     "dataList[id=863204].name": {
-      "pl": "Zmiażdżone żebra",
+      "pl": "Zmiażdżone Żebra",
       "kr_sha256": "d1ecf3331a9f6fe32ec9c61b5dd79a6a672499bb024e9d1958275ce7d3963c3e",
       "en_sha256": "0e7b123819e0776a8ed4ae71b818f435af200246cc032567cf0408923810fa77"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "eda9362f92c6bc2cc7039d8619a2766890073218a3ed917e901974a1690b407a"
     },
     "dataList[id=863205].name": {
-      "pl": "Odrastające żebra",
+      "pl": "Odrastające Żebra",
       "kr_sha256": "7330fa44b3245d04d26a35a6501155e06b5a05b3d583636103f7facf583abaa6",
       "en_sha256": "6bb088acb00017d3544a7a09f3273f4a86e54a35f5ddbf8738286310d6bf90c5"
     },
@@ -126,7 +126,7 @@
       "en_sha256": "f44959b5aa7e5377730046efb7039bdf491f403cf73bafe3084866c7115bd9fe"
     },
     "dataList[id=863206].name": {
-      "pl": "Rozdzierające cierpienie",
+      "pl": "Rozdzierające Cierpienie",
       "kr_sha256": "8f806241cb15c35fd1c1f64158071d20ef236307bf07b4acc7ccc8d79a242619",
       "en_sha256": "f396aa3d31e738318e5327bae4b807eac6e639b429426d5022b3bfd9d61ad912"
     },
@@ -136,7 +136,7 @@
       "en_sha256": "862f3c0d41e0142ad84ab8f87b9d971c6c9748e502388791c0e5758dc4a5e81f"
     },
     "dataList[id=863207].name": {
-      "pl": "Krzyk rozpaczy",
+      "pl": "Krzyk Rozpaczy",
       "kr_sha256": "78c346d033ff1a62023761e575ece1f1a4fbf5908caf6fd584e425c436ca2f1f",
       "en_sha256": "b89ec21bab6e434bb8d55fd8cb8fba993e78424270628ecad5888f55bf37f551"
     },
@@ -156,7 +156,7 @@
       "en_sha256": "1ea35db3f81552e1e8a4ee1c66161f3e648bc0e70d8d6009022812346f9567a2"
     },
     "dataList[id=863301].name": {
-      "pl": "Rozpustne płatki",
+      "pl": "Rozpustne Płatki",
       "kr_sha256": "dfda59e42027b565c9bf29267f1624390afe22a612ca2cf6062bac2f9346f303",
       "en_sha256": "6373272006fb7d42f22d064fdd75a72bacd2f924e4002c574dbe205ce6af04ca"
     },
@@ -186,7 +186,7 @@
       "en_sha256": "38f0bd9ba928696352157652c7bd6a9a347d33118bfb52269ff5f42603bf32f7"
     },
     "dataList[id=863304].name": {
-      "pl": "Okrutna woń krwi",
+      "pl": "Okrutna Woń Krwi",
       "kr_sha256": "0b7d27b3d6e05c37da2ac51b32c20d22ff922dc04d98bac2e55c6c0d6fc3aa66",
       "en_sha256": "54e6167ce18c2ce52127e52e3fb7dc04ea8dadae0ce22cbc8060a47a31e1a995"
     },
@@ -196,7 +196,7 @@
       "en_sha256": "9f4aad0ece032e579ed2ebc3057360ef8a42a612846c5bc6771525581489eedd"
     },
     "dataList[id=863305].name": {
-      "pl": "Załamany grzech",
+      "pl": "Załamany Grzech",
       "kr_sha256": "dea30bcc9add22c0fab93d0b60b6373fc84042d89be36b4c9ff4cc7d901d46df",
       "en_sha256": "9f8de9a9d9fbff71a2bd13aacc430d84c2fde4a260d7e829c75f5ea2141e9cb2"
     },
@@ -206,7 +206,7 @@
       "en_sha256": "ec6931d6ee9956828c3351234999bfc1d638099c0a98f699f6957210b4342173"
     },
     "dataList[id=863306].name": {
-      "pl": "Ostry cierń",
+      "pl": "Ostry Cierń",
       "kr_sha256": "1193d5b8cb4cc14e0c2c8a919ebf222189352503c7750068c4eac995650393c6",
       "en_sha256": "986d9f6535006a9688732b3c1504d42635a34b394697471d31e537752af0dd44"
     },
@@ -216,7 +216,7 @@
       "en_sha256": "06c74001a5980c7a121f6a693a069499a2864db17db7a443a005fa90e8583822"
     },
     "dataList[id=863307].name": {
-      "pl": "Niekończące się pragnienie",
+      "pl": "Niekończące się Pragnienie",
       "kr_sha256": "d552ccab24dedd0c4f343343caaeb5ebda233ba21032ed4da7288cd199861c96",
       "en_sha256": "2c76aecffb57877aed8a0b8f5547ab0c90e020e28f1715b3aeb6e9f665096c86"
     },
@@ -226,7 +226,7 @@
       "en_sha256": "1dae510201e30d3a5aea0b05b40f436f8a0fe454164487058cef09a43c8464f4"
     },
     "dataList[id=863308].name": {
-      "pl": "Niekończące się łaknienie",
+      "pl": "Niekończące się Łaknienie",
       "kr_sha256": "e9eaa286e940de49f5fde12ad4d229799c77677a5d915f34ace872ff00b6d707",
       "en_sha256": "2e4582123b57bc605b376ae4541ede519fb116b916fa79c4c6b9f13155de18a1"
     },
@@ -236,7 +236,7 @@
       "en_sha256": "1492cd7e2d937c6e82cd8425605e4f205a11357bc4eb9e9bc8943289121f1b9c"
     },
     "dataList[id=863309].name": {
-      "pl": "Wzrost współczynnika załamania",
+      "pl": "Wzrost Współczynnika Załamania",
       "kr_sha256": "6ed11c1246bddb8f3ff1643aa9c75041c61cc20f78593347f81bc68544b3b029",
       "en_sha256": "2c3e41756a3c14a164c23058791bdf66ed3d751aac7f3a35d516213166479e1a"
     }

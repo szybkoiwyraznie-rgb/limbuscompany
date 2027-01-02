@@ -1,0 +1,75 @@
+# Notatki Dantego (encyklopedia świata) oraz Teatr Opowieści — Limbus Company
+
+Hasła i pełne wpisy encyklopedyczne Dantego o świecie Miasta, Korporacjach i Grzesznikach oraz opisy rozdziałów i opowiadań w Teatrze Opowieści.
+
+Polski tekst wpisujesz w **jednej linii** po `PL:`. Znacznik `\n` oznacza łamanie linii w oknie gry — zachowaj go tam, gdzie napis ma mieć kilka wierszy. Nie zmieniaj linii `źródło:`, `limit:`, `tokeny:` ani `EN:`.
+
+## Notatki Dantego — hasło: StoryTheaterDanteNote_15
+- plik gry: `StoryTheaterDanteNote_15.json`
+
+1. [Notatki Dantego — hasło [LeNoir] — tekst] 르누아르
+   źródło: StoryTheaterDanteNote_15.json :: dataList[id=LeNoir].content
+   limit: do 120 znaków
+   EN: Le Noir
+   PL: Le Noir
+2. [Notatki Dantego — hasło [LeRouge] — tekst] 르루주
+   źródło: StoryTheaterDanteNote_15.json :: dataList[id=LeRouge].content
+   limit: do 120 znaków
+   EN: Le Rouge
+   PL: Le Rouge
+3. [Notatki Dantego — hasło [LeKhaki] — tekst] 르카키
+   źródło: StoryTheaterDanteNote_15.json :: dataList[id=LeKhaki].content
+   limit: do 120 znaków
+   EN: Le Kaki
+   PL: Le Kaki
+4. [Notatki Dantego — hasło [LeNeant] — tekst] 르네앙
+   źródło: StoryTheaterDanteNote_15.json :: dataList[id=LeNeant].content
+   limit: do 120 znaków
+   EN: Le Néant
+   PL: Le Néant
+
+## Notatki Dantego — treść wpisu: StoryTheaterDanteNoteDetail_15
+- plik gry: `StoryTheaterDanteNoteDetail_15.json`
+
+5. [Notatki Dantego — treść wpisu [DanteNoteDetail_187] — opis] - 백화점의 균열을 메우고 있는 황금송진을 보존하려는 세력.\n- 검은 신, 신부 모리스의 말을 따르며 황금송진의 고갈을 막으려 한다.\n- 르누아르의 옷은 어떤 면에서 보면 세련되었다고 느껴질 법하다. 어떤 부분은 고급스러운 의체 같기도 하고… 하지만 또 만져보면 너무 단단하고 꽉 죄어서 불편한 갑옷 같아 보이기도 했다.\n- 르누아르의 ‘보존’ 끝에 다다른 백화점의 결말은 다시는 경험하고 싶지 않다. 나와 뫼르소를 제외한 수감자들의 정신이 리셋되는 것이 다행이라고 여겨질 정도로. 한없이 긴 시간을 그저 바라보기만 하는 것은 끔찍했다…
+   źródło: StoryTheaterDanteNoteDetail_15.json :: dataList[id=DanteNoteDetail_187].desc
+   limit: do 1300 znaków
+   tokeny: zachowaj dokładnie: \n
+   EN: - Le Noir are those who sought to preserve the Golden Resin that filled the Grand Magasin's fractures, which held it together from falling apart.\n- They took Maurice's—the Chaplain and the Obsidian God's—words as gospel and sought to prevent the Golden Resin from being depleted.\n- One could look at Le Noir's style and get an impression of elegance and refinement. Some even look like premium prostheses... But they feel rigid and tight, refusing to give even a little to the touch; they're less clothing and more a restrictive suit of armor that's a size too small.\n- When we followed Le Noir's path of preservation to its ultimate conclusion, we met an end that... couldn't be described as anything but excruciating. I don't want to experience anything like it again. It was so awful that I felt a degree of relief when I saw that the Sinners' (other than my own and Meursault's) memories were reset soon afterward. Unable to do anything other than watch as time went by, for a stretch that felt endless... It was so... horrible.
+   PL: - Frakcja, która chce zachować Złotą Żywicę wypełniającą pęknięcia domu towarowego.\n- Słucha Czarnego Boga, kapelana Maurice'a, i próbuje nie dopuścić do wyczerpania Złotej Żywicy.\n- Stroje Le Noir mogą się z pewnej strony wydawać wytworne. Niektóre części przypominają wręcz luksusowe protezy… ale w dotyku okazują się tak sztywne i ciasne, że bardziej przypominają niewygodną zbroję.\n- Końca, do którego doprowadziło dom towarowy ‘zachowanie’ Le Noir, nie chcę przeżyć nigdy więcej. Było tak źle, że niemal z ulgą przyjąłem, że umysły Grzeszników, poza moim i Meursaulta, zostały zresetowane. Bezczynne patrzenie przez nieskończenie długi czas było straszne…
+6. [Notatki Dantego — treść wpisu [DanteNoteDetail_188] — opis] - 백화점의 균열을 메우고 있는 황금가죽을 고갈시키려는 세력.\n- 뿌이… 아니, 붉은 신의 말을 따르며 백화점의 모든 것을 먹어 치우고 소비하려 한다.\n- 르루주의 옷은 화려한 느낌이지만… 옷감이 무엇인지 알고 난다면 조금 거부감이 들었던 것 같다.\n- 르루주의 ‘소비’ 끝에 다다른 백화점의 결말은 허무했다. 우리는 성장한 뿌이의 식사를 바라보며 백화점이 무너지는 것을 지켜볼 수밖에 없었다. 우리의 선택이 가져올 결과를 어렴풋이 알긴 했지만… 막상 마주하니 이상한 기분이 들었다.
+   źródło: StoryTheaterDanteNoteDetail_15.json :: dataList[id=DanteNoteDetail_188].desc
+   limit: do 1090 znaków
+   tokeny: zachowaj dokładnie: \n
+   EN: - Le Rouge are those who had sought to deplete the Golden Hide that filled the Grand Magasin's fractures.\n- Pwie... no, the Crimson God is the one they listen to. They wanted to eat up everything the Grand Magasin holds, to consume and consume until there was nothing left.\n- The fashion of the Rouges really aims to showcase the concept of "dazzling," but once I found out what the material was... I have to admit that it put me off a little.\n- The ending that the Grand Magasin reached following the Rouges' "consumption" left it stripped bare and empty. All we could do was watch Pwie, all grown up by then, devour everything—<i>everything</i>—while the entire department store came down. We had a faint idea what we were getting into when we made the choice, but... it felt unsettling to see the consequence of that choice play out for ourselves, to say the least.
+   PL: - Frakcja, która chce wyczerpać Złotą Skórę wypełniającą pęknięcia domu towarowego.\n- Słucha Pwie… nie, Szkarłatnego Boga, i chce pożreć i skonsumować wszystko, co jest w domu towarowym.\n- Stroje Le Rouge są olśniewające… ale gdy dowiedziałem się, z czego jest materiał, poczułem chyba lekką odrazę.\n- Koniec, do którego doprowadziła dom towarowy ‘konsumpcja’ Le Rouge, był pusty. Mogliśmy tylko patrzeć, jak dorosła Pwie je, a dom towarowy się wali. Mniej więcej wiedzieliśmy, do czego doprowadzi nasz wybór… ale kiedy przyszło to zobaczyć, poczułem się dziwnie.
+7. [Notatki Dantego — treść wpisu [DanteNoteDetail_189] — opis] - 르누아르, 르루주 어느 쪽에도 속하지 않은 채 백화점에서 떠도는… 겉도는 고객들이다.\n- 르누아르나 르루주와 달리 공통된 목표나 소속감을 가진 집단은 아닌 것 같다.\n- 백화점의 흐름에 따라 움직인다. 눈알을 벌고, 소비하고, 유행을 따라간다. 어쩌면 백화점의 목적에 가장 충실한 집단일지도 모르겠다.\n- 플로어 매니저들도 르카키라고 봐야 하나? 기회가 되면 나중에 잔느에게 물어봐야겠다.
+   źródło: StoryTheaterDanteNoteDetail_15.json :: dataList[id=DanteNoteDetail_189].desc
+   limit: do 850 znaków
+   tokeny: zachowaj dokładnie: \n
+   EN: - They're the customers who joined neither Le Noir nor Le Rouge. They wandered around the store... drifting as though they never quite fit in.\n- Unlike Le Noir or Le Rouge, they didn't seem to have a common goal. I'm not sure they even consider themselves an established faction.\n- They just did whatever they had to do in the Grand Magasin, always "going with the flow": earned eyeballs, spent them, kept up with the latest fashions. Come to think of it, maybe they were the ones doing exactly what the department store wanted its customers to do.\n- I wonder where that leaves the Floor Managers. Would they count as Le Kaki, too? Maybe I'll ask Jeanne if I get a chance.
+   PL: - To klienci, którzy nie należą ani do Le Noir, ani do Le Rouge, tylko błąkają się po domu towarowym… trzymają się z boku.\n- W odróżnieniu od Le Noir i Le Rouge nie wydają się grupą o wspólnym celu ani poczuciu przynależności.\n- Płyną z nurtem domu towarowego. Zarabiają gałki oczne, wydają je, nadążają za modą. Może właśnie oni najwierniej spełniają cel domu towarowego.\n- Czy kierowników pięter też trzeba liczyć do Le Kaki? Jeśli będzie okazja, zapytam później Jeanne.
+8. [Notatki Dantego — treść wpisu [DanteNoteDetail_190] — opis] - 소속을 숨긴 채 백화점을 붕괴시키려는 세력.\n- 황금가죽, 황금송진에서 새어 나오는 목소리를 따른다.\n- 르네앙의 거인은 크로머… 였다. 칼프 마을에서 만난 크로머의 언니.\n- 다른 르네앙과는 달리, 크로머는 딱히 햇빛을 따르는 건 아닌 것 같기도 하고…\n- 신부와 전투를 치르고 나온 뒤 이들이 백화점을 점거했다.\n- 아, 5층은 성장한 뿌이와 르루주가 차지했으니 전부는 아닐지도…
+   źródło: StoryTheaterDanteNoteDetail_15.json :: dataList[id=DanteNoteDetail_190].desc
+   limit: do 880 znaków
+   tokeny: zachowaj dokładnie: \n
+   EN: - The faction that wanted to see the department store collapse. Its members kept to themselves, not letting anyone know who they were with.\n- The voice coming from the Golden Hide or, as some called it, the Golden Resin, was the one they followed.\n- The Giant of Le Néant turned out to be... Kromer. The older sister of the Kromer we met in Calw.\n- Although... I'm not sure Kromer herself was following the sunshine, the way the others in Le Néant were.\n- Once we'd fought the Chaplain and made it back out, we found them in control of the entire Grand Magasin.\n- That is, except for 5F. Pwie, all grown up by then, took that floor over with Le Rouge. So... maybe not the "entire" department store.
+   PL: - Frakcja, która ukrywa przynależność i chce doprowadzić do upadku domu towarowego.\n- Słucha głosu sączącego się ze Złotej Skóry i Złotej Żywicy.\n- Olbrzymem Le Néant była Kromer… Starsza siostra Kromer, którą spotkaliśmy w miasteczku Calw.\n- W odróżnieniu od reszty Le Néant Kromer chyba nie szła tak całkiem za słońcem…\n- Kiedy wyszliśmy po walce z kapelanem, to oni zajęli dom towarowy.\n- A, 5. piętro zajęła dorosła Pwie z Le Rouge, więc może nie cały…
+9. [Notatki Dantego — treść wpisu [DanteNoteDetail_191] — opis] - 재고정리’ 라고 불리는 초기화로 정기적으로 백화점을 정리한다. 경험 통조림 원료의 생산량과 관련이 있다는 것 같다.\n- 시간을 되돌리는 것처럼 보이지만 기억소거에 가깝다는 것 같다. 그러는 편이 에너지 소모도 적고 경제적이라고 잔느가 덧붙이기도 했다.\n- 대부분의 문제는 에너지 탓인 것 같네…\n- 뫼르소의 어머니가 사망한 뒤로 완전 초기화는 불가능하고, 특정 시점까지만 가능하다고 한다.\n- 시지프 백화점 내부의 시간과 바깥의 시간은 다르게 흐르는 것 같다. 밖으로 나와보니 겨우… 아니, 어느새 3개월이 흘러있었다. \n- 현실에서는 수많은 캡슐로 가득한 거대한 탑의 모습이다. 실제로 시지프 탑이라고 불리기도 하고.\n- 시지프 탑의 내부에는 수많은, 아니 3억 명의 사람들이 캡슐에 담겨져 있었다. 뫼르소도 아마 저 캡슐 중 하나에 들어있었겠지.
+   źródło: StoryTheaterDanteNoteDetail_15.json :: dataList[id=DanteNoteDetail_191].desc
+   limit: do 1560 znaków
+   tokeny: zachowaj dokładnie: \n
+   EN: - Every so often, the Grand Magasin put everything in order with a system reset called "Liquidation." It seemed to have something to do with how much Experience Batter they could produce for Canned Experience.\n- From the inside, it felt like someone had wound back the flow of time itself, but in practice, it was closer to a Memory Wipe Procedure, apparently. Jeanne pointed out that it was the most economical method because it costs less and didn't take as much energy.\n- Energy seems to be the sticking point in the City more often than not...\n- Apparently a reset could only take the Grand Magasin back so far. A full reset hadn't been possible since the death of Meursault's mother.\n- Time inside the Grand Magasin Sisyphe didn't seem to run the way it does outside. When we stepped out again, only 3—I mean, 3 whole months—had gone by without our noticing.\n- In reality, the Grand Magasin—the Sisyphe System—is a towering structure, a mega-prison filled with more vats and capsules than I could count. It has a name to match: The Sisyphe Tower.\n- There were any number of people lying in capsules within the tower. Actually, there was a count: 300 million. Meursault was probably stored in one of the vats, too, before he got out.
+   PL: - Dom towarowy jest regularnie porządkowany resetem zwanym ‘likwidacją zapasów’. Podobno ma to związek z ilością surowca do konserw z doświadczeniem.\n- Wygląda to jak cofanie czasu, ale podobno bliżej temu do wymazania pamięci. Jeanne dodała, że tak zużywa się mniej energii, więc jest to bardziej ekonomiczne.\n- Większość problemów to chyba kwestia energii…\n- Od śmierci matki Meursaulta pełny reset jest podobno niemożliwy, da się cofnąć tylko do określonego momentu.\n- Czas w Domu Towarowym Sisyphe płynie chyba inaczej niż na zewnątrz. Kiedy wyszliśmy, minęły zaledwie… nie, aż trzy miesiące.\n- W rzeczywistości to olbrzymia wieża pełna niezliczonych kapsuł. Zresztą naprawdę nazywa się ją Wieżą Sisyphe.\n- W Wieży Sisyphe w kapsułach leżało mnóstwo, nie, 300 milionów ludzi. Meursault pewnie też leżał w jednej z nich.
+10. [Notatki Dantego — treść wpisu [DanteNoteDetail_192] — opis] - 시지프 시스템의 관리자를 N사에서는 거인이라고 부른다. 잔느의 말에 따르면 이곳을 지탱하기 때문에 거인이라는 것 같은데… 거대한 백화점을 짊어지고 있다는 의미인가?\n- 거인은 자원 혹은 시스템의 일부로 취급되는 것 같다.\n- 뫼르소의 혐의도 살인죄가 아닌 ‘중대한 재물 손괴’ 인 것을 보면….\n- 뫼르소의 어머니가 커피로 뫼르소를 훈련했던 것처럼, 거인의 능력도 훈련이나 연습으로 계속 성장 시켜야 하는 걸까? 물론 애초에 구토감을 느낄 수 있어야 의미가 있겠지만.
+   źródło: StoryTheaterDanteNoteDetail_15.json :: dataList[id=DanteNoteDetail_192].desc
+   limit: do 910 znaków
+   tokeny: zachowaj dokładnie: \n
+   EN: - The Managers of the N Corp. Sisyphe System are called "Giants." Jeanne said something about how the Giants are "pillars that keep this place standing"... Did she mean to say that they're carrying a massive department store on their shoulders?\n- The Giants are treated as mere resources or cogs that keep the Sisyphe System running.\n- I mean, the crime they slapped on Meursault was "aggravated criminal property damage." I don't know what other evidence we need...\n- I wonder if a Giant's abilities are something to be cultivated and practiced, like how Meursault's mother used coffee to train Meursault in that one memory. Though... I guess one would first need to feel that sense of nausea to even know where to start.
+   PL: - Zarządców Systemu Sisyphe N Corp. nazywa Olbrzymami. Według Jeanne nazywa się ich tak, bo podtrzymują to miejsce… Czyżby chodziło o to, że dźwigają na barkach ogromny dom towarowy?\n- Olbrzymów traktuje się chyba jak zasób albo część systemu.\n- Skoro nawet Meursaulta oskarżono nie o zabójstwo, tylko o ‘poważne zniszczenie mienia’….\n- Skoro matka Meursaulta ćwiczyła go kawą, to może zdolności Olbrzyma też trzeba rozwijać ćwiczeniem i treningiem? Oczywiście najpierw trzeba w ogóle umieć poczuć mdłości, żeby to miało sens.
+11. [Notatki Dantego — treść wpisu [DanteNoteDetail_193] — opis] - 시지프 백화점이라는, 원래 세계와는 다른 곳에서도 황금가지는 쓸 수 있었다.\n- 거인을 대신해 황금가지를 꽂아 놨지만 원래 기능까지 돌아오지 않은 것으로 볼 때, 인간을 완벽히 대신하지는 못하는 걸까? 아니면… 대신하지 않았던 걸까.\n- 워더링하이츠에서는 다른 거울 세계의 인격을 불러오는 데 쓰이기도 했었지. 이번에는 그 매개체가 아니라 인간 하나를 대리하는 형태로 활용했었고… 그렇다면 혹시…\n- 아니다. 아직은 억측이라는 생각이 든다. 다른 예시가 하나쯤 더 생긴다면… 생각해 볼 여지가 있을 것 같다.
+   źródło: StoryTheaterDanteNoteDetail_15.json :: dataList[id=DanteNoteDetail_193].desc
+   limit: do 940 znaków
+   tokeny: zachowaj dokładnie: \n
+   EN: - The Golden Bough's powers were still potent in the Grand Magasin Sisyphe, a virtual world separated from our own.\n- Despite being planted to take over the role of a Giant, it could not fully restore all functions of the department store, with certain important powers still being absent. Perhaps it's unable to fully replace a person? Or perhaps... it <i>didn't</i>.\n- Back at Wuthering Heights, it was used to summon Identities from different Mirror Worlds. And this time, instead of acting as a medium between worlds, it was used to take the role of a whole person... Then, could it possibly—\n- Hmm, no. Better not make assumptions I can't back up. With another case involving the Golden Bough, maybe, just maybe... I'll consider that possibility.
+   PL: - Złotej Gałęzi dało się użyć nawet w Domu Towarowym Sisyphe, miejscu innym niż nasz świat.\n- Wbiliśmy Złotą Gałąź w miejsce Olbrzyma, ale skoro dom towarowy nie odzyskał wszystkich funkcji, to może nie potrafi w pełni zastąpić człowieka? Albo… nie zastąpiła go.\n- W Wuthering Heights posłużyła też do przywołania Tożsamości z innego lustrzanego świata. Tym razem użyliśmy jej nie jako pośrednika, tylko jako zastępstwa za jednego człowieka… A jeśli tak, to może…\n- Nie. Na razie to chyba zbyt śmiałe przypuszczenie. Gdyby pojawił się jeszcze jeden przykład… może byłoby nad czym się zastanowić.

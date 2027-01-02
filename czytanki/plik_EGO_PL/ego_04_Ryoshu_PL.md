@@ -333,11 +333,11 @@ Moneta 1: [Przy trafieniu] Nakłada: [Zatonięcie] 6
 Moneta 1: [Po ataku] Nakłada na wszystkich sojuszników: [Przyrost Zasobów E.G.O +] 1, a na następną turę: [Przyspieszenie] 1  
 Moneta 1: [Po ataku reszką] Nakłada na następną turę na wszystkich sojuszników: [Przyrost Zasobów E.G.O +] 1 (1 raz na turę)
 
-#### Pasywka: Otwarta puszka
+#### Pasywka: Otwarta Puszka
 
 Trafienie wroga z [Zatonięcie] co najmniej 5 nakłada: Spadek Mocy Obrony 1 (maks. 5 razy na turę)
 
-#### Pasywka: Otwarta puszka
+#### Pasywka: Otwarta Puszka
 
 Trafienie wroga z [Zatonięcie] co najmniej 5 nakłada: [Spadek Mocy Obrony] 1 (maks. 5 razy na turę)  
   
@@ -402,7 +402,7 @@ Atakuje losowy cel
 Moneta 1: [Przy trafieniu] Zyskuje: Oddech (licznik +1)  
 Moneta 1: [Przy trafieniu krytycznym] Jeśli [Oddech] na sobie wynosi co najmniej 10: obrażenia krytyczne +30%
 
-#### Pasywka: Pożeranie snów
+#### Pasywka: Pożeranie Snów
 
 Po trafieniu krytycznym umiejętnością typu Pycha: licznik Oddechu +1 (maks. 3 razy na turę)
 
@@ -468,7 +468,7 @@ Moneta 1: [Przy trafieniu] Jeśli cel ma efekt [Krwawienie]: obrażenia +(moc ef
 Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (10 + rezonans x 2,5) (maks. 25, w dół)  
 Moneta 1: [Przy trafieniu] Nakłada: [Krwawienie] (licznik +5)
 
-#### Pasywka: Ślad spojrzenia
+#### Pasywka: Ślad Spojrzenia
 
 Po każdym użyciu bazowej umiejętności ataku przeciw wrogowi zyskuje dodatkowo 1 zasób E.G.O losowego, najsłabiej zgromadzonego typu innego niż typ użytej umiejętności (maks. 2 razy na turę)
 

@@ -51,7 +51,7 @@
       "en_sha256": "77730b57f4bce2a2c6b0d1686343ab80057431a53ce2664207970f5a9a0fda62"
     },
     "dataList[id=139003].levelList[level=1].name": {
-      "pl": "Drżenie ziemi",
+      "pl": "Drżenie Ziemi",
       "kr_sha256": "0ea5677366b51a38cf1266dbef213b3a7f17157a29b4422a39b02a9f3287431e",
       "en_sha256": "46dc99ecbadf8eb35f82819e8d6d11b88538fc90ef6c908db72b711bde294865"
     },
@@ -66,12 +66,12 @@
       "en_sha256": "77730b57f4bce2a2c6b0d1686343ab80057431a53ce2664207970f5a9a0fda62"
     },
     "dataList[id=139004].levelList[level=1].name": {
-      "pl": "Żywa ofiara",
+      "pl": "Żywa Ofiara",
       "kr_sha256": "ac91a2271233d4d2d9cc46fc5fe2cfd269565c52635cf5c12ed12a74673e58dd",
       "en_sha256": "637d1ead7ce13fc8fd6b84a8245461ee1b0f1c049f3fa4e9aef750c3c895aa97"
     },
     "dataList[id=139005].levelList[level=1].name": {
-      "pl": "Płonący wszechświat",
+      "pl": "Płonący Wszechświat",
       "kr_sha256": "e378c95ef989b2df6a0bd0d6c78f94957be5a6c803d9139a45d74a260c838357",
       "en_sha256": "3cfaf47b2f5bc7736049cba005db0c94747f693e86a3a7659f13458b3501a78a"
     },
@@ -81,7 +81,7 @@
       "en_sha256": "5ff167575e0c7e71ef9feb7c94693411097cbd588e9bbb009c125a3b3b9aa9df"
     },
     "dataList[id=139006].levelList[level=1].name": {
-      "pl": "Niewzruszony ołtarz",
+      "pl": "Niewzruszony Ołtarz",
       "kr_sha256": "e08aeea563b1bd53b3d0d236bc3c4bb1ad2ffa64e6564d19f1607a31ce8e64a1",
       "en_sha256": "196bf3826cd390687c14f4e722f30ef55c630cb8b573378b678e0632bd3a88a0"
     },
@@ -91,7 +91,7 @@
       "en_sha256": "2492a9955e8eee1a796713ce1941363e2a50cac031a1d196d5827775e362cb6d"
     },
     "dataList[id=139007].levelList[level=1].name": {
-      "pl": "Płonący wszechświat",
+      "pl": "Płonący Wszechświat",
       "kr_sha256": "e378c95ef989b2df6a0bd0d6c78f94957be5a6c803d9139a45d74a260c838357",
       "en_sha256": "3cfaf47b2f5bc7736049cba005db0c94747f693e86a3a7659f13458b3501a78a"
     },
@@ -146,7 +146,7 @@
       "en_sha256": "77bd2688b6933d41f5fedbd0c17e0c99ad35e838bbe2cde2fc8e8402e9145bb7"
     },
     "dataList[id=139201].levelList[level=1].name": {
-      "pl": "Zionięcie ogniem",
+      "pl": "Zionięcie Ogniem",
       "kr_sha256": "a6fe2ef1c0ac3f91911dff60d2515bfe8be1efff0931133c062dfabcee4324c3",
       "en_sha256": "2faea3c925909d2c59df8acce6d99f91afc5bcb282de5147c13a3f662d8c453a"
     },
@@ -166,7 +166,7 @@
       "en_sha256": "77bd2688b6933d41f5fedbd0c17e0c99ad35e838bbe2cde2fc8e8402e9145bb7"
     },
     "dataList[id=139202].levelList[level=1].name": {
-      "pl": "Bolesny wypad",
+      "pl": "Bolesny Wypad",
       "kr_sha256": "d94b63b133491a98134fee171ba961f19b3a16cf0a43b694b330eb5f82b6a713",
       "en_sha256": "efee2243cbf1a66f247cdc858c22d808fc7dfa7a3fac303274bfc10311f53d2c"
     },
@@ -196,7 +196,7 @@
       "en_sha256": "77bd2688b6933d41f5fedbd0c17e0c99ad35e838bbe2cde2fc8e8402e9145bb7"
     },
     "dataList[id=139203].levelList[level=1].name": {
-      "pl": "Bolesne drapnięcie",
+      "pl": "Bolesne Drapnięcie",
       "kr_sha256": "39533831e8f425428fe7e4eacea1e30885d9fa180dd960a9691a0c37cda12db9",
       "en_sha256": "f2b53e6a2e13bd0b915095c06d782ebe30a0710a62b2909e3def7861cca19d11"
     },
@@ -611,7 +611,7 @@
       "en_sha256": "aa9f3570f5f5caddc11ad79fc43b98e6e8bc97ea12599adde84aff74c16b2800"
     },
     "dataList[id=139801].levelList[level=1].name": {
-      "pl": "Płaczliwy klaps",
+      "pl": "Płaczliwy Klaps",
       "kr_sha256": "d66e9022063a35a61e699dad38e7b48f0423f20a15782c22e3464d920081fe28",
       "en_sha256": "7de4bf2bf82166d70ac5b4312818bce89a114ab659a7dd626dee6eafb2d53374"
     },
@@ -631,7 +631,7 @@
       "en_sha256": "6e1bbb90c786e4c2326a8bbb74d8daec672325aa1afd6ad9b5c4c5048f85c85c"
     },
     "dataList[id=139802].levelList[level=1].name": {
-      "pl": "Ponury chlast",
+      "pl": "Ponury Chlast",
       "kr_sha256": "6f43340b092c58a876c542a8f915a9c8641693f665ae47fed8b33e721e53c97b",
       "en_sha256": "4fcd9baf4ca526dbab7669971ea6500e596e0abdf42ef4b1c90a64cae4b9d819"
     },
@@ -651,7 +651,7 @@
       "en_sha256": "fc8128a56690dca140a8f56d7ea8ae957908b8047a32454af88877075aa1d5b4"
     },
     "dataList[id=139803].levelList[level=1].name": {
-      "pl": "Rozpływająca się gałka oczna",
+      "pl": "Rozpływająca się Gałka Oczna",
       "kr_sha256": "484f4b89259ab231cfa893b9fc60809869735933d554ea7d64da0fbf6d17b3a9",
       "en_sha256": "181505fdc3c4818d8399d87fb73a0a3dbb29d9376359ba8c8c48428c49cfc83c"
     },
@@ -676,7 +676,7 @@
       "en_sha256": "086a4c5cdc7298d87377b5a0597c7b2bcf93b869bd21bfdabc410b272c137b41"
     },
     "dataList[id=139804].levelList[level=1].name": {
-      "pl": "Napór przygnębienia",
+      "pl": "Napór Przygnębienia",
       "kr_sha256": "76bd82c58ab23277bc45ec321f9597360e361176f5cb21b86a167aacbd5b796f",
       "en_sha256": "a8890096ad704c3848bcd0d5dd387a5509a5ad515468bb4a5100c466546c5e87"
     },
@@ -691,7 +691,7 @@
       "en_sha256": "82aa1a293b02cc91e1c471b967aa30a5292d752952ea0ff865772e846b2c51d4"
     },
     "dataList[id=139805].levelList[level=1].name": {
-      "pl": "Ciężarek z gałki ocznej",
+      "pl": "Ciężarek z Gałki Ocznej",
       "kr_sha256": "3bd07f7c9c1bc9198bdd5dbd611827e9906cf1b25c52d5a21efb8f1a9e203c73",
       "en_sha256": "af25df2331376ad761cf84b69302db362124bf6fdacbab26156a30725827dc2a"
     },
@@ -721,7 +721,7 @@
       "en_sha256": "485df7f849d31caa691b56d50c66d4431780caa12d09a240734d3dcd42f2b716"
     },
     "dataList[id=139902].levelList[level=1].name": {
-      "pl": "Potężne klaśnięcie",
+      "pl": "Potężne Klaśnięcie",
       "kr_sha256": "290c0c92f77fcbde20c11cc7dfe6f634bce2d12154c3604fe758e5c001b80215",
       "en_sha256": "3068823f3eb1b2bde4c8631bb26fe3bfbe25fc55938f92a1c540b1b571517075"
     },
@@ -741,7 +741,7 @@
       "en_sha256": "82aa1a293b02cc91e1c471b967aa30a5292d752952ea0ff865772e846b2c51d4"
     },
     "dataList[id=139903].levelList[level=1].name": {
-      "pl": "Smagnięcie ogonem",
+      "pl": "Smagnięcie Ogonem",
       "kr_sha256": "cb42108e99ee13e68fd6ede1a82c57ed915775da213e6dd5279c16504a0627ac",
       "en_sha256": "1bd4075ef5eda51b41eec0ef1d800a54a8e866fcd42ca89400d61800fda8fcb0"
     },
@@ -756,7 +756,7 @@
       "en_sha256": "82aa1a293b02cc91e1c471b967aa30a5292d752952ea0ff865772e846b2c51d4"
     },
     "dataList[id=139904].levelList[level=1].name": {
-      "pl": "Ucisk worka",
+      "pl": "Ucisk Worka",
       "kr_sha256": "85e264ad9473c8110b341033760fbba18513be160812d7857cb836f0002889c1",
       "en_sha256": "870b356e3aa65da7d3f6f6892ff59c096285d272c053d090f2eb68392369e776"
     },
@@ -781,7 +781,7 @@
       "en_sha256": "e147d39a16386ecce5f870e2d5eba511a14ed6e52f57549c15f0fb29449c772a"
     },
     "dataList[id=139905].levelList[level=1].name": {
-      "pl": "Krwawe działo",
+      "pl": "Krwawe Działo",
       "kr_sha256": "8b6cfceb04aaa8b526a20b60d69f4012102562bc220656662b3e80bf05967b2f",
       "en_sha256": "0d1b6e03484f0cc2ef58bc2c72473a9180842108aca0be57ffa1cb9a2b25502c"
     },
@@ -836,7 +836,7 @@
       "en_sha256": "fa89ca7d9015c3989c36adf5e6a00241031fdc9a02edc0a927065b76e0bae024"
     },
     "dataList[id=140002].levelList[level=1].name": {
-      "pl": "Stałe napięcie",
+      "pl": "Stałe Napięcie",
       "kr_sha256": "d641643d622be8ef26780262a08a88746729ec1e365a4f50e4b394d2e8da5122",
       "en_sha256": "e9bcbc8f68a717299820d535975d79ad4b2d81cd50b1213d45a95c288bc68da9"
     },
@@ -856,7 +856,7 @@
       "en_sha256": "54d48ed59cc96bbb443231e4895c972f2823f8041bbfd34416ec2e25704a786f"
     },
     "dataList[id=140003].levelList[level=1].name": {
-      "pl": "Pościg pod napięciem",
+      "pl": "Pościg pod Napięciem",
       "kr_sha256": "e6e3c1eec2b55ad04cd195441b52959a0747a880a319d7145b57862a78f855eb",
       "en_sha256": "078590f9026b057bb7adbba0c74d9ab9f7906e315f822c0fc4420da759174bf7"
     },
@@ -946,7 +946,7 @@
       "en_sha256": "361cb2c2d3523606a2fee419da0152db257601eb97f301e6f3cff2ff15cc3a19"
     },
     "dataList[id=140007].levelList[level=1].name": {
-      "pl": "Czerwone pioruny",
+      "pl": "Czerwone Pioruny",
       "kr_sha256": "8bc9b7a77c2f2bc9ccb8cb74b0d235b3798b79664959b9df9573ee962066e7f8",
       "en_sha256": "db3d6c8d4580a48c4b6d3aa596399c183a478a401d41fac32c1e0529fa5111e3"
     },
@@ -991,7 +991,7 @@
       "en_sha256": "600b9664ace017191b78767a6a182ce9db231322d60e57b9b7a74f7e73a71299"
     },
     "dataList[id=140101].levelList[level=1].name": {
-      "pl": "Upiorne oczy",
+      "pl": "Upiorne Oczy",
       "kr_sha256": "3b8bf6978163633c98b82526efa637d9f71ec4c93e152f310abc9c2b0d24f164",
       "en_sha256": "e38d017fe58d2722400678f26cca784a8d9fc931c45ccda2c6a5fba0e1d49a1c"
     },
@@ -1001,7 +1001,7 @@
       "en_sha256": "dee49313425b1c1895ef53b065463012aafcc37f0fcd1e5142b120ebd94d502e"
     },
     "dataList[id=140102].levelList[level=1].name": {
-      "pl": "Nieudolne naśladownictwo",
+      "pl": "Nieudolne Naśladownictwo",
       "kr_sha256": "116ab120b80eef5bb7d8f2be05c9b24fcedc1b4f1267b88d00e2fd219ce6e961",
       "en_sha256": "711c2a567df32206a702660854148d6ecbdbe2f3226a13054cfacea85c4074f7"
     },
@@ -1026,7 +1026,7 @@
       "en_sha256": "9b84157a5242cf2c595743fb3f2d1b26f2de28bc87427590bddc1773d33e4034"
     },
     "dataList[id=140103].levelList[level=1].name": {
-      "pl": "Poprawienie skorupy",
+      "pl": "Poprawienie Skorupy",
       "kr_sha256": "1166555862a4abafb757cff29a74616c0fd97a9f855f72e7dbf6868ca6cc489d",
       "en_sha256": "54e229a44904b880ade230f27c9481bdbc9f7df0c73c633be5565bb18ae41a51"
     },
@@ -1046,7 +1046,7 @@
       "en_sha256": "600b9664ace017191b78767a6a182ce9db231322d60e57b9b7a74f7e73a71299"
     },
     "dataList[id=140104].levelList[level=1].name": {
-      "pl": "Wybuch kości",
+      "pl": "Wybuch Kości",
       "kr_sha256": "7df7032d4d25a899ef054172a21b0853f2e5fa486cfc04c2c87339742d11d104",
       "en_sha256": "263627374fcb1f79f048685fd2dadef6d171fdb19a1751ee730a2bc7a94bec47"
     },
@@ -1066,7 +1066,7 @@
       "en_sha256": "600b9664ace017191b78767a6a182ce9db231322d60e57b9b7a74f7e73a71299"
     },
     "dataList[id=140201].levelList[level=1].name": {
-      "pl": "Upiorne oczy",
+      "pl": "Upiorne Oczy",
       "kr_sha256": "3b8bf6978163633c98b82526efa637d9f71ec4c93e152f310abc9c2b0d24f164",
       "en_sha256": "e38d017fe58d2722400678f26cca784a8d9fc931c45ccda2c6a5fba0e1d49a1c"
     },
@@ -1076,7 +1076,7 @@
       "en_sha256": "dee49313425b1c1895ef53b065463012aafcc37f0fcd1e5142b120ebd94d502e"
     },
     "dataList[id=140202].levelList[level=1].name": {
-      "pl": "Nieudolne naśladownictwo",
+      "pl": "Nieudolne Naśladownictwo",
       "kr_sha256": "116ab120b80eef5bb7d8f2be05c9b24fcedc1b4f1267b88d00e2fd219ce6e961",
       "en_sha256": "711c2a567df32206a702660854148d6ecbdbe2f3226a13054cfacea85c4074f7"
     },
@@ -1101,7 +1101,7 @@
       "en_sha256": "9b84157a5242cf2c595743fb3f2d1b26f2de28bc87427590bddc1773d33e4034"
     },
     "dataList[id=140203].levelList[level=1].name": {
-      "pl": "Poprawienie skorupy",
+      "pl": "Poprawienie Skorupy",
       "kr_sha256": "1166555862a4abafb757cff29a74616c0fd97a9f855f72e7dbf6868ca6cc489d",
       "en_sha256": "54e229a44904b880ade230f27c9481bdbc9f7df0c73c633be5565bb18ae41a51"
     },
@@ -1121,7 +1121,7 @@
       "en_sha256": "600b9664ace017191b78767a6a182ce9db231322d60e57b9b7a74f7e73a71299"
     },
     "dataList[id=140204].levelList[level=1].name": {
-      "pl": "Wybuch kości",
+      "pl": "Wybuch Kości",
       "kr_sha256": "7df7032d4d25a899ef054172a21b0853f2e5fa486cfc04c2c87339742d11d104",
       "en_sha256": "263627374fcb1f79f048685fd2dadef6d171fdb19a1751ee730a2bc7a94bec47"
     },
@@ -1146,7 +1146,7 @@
       "en_sha256": "560bd1cf93cfd37a366c9ca633c3ec798262da2fd402d3e3dcaf562cc267e0ab"
     },
     "dataList[id=140301].levelList[level=1].name": {
-      "pl": "Dzikie drapanie",
+      "pl": "Dzikie Drapanie",
       "kr_sha256": "b5be7a05e1dbcf746b7152aeef9488ae7982f2a9fa8cefb8dde517c135ce3873",
       "en_sha256": "de873c31fd32920c7a2c46388b55e2da29455fb37f7d7fb8e1083b89e2a203e6"
     },
@@ -1166,7 +1166,7 @@
       "en_sha256": "9f344be6214bac6f58cee501cbe6428f3aa8ea01dbbcca8b24e04aafc5fa91cf"
     },
     "dataList[id=140302].levelList[level=1].name": {
-      "pl": "Szaleńczy taran",
+      "pl": "Szaleńczy Taran",
       "kr_sha256": "ee5714bea6fdcd4b32b6bdd0ff589ca582bb7ebc3678b9522786df7be4abaeb5",
       "en_sha256": "a3e6a5167232405e3f0640baa2ae530edb70726a8aa21e0216f5543edc3eada6"
     },
@@ -1216,7 +1216,7 @@
       "en_sha256": "b8408603bc73452c30f2bc6ce3a8b02f75acb38fb44ae9281e0b42d2d3c162a4"
     },
     "dataList[id=140303].levelList[level=1].name": {
-      "pl": "Na strzępy",
+      "pl": "Na Strzępy",
       "kr_sha256": "2ffd81e14805fa7c819857b78481e2efde07d63dd2f0722ed484c91d0a971963",
       "en_sha256": "f17e645f72381c3ee5d37327157e1b8556bad7cb138b0cc57b4382c6b2cc8597"
     },
@@ -1236,7 +1236,7 @@
       "en_sha256": "c8714d698b0c34509cd266b35dbb581e577a26e359a5136ca48e6559c9a20629"
     },
     "dataList[id=140304].levelList[level=1].name": {
-      "pl": "Wściekły pościg",
+      "pl": "Wściekły Pościg",
       "kr_sha256": "fd1af3f12e1987eb2e6cd9c962e8a3b1e79960dbd47321909380d675dcf0cb2c",
       "en_sha256": "91931f10983473459570deefd67a15f967985cc7bf53548d345a25edbe6b5185"
     },
@@ -1246,7 +1246,7 @@
       "en_sha256": "2fc7b9e2f599944315ee49e0bae86fde63a179ed5e02ee5ea2d29831e3e4a0e6"
     },
     "dataList[id=140305].levelList[level=1].name": {
-      "pl": "Wyostrzona czujność",
+      "pl": "Wyostrzona Czujność",
       "kr_sha256": "b9b113c12aef37cb6059fa5890edbf27133d372ba2947be3898906472947ed63",
       "en_sha256": "b582cc9f602408e10fa0fa489dd26b40ff82b844270f901ffd61dcd492c99a91"
     },
@@ -1261,7 +1261,7 @@
       "en_sha256": "0f08a82338abe31240d440023d82d45e12b421bea6029b9a720ff78cac939b44"
     },
     "dataList[id=140401].levelList[level=1].name": {
-      "pl": "Oplatające ramiona",
+      "pl": "Oplatające Ramiona",
       "kr_sha256": "70829e586c11142989c424782fae3473b2769f077cfa87fbafd1c1289c171273",
       "en_sha256": "37e2e747f45f0c99ceb1838a58547b85da99c1a0f45586457d25b0a4f7cfac56"
     },
@@ -1281,7 +1281,7 @@
       "en_sha256": "141ad724cc459b0a41d6839c36e09ae764593e1b607ddbf2081ccd11b07facdb"
     },
     "dataList[id=140402].levelList[level=1].name": {
-      "pl": "Zwinięcie się w kłębek",
+      "pl": "Zwinięcie się w Kłębek",
       "kr_sha256": "126358813f2e98ac1c43409ef151f20bc117a15b9f3e30e79e52ea11313e8cf3",
       "en_sha256": "8271f3bf3fb116047a3d48c8422171f9ccaad3d87b6939be52ce0771395abe09"
     },
@@ -1306,7 +1306,7 @@
       "en_sha256": "304115bbb4c25823c412463967b3fd283d3d3039fe9ab2599d521d4704d28a11"
     },
     "dataList[id=140403].levelList[level=1].name": {
-      "pl": "Zamach obu ramion",
+      "pl": "Zamach Obu Ramion",
       "kr_sha256": "bcdc8547948ae2fa4d54c0558a786384446d1df064bb4142a186472266c500a4",
       "en_sha256": "df1238df21d42188d96a32f24a87221324ae8db1140b5c90169bb3a8e6ec544c"
     },
@@ -1326,7 +1326,7 @@
       "en_sha256": "41b8836d50d3335885d1830f7858dff4e03a3282d7e82bf5a0e566a0ac243913"
     },
     "dataList[id=140404].levelList[level=1].name": {
-      "pl": "Smagnięcie obu ramion",
+      "pl": "Smagnięcie Obu Ramion",
       "kr_sha256": "6a80e24bb6ca71396271c4d9410cc0fc40e5412e1b6c79bd88f86666bc90fc35",
       "en_sha256": "74e1c89ad030ad126a899468fcf652234e76b3a0b105b68f659b97abd48b2bc8"
     },
@@ -1336,7 +1336,7 @@
       "en_sha256": "13ca24afb708b9fc42bd2e38ffd63ad69959b8b072ef70343a420adbbac37f1b"
     },
     "dataList[id=140405].levelList[level=1].name": {
-      "pl": "Wstrzymany oddech",
+      "pl": "Wstrzymany Oddech",
       "kr_sha256": "019aabf1b2401b6d6a5e22ed8b3cecd3fd16f544863fb63716bd55f75a26e124",
       "en_sha256": "696a5bda533f22d3af3a64dcfb3b1dd5c56450dc0c44807229a91db97c5b7035"
     },
@@ -1376,7 +1376,7 @@
       "en_sha256": "b34d01aa70d47108b6894e4d3531b4aa745ceaad742752904f7d342592b96bbd"
     },
     "dataList[id=140406].levelList[level=1].name": {
-      "pl": "Wijąc się z bólu",
+      "pl": "Wijąc się z Bólu",
       "kr_sha256": "dcef8aa70a6328797a778c545299963ecb08388a03507a9fb2da4b653ea6af47",
       "en_sha256": "ed1f1424ebabde5e33f7dbe7f5643d5bb3c842a983ec67e72fe5ee1fe47eed6b"
     },
@@ -1396,7 +1396,7 @@
       "en_sha256": "e8c6de21381569f49e0867f1a2355192168c05a2db2f556345e48e33408a3474"
     },
     "dataList[id=140407].levelList[level=1].name": {
-      "pl": "Rzucając się z bólu",
+      "pl": "Rzucając się z Bólu",
       "kr_sha256": "d527a40270df3db67a41cd3b84c678fe32eab11525959c6b14ab96651e6f9125",
       "en_sha256": "bde80f9435541653e8ce9f34e6f0574219ed572962516cdad8b061ebc7ae405b"
     },
@@ -1411,7 +1411,7 @@
       "en_sha256": "2c89832a2dc58fe410374389c333e51f620caa4be1741a8645abb608dd03803f"
     },
     "dataList[id=140501].levelList[level=1].name": {
-      "pl": "Padnij na twarz",
+      "pl": "Padnij na Twarz",
       "kr_sha256": "ecdb18bbbc8642dc562c49cacf4f97a988162476f9bad907bea36b4d849cc24b",
       "en_sha256": "abcd28fcb064f91dbee1cc07fd3a3432fdf0729653b6da0dca3203a80b652d02"
     },
@@ -1426,7 +1426,7 @@
       "en_sha256": "2c89832a2dc58fe410374389c333e51f620caa4be1741a8645abb608dd03803f"
     },
     "dataList[id=140502].levelList[level=1].name": {
-      "pl": "Marny pyłku",
+      "pl": "Marny Pyłku",
       "kr_sha256": "a7b87cc5cf687b0e1f194918f18364b069502d3c5c64cb2cb881358e9d65599c",
       "en_sha256": "e62c28e4d45efdd4f3abeee5277366f4f564a298dfd8f4389225738aa0b358cd"
     },
@@ -1476,7 +1476,7 @@
       "en_sha256": "8743f28a8fc1f521a17ce5823dd04698f15f0cfc8071f18090cdf14f79c398dd"
     },
     "dataList[id=140504].levelList[level=1].name": {
-      "pl": "Książę parady",
+      "pl": "Książę Parady",
       "kr_sha256": "2cb5bcca87f8f0509b3a1a66c0b4ea45b94165e5e54da3779a20b0616bfca15b",
       "en_sha256": "327bdab91778cc2e86a12a5ced1b65c4b594ed3edb4eae8da171ff4a31c85367"
     },
@@ -1601,7 +1601,7 @@
       "en_sha256": "c367624cf329f56b1000a07a40e3ec66e4840a9e2337367b5a21e0bc6566ae7e"
     },
     "dataList[id=140601].levelList[level=1].name": {
-      "pl": "Aktywacja protezy",
+      "pl": "Aktywacja Protezy",
       "kr_sha256": "8880dd5c0273538ab97f5d6b04b614ca649145f23634ba6be963a2839bf8a11a",
       "en_sha256": "0de3b78959a0acb71a406962a8a58e9a3da72be0c9b349d7ce91ac11a5fa6767"
     },
@@ -1641,7 +1641,7 @@
       "en_sha256": "c367624cf329f56b1000a07a40e3ec66e4840a9e2337367b5a21e0bc6566ae7e"
     },
     "dataList[id=140602].levelList[level=1].name": {
-      "pl": "Cofnięcie krwi Twardej Krwi",
+      "pl": "Cofnięcie Krwi Twardej Krwi",
       "kr_sha256": "12fd00b4f86ee4b4cb236d5db3a0207cad6d76d1ece86873229659d68c822e88",
       "en_sha256": "0839a677d1c9ddefb4d093afff14f5e69f9f26286a0dccf63f9ae367db2b0a7d"
     },
@@ -1686,7 +1686,7 @@
       "en_sha256": "85bc3f6395c863958b2f71d397a2d09e3adb5d181910d92b7664bdd526eab038"
     },
     "dataList[id=140603].levelList[level=1].name": {
-      "pl": "Ładowanie z konwersji bioenergii",
+      "pl": "Ładowanie z Konwersji Bioenergii",
       "kr_sha256": "fd20901430893528f91817b5a17d346a44e807e3f09908fc54929a9439e3d60c",
       "en_sha256": "ed867b8f2a12cc1150874b81c8094c3721efa80f0b157d22df6cae7d38edde26"
     },
@@ -1781,7 +1781,7 @@
       "en_sha256": "85bc3f6395c863958b2f71d397a2d09e3adb5d181910d92b7664bdd526eab038"
     },
     "dataList[id=140606].levelList[level=1].name": {
-      "pl": "Doładowanie z konwersji bioenergii",
+      "pl": "Doładowanie z Konwersji Bioenergii",
       "kr_sha256": "b389bd56874fb599a92d02144f6fe1e752f34a595644b3a866041776d6b40c49",
       "en_sha256": "2ac805becf779b4c1db3a15c1fabb4cf607bcc9c79d599b30e2443411e5f9d7b"
     },
@@ -1806,7 +1806,7 @@
       "en_sha256": "20d96566d58c7c53900e14dc81f22a4db871e1605d2a56427a9981724c8ab14d"
     },
     "dataList[id=140701].levelList[level=1].name": {
-      "pl": "Połknięta przynęta",
+      "pl": "Połknięta Przynęta",
       "kr_sha256": "433c74988158a2f8654641d32e25f3f74f49f750828a19673317eca4e63f3e49",
       "en_sha256": "bdb788649feb0858bcea300065940153764d90ad32528c2450feb83fc4c204ff"
     },
@@ -1821,7 +1821,7 @@
       "en_sha256": "fe0b07fbf5afb250881a0307cfe866feb865b0bb2e6d9270bd6ad3845fe05a60"
     },
     "dataList[id=140702].levelList[level=1].name": {
-      "pl": "Wwiercające się korzenie",
+      "pl": "Wwiercające się Korzenie",
       "kr_sha256": "7bfa4325d535d6481524006388d40057776a0d818683657e87472bffa88a642a",
       "en_sha256": "81a13efd95a7aad2736df920be980e7ab9f6bcfc5792a6dbb051b416a43cb617"
     },
@@ -1836,7 +1836,7 @@
       "en_sha256": "ae97aee4410048ee6c9fd227c1c6ed6b2a1637b235aa4f2163f25acfd394fe36"
     },
     "dataList[id=140703].levelList[level=1].name": {
-      "pl": "Rozrastające się korzenie",
+      "pl": "Rozrastające się Korzenie",
       "kr_sha256": "78cf5638ea4018d37b0c4ad8d8ef0dd27c75de83f77c2f3b4f23efb3e131fe64",
       "en_sha256": "13ba1d5c8ad0431c63433357b2e35ef590d1b2a27ac2082ce3bc82104a76c42d"
     },
@@ -1846,7 +1846,7 @@
       "en_sha256": "3f1193af4a7dd8a32f74351c484388692934437f231d4ea287614d9190479c21"
     },
     "dataList[id=140704].levelList[level=1].name": {
-      "pl": "Wdzierające się łodygi",
+      "pl": "Wdzierające się Łodygi",
       "kr_sha256": "15eff121dfb3baf9ebbfae51200c8321e6f4215df3be2c1c7d9ef0594af1beda",
       "en_sha256": "c3cc88201ac570ea528391a3245a6be9b3c28fed33a727d3e6823b6fcd2a1639"
     },
@@ -1856,7 +1856,7 @@
       "en_sha256": "bea18b6117b7370c9d2e223e53cf308cec38736353b7340c5b12c77fb72fa513"
     },
     "dataList[id=140705].levelList[level=1].name": {
-      "pl": "Odsłonięta otchłań",
+      "pl": "Odsłonięta Otchłań",
       "kr_sha256": "0e7ceb54804ad594cb69763af3b5813f1bf3221d1321fa80c72ef557317b8405",
       "en_sha256": "6707a4fc853592d6b7ce2c8b7e966596463360cae58382f311dcfb4b7278e554"
     },
@@ -1876,7 +1876,7 @@
       "en_sha256": "8df10c810c6b51a2f127027888f2c149fd73ba26cce5c2e261f80a1be8b4ff81"
     },
     "dataList[id=140801].levelList[level=1].name": {
-      "pl": "Przejechanie po ranach",
+      "pl": "Przejechanie po Ranach",
       "kr_sha256": "b20806e19382ccc584bf967557b80d438a65264e43c99d8eeaac7b0fa0ffea33",
       "en_sha256": "8c504685be9f9d42da5ae9c4dfc2a1883b8def8a2ddc17d80bb1e1be3e84bba5"
     },
@@ -1891,7 +1891,7 @@
       "en_sha256": "6d9da4163ca62fd9f338c03646329421187a03cdab80a3ba43621674f14d27d9"
     },
     "dataList[id=140802].levelList[level=1].name": {
-      "pl": "Oplecione rany",
+      "pl": "Oplecione Rany",
       "kr_sha256": "714344e500cc7293adb41c750b86d8cb06fd87bc7499bf6c70f68a11eeb81e03",
       "en_sha256": "dd2f86864936265cc6e06d5fead4600d8f33b7edce04e48ec99de1917267f33e"
     },
@@ -1911,7 +1911,7 @@
       "en_sha256": "8df10c810c6b51a2f127027888f2c149fd73ba26cce5c2e261f80a1be8b4ff81"
     },
     "dataList[id=140803].levelList[level=1].name": {
-      "pl": "Przylepione strzępy ciała",
+      "pl": "Przylepione Strzępy Ciała",
       "kr_sha256": "19fae44876783df7f59112fa843a6307f11a3e7fce339a48167acdc906b1f6d9",
       "en_sha256": "d2fa128e0b2eda94eba05071ccf3bf3b7f12d24bf5a8b7d9d65a8bb87a287d6b"
     },
@@ -1926,7 +1926,7 @@
       "en_sha256": "b261ad8466e3f38a85c27fdaf0ddedda71cf78f33dee16711e1bf761abcb3526"
     },
     "dataList[id=140804].levelList[level=1].name": {
-      "pl": "Rzucany cień",
+      "pl": "Rzucany Cień",
       "kr_sha256": "09b3740a3059abaa6158a83e585985ae2c49b2897e542e2e72de3cf4230892fb",
       "en_sha256": "e0b37ab990f0de1c7225e8df94912d752b6f1d8469e88d3ecc24373a19a66396"
     },
@@ -2076,7 +2076,7 @@
       "en_sha256": "485df7f849d31caa691b56d50c66d4431780caa12d09a240734d3dcd42f2b716"
     },
     "dataList[id=141002].levelList[level=1].name": {
-      "pl": "Potężne klaśnięcie",
+      "pl": "Potężne Klaśnięcie",
       "kr_sha256": "290c0c92f77fcbde20c11cc7dfe6f634bce2d12154c3604fe758e5c001b80215",
       "en_sha256": "3068823f3eb1b2bde4c8631bb26fe3bfbe25fc55938f92a1c540b1b571517075"
     },
@@ -2091,7 +2091,7 @@
       "en_sha256": "642e4cbe2bb13b72ff291e84869b546a346b5bf12e630214d34336b785e7ae59"
     },
     "dataList[id=141003].levelList[level=1].name": {
-      "pl": "Smagnięcie ogonem",
+      "pl": "Smagnięcie Ogonem",
       "kr_sha256": "cb42108e99ee13e68fd6ede1a82c57ed915775da213e6dd5279c16504a0627ac",
       "en_sha256": "1bd4075ef5eda51b41eec0ef1d800a54a8e866fcd42ca89400d61800fda8fcb0"
     },
@@ -2101,7 +2101,7 @@
       "en_sha256": "2cabb642d4d4ae34b6479ffe41f3b42eeac2c20de28780c8b73ebe60a48ba6bb"
     },
     "dataList[id=141004].levelList[level=1].name": {
-      "pl": "Ucisk worka",
+      "pl": "Ucisk Worka",
       "kr_sha256": "85e264ad9473c8110b341033760fbba18513be160812d7857cb836f0002889c1",
       "en_sha256": "870b356e3aa65da7d3f6f6892ff59c096285d272c053d090f2eb68392369e776"
     },
@@ -2116,7 +2116,7 @@
       "en_sha256": "d8f14025cbd9b24372171c3358d3d61a953f01b0e6b770d936765a15108102ba"
     },
     "dataList[id=141005].levelList[level=1].name": {
-      "pl": "Krwawe działo",
+      "pl": "Krwawe Działo",
       "kr_sha256": "8b6cfceb04aaa8b526a20b60d69f4012102562bc220656662b3e80bf05967b2f",
       "en_sha256": "0d1b6e03484f0cc2ef58bc2c72473a9180842108aca0be57ffa1cb9a2b25502c"
     },
@@ -2171,7 +2171,7 @@
       "en_sha256": "84349e80429bce7613c08d81f51559c4a3aa7d45be90d9968c8c9e74fe3a29c5"
     },
     "dataList[id=141102].levelList[level=1].name": {
-      "pl": "Potężne klaśnięcie",
+      "pl": "Potężne Klaśnięcie",
       "kr_sha256": "290c0c92f77fcbde20c11cc7dfe6f634bce2d12154c3604fe758e5c001b80215",
       "en_sha256": "3068823f3eb1b2bde4c8631bb26fe3bfbe25fc55938f92a1c540b1b571517075"
     },
@@ -2201,7 +2201,7 @@
       "en_sha256": "2a26eac57c317a42ef2e90bed762cfd50f411d76ab77d4549526d0adc3e84906"
     },
     "dataList[id=141103].levelList[level=1].name": {
-      "pl": "Smagnięcie ogonem",
+      "pl": "Smagnięcie Ogonem",
       "kr_sha256": "cb42108e99ee13e68fd6ede1a82c57ed915775da213e6dd5279c16504a0627ac",
       "en_sha256": "1bd4075ef5eda51b41eec0ef1d800a54a8e866fcd42ca89400d61800fda8fcb0"
     },
@@ -2221,7 +2221,7 @@
       "en_sha256": "2a26eac57c317a42ef2e90bed762cfd50f411d76ab77d4549526d0adc3e84906"
     },
     "dataList[id=141104].levelList[level=1].name": {
-      "pl": "Ucisk worka",
+      "pl": "Ucisk Worka",
       "kr_sha256": "85e264ad9473c8110b341033760fbba18513be160812d7857cb836f0002889c1",
       "en_sha256": "870b356e3aa65da7d3f6f6892ff59c096285d272c053d090f2eb68392369e776"
     },
@@ -2246,7 +2246,7 @@
       "en_sha256": "ee886ca6b6e823e8fac6669a867887a7f1a6a981155f72939ac03b8ca7bf5e82"
     },
     "dataList[id=141105].levelList[level=1].name": {
-      "pl": "Krwawe działo",
+      "pl": "Krwawe Działo",
       "kr_sha256": "8b6cfceb04aaa8b526a20b60d69f4012102562bc220656662b3e80bf05967b2f",
       "en_sha256": "0d1b6e03484f0cc2ef58bc2c72473a9180842108aca0be57ffa1cb9a2b25502c"
     },
@@ -2316,7 +2316,7 @@
       "en_sha256": "268674aba477687a864c40b75eb06c5280917017b1d517a8a55ba948fb70f08c"
     },
     "dataList[id=141202].levelList[level=1].name": {
-      "pl": "Potężne klaśnięcie",
+      "pl": "Potężne Klaśnięcie",
       "kr_sha256": "290c0c92f77fcbde20c11cc7dfe6f634bce2d12154c3604fe758e5c001b80215",
       "en_sha256": "3068823f3eb1b2bde4c8631bb26fe3bfbe25fc55938f92a1c540b1b571517075"
     },
@@ -2346,7 +2346,7 @@
       "en_sha256": "0f9314e4e5e6384fffd0342a47cb6c9c59effc6593d2e1dcc4ed6fed61d8ae56"
     },
     "dataList[id=141203].levelList[level=1].name": {
-      "pl": "Smagnięcie ogonem",
+      "pl": "Smagnięcie Ogonem",
       "kr_sha256": "cb42108e99ee13e68fd6ede1a82c57ed915775da213e6dd5279c16504a0627ac",
       "en_sha256": "1bd4075ef5eda51b41eec0ef1d800a54a8e866fcd42ca89400d61800fda8fcb0"
     },
@@ -2371,7 +2371,7 @@
       "en_sha256": "0232b4e59b103364cbf0427724340583dafc6fcb125c98a22a86f73b9b853d06"
     },
     "dataList[id=141204].levelList[level=1].name": {
-      "pl": "Ucisk worka",
+      "pl": "Ucisk Worka",
       "kr_sha256": "85e264ad9473c8110b341033760fbba18513be160812d7857cb836f0002889c1",
       "en_sha256": "870b356e3aa65da7d3f6f6892ff59c096285d272c053d090f2eb68392369e776"
     },
@@ -2396,7 +2396,7 @@
       "en_sha256": "06ab36d86818c2586e2c0c1ea05f1a58f0551bff386e882087e6ac814eb3ccea"
     },
     "dataList[id=141205].levelList[level=1].name": {
-      "pl": "Krwawe działo",
+      "pl": "Krwawe Działo",
       "kr_sha256": "8b6cfceb04aaa8b526a20b60d69f4012102562bc220656662b3e80bf05967b2f",
       "en_sha256": "0d1b6e03484f0cc2ef58bc2c72473a9180842108aca0be57ffa1cb9a2b25502c"
     },

@@ -30,7 +30,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Nieporadne cięcie
+##### Umiejętność: Nieporadne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -57,7 +57,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Niezgrabne dźgnięcie
+##### Umiejętność: Niezgrabne Dźgnięcie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -84,7 +84,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Słaby cios
+##### Umiejętność: Słaby Cios
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -113,7 +113,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
 **Efekt Paniki:** Nie działa przez 1 turę
 
-##### Umiejętność: Nieporadne cięcie
+##### Umiejętność: Nieporadne Cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -138,7 +138,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
 **Efekt Paniki:** Nie działa przez 1 turę
 
-##### Umiejętność: Niezgrabne dźgnięcie
+##### Umiejętność: Niezgrabne Dźgnięcie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -163,7 +163,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
 **Efekt Paniki:** Nie działa przez 1 turę
 
-##### Umiejętność: Słaby cios
+##### Umiejętność: Słaby Cios
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -210,7 +210,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Uderzenie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Ciężkie uderzenie
+##### Umiejętność: Ciężkie Uderzenie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -321,7 +321,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 **Efekt Niskiego Morale:** Na początku tury zyskuje: Spadek Mocy Ataku 2
 **Efekt Paniki:** Nie działa przez 1 turę
 
-##### Umiejętność: Ciężkie uderzenie
+##### Umiejętność: Ciężkie Uderzenie
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -354,7 +354,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Zamaszysty cios (×3)
+##### Umiejętność: Zamaszysty Cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -362,7 +362,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Ranne wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
+- **Ranne Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
 
 ### Etap 1-10 · Fikserzy 8. stopnia
 
@@ -391,7 +391,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Zamaszysty cios (×3)
+##### Umiejętność: Zamaszysty Cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -424,7 +424,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Szybkie dźgnięcia
+##### Umiejętność: Szybkie Dźgnięcia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -432,7 +432,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Ranne wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
+- **Ranne Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
 
 #### Ostry weteran
 
@@ -469,7 +469,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Ranne wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
+- **Ranne Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 1 pkt HP
 
 #### Zahartowany weteran
 
@@ -492,7 +492,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Zamaszysty cios (×3)
+##### Umiejętność: Zamaszysty Cios (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -506,7 +506,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
+- **Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
 
 #### Posępny weteran
 
@@ -535,7 +535,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          2 |         +7 |      1 |    1 |
 
-##### Umiejętność: Szybkie dźgnięcia
+##### Umiejętność: Szybkie Dźgnięcia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -543,7 +543,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
+- **Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
 
 #### Zgorzkniały weteran
 
@@ -580,7 +580,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
+- **Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
 
 ### Etap 1-11 · Filia D-02
 
@@ -641,7 +641,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Rozszarpanie zębami
+##### Umiejętność: Rozszarpanie Zębami
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -677,7 +677,7 @@ ZAYIN
 
 *Opis:* Część
 
-##### Umiejętność: Pościg i kąsanie
+##### Umiejętność: Pościg i Kąsanie
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -732,13 +732,13 @@ To chyba naprawdę upiorne stworzenia.
 
 *Opis:* Część
 
-##### Umiejętność: Rozszarpanie zębami (×3)
+##### Umiejętność: Rozszarpanie Zębami (×3)
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Zachłanny posiłek
+##### Umiejętność: Zachłanny Posiłek
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
@@ -804,7 +804,7 @@ I ja zapewne również.
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | Uderzenie |          4 |         −1 |      1 |    1 |
 
-##### Umiejętność: Gnuśny uścisk
+##### Umiejętność: Gnuśny Uścisk
 
 | Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -869,7 +869,7 @@ Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy gniew
+##### Umiejętność: Wybuchowy Gniew
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1052,31 +1052,31 @@ Każdy w jakimś zakątku duszy nosi poczucie niższości, które każe mu uważ
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wyblakła łodyga (×3)
+##### Umiejętność: Wyblakła Łodyga (×3)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          2 |         +7 |      1 |    1 |
 
-##### Umiejętność: Wyblakła łodyga (×3)
+##### Umiejętność: Wyblakła Łodyga (×3)
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          2 |         +7 |      1 |    1 |
 
-##### Umiejętność: Korzeniowy kolec (×2)
+##### Umiejętność: Korzeniowy Kolec (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Ból wszystkich
+##### Umiejętność: Ból Wszystkich
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Przebicie |          6 |         +2 |      1 |    5 |
 
-##### Umiejętność: Owoc marności
+##### Umiejętność: Owoc Marności
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1115,13 +1115,13 @@ Każdy w jakimś zakątku duszy nosi poczucie niższości, które każe mu uważ
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Uderzenie |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Rozkaz obrony
+##### Umiejętność: Rozkaz Obrony
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Rozkaz natarcia
+##### Umiejętność: Rozkaz Natarcia
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -1135,7 +1135,7 @@ Każdy w jakimś zakątku duszy nosi poczucie niższości, które każe mu uważ
 
 **Pasywki:**
 
-- **Wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
+- **Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 2 pkt HP
 
 **Spotkanie 9 · Walka z Anomalią** (piętro 2, sektor 2; ścieżka 1 z 2) — *Korytarz izolatek 5*
 
@@ -1513,19 +1513,19 @@ Niczego więcej nie udało się ustalić.
 
 *Opis:* Część
 
-##### Umiejętność: Zionięcie ogniem (×2)
+##### Umiejętność: Zionięcie Ogniem (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Bolesny wypad
+##### Umiejętność: Bolesny Wypad
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +7 |      1 |    1 |
 
-##### Umiejętność: Bolesne drapnięcie
+##### Umiejętność: Bolesne Drapnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -1564,7 +1564,7 @@ Niczego więcej nie udało się ustalić.
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          2 |         +9 |      1 |    1 |
 
-##### Umiejętność: Szybkie dźgnięcia
+##### Umiejętność: Szybkie Dźgnięcia
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1572,7 +1572,7 @@ Niczego więcej nie udało się ustalić.
 
 **Pasywki:**
 
-- **Skorodowane wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
+- **Skorodowane Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
 
 **Spotkanie 13 · Walka** (piętro 3, sektor 1; ścieżka 2 z 3) — *Linia obrony 23-7, 11:00*
 
@@ -1601,13 +1601,13 @@ Niczego więcej nie udało się ustalić.
 
 *Opis:* Wrodzy szeregowcy
 
-##### Umiejętność: Zamaszysty cios (×3)
+##### Umiejętność: Zamaszysty Cios (×3)
 
 | Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Cięcie |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Seria bloków
+##### Umiejętność: Seria Bloków
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1615,7 +1615,7 @@ Niczego więcej nie udało się ustalić.
 
 **Pasywki:**
 
-- **Skorodowane wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
+- **Skorodowane Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
 
 #### Wspominany skorodowany weteran
 
@@ -1652,7 +1652,7 @@ Niczego więcej nie udało się ustalić.
 
 **Pasywki:**
 
-- **Skorodowane wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
+- **Skorodowane Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
 
 **Spotkanie 14 · Walka** (piętro 3, sektor 1; ścieżka 3 z 3) — *Linia obrony 23-7, 11:00*
 
@@ -1789,19 +1789,19 @@ Wtedy rzucili się na nas rozwścieczeni żołnierze-robaki.
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          3 |         +1 |      2 |    1 |
 
-##### Umiejętność: Rozkaz natarcia (×2)
+##### Umiejętność: Rozkaz Natarcia (×2)
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Uderzenie |          2 |         +8 |      1 |    1 |
 
-##### Umiejętność: Fala mentalna
+##### Umiejętność: Fala Mentalna
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | Uderzenie |          4 |        +10 |      1 |    2 |
 
-##### Umiejętność: Rozkaz obrony
+##### Umiejętność: Rozkaz Obrony
 
 | Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
@@ -1815,7 +1815,7 @@ Wtedy rzucili się na nas rozwścieczeni żołnierze-robaki.
 
 **Pasywki:**
 
-- **Skorodowane wzmocnione ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
+- **Skorodowane Wzmocnione Ciało** — Przy HP poniżej 50% na początku tury odzyskuje 4 pkt HP
 
 **Spotkanie 19 · Walka z Anomalią** (piętro 3, sektor 5; ścieżka 2 z 2) — *Linia obrony 23-7, 15:36*
 
@@ -1950,13 +1950,13 @@ Szkoda, ale nic się nie da zrobić. U nas też ktoś został ranny.
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Przebicie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Złoty owoc
+##### Umiejętność: Złoty Owoc
 
 | Poz. | Grzech    | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | --------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżarstwo | Uderzenie |          5 |         +5 |      1 |    1 |
 
-##### Umiejętność: Twarde złoto
+##### Umiejętność: Twarde Złoto
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1964,4 +1964,4 @@ Szkoda, ale nic się nie da zrobić. U nas też ktoś został ranny.
 
 **Pasywki:**
 
-- **Pęknięte złoto** — Co turę odzyskuje HP proporcjonalnie do wartości Złotego Blasku.
+- **Pęknięte Złoto** — Co turę odzyskuje HP proporcjonalnie do wartości Złotego Blasku.

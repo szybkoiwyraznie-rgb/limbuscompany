@@ -50,13 +50,13 @@ TETH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
+##### Umiejętność: Uzupełnienie Bąbelków o Smaku Pomarańczy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Szczypta bąbelkowego smaku
+##### Umiejętność: Szczypta Bąbelkowego Smaku
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -64,13 +64,13 @@ TETH
 
 **Pasywki:**
 
-- **Błądząca próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
+- **Błądząca Próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
 Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
 (w przełamaniu najpierw je usuwa)
 
 Jeśli w walce jest ‘Bąbąbek [wyciskarka - pomarańcza]’, pasywka nie działa
-- **Strzał w gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
-- **Sekret smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
+- **Strzał w Gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
+- **Sekret Smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
 
 #### Bąbąbek [pomarańczowy] (wariant 2)
 
@@ -114,13 +114,13 @@ TETH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
+##### Umiejętność: Uzupełnienie Bąbelków o Smaku Pomarańczy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Szczypta bąbelkowego smaku
+##### Umiejętność: Szczypta Bąbelkowego Smaku
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -128,13 +128,13 @@ TETH
 
 **Pasywki:**
 
-- **Błądząca próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
+- **Błądząca Próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
 Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
 (w przełamaniu najpierw je usuwa)
 
 Jeśli w walce jest ‘Bąbąbek [wyciskarka - pomarańcza]’, pasywka nie działa
-- **Strzał w gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
-- **Sekret smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
+- **Strzał w Gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
+- **Sekret Smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
 
 #### Bąbąbek [pomarańczowy] (wariant 3)
 
@@ -178,13 +178,13 @@ TETH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
+##### Umiejętność: Uzupełnienie Bąbelków o Smaku Pomarańczy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Szczypta bąbelkowego smaku
+##### Umiejętność: Szczypta Bąbelkowego Smaku
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -192,13 +192,13 @@ TETH
 
 **Pasywki:**
 
-- **Błądząca próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
+- **Błądząca Próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
 Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
 (w przełamaniu najpierw je usuwa)
 
 Jeśli w walce jest ‘Bąbąbek [wyciskarka - pomarańcza]’, pasywka nie działa
-- **Strzał w gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
-- **Sekret smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
+- **Strzał w Gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
+- **Sekret Smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
 
 #### Bąbąbek [wyciskarka - pomarańcza]
 
@@ -237,19 +237,19 @@ TETH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          7 |         +7 |      1 |    1 |
 
-##### Umiejętność: Napełnianie średniego bąbla pomarańczowego
+##### Umiejętność: Napełnianie Średniego Bąbla Pomarańczowego
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          7 |         +4 |      2 |    1 |
 
-##### Umiejętność: Mocniej i więcej
+##### Umiejętność: Mocniej i Więcej
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          7 |         +3 |      3 |    1 |
 
-##### Umiejętność: Pożeranie karmy dla rozmnażania Bąbąbków
+##### Umiejętność: Pożeranie Karmy dla Rozmnażania Bąbąbków
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -257,18 +257,18 @@ TETH
 
 **Pasywki:**
 
-- **Kruchy pomarańczowy bąbel** — Po przyjęciu ataku jednostronnego otrzymywane obrażenia +100%
+- **Kruchy Pomarańczowy Bąbel** — Po przyjęciu ataku jednostronnego otrzymywane obrażenia +100%
 W starciu z **umiejętnością zużywającą amunicję** siła starcia -3, a wszystkie monety umiejętności ataku stają się zwykłymi monetami.
-- **Błądząca próba** — Na początku etapu zyskuje: [Przygotowanie do Wędrówki Stada] 3
+- **Błądząca Próba** — Na początku etapu zyskuje: [Przygotowanie do Wędrówki Stada] 3
 Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
 (w przełamaniu najpierw je usuwa)
 
 Gdy w walce nie ma innych ‘Bąbąbków’ niż ‘przyzwane przez tę jednostkę’,
 efekt ‘Wędrówki stada’ nie działa, a w następnej turze zyskuje: [Przygotowanie do Wędrówki Stada] 3
-- **Nieustająca próba** — 4 tury po odwrocie ta jednostka i ‘przyzwane przez nią Bąbąbki’ wracają do walki, ile się zmieści. Potem zyskuje: [Przygotowanie do Wędrówki Stada] 3
+- **Nieustająca Próba** — 4 tury po odwrocie ta jednostka i ‘przyzwane przez nią Bąbąbki’ wracają do walki, ile się zmieści. Potem zyskuje: [Przygotowanie do Wędrówki Stada] 3
 
 Gdy przy powrocie brak miejsca w walce, 1 losowy Bąbąbek się wycofuje i wraca tylko ta jednostka
-- **Produkcja żywności** — Po zabiciu wroga przyzywa 1 Bąbąbka
+- **Produkcja Żywności** — Po zabiciu wroga przyzywa 1 Bąbąbka
 Jeśli na koniec tury [Przygotowanie do Wędrówki Stada] wynosi 0, w następnej turze przyzywa tyle ‘Bąbąbków’, ile się da
 
 ### Etap 5-71
@@ -317,13 +317,13 @@ TETH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
+##### Umiejętność: Uzupełnienie Bąbelków o Smaku Pomarańczy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Szczypta bąbelkowego smaku
+##### Umiejętność: Szczypta Bąbelkowego Smaku
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -331,13 +331,13 @@ TETH
 
 **Pasywki:**
 
-- **Błądząca próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
+- **Błądząca Próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
 Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
 (w przełamaniu najpierw je usuwa)
 
 Jeśli w walce jest ‘Bąbąbek [wyciskarka - pomarańcza]’, pasywka nie działa
-- **Strzał w gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
-- **Sekret smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
+- **Strzał w Gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
+- **Sekret Smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
 
 #### Bąbąbek [pomarańczowy] (wariant 5)
 
@@ -381,13 +381,13 @@ TETH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
+##### Umiejętność: Uzupełnienie Bąbelków o Smaku Pomarańczy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Szczypta bąbelkowego smaku
+##### Umiejętność: Szczypta Bąbelkowego Smaku
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -395,13 +395,13 @@ TETH
 
 **Pasywki:**
 
-- **Błądząca próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
+- **Błądząca Próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
 Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
 (w przełamaniu najpierw je usuwa)
 
 Jeśli w walce jest ‘Bąbąbek [wyciskarka - pomarańcza]’, pasywka nie działa
-- **Strzał w gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
-- **Sekret smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
+- **Strzał w Gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
+- **Sekret Smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
 
 #### Bąbąbek [pomarańczowy] (wariant 6)
 
@@ -445,13 +445,13 @@ TETH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Uzupełnienie bąbelków o smaku pomarańczy
+##### Umiejętność: Uzupełnienie Bąbelków o Smaku Pomarańczy
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Szczypta bąbelkowego smaku
+##### Umiejętność: Szczypta Bąbelkowego Smaku
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -459,13 +459,13 @@ TETH
 
 **Pasywki:**
 
-- **Błądząca próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
+- **Błądząca Próba** — Po pojawieniu się zyskuje: [Przygotowanie do Wędrówki Stada] 1 ~ 3
 Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
 (w przełamaniu najpierw je usuwa)
 
 Jeśli w walce jest ‘Bąbąbek [wyciskarka - pomarańcza]’, pasywka nie działa
-- **Strzał w gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
-- **Sekret smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
+- **Strzał w Gust** — Po trafieniu atakiem w słaby punkt lub typ, na który cel ma Podatność (odporność powyżej 1), nakłada na następną turę: [Spętanie] 1 (1 raz na umiejętność)
+- **Sekret Smaku** — Nakłada na tego, kto zabije tę jednostkę: [BongBong Pomarańczowy] 1
 
 #### Bąbąbek [wyciskarka - pomarańcza] (wariant 2)
 
@@ -504,19 +504,19 @@ TETH
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          7 |         +7 |      1 |    1 |
 
-##### Umiejętność: Napełnianie średniego bąbla pomarańczowego
+##### Umiejętność: Napełnianie Średniego Bąbla Pomarańczowego
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          7 |         +4 |      2 |    1 |
 
-##### Umiejętność: Mocniej i więcej
+##### Umiejętność: Mocniej i Więcej
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Przebicie |          7 |         +3 |      3 |    1 |
 
-##### Umiejętność: Pożeranie karmy dla rozmnażania Bąbąbków
+##### Umiejętność: Pożeranie Karmy dla Rozmnażania Bąbąbków
 
 | Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
@@ -524,18 +524,18 @@ TETH
 
 **Pasywki:**
 
-- **Błądząca próba** — Na początku etapu zyskuje: [Przygotowanie do Wędrówki Stada] 3
+- **Błądząca Próba** — Na początku etapu zyskuje: [Przygotowanie do Wędrówki Stada] 3
 Gdy na początku tury [Przygotowanie do Wędrówki Stada] wynosi 0, używa ‘Wędrówki stada’
 (w przełamaniu najpierw je usuwa)
 
 Gdy w walce nie ma innych ‘Bąbąbków’ niż ‘przyzwane przez tę jednostkę’,
 efekt ‘Wędrówki stada’ nie działa, a w następnej turze zyskuje: [Przygotowanie do Wędrówki Stada] 3
-- **Nieustająca próba** — 4 tury po odwrocie ta jednostka i ‘przyzwane przez nią Bąbąbki’ wracają do walki, ile się zmieści. Potem zyskuje: [Przygotowanie do Wędrówki Stada] 3
+- **Nieustająca Próba** — 4 tury po odwrocie ta jednostka i ‘przyzwane przez nią Bąbąbki’ wracają do walki, ile się zmieści. Potem zyskuje: [Przygotowanie do Wędrówki Stada] 3
 
 Gdy przy powrocie brak miejsca w walce, 1 losowy Bąbąbek się wycofuje i wraca tylko ta jednostka
-- **Kruchy pomarańczowy bąbel** — Po przyjęciu ataku jednostronnego otrzymywane obrażenia +100%
+- **Kruchy Pomarańczowy Bąbel** — Po przyjęciu ataku jednostronnego otrzymywane obrażenia +100%
 W starciu z **umiejętnością zużywającą amunicję** siła starcia -3, a wszystkie monety umiejętności ataku stają się zwykłymi monetami.
-- **Produkcja żywności** — Po zabiciu wroga przyzywa 1 Bąbąbka
+- **Produkcja Żywności** — Po zabiciu wroga przyzywa 1 Bąbąbka
 Jeśli na koniec tury [Przygotowanie do Wędrówki Stada] wynosi 0, w następnej turze przyzywa tyle ‘Bąbąbków’, ile się da
 
 ### Etap 5-72

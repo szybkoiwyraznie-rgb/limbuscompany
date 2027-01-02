@@ -41,7 +41,7 @@
       "en_sha256": "a4a940253fd738100c898336a327fb84c416ffa03137d9ec1c09f2e86a6afb27"
     },
     "dataList[id=BloomingThorns_3rd].desc": {
-      "pl": "- Efekty dające Kwitnący Cierń dają zamiast niego ten efekt\n- Maks. wartość: 10\n- Na początku tury za każde 2 punkty wartości zyskuje Wzrost Poziomu Ataku 1 (maks. 5)\n- Po otrzymaniu obrażeń od umiejętności nakłada na atakującego Krwawienie równe wartości i maleje o 1 (zaokrąglenie w górę)\n- Nakładane przy trafieniu efektami umiejętności Krwawienie i licznik Krwawienia +2\n- Gdy efektem monety nakłada na sojusznika (prócz siebie) Wzrost Poziomu Ataku lub Obrony, nakłada dodatkowo na następną turę Wzrost Siły Starcia 2\n- Umiejętności zużywające Krwawą Ucztę: moc monety +2, obrażenia +50%\n- Przy użyciu umiejętności ‘Parada będzie trwać w nieskończoność’ zamiast HP odzyskuje tyle samo Poczytalności",
+      "pl": "- Efekty dające Kwitnący Cierń dają zamiast niego ten efekt\n- Maks. wartość: 10\n- Na początku tury za każde 2 punkty wartości zyskuje Wzrost Poziomu Ataku 1 (maks. 5)\n- Po otrzymaniu obrażeń od umiejętności nakłada na atakującego Krwawienie równe wartości i maleje o 1 (zaokrąglenie w górę)\n- Nakładane przy trafieniu efektami umiejętności Krwawienie i licznik Krwawienia +2\n- Gdy efektem monety nakłada na sojusznika (prócz siebie) Wzrost Poziomu Ataku lub Obrony, nakłada dodatkowo na następną turę Wzrost Siły Starcia 2\n- Umiejętności zużywające Krwawą Ucztę: moc monety +2, obrażenia +50%\n- Przy użyciu umiejętności ‘Parada Będzie Trwać w Nieskończoność’ zamiast HP odzyskuje tyle samo Poczytalności",
       "kr_sha256": "8882b3d008127c4534f4238121bceb4460ca639770d32cac076ab8efbb38f2f8",
       "en_sha256": "8b8bebe37e487101e025e04ed4fc34bf9cb387074eaaadf267677509b5f023f2"
     },

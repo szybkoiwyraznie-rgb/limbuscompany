@@ -11,22 +11,22 @@
       "en_sha256": "77d105d054ccc69dd56220413772e85b2aedea4ff015d605f45d34eb18107945"
     },
     "dataList[id=828002].desc": {
-      "pl": "Nic tu nie ma",
+      "pl": "Nic Tu nie Ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131"
     },
     "dataList[id=828002].name": {
-      "pl": "Nic tu nie ma",
+      "pl": "Nic Tu nie Ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131"
     },
     "dataList[id=828003].desc": {
-      "pl": "Nic tu nie ma",
+      "pl": "Nic Tu nie Ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "2e49febfcc84001f5423c245031eb79485ccfc4d49f2376e06e78a5c13785cb1"
     },
     "dataList[id=828003].name": {
-      "pl": "Nic tu nie ma",
+      "pl": "Nic Tu nie Ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "2e49febfcc84001f5423c245031eb79485ccfc4d49f2376e06e78a5c13785cb1"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "6596c906e365bdffdad24c1005c079c7843819902763ab384caa8a7e74364bb3"
     },
     "dataList[id=860501].name": {
-      "pl": "Ujrzenie powidoku portretu",
+      "pl": "Ujrzenie Powidoku Portretu",
       "kr_sha256": "bda5fbf3b4f346cd547d43beb1d73765eb70ab2298926efb0e8dfc8a05ff54d8",
       "en_sha256": "23e8fe169d2b79106730b17d69b3e72d506e15b95c0df64fb8f61f2c4a712966"
     },
@@ -96,7 +96,7 @@
       "en_sha256": "e9eca62beeea258b79679b804ddb724459fe92ce9dbd5022d9838ddc227265a1"
     },
     "dataList[id=860502].name": {
-      "pl": "Wyrzucenie nieproszonego gościa",
+      "pl": "Wyrzucenie Nieproszonego Gościa",
       "kr_sha256": "a3b88e3e7c1ae0f5e51bd83d2add8c4bd0430e556190569d01de4b056f0f57cd",
       "en_sha256": "774de64013f48007ad2884ca9ddcf56faa09876b835a27cd9a0e5a99542286f2"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "9b377aa597aa509e0bad3e8c7356a6de2b70b04a92b2303c8f97e5e6dd04899f"
     },
     "dataList[id=860503].name": {
-      "pl": "Polowanie na nieproszonych gości",
+      "pl": "Polowanie na Nieproszonych Gości",
       "kr_sha256": "7f7bd1d08ca119aea102bf4655237f67da7e1a29b5e2426c20ce392f3e09fe18",
       "en_sha256": "8e5bce29287a96933e8fe37fb2c7ee0d39696b284671148c9b8c306692ed9688"
     },
@@ -126,7 +126,7 @@
       "en_sha256": "7e54873559590597db6a15d98dc88f22fd4383a87bc68d5d0ad63ff38b24b472"
     },
     "dataList[id=860506].name": {
-      "pl": "Załamane siłowanie",
+      "pl": "Załamane Siłowanie",
       "kr_sha256": "8115274917785678cb15284f3329931d3089b1aadefeeaba82898a0820d7fb2c",
       "en_sha256": "8aa60de8ab0ee38bb76396aa9583e5f0e44d2f832ba226b93e4e89da73b474cb"
     },
@@ -146,7 +146,7 @@
       "en_sha256": "4f6d99705db350809f16b5a59fdb2fbd67e021e0d76a0782848dc638afcb71ac"
     },
     "dataList[id=860601].name": {
-      "pl": "Ścigające spojrzenie",
+      "pl": "Ścigające Spojrzenie",
       "kr_sha256": "bd75f9f1dae0a4100005c3c24eec3ce5237aca384dc8d029235d9fffb5926e41",
       "en_sha256": "162857c6967f93de6f41c9482a18e2996b14d5fed7c501cde9b137e422c7fe81"
     },
@@ -166,7 +166,7 @@
       "en_sha256": "4f6d99705db350809f16b5a59fdb2fbd67e021e0d76a0782848dc638afcb71ac"
     },
     "dataList[id=860701].name": {
-      "pl": "Ścigające spojrzenie",
+      "pl": "Ścigające Spojrzenie",
       "kr_sha256": "bd75f9f1dae0a4100005c3c24eec3ce5237aca384dc8d029235d9fffb5926e41",
       "en_sha256": "162857c6967f93de6f41c9482a18e2996b14d5fed7c501cde9b137e422c7fe81"
     },
@@ -186,7 +186,7 @@
       "en_sha256": "a3ebc21a4de119be0558bbc7e7b4e836b228162652b17fa3cf660c122e35ca0f"
     },
     "dataList[id=860801].name": {
-      "pl": "Znajoma wtyczka",
+      "pl": "Znajoma Wtyczka",
       "kr_sha256": "1fa0a0cab8843cf59daf165481156f4e39a15b7e88ac7ab54be305e37be1de08",
       "en_sha256": "c8b1848071f4a8addd337312641c594c64de4cd3379e3f8f372ad69ff5fb0282"
     },
@@ -206,7 +206,7 @@
       "en_sha256": "935543087d8abae451c32156557e3b78375c8f7f7acbd7d4bf1c55aec42700fb"
     },
     "dataList[id=860803].name": {
-      "pl": "Chcę się uwolnić",
+      "pl": "Chcę się Uwolnić",
       "kr_sha256": "d8acc4b81962ce9fdfc5ac75b54f66a0fe96d2943e6632c3253e9bc76143a4fb",
       "en_sha256": "c196d90ce9a0138f924dda1277626146c25cdd530ed1bd5705b6058379a7c0e8"
     },
@@ -236,7 +236,7 @@
       "en_sha256": "afa710cbb28357810f84743e26707e027d0f5e8ac13d9814ab6d145bb4fa4129"
     },
     "dataList[id=862802].name": {
-      "pl": "Odłączona antyowcza wtyczka uziemiająca",
+      "pl": "Odłączona Antyowcza Wtyczka Uziemiająca",
       "kr_sha256": "3d70c10b3c7f569eaa65a77d5dbc45a24cb0d9cebb219f6fec1279e9b26bcf56",
       "en_sha256": "a09baf59c3131fa9c79ec37a6f37ee14b38cf055b4e3b8975171539ce36df0e5"
     },
@@ -246,7 +246,7 @@
       "en_sha256": "caf18206355998b5c4fc7281774b7ef2a58bd359c414f8527daf8b0d5adc7f83"
     },
     "dataList[id=862803].name": {
-      "pl": "Wtyczka bezpieczeństwa",
+      "pl": "Wtyczka Bezpieczeństwa",
       "kr_sha256": "55b961576921d10acdad5689ba5b5abb9aedeb649750a4dd5b94af03206dfa50",
       "en_sha256": "8948a5bfee4fd7701017bf4e2c2e097f86a121bd99d168830329896308050fac"
     },
@@ -256,7 +256,7 @@
       "en_sha256": "4ded63e480f955676f8b27f8cbbe18649b57cb019a1706720415c7c78dd95c94"
     },
     "dataList[id=862901].name": {
-      "pl": "Preludium uczty",
+      "pl": "Preludium Uczty",
       "kr_sha256": "bb70da5697896b8fb95d80b005459ff8d403baced8d1be84a1209bc97757f836",
       "en_sha256": "3a7fd210c1e20a3dd6ae884d6d07817b713ae95a296dbc9a951c7ea01c90a928"
     },
@@ -266,17 +266,17 @@
       "en_sha256": "c5a7824f065242257e981c7b44d382efccceca1ee033525066bea51454c5916a"
     },
     "dataList[id=862902].name": {
-      "pl": "Koniec uczty",
+      "pl": "Koniec Uczty",
       "kr_sha256": "15fd065d5eb956fbdc49d1020c3ea34cf9a0234a45e37f214a155351d8f899ed",
       "en_sha256": "b303e4d2878ce9060a4c0d927cedf22fde79c6b2d29db71b2662aeebebb4e449"
     },
     "dataList[id=862903].desc": {
-      "pl": "Nic tu nie ma",
+      "pl": "Nic Tu nie Ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131"
     },
     "dataList[id=862903].name": {
-      "pl": "Nic tu nie ma",
+      "pl": "Nic Tu nie Ma",
       "kr_sha256": "97a8faf6f9f60c96aa0c7a44df6cde370b0326cadf605b19c8f1549a4cbc9d06",
       "en_sha256": "bf21523dbcf1007d4c733141622c5708c811ae6b092dc878d48d366310a40131"
     },
@@ -286,7 +286,7 @@
       "en_sha256": "0edf2f0dbb4c6b33b56a3950358d26087f1e7553582afbfe880eb900c92b4b83"
     },
     "dataList[id=862904].name": {
-      "pl": "Pękające bandaże",
+      "pl": "Pękające Bandaże",
       "kr_sha256": "fc7f3d8f4c9bf66a4697ec00d9b6f952c7e6372c0e936274093c5c19e5fdcb73",
       "en_sha256": "8464e6a533b25b9d57e4674707e1adb028c68db310d73944d0e05ade86b47d48"
     }

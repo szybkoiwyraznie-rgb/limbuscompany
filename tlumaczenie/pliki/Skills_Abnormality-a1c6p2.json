@@ -41,7 +41,7 @@
       "en_sha256": "4d62ce964f8874379cc83826dc1d3f45f5bddb777422d409fa56e26759d700b0"
     },
     "dataList[id=815902].levelList[level=1].name": {
-      "pl": "Układanie kamieni",
+      "pl": "Układanie Kamieni",
       "kr_sha256": "cda4ef397e162c931a485a84321585e880103d2aaf4eed48b406a0bfaa8b03cf",
       "en_sha256": "cab13b9d8a183a83c0c98c0975af9543ca2997bc495995ffcbc18c375c15951a"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "f9c2908507053b671889910b054fa3aa1a9a066e4b6168b3fece39af181e3a65"
     },
     "dataList[id=815903].levelList[level=1].name": {
-      "pl": "Leniwe przygniecenie",
+      "pl": "Leniwe Przygniecenie",
       "kr_sha256": "1dfc5f5568a736f0bec95d5c3fbd0ebfb6ac8f6ad67b823a7cc09b694ece223e",
       "en_sha256": "c36dbc807f36aff6be9b3a5cbfccac882cb9446f46fbd0cf5e09684e6e456a6c"
     },
@@ -146,7 +146,7 @@
       "en_sha256": "4195b94490cdab93981090fece9ce5cc8a57d4f29d37ef34ba511a8049646eed"
     },
     "dataList[id=816002].levelList[level=1].name": {
-      "pl": "Pora posiłku",
+      "pl": "Pora Posiłku",
       "kr_sha256": "7d3be26a7b2fcbe6cc0a1a0ece1a05629926f3b62abf87aa4132585dc082c8c9",
       "en_sha256": "948df5209d387a50145dcd9c39457de4825d3a51f44c2490de753ce4d87b0bdd"
     },
@@ -196,7 +196,7 @@
       "en_sha256": "6ff42ed65499b0ecefc38d285a6617215957de9ab012a1152496d987857c1e80"
     },
     "dataList[id=816003].levelList[level=1].name": {
-      "pl": "Chciwa pora posiłku",
+      "pl": "Chciwa Pora Posiłku",
       "kr_sha256": "fb3d55c3f9b97d25ba03f329ee9da29aa9bc452b3d9b540d18bfc3f39949870c",
       "en_sha256": "8ca501e7e6cd17367a44da9e1ed6b11e983a96b25f18121670a6099a08f89881"
     },
@@ -231,7 +231,7 @@
       "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb"
     },
     "dataList[id=816401].levelList[level=1].name": {
-      "pl": "Cios kijem",
+      "pl": "Cios Kijem",
       "kr_sha256": "cc5219e563e3a17d8788a93b1210464eb1c7b98c913f5dfe27ea51730b5c7c29",
       "en_sha256": "c8221b191fd246a3530e654d9b2e412880ec37064a758a3e8eb165982638bb28"
     },
@@ -261,7 +261,7 @@
       "en_sha256": "b1865aa65f5012dcca6dc0b9f27bc3fba23b645c89d8a6c4c48a6030994d6823"
     },
     "dataList[id=816402].levelList[level=1].name": {
-      "pl": "Przyłożenie z góry",
+      "pl": "Przyłożenie z Góry",
       "kr_sha256": "8585ce52ee1a4c51fec409d539ec62ea14d1c4e2baf5dd4d23ad97da74874794",
       "en_sha256": "d677cbad6cb2bced3cb2a3121e21deb9e5d3247690c2c2874aa7c63fa88ebccd"
     },
@@ -291,7 +291,7 @@
       "en_sha256": "7b569fa06fb5c480cb199918bdd1bd9d6ae3b44ed5e2f8c49f5e9df6f203d925"
     },
     "dataList[id=816403].levelList[level=1].name": {
-      "pl": "Wyładowanie złości",
+      "pl": "Wyładowanie Złości",
       "kr_sha256": "320ae4808971d1b5e6c14753360d36bb9ab97e65446741e74f12a3aaf0d4c151",
       "en_sha256": "6eff9b83d41eaaea2306eb0a71526b9a937f2c14ba234b2da2ca318ab7937619"
     },
@@ -321,7 +321,7 @@
       "en_sha256": "b39a4c7d30b38c3c5a404f2856a2c9a75aacf7554293a9aa4208dc3abd47c806"
     },
     "dataList[id=816404].levelList[level=1].name": {
-      "pl": "Czas pokuty",
+      "pl": "Czas Pokuty",
       "kr_sha256": "437c239c4645989b4607eda76169b495583600b6e894d2bd75f982ab41357a92",
       "en_sha256": "a54e6fbdfc19e02504b62c0e715b236002c7973245f56553aaec4aeb155548d9"
     },
@@ -396,7 +396,7 @@
       "en_sha256": "93c43546db67e97dc0f672fd5d765f66bfe1a3ee82f6fec8cecb87a773c0f2ef"
     },
     "dataList[id=816501].levelList[level=1].name": {
-      "pl": "Usunę cię",
+      "pl": "Usunę Cię",
       "kr_sha256": "652568722d33b12fd841b04c3c210727bb7a8f9585e518531f38ef178f95a347",
       "en_sha256": "15c7ba87e9c204abf6a91e9794da01237eb6b0f222c6e59571053716ac3cc2b6"
     },

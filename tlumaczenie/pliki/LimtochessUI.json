@@ -1640,11 +1640,6 @@
       "kr_sha256": "281e54e6b922e850f73b0b52e83878edaf26efecbbdeabf953fa39be426db1a2",
       "en_sha256": "ce25b38582f74e9a2d06b16c92498ce5e949159ab35693363dd646b6a0b1562e"
     },
-    "dataList[id=limtochess_elite_fx_companion_desc].content": {
-      "pl": "Obrażenia umiejętności na wrogach +{0}%, lecz {1}% końcowych obrażeń wraca do atakującego Grzesznika",
-      "kr_sha256": "4118043fbea0fb256af6112b087b91298ee7b27470a14fe69b8dd45d2c8f3ebf",
-      "en_sha256": "a363d4d3c22a8dc35a859f3fa759947ba338302b1dadedae36913afa2d048986"
-    },
     "dataList[id=limtochess_elite_fx_firststrike].content": {
       "pl": "Uderz pierwszy",
       "kr_sha256": "46171a94c3366ab1c95e046bae8428534327c5ad26f6494179d5023107f2625a",
@@ -3710,11 +3705,6 @@
       "kr_sha256": "7e93475546e067b13a2245e91994063d1ae30d108cc9a2ee43fb59ec03ed89ef",
       "en_sha256": "f86f81afda57661dc56e3c7edc45fce9e6e2b8f441efd0bc9f6b549c7112c7b2"
     },
-    "dataList[id=limtochess_packselect_summary_none].content": {
-      "pl": "Nie wybrano Tożsamości ani E.G.O.\n※ Odłamki potrzebne do synchronizacji (stopień 1/2/3): 2/3/3",
-      "kr_sha256": "71a62171f79738fe4102e7f11d8c906ebffc8cf3e2cc063360ba5b2c928ce989",
-      "en_sha256": "9d3973c75649837ba470a113a486be4671bff97f3ce695b3ce7960ac115a83af"
-    },
     "dataList[id=limtochess_packselect_summary_recruit].content": {
       "pl": "Do składu: {0}",
       "kr_sha256": "a43f4200187a744db0fa136c7aa82c70273e5da942178e18b18b6645d7fd4485",
@@ -4274,11 +4264,6 @@
       "pl": "Użyć uniwersalnych odłamków?",
       "kr_sha256": "fcb1612cdce6461cc5d0f5e794970123e7363413769e650c838b41742679f301",
       "en_sha256": "5a57d8217eb302ab3d1caa03b47cc60acf52c88d2c557f0fd27f939e5e55550a"
-    },
-    "dataList[id=limtochess_rest_generic_desc].content": {
-      "pl": "Uniwersalnymi odłamkami możesz synchronizować Tożsamości do {1}. stopnia włącznie.\n※ Potrzebne uniwersalne odłamki (stopień 1/2/3): 4/6/6\n※ Każdy posiadany odłamek danej Tożsamości zmniejsza ten koszt o 2.",
-      "kr_sha256": "b372527f06585c03725360142542ab0912165a9e8052c3f3f3d537dfa854eeb6",
-      "en_sha256": "1acf0d68bf56b2f2f4212c6957710330656c784bb19f6c69c70e0c4424c513c4"
     },
     "dataList[id=limtochess_rest_generic_label].content": {
       "pl": "Uniwersalny odłamek",

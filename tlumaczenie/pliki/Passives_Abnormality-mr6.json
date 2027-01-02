@@ -36,7 +36,7 @@
       "en_sha256": "ac7eb28557132c4d9ac77bd49f5e8e2ea6cc49b3910c1305753a1fbad2c973ef"
     },
     "dataList[id=124002].name": {
-      "pl": "Wspomnienia minionych przygód",
+      "pl": "Wspomnienia Minionych Przygód",
       "kr_sha256": "dddf5d229ad70dc60e1b47d350fb919da8dae250ebcd787e990fe2449a741cb4",
       "en_sha256": "1344a59915921002667caf851de44c98b89cb1b2c605545801ba47bbb09d5e71"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "98e366ff2ae4e7fb7fdde887b91c6a811b3ac60a6a6fffccf833d6a14ab3f04a"
     },
     "dataList[id=124003].name": {
-      "pl": "Wspomnienia minionych przygód",
+      "pl": "Wspomnienia Minionych Przygód",
       "kr_sha256": "dddf5d229ad70dc60e1b47d350fb919da8dae250ebcd787e990fe2449a741cb4",
       "en_sha256": "1344a59915921002667caf851de44c98b89cb1b2c605545801ba47bbb09d5e71"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "d1795da1b77b8cae12ce9b4b27f250b7cda14b94c3168cb57e6f85d87c364076"
     },
     "dataList[id=124004].name": {
-      "pl": "Wspomnienia minionych przygód",
+      "pl": "Wspomnienia Minionych Przygód",
       "kr_sha256": "dddf5d229ad70dc60e1b47d350fb919da8dae250ebcd787e990fe2449a741cb4",
       "en_sha256": "1344a59915921002667caf851de44c98b89cb1b2c605545801ba47bbb09d5e71"
     },
@@ -66,12 +66,12 @@
       "en_sha256": "dd65ac61d8141af1b17e29d60b8c196df572a10ba136e725759261d1ecccc817"
     },
     "dataList[id=124105].name": {
-      "pl": "Ładowanie tygrysiego pocisku",
+      "pl": "Ładowanie Tygrysiego Pocisku",
       "kr_sha256": "3605648a0ec2b6530724880ebb5d934d36a013611f8439b2f5da8f0e8283a2a8",
       "en_sha256": "47243f08d809250a6357089c60c4b9997bf8869f49a4debd2a9f3bcf634b4ad5"
     },
     "dataList[id=124106].desc": {
-      "pl": "Jeśli na koniec tury HP spadło do 80% lub mniej albo kończy się 4. tura, w następnej turze zmienia wzorzec\n- Używa potężnego ataku (‘Przecięcie węzła gordyjskiego’), powtarzając go co 3. turę. W turach z tą umiejętnością minimalna i maksymalna szybkość +10\n- Na początku takiej tury zyskuje: [BattleSense] 25\n- Jeśli trwa przełamanie, kończy je",
+      "pl": "Jeśli na koniec tury HP spadło do 80% lub mniej albo kończy się 4. tura, w następnej turze zmienia wzorzec\n- Używa potężnego ataku (‘Przecięcie Węzła Gordyjskiego’), powtarzając go co 3. turę. W turach z tą umiejętnością minimalna i maksymalna szybkość +10\n- Na początku takiej tury zyskuje: [BattleSense] 25\n- Jeśli trwa przełamanie, kończy je",
       "kr_sha256": "ddd79355289d2056b53a858cb8a106e8acebca946b07c5caaaecd92ebb795f4a",
       "en_sha256": "acc5825ef60fe3cc02e44e4034360a0017b24a2244506c8185f250980efec2c8"
     },
@@ -81,7 +81,7 @@
       "en_sha256": "a93a06ac397da9cb538f85b3c70deb73bc56f15df290953ad9532d626724996c"
     },
     "dataList[id=124107].desc": {
-      "pl": "Jeśli na koniec tury HP spadło do 60% lub mniej albo w następnej turze ma po raz drugi w tej walce użyć potężnego ataku (‘Przecięcie węzła gordyjskiego’), w następnej turze zmienia wzorzec\n- Na początku takiej tury zyskuje: [Irritation] 1\n- Na początku takiej tury zyskuje: [BulletPropellantSpecial] 18 i od razu przeładowuje\n· Po zużyciu całego efektu [BulletPropellantSpecial] zmienia się on w: [BulletPropellant], a w następnej turze przyzywa 2 jednostki Surowy Soldato Kciuka, by uzupełniły zapas: [BulletPropellantSpecial]\n- Jeśli trwa przełamanie, kończy je",
+      "pl": "Jeśli na koniec tury HP spadło do 60% lub mniej albo w następnej turze ma po raz drugi w tej walce użyć potężnego ataku (‘Przecięcie Węzła Gordyjskiego’), w następnej turze zmienia wzorzec\n- Na początku takiej tury zyskuje: [Irritation] 1\n- Na początku takiej tury zyskuje: [BulletPropellantSpecial] 18 i od razu przeładowuje\n· Po zużyciu całego efektu [BulletPropellantSpecial] zmienia się on w: [BulletPropellant], a w następnej turze przyzywa 2 jednostki Surowy Soldato Kciuka, by uzupełniły zapas: [BulletPropellantSpecial]\n- Jeśli trwa przełamanie, kończy je",
       "kr_sha256": "5b707dba3ef514016c3295c602d45836ef76ab42656cc8b2e36f72ac4b6711b0",
       "en_sha256": "eceb790a49acc6de52bed9d645ab097fdf00f2611444132cbb1b63f48ad39898"
     },
@@ -91,7 +91,7 @@
       "en_sha256": "d1c7efebf5a98e3d3aa34b0589eb7d5693958a551702a1ba48f1f9ca87083ee9"
     },
     "dataList[id=124108].desc": {
-      "pl": "Jeśli na koniec tury HP spadło do 40% lub mniej albo w następnej turze ma po raz trzeci w tej walce użyć potężnego ataku (‘Przecięcie węzła gordyjskiego’), w następnej turze zmienia wzorzec\n- Potężny atak ‘Przecięcie węzła gordyjskiego’ zmienia się w ‘Doskonała nawała ostrzy Pogromcy Tygrysów’. W turach z tą umiejętnością minimalna i maksymalna szybkość +15\n- [BattleSense] zmienia się w: [RestoredBattleSense]\n- [Irritation] zmienia się w: [DerivativeHugeIrritation]\n- Jeśli trwa przełamanie, kończy je",
+      "pl": "Jeśli na koniec tury HP spadło do 40% lub mniej albo w następnej turze ma po raz trzeci w tej walce użyć potężnego ataku (‘Przecięcie Węzła Gordyjskiego’), w następnej turze zmienia wzorzec\n- Potężny atak ‘Przecięcie Węzła Gordyjskiego’ zmienia się w ‘Doskonała Nawała Ostrzy Pogromcy Tygrysów’. W turach z tą umiejętnością minimalna i maksymalna szybkość +15\n- [BattleSense] zmienia się w: [RestoredBattleSense]\n- [Irritation] zmienia się w: [DerivativeHugeIrritation]\n- Jeśli trwa przełamanie, kończy je",
       "kr_sha256": "2b153c7bfcacf3acb2680f1dbb6ee3289897d4936a7c8558739ab1deab98ec55",
       "en_sha256": "33724898662361bae9901e4b2aa3e8033461463a41d447506e2b33a1adee6256"
     },
@@ -101,12 +101,12 @@
       "en_sha256": "5635a4379350276fdd23c5a7736dbaed2a56d4d5c8eb101e4ba5dfcc21818d5a"
     },
     "dataList[id=124112].desc": {
-      "pl": "Po użyciu potężnego ataku (‘Przecięcie węzła gordyjskiego’, ‘Doskonała nawała ostrzy Pogromcy Tygrysów’) zyskuje na następną turę: [Complacency] w wartości równej liczbie użyć potężnych ataków w tej walce (maks. 5)",
+      "pl": "Po użyciu potężnego ataku (‘Przecięcie Węzła Gordyjskiego’, ‘Doskonała Nawała Ostrzy Pogromcy Tygrysów’) zyskuje na następną turę: [Complacency] w wartości równej liczbie użyć potężnych ataków w tej walce (maks. 5)",
       "kr_sha256": "8c88e5c7ad236441372c07b348957b231e2162c96566fa3a17aaf139d84a1f86",
       "en_sha256": "9eab523fce708b0937a84622e48a1530dec82bcda833bd146a8a64d0c2b4141e"
     },
     "dataList[id=124112].name": {
-      "pl": "Ostrze Gwiazdy Odwrotu Niebios - przegrzanie",
+      "pl": "Ostrze Gwiazdy Odwrotu Niebios - Przegrzanie",
       "kr_sha256": "b1777961f058279d78a8d72bba6e7f134dc46a8750366b89c090f4c40878b661",
       "en_sha256": "4f261ae5aa7be01cd43373a7723371efd04d57850fe15336eb9c1b739670919a"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "5ecc361b828f06016cd8d19be96935d909b644edbc8ba4b58acb231cf65391fb"
     },
     "dataList[id=124301].name": {
-      "pl": "Już nie mogę",
+      "pl": "Już nie Mogę",
       "kr_sha256": "545a014b0b5c2d5a6e8a0a778c4047f6c8d406dccf2bbc6ecb70fe522cf8bf34",
       "en_sha256": "80a42931deed100ccadab515f4f29d4d20e18137aeda8b27a0b76a5f2aa52bab"
     },
@@ -146,7 +146,7 @@
       "en_sha256": "acb4a55e76672a16ee9624089cffeca61c6af2e68491d7684055b3432bc77aa5"
     },
     "dataList[id=124304].name": {
-      "pl": "Bicie Kkomi nie daje cukierków",
+      "pl": "Bicie Kkomi nie Daje Cukierków",
       "kr_sha256": "72acc1cfe7e68b64fd7106592d456f56f151666c5610e8eb8c90b42c56efc656",
       "en_sha256": "9bdb886d077827698d0f7aabd655a6a10e04e2c0c08085a23d7cc1ad36a83b61"
     },

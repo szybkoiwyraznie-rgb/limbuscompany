@@ -61,7 +61,7 @@
       "en_sha256": "469c3c8881dd35e7246d10cc3fc7e116956c29cbc1a46a733ec7289af4f96705"
     },
     "dataList[id=956401_2].content": {
-      "pl": "W walce z Motylem Splątanych Żywotów::Motylem na odcinku 5\n\nwyłączony zostaje 2. efekt pasywki ‘Przeszłość’:\n\n“Rośnie moc końcowa umiejętności ‘Ogień kalpy’ (tylko w stanie Przeszłości Motyla Splątanych Żywotów); ostatnia moneta przy trafieniu zadaje obrażenia Poczytalności”",
+      "pl": "W walce z Motylem Splątanych Żywotów::Motylem na odcinku 5\n\nwyłączony zostaje 2. efekt pasywki ‘Przeszłość’:\n\n“Rośnie moc końcowa umiejętności ‘Ogień Kalpy’ (tylko w stanie Przeszłości Motyla Splątanych Żywotów); ostatnia moneta przy trafieniu zadaje obrażenia Poczytalności”",
       "kr_sha256": "769745a7359cf31ac6023a49703400cd48e61c6ce2f344b273bf6b7332df29d1",
       "en_sha256": "7af72cfdf162b9efdb08d2e8664433dc5fdeb7acefff4ccb0d9cd3113350e8b6"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "7b43d49fb7f5d2cbba35c89f6721402b44e389dd87c0f37c1d195b954874647a"
     },
     "dataList[id=956501_2].content": {
-      "pl": "W walce z Motylem Splątanych Żywotów::Motylem na odcinku 5\n\nwyłączony zostaje 2. efekt pasywki ‘Teraźniejszość’:\n\n“Rośnie moc końcowa umiejętności ‘Pogromienie zła’ (tylko w stanie Teraźniejszości Motyla Splątanych Żywotów); ostatnia moneta przy trafieniu zadaje obrażenia przełamania”",
+      "pl": "W walce z Motylem Splątanych Żywotów::Motylem na odcinku 5\n\nwyłączony zostaje 2. efekt pasywki ‘Teraźniejszość’:\n\n“Rośnie moc końcowa umiejętności ‘Pogromienie Zła’ (tylko w stanie Teraźniejszości Motyla Splątanych Żywotów); ostatnia moneta przy trafieniu zadaje obrażenia przełamania”",
       "kr_sha256": "7b3d50aeda18f96d0b62382182d1bd1ec436ce0fb25096af75179e24e9601570",
       "en_sha256": "4010d08fd2edaa4009f8371469379f309eb5a8cdddc66f851da54ccd74bdc37b"
     },
@@ -91,7 +91,7 @@
       "en_sha256": "1ce2e223f58d7a07c3b13330224d784e4ab6a0740c713a4d44433297dc41b99c"
     },
     "dataList[id=956601_2].content": {
-      "pl": "W walce z Motylem Splątanych Żywotów::Motylem na odcinku 5\n\nwyłączony zostaje 2. efekt pasywki ‘Przyszłość’:\n\n“Rośnie moc końcowa umiejętności ‘Krwawy kwiat’ (tylko w stanie Przyszłości Motyla Splątanych Żywotów); ostatnia moneta przy trafieniu przywraca HP”",
+      "pl": "W walce z Motylem Splątanych Żywotów::Motylem na odcinku 5\n\nwyłączony zostaje 2. efekt pasywki ‘Przyszłość’:\n\n“Rośnie moc końcowa umiejętności ‘Krwawy Kwiat’ (tylko w stanie Przyszłości Motyla Splątanych Żywotów); ostatnia moneta przy trafieniu przywraca HP”",
       "kr_sha256": "32050e36db3b859cac619c5a1a9c74be463261c94d0c093a4925d48454847bdf",
       "en_sha256": "e22d1be3efc90293e54f5c994806f71b376c52449eda6119de2c436df57a66dc"
     },
